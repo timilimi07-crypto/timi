@@ -319,7 +319,7 @@
       // Großes Produkt im Showcase: pro Kapitel das Produktbild aus dem Kapitel.
       this.chTex = this.ch.map(function (c, i) {
         var fb = self.floats[0] || {};
-        return self.loadProd(c.img || fb.s || '', c.img ? false : !!fb.f, function (d) {
+        return self.loadProd(c.img || fb.s || '', c.img ? false : !!fb.f, true, function (d) {
           var g = self.O && self.O.tubA && self.O.tubA.g;
           if (g && g.userData.i === i) g.userData.apply(d);
         });
@@ -353,9 +353,9 @@
       this.raf = requestAnimationFrame(loop);
     }
 
-    loadProd(src, flat, cb) {
+    loadProd(src, flat, big, cb) {
       // Lädt ein freigestelltes Produktbild. Dosen werden auf einen echten 3D-Zylinder gewickelt, Tüten, Riegel und Shaker bleiben flache Bilder.
-      var self = this, gen = this.gen, d = { ok: false, flat: !!flat };
+      var self = this, gen = this.gen, d = { ok: false, flat: !!flat, big: !!big };
       if (!src) return d;
       var img = new Image();
       img.crossOrigin = 'anonymous';
@@ -379,12 +379,14 @@
       tx.encoding = T.sRGBEncoding;
       tx.anisotropy = Math.min(8, this.R.capabilities.getMaxAnisotropy());
       this.texs.push(tx);
+      // Gleich beim Laden an die Grafikkarte geben – sonst ruckelt es, wenn die Dose beim Scrollen zum ersten Mal auftaucht.
+      try { this.R.initTexture(tx); } catch (e) {}
       return tx;
     }
 
     makeFlat(T, img, d) {
       // Flaches Bild mit weichem Schatten, passt in dieselbe Box wie eine Dose (etwa 2,9 × 2,8 Einheiten).
-      var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 1024 / Math.max(w, h));
+      var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, (d.big ? 1024 : 512) / Math.max(w, h));
       w = Math.max(1, Math.round(w * k)); h = Math.max(1, Math.round(h * k));
       var p = Math.round(Math.max(w, h) * 0.12), cv = document.createElement('canvas'), x;
       cv.width = w + p * 2; cv.height = h + p * 2;
@@ -441,7 +443,8 @@
       }
       var bodyCol = bn ? 'rgb(' + Math.round(br / bn) + ',' + Math.round(bgc / bn) + ',' + Math.round(bb / bn) + ')' : '#888888';
       // Etikett zweimal rundherum (vorne und hinten), je eine halbe Umdrehung
-      var per = 512, th = Math.max(64, Math.min(1024, Math.round(bodyH))), cv = document.createElement('canvas');
+      // Texturgröße: groß nur für die Hauptdose im Showcase, die kleinen Dosen brauchen weniger (spart Grafikspeicher).
+      var per = d.big ? 512 : 256, th = Math.max(64, Math.min(d.big ? 768 : 384, Math.round(bodyH))), cv = document.createElement('canvas');
       cv.width = per * 2; cv.height = th;
       var g = cv.getContext('2d'), span = (74 * Math.PI) / 180, j, sx;
       g.fillStyle = bodyCol; g.fillRect(0, 0, cv.width, cv.height);
@@ -464,7 +467,7 @@
       var lH = (lidEnd - 1 - y0) * ky;
       if (lidR && lls.length > 2 && lH > 4) {
         var lcx = ((med(lls) + med(lrs) + 1) / 2) * kx, lrr = ((med(lrs) - med(lls) + 1) / 2) * kx, cl = document.createElement('canvas'), gl2;
-        cl.width = per * 2; cl.height = Math.max(16, Math.min(256, Math.round(lH)));
+        cl.width = per * 2; cl.height = Math.max(16, Math.min(d.big ? 128 : 64, Math.round(lH)));
         gl2 = cl.getContext('2d'); gl2.fillStyle = lid; gl2.fillRect(0, 0, cl.width, cl.height);
         for (j = 0; j < per; j++) {
           sx = lcx + lrr * Math.sin(((j + 0.5) / per - 0.5) * 2 * span);
@@ -487,18 +490,24 @@
       var self = this, F = this.floats || [];
       var unitCyl = new T.CylinderGeometry(1, 1, 1, 64, 1, false, -Math.PI / 2, Math.PI * 2);
       var unitLid = new T.CylinderGeometry(1, 1, 1, 48);
+      // Deckel- und Bodenfläche teilen sich ein Material: ein Zeichenaufruf weniger pro Dose.
+      [unitCyl, unitLid].forEach(function (geo) {
+        var gr = geo.groups.slice();
+        if (gr.length !== 3) return;
+        geo.clearGroups(); geo.addGroup(gr[0].start, gr[0].count, 0); geo.addGroup(gr[1].start, gr[1].count + gr[2].count, 1);
+      });
       var unitRing = new T.TorusGeometry(1, 0.025, 8, 48);
       var prod = function (entry) {
         var g = new T.Group();
         var pm = new T.MeshBasicMaterial({ transparent: true, depthWrite: false, toneMapped: false, opacity: 0 });
         var plane = new T.Mesh(new T.PlaneGeometry(1, 1), pm);
         var side = new T.MeshStandardMaterial({ roughness: 0.4, metalness: 0, envMapIntensity: 0.55 });
-        var capTop = new T.MeshStandardMaterial({ roughness: 0.5 }), capBot = new T.MeshStandardMaterial({ color: '#111111', roughness: 0.7 });
-        var body = new T.Mesh(unitCyl, [side, capTop, capBot]);
+        var capTop = new T.MeshStandardMaterial({ roughness: 0.5 });
+        var body = new T.Mesh(unitCyl, [side, capTop]);
         var lidMat = new T.MeshStandardMaterial({ roughness: 0.45, metalness: 0.05, envMapIntensity: 0.6 });
         var lidSide = new T.MeshStandardMaterial({ roughness: 0.4, metalness: 0, envMapIntensity: 0.5 });
         var ringMat = new T.MeshStandardMaterial({ color: '#0a0a0a', roughness: 0.6 });
-        var lid = new T.Mesh(unitLid, [lidSide, lidMat, lidMat]), ring = new T.Mesh(unitRing, ringMat);
+        var lid = new T.Mesh(unitLid, [lidSide, lidMat]), ring = new T.Mesh(unitRing, ringMat);
         ring.rotation.x = Math.PI / 2;
         [plane, body, lid, ring].forEach(function (m) { m.visible = false; g.add(m); });
         var apply = function (d) {
@@ -519,11 +528,11 @@
           var lr2 = d.r * (d.lw || 1.02), rr2 = Math.max(lr2, d.r) * 1.005;
           lid.scale.set(lr2, Math.max(0.001, d.lid), lr2); lid.position.y = y0 + d.hb + d.lid / 2;
           ring.scale.set(rr2, rr2, 1); ring.position.y = y0 + d.hb;
-          body.visible = true; lid.visible = ring.visible = d.lid > 0.01; plane.visible = false;
+          body.visible = true; lid.visible = d.lid > 0.01; ring.visible = false; plane.visible = false;
           g.userData.kind = 'tub';
         };
         g.userData = { kind: 'flat', i: -1, apply: apply };
-        if (entry) self.loadProd(entry.s || '', !!entry.f, apply);
+        if (entry) self.loadProd(entry.s || '', !!entry.f, false, apply);
         return g;
       };
       var pick = function (i) { return F.length ? F[i % F.length] || null : null; };

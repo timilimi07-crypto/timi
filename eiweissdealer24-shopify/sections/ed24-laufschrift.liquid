@@ -11,9 +11,9 @@
   assign s = section.settings
   assign phone_link = s.phone | remove: ' ' | remove: '–' | remove: '-' | remove: '/' | remove: '(' | remove: ')'
 -%}
-{%- if s.show_reviews -%}
+{%- unless s.hide_reviews -%}
   <div class="ed24-mq-rv" style="background-color: {{ s.background }};">{%- render 'ed24-reviews', accent: s.accent -%}</div>
-{%- endif -%}
+{%- endunless -%}
 <div class="ed24-mq" style="background-color: {{ s.background }}; --ed24-accent: {{ s.accent }};">
   <ed24-marquee class="ed24-mq__band" role="img" aria-label="{{ s.text | escape }}">
     <div class="ed24-mq__track" data-ed24-track aria-hidden="true">
@@ -98,7 +98,7 @@
     { "type": "text", "id": "note", "label": "Text im roten Streifen", "default": "Eiweissdealer24 · Supplements & Coaching aus Rostock · seit 2007" },
     { "type": "color", "id": "background", "label": "Hintergrund", "default": "#efece6" },
     { "type": "color", "id": "accent", "label": "Markenfarbe", "default": "#e30613" },
-    { "type": "checkbox", "id": "show_reviews", "label": "Google-Bewertungen darüber zeigen (nur 5 Sterne)", "default": true }
+    { "type": "checkbox", "id": "hide_reviews", "label": "Google-Bewertungen (5 Sterne) darüber ausblenden", "default": false }
   ],
   "presets": [{ "name": "ED24 Laufschrift" }]
 }
