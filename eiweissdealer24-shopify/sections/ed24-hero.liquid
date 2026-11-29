@@ -369,7 +369,8 @@
         d.ok = true;
         if (cb) cb(d);
       };
-      img.src = src;
+      // Eigene Adresse für WebGL: sonst nimmt der Browser evtl. das schon geladene Bild ohne CORS-Freigabe aus dem Cache und die Dose bleibt flach.
+      img.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'ed24gl=1';
       return d;
     }
 
@@ -412,8 +413,22 @@
         if (l >= 0) { maxw = Math.max(maxw, r - l + 1); if (top < 0) top = y; }
       }
       if (top < 0 || maxw < 6) throw new Error('leer');
-      var b0 = -1, b1 = -1, ls = [], rs = [];
-      for (y = 0; y < sh; y++) if (L[y] >= 0 && R[y] - L[y] + 1 >= maxw * 0.94) { if (b0 < 0) b0 = y; b1 = y; ls.push(L[y]); rs.push(R[y]); }
+      // Breite je Zeile. Die Dosenbreite ist der typische Wert im unteren Mittelteil, so stören weder Deckel noch Deko am Boden (z. B. Nüsse).
+      var bot = top, Wd = [], med = function (a) { a = a.slice().sort(function (p, q) { return p - q; }); return a.length ? a[a.length >> 1] : 0; };
+      for (y = 0; y < sh; y++) { Wd[y] = L[y] >= 0 ? R[y] - L[y] + 1 : 0; if (L[y] >= 0) bot = y; }
+      var hh = bot - top + 1, mid = Math.round(top + hh * 0.62), Wb = med(Wd.slice(Math.round(top + hh * 0.45), Math.round(top + hh * 0.8) + 1));
+      if (Wb < 6) throw new Error('leer');
+      // Deckel: eine Einschnürung unter dem Deckel (schmaler als darüber) trennt Deckel und Dose, sonst beginnt die Dose bei voller Breite.
+      var lim = Math.round(top + hh * 0.45), pm = 0, neck = -1, best = 0;
+      for (y = top; y <= lim; y++) { if (y > top + 2 && Wd[y] < Wb * 0.97 && pm - Wd[y] > Math.max(best, Wb * 0.02)) { best = pm - Wd[y]; neck = y; } pm = Math.max(pm, Wd[y]); }
+      var b0 = neck >= 0 ? neck : top;
+      while (b0 < mid && Wd[b0] < Wb * (neck >= 0 ? 0.97 : 0.95)) b0++;
+      var b1 = mid;
+      while (b1 < bot && Wd[b1 + 1] >= Wb * 0.95 && Wd[b1 + 1] <= Wb * 1.06) b1++;
+      if (b1 - b0 < hh * 0.3) throw new Error('keine Dose');
+      var lidEnd = neck >= 0 ? neck : b0, ls = [], rs = [], lws = [];
+      for (y = b0; y <= b1; y++) { ls.push(L[y]); rs.push(R[y]); }
+      for (y = Math.round(top + (lidEnd - top) * 0.3); y < lidEnd; y++) if (Wd[y]) lws.push(Wd[y]);
       ls.sort(function (a, b) { return a - b; }); rs.sort(function (a, b) { return a - b; });
       var ky = H / sh, kx = W / sw, lm = ls[ls.length >> 1], rm = rs[rs.length >> 1];
       var cx = ((lm + rm + 1) / 2) * kx, rr = ((rm - lm + 1) / 2) * kx;
@@ -436,19 +451,35 @@
         g.drawImage(img, sx, by0, 1, bodyH, j + per, 0, 1, th);
       }
       // Deckel: Farbe aus dem oberen Bereich des Fotos
-      var lidPx = (b0 - top) * ky, lr = 0, lg = 0, lb = 0, n = 0, y0 = Math.round(top + (b0 - top) * 0.35);
-      for (y = y0; y < b0; y++) for (i = Math.round(sw * 0.3); i < Math.round(sw * 0.7); i++) {
+      var lidPx = (lidEnd - top) * ky, lr = 0, lg = 0, lb = 0, n = 0, y0 = Math.round(top + (lidEnd - top) * 0.35);
+      for (y = y0; y < lidEnd; y++) for (i = Math.round(sw * 0.3); i < Math.round(sw * 0.7); i++) {
         var o = (y * sw + i) * 4;
         if (px[o + 3] > 200) { lr += px[o]; lg += px[o + 1]; lb += px[o + 2]; n++; }
       }
       var lid = n ? 'rgb(' + Math.round(lr / n) + ',' + Math.round(lg / n) + ',' + Math.round(lb / n) + ')' : '#1a1a1a';
       var lidR = lidPx > bodyH * 0.04 ? (lidPx * 0.62) / bodyH : 0;
+      // Deckelrand: ebenfalls aus dem Foto abgewickelt (Riffelung, Chrom, Farbe)
+      var lls = [], lrs = [];
+      for (y = y0; y < lidEnd; y++) if (L[y] >= 0) { lls.push(L[y]); lrs.push(R[y]); }
+      var lH = (lidEnd - 1 - y0) * ky;
+      if (lidR && lls.length > 2 && lH > 4) {
+        var lcx = ((med(lls) + med(lrs) + 1) / 2) * kx, lrr = ((med(lrs) - med(lls) + 1) / 2) * kx, cl = document.createElement('canvas'), gl2;
+        cl.width = per * 2; cl.height = Math.max(16, Math.min(256, Math.round(lH)));
+        gl2 = cl.getContext('2d'); gl2.fillStyle = lid; gl2.fillRect(0, 0, cl.width, cl.height);
+        for (j = 0; j < per; j++) {
+          sx = lcx + lrr * Math.sin(((j + 0.5) / per - 0.5) * 2 * span);
+          gl2.drawImage(img, sx, y0 * ky, 1, lH, j, 0, 1, cl.height);
+          gl2.drawImage(img, sx, y0 * ky, 1, lH, j + per, 0, 1, cl.height);
+        }
+        d.lidTex = this.canvasTex(T, cl);
+      }
       // Maße: gesamte Höhe wie die frühere 3D-Dose (2,7 Einheiten), Breite aus dem Foto
       var hb = 2.7 / (1 + lidR), r = (hb * rr) / bodyH;
       if (r > 1.2) { hb *= 1.2 / r; r = 1.2; }
       d.flat = false;
       d.tex = this.canvasTex(T, cv);
       d.hb = hb; d.r = r; d.lid = hb * lidR; d.lidCol = lid;
+      d.lw = lws.length ? Math.min(1.06, Math.max(0.72, med(lws) / Wb)) : 1.02;
     }
 
     buildObjects(T) {
@@ -465,7 +496,9 @@
         var capTop = new T.MeshStandardMaterial({ roughness: 0.5 }), capBot = new T.MeshStandardMaterial({ color: '#111111', roughness: 0.7 });
         var body = new T.Mesh(unitCyl, [side, capTop, capBot]);
         var lidMat = new T.MeshStandardMaterial({ roughness: 0.45, metalness: 0.05, envMapIntensity: 0.6 });
-        var lid = new T.Mesh(unitLid, lidMat), ring = new T.Mesh(unitRing, new T.MeshStandardMaterial({ color: '#0a0a0a', roughness: 0.6 }));
+        var lidSide = new T.MeshStandardMaterial({ roughness: 0.4, metalness: 0, envMapIntensity: 0.5 });
+        var ringMat = new T.MeshStandardMaterial({ color: '#0a0a0a', roughness: 0.6 });
+        var lid = new T.Mesh(unitLid, [lidSide, lidMat, lidMat]), ring = new T.Mesh(unitRing, ringMat);
         ring.rotation.x = Math.PI / 2;
         [plane, body, lid, ring].forEach(function (m) { m.visible = false; g.add(m); });
         var apply = function (d) {
@@ -480,9 +513,12 @@
           var Hs = d.hb + d.lid, y0 = -Hs / 2;
           side.map = d.tex; side.needsUpdate = true;
           capTop.color.set(d.lidCol); lidMat.color.set(d.lidCol);
+          lidSide.map = d.lidTex || null; lidSide.color.set(d.lidTex ? '#ffffff' : d.lidCol); lidSide.needsUpdate = true;
+          ringMat.color.set(d.lidCol).multiplyScalar(0.45);
           body.scale.set(d.r, d.hb, d.r); body.position.y = y0 + d.hb / 2;
-          lid.scale.set(d.r * 1.03, Math.max(0.001, d.lid), d.r * 1.03); lid.position.y = y0 + d.hb + d.lid / 2;
-          ring.scale.set(d.r * 1.035, d.r * 1.035, 1); ring.position.y = y0 + d.hb;
+          var lr2 = d.r * (d.lw || 1.02), rr2 = Math.max(lr2, d.r) * 1.005;
+          lid.scale.set(lr2, Math.max(0.001, d.lid), lr2); lid.position.y = y0 + d.hb + d.lid / 2;
+          ring.scale.set(rr2, rr2, 1); ring.position.y = y0 + d.hb;
           body.visible = true; lid.visible = ring.visible = d.lid > 0.01; plane.visible = false;
           g.userData.kind = 'tub';
         };

@@ -1,7 +1,7 @@
 {%- comment -%}
   ED24 Laufschrift – Eiweissdealer24
   Riesige Laufschrift (wird beim Scrollen schneller) mit zwei Stickern: E-Mail und Telefon.
-  Ideal als letzter Abschnitt über dem Footer.
+  Ideal als letzter Abschnitt über dem Footer. Darüber optional ein kleiner Streifen mit 5-Sterne-Google-Bewertungen (snippets/ed24-reviews.liquid).
 {%- endcomment -%}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,6 +11,9 @@
   assign s = section.settings
   assign phone_link = s.phone | remove: ' ' | remove: '–' | remove: '-' | remove: '/' | remove: '(' | remove: ')'
 -%}
+{%- if s.show_reviews -%}
+  <div class="ed24-mq-rv" style="background-color: {{ s.background }};">{%- render 'ed24-reviews', accent: s.accent -%}</div>
+{%- endif -%}
 <div class="ed24-mq" style="background-color: {{ s.background }}; --ed24-accent: {{ s.accent }};">
   <ed24-marquee class="ed24-mq__band" role="img" aria-label="{{ s.text | escape }}">
     <div class="ed24-mq__track" data-ed24-track aria-hidden="true">
@@ -94,7 +97,8 @@
     { "type": "text", "id": "sticker_2", "label": "Sticker 2", "default": "Ruf an" },
     { "type": "text", "id": "note", "label": "Text im roten Streifen", "default": "Eiweissdealer24 · Supplements & Coaching aus Rostock · seit 2007" },
     { "type": "color", "id": "background", "label": "Hintergrund", "default": "#efece6" },
-    { "type": "color", "id": "accent", "label": "Markenfarbe", "default": "#e30613" }
+    { "type": "color", "id": "accent", "label": "Markenfarbe", "default": "#e30613" },
+    { "type": "checkbox", "id": "show_reviews", "label": "Google-Bewertungen darüber zeigen (nur 5 Sterne)", "default": true }
   ],
   "presets": [{ "name": "ED24 Laufschrift" }]
 }
