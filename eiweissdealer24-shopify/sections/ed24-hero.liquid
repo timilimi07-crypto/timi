@@ -1,6 +1,6 @@
 {%- comment -%}
   ED24 Hero 3D – Eiweissdealer24
-  Riesiger Schriftzug, fließender Farbverlauf (WebGL) und schwebende echte Produkte (freigestellte Bestseller-Bilder).
+  Riesiger Schriftzug, fließender Farbverlauf (WebGL) und schwebende echte Produkte: Dosen als runde 3D-Modelle mit dem Produktfoto als Etikett, Tüten und Riegel als flache Bilder.
   Dieser Abschnitt steuert auch die 3D-Effekte von „ED24 Produkt-Showcase“ und „ED24 Story“.
   Reihenfolge auf der Startseite: Hero → Showcase → Story → Coaching-Panel.
 {%- endcomment -%}
@@ -20,7 +20,8 @@
       <canvas class="ed24-stage__bg" data-bg></canvas>
       <canvas class="ed24-stage__fx" data-fx></canvas>
       {%- assign ed24_ff = section.settings.float_files | default: 'ed24-float-on-gold-standard.png, ed24-float-srs-supreme-whey.png, ed24-float-weider-60-bar.png, ed24-float-weider-protein-80.png, ed24-float-bloodstorm.png, ed24-float-ami-no-xpress.png, ed24-float-weider-magnesium.png, ed24-float-nutrend-whey-core.png, ed24-float-iso-whey-clear.png, ed24-float-vast-total-amino.png, ed24-float-iso-whey-zero.png, ed24-float-blender-bottle.png, ed24-float-scitec-whey.png' | strip_newlines | split: ',' -%}
-      <script type="application/json" data-ed24-floats>[{%- for f in ed24_ff -%}{%- assign fn = f | strip -%}{%- assign im = images[fn] -%}{%- if im != blank -%}{{ im | image_url: width: 640 | json }}{%- else -%}""{%- endif -%}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]</script>
+      {%- assign ed24_flat = section.settings.flat_files | default: 'ed24-float-weider-60-bar.png, ed24-float-weider-protein-80.png, ed24-float-scitec-whey.png, ed24-float-blender-bottle.png, ed24-float-yippie.png, ed24-float-boxhandschuhe.png' -%}
+      <script type="application/json" data-ed24-floats>[{%- for f in ed24_ff -%}{%- assign fn = f | strip -%}{%- assign im = images[fn] -%}{"s":{%- if im != blank -%}{{ im | image_url: width: 720 | json }}{%- else -%}""{%- endif -%},"f":{%- if fn != blank and ed24_flat contains fn -%}true{%- else -%}false{%- endif -%}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]</script>
     </ed24-stage>
   {%- endif -%}
 
@@ -304,11 +305,23 @@
       var key = new T.DirectionalLight(0xffffff, 2.4); key.position.set(4, 6, 8); this.scene.add(key);
       this.rim = new T.DirectionalLight(0xe30613, 3.2); this.rim.position.set(-6, 3, -5); this.scene.add(this.rim);
       var fill = new T.DirectionalLight(0xffffff, 0.6); fill.position.set(-5, -2, 6); this.scene.add(fill);
+      var pm = new T.PMREMGenerator(this.R), es = new T.Scene();
+      es.background = new T.Color(0x2a2a2a);
+      [[0xffffff, 0, 6, 5, 9, 3], [0xffffff, -7, 1, 2, 3, 7], [0xffffff, 7, 1, -2, 3, 7], [0x888888, 0, -6, 0, 12, 12]].forEach(function (a) {
+        var m = new T.Mesh(new T.PlaneGeometry(a[4], a[5]), new T.MeshBasicMaterial({ color: a[0], side: T.DoubleSide }));
+        m.position.set(a[1], a[2], a[3]);
+        m.lookAt(0, 0, 0);
+        es.add(m);
+      });
+      this.envTex = pm.fromScene(es, 0.04).texture;
+      this.scene.environment = this.envTex;
+      pm.dispose();
       // Großes Produkt im Showcase: pro Kapitel das Produktbild aus dem Kapitel.
       this.chTex = this.ch.map(function (c, i) {
-        return self.loadTex(c.img || self.floats[0] || '', function (tx) {
+        var fb = self.floats[0] || {};
+        return self.loadProd(c.img || fb.s || '', c.img ? false : !!fb.f, function (d) {
           var g = self.O && self.O.tubA && self.O.tubA.g;
-          if (g && g.userData.i === i) g.userData.apply(tx);
+          if (g && g.userData.i === i) g.userData.apply(d);
         });
       });
       this.buildObjects(T);
@@ -340,56 +353,146 @@
       this.raf = requestAnimationFrame(loop);
     }
 
-    loadTex(src, cb) {
-      // Lädt ein freigestelltes Produktbild und legt einen weichen Schatten darunter.
-      var T = window.THREE, self = this, gen = this.gen, tex = new T.Texture();
-      tex.userData = { ok: false };
-      this.texs.push(tex);
-      if (!src) return tex;
+    loadProd(src, flat, cb) {
+      // Lädt ein freigestelltes Produktbild. Dosen werden auf einen echten 3D-Zylinder gewickelt, Tüten, Riegel und Shaker bleiben flache Bilder.
+      var self = this, gen = this.gen, d = { ok: false, flat: !!flat };
+      if (!src) return d;
       var img = new Image();
       img.crossOrigin = 'anonymous';
       img.onload = function () {
         if (gen !== self.gen || !self.R) return;
-        var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 1024 / Math.max(w, h));
-        w = Math.max(1, Math.round(w * k)); h = Math.max(1, Math.round(h * k));
-        var p = Math.round(Math.max(w, h) * 0.12), cv = document.createElement('canvas'), x;
-        cv.width = w + p * 2; cv.height = h + p * 2;
-        x = cv.getContext('2d');
-        x.shadowColor = 'rgba(0,0,0,0.45)'; x.shadowBlur = p * 0.8; x.shadowOffsetY = p * 0.4;
-        x.drawImage(img, p, p, w, h);
-        // Das Produkt passt in dieselbe Box wie früher die 3D-Dose (etwa 2,9 × 2,8 Einheiten).
-        var ar = w / h, ph = Math.min(2.8, 2.9 / ar), pw = ph * ar;
-        tex.image = cv;
-        tex.encoding = T.sRGBEncoding;
-        tex.anisotropy = Math.min(8, self.R.capabilities.getMaxAnisotropy());
-        tex.needsUpdate = true;
-        tex.userData = { ok: true, w: (pw * cv.width) / w, h: (ph * cv.height) / h };
-        if (cb) cb(tex);
+        var T = window.THREE;
+        if (!d.flat) {
+          try { self.makeTub(T, img, d); } catch (e) { d.flat = true; }
+        }
+        if (d.flat) self.makeFlat(T, img, d);
+        d.ok = true;
+        if (cb) cb(d);
       };
       img.src = src;
-      return tex;
+      return d;
+    }
+
+    canvasTex(T, cv) {
+      var tx = new T.CanvasTexture(cv);
+      tx.encoding = T.sRGBEncoding;
+      tx.anisotropy = Math.min(8, this.R.capabilities.getMaxAnisotropy());
+      this.texs.push(tx);
+      return tx;
+    }
+
+    makeFlat(T, img, d) {
+      // Flaches Bild mit weichem Schatten, passt in dieselbe Box wie eine Dose (etwa 2,9 × 2,8 Einheiten).
+      var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 1024 / Math.max(w, h));
+      w = Math.max(1, Math.round(w * k)); h = Math.max(1, Math.round(h * k));
+      var p = Math.round(Math.max(w, h) * 0.12), cv = document.createElement('canvas'), x;
+      cv.width = w + p * 2; cv.height = h + p * 2;
+      x = cv.getContext('2d');
+      x.shadowColor = 'rgba(0,0,0,0.45)'; x.shadowBlur = p * 0.8; x.shadowOffsetY = p * 0.4;
+      x.drawImage(img, p, p, w, h);
+      var ar = w / h, ph = Math.min(2.8, 2.9 / ar), pw = ph * ar;
+      d.flat = true;
+      d.tex = this.canvasTex(T, cv);
+      d.w = (pw * cv.width) / w;
+      d.h = (ph * cv.height) / h;
+    }
+
+    makeTub(T, img, d) {
+      // Dose aus dem Foto: Umriss messen, Etikett abwickeln (Wölbung des Fotos ausgleichen) und Deckelfarbe übernehmen.
+      var W = img.naturalWidth, H = img.naturalHeight, sh = 160, sw = Math.max(8, Math.round((W * sh) / H));
+      var c = document.createElement('canvas'); c.width = sw; c.height = sh;
+      var x = c.getContext('2d'); x.drawImage(img, 0, 0, sw, sh);
+      var px = x.getImageData(0, 0, sw, sh).data, A = function (i, y) { return px[(y * sw + i) * 4 + 3]; };
+      if (A(0, 0) > 200 && A(sw - 1, 0) > 200 && A(0, sh - 1) > 200) throw new Error('kein Freisteller');
+      var L = [], R = [], top = -1, maxw = 0, y, i;
+      for (y = 0; y < sh; y++) {
+        var l = -1, r = -1;
+        for (i = 0; i < sw; i++) if (A(i, y) > 140) { if (l < 0) l = i; r = i; }
+        L[y] = l; R[y] = r;
+        if (l >= 0) { maxw = Math.max(maxw, r - l + 1); if (top < 0) top = y; }
+      }
+      if (top < 0 || maxw < 6) throw new Error('leer');
+      var b0 = -1, b1 = -1, ls = [], rs = [];
+      for (y = 0; y < sh; y++) if (L[y] >= 0 && R[y] - L[y] + 1 >= maxw * 0.94) { if (b0 < 0) b0 = y; b1 = y; ls.push(L[y]); rs.push(R[y]); }
+      ls.sort(function (a, b) { return a - b; }); rs.sort(function (a, b) { return a - b; });
+      var ky = H / sh, kx = W / sw, lm = ls[ls.length >> 1], rm = rs[rs.length >> 1];
+      var cx = ((lm + rm + 1) / 2) * kx, rr = ((rm - lm + 1) / 2) * kx;
+      var by0 = (b0 + 2) * ky, by1 = (b1 - 2) * ky, bodyH = Math.max(1, by1 - by0);
+      // Grundfarbe der Dose (Mitte des Etiketts) – füllt durchsichtige Randpixel, damit keine Löcher entstehen
+      var br = 0, bgc = 0, bb = 0, bn = 0;
+      for (y = b0; y <= b1; y++) for (i = Math.round(lm + (rm - lm) * 0.15); i <= Math.round(lm + (rm - lm) * 0.3); i++) {
+        var q = (y * sw + i) * 4;
+        if (px[q + 3] > 200) { br += px[q]; bgc += px[q + 1]; bb += px[q + 2]; bn++; }
+      }
+      var bodyCol = bn ? 'rgb(' + Math.round(br / bn) + ',' + Math.round(bgc / bn) + ',' + Math.round(bb / bn) + ')' : '#888888';
+      // Etikett zweimal rundherum (vorne und hinten), je eine halbe Umdrehung
+      var per = 512, th = Math.max(64, Math.min(1024, Math.round(bodyH))), cv = document.createElement('canvas');
+      cv.width = per * 2; cv.height = th;
+      var g = cv.getContext('2d'), span = (74 * Math.PI) / 180, j, sx;
+      g.fillStyle = bodyCol; g.fillRect(0, 0, cv.width, cv.height);
+      for (j = 0; j < per; j++) {
+        sx = cx + rr * Math.sin(((j + 0.5) / per - 0.5) * 2 * span);
+        g.drawImage(img, sx, by0, 1, bodyH, j, 0, 1, th);
+        g.drawImage(img, sx, by0, 1, bodyH, j + per, 0, 1, th);
+      }
+      // Deckel: Farbe aus dem oberen Bereich des Fotos
+      var lidPx = (b0 - top) * ky, lr = 0, lg = 0, lb = 0, n = 0, y0 = Math.round(top + (b0 - top) * 0.35);
+      for (y = y0; y < b0; y++) for (i = Math.round(sw * 0.3); i < Math.round(sw * 0.7); i++) {
+        var o = (y * sw + i) * 4;
+        if (px[o + 3] > 200) { lr += px[o]; lg += px[o + 1]; lb += px[o + 2]; n++; }
+      }
+      var lid = n ? 'rgb(' + Math.round(lr / n) + ',' + Math.round(lg / n) + ',' + Math.round(lb / n) + ')' : '#1a1a1a';
+      var lidR = lidPx > bodyH * 0.04 ? (lidPx * 0.62) / bodyH : 0;
+      // Maße: gesamte Höhe wie die frühere 3D-Dose (2,7 Einheiten), Breite aus dem Foto
+      var hb = 2.7 / (1 + lidR), r = (hb * rr) / bodyH;
+      if (r > 1.2) { hb *= 1.2 / r; r = 1.2; }
+      d.flat = false;
+      d.tex = this.canvasTex(T, cv);
+      d.hb = hb; d.r = r; d.lid = hb * lidR; d.lidCol = lid;
     }
 
     buildObjects(T) {
-      // Echte Produkte statt 3D-Modellen: freigestellte Bilder, die schweben, leicht kippen und beim Kapitelwechsel umdrehen.
+      // Echte Produkte: Dosen als 3D-Zylinder mit dem Produktfoto als Etikett, Tüten und Riegel als flache, schwebende Bilder.
       var self = this, F = this.floats || [];
-      var prod = function (src) {
+      var unitCyl = new T.CylinderGeometry(1, 1, 1, 64, 1, false, -Math.PI / 2, Math.PI * 2);
+      var unitLid = new T.CylinderGeometry(1, 1, 1, 48);
+      var unitRing = new T.TorusGeometry(1, 0.025, 8, 48);
+      var prod = function (entry) {
         var g = new T.Group();
-        var m = new T.MeshBasicMaterial({ transparent: true, depthWrite: false, toneMapped: false, opacity: 0 });
-        var mesh = new T.Mesh(new T.PlaneGeometry(1, 1), m);
-        g.add(mesh);
-        var apply = function (tx) {
-          if (!tx || !tx.userData.ok) return;
-          m.map = tx; m.opacity = 1; m.needsUpdate = true;
-          mesh.scale.set(tx.userData.w, tx.userData.h, 1);
+        var pm = new T.MeshBasicMaterial({ transparent: true, depthWrite: false, toneMapped: false, opacity: 0 });
+        var plane = new T.Mesh(new T.PlaneGeometry(1, 1), pm);
+        var side = new T.MeshStandardMaterial({ roughness: 0.4, metalness: 0, envMapIntensity: 0.55 });
+        var capTop = new T.MeshStandardMaterial({ roughness: 0.5 }), capBot = new T.MeshStandardMaterial({ color: '#111111', roughness: 0.7 });
+        var body = new T.Mesh(unitCyl, [side, capTop, capBot]);
+        var lidMat = new T.MeshStandardMaterial({ roughness: 0.45, metalness: 0.05, envMapIntensity: 0.6 });
+        var lid = new T.Mesh(unitLid, lidMat), ring = new T.Mesh(unitRing, new T.MeshStandardMaterial({ color: '#0a0a0a', roughness: 0.6 }));
+        ring.rotation.x = Math.PI / 2;
+        [plane, body, lid, ring].forEach(function (m) { m.visible = false; g.add(m); });
+        var apply = function (d) {
+          if (!d || !d.ok) return;
+          if (d.flat) {
+            pm.map = d.tex; pm.opacity = 1; pm.needsUpdate = true;
+            plane.scale.set(d.w, d.h, 1); plane.visible = true;
+            body.visible = lid.visible = ring.visible = false;
+            g.userData.kind = 'flat';
+            return;
+          }
+          var Hs = d.hb + d.lid, y0 = -Hs / 2;
+          side.map = d.tex; side.needsUpdate = true;
+          capTop.color.set(d.lidCol); lidMat.color.set(d.lidCol);
+          body.scale.set(d.r, d.hb, d.r); body.position.y = y0 + d.hb / 2;
+          lid.scale.set(d.r * 1.03, Math.max(0.001, d.lid), d.r * 1.03); lid.position.y = y0 + d.hb + d.lid / 2;
+          ring.scale.set(d.r * 1.035, d.r * 1.035, 1); ring.position.y = y0 + d.hb;
+          body.visible = true; lid.visible = ring.visible = d.lid > 0.01; plane.visible = false;
+          g.userData.kind = 'tub';
         };
-        g.userData = { flat: true, i: -1, apply: apply };
-        if (src !== null) self.loadTex(src, apply);
+        g.userData = { kind: 'flat', i: -1, apply: apply };
+        if (entry) self.loadProd(entry.s || '', !!entry.f, apply);
         return g;
       };
-      var pick = function (i) { return F.length ? F[i % F.length] || '' : ''; };
+      var pick = function (i) { return F.length ? F[i % F.length] || null : null; };
       var O = (this.O = {});
-      var add = function (k, src) { O[k] = { g: prod(src) }; self.scene.add(O[k].g); return O[k]; };
+      var add = function (k, entry) { O[k] = { g: prod(entry) }; self.scene.add(O[k].g); return O[k]; };
       // Reihenfolge der Bilder: 1–3 Hero, 4–7 Begleiter der Showcase-Kapitel, 8–13 Story.
       add('tubA', null); add('tubB', pick(0)); add('tubC', pick(1)); add('scoop', pick(2));
       O.comps = this.ch.map(function (c, j) { return add('c' + j, pick(3 + (j % 4))); });
@@ -477,7 +580,7 @@
       g.visible = vis;
       if (!vis) return;
       this.visCount++;
-      if (g.userData.flat) { rx = Math.sin(rx) * 0.14; ry = Math.sin(ry) * 0.34; rz = Math.sin(rz) * 0.3; }
+      if (g.userData.kind === 'flat') { rx = Math.sin(rx) * 0.14; ry = Math.sin(ry) * 0.34; rz = Math.sin(rz) * 0.3; }
       g.position.set(x * this.V.halfW, y * this.V.halfH, z || 0);
       g.scale.setScalar(s * this.V.sf);
       g.rotation.set(rx, ry, rz);
@@ -538,8 +641,10 @@
         var ry = lerp(a[4] + t * 0.35, Math.sin(t * 0.5) * 0.35, hp);
         self.setLabel(O.tubA.g, wipe >= 0 ? (wipe < 0.5 ? prevI : nextI) : sy < showTop ? 0 : prevI);
         if (sy > showEnd) y += (sy - showEnd) / (vh / 2);
+        var tubMode = O.tubA.g.userData.kind === 'tub';
+        if (wipe >= 0 && tubMode) ry += easeIO(wipe) * Math.PI * 2;
         self.place(O.tubA, x + mx, y + bob(0) + my, sc, lerp(a[3], 0.1, hp), ry, lerp(a[5], 0, hp));
-        if (wipe >= 0) {
+        if (wipe >= 0 && !tubMode) {
           var flip = Math.abs(Math.cos(easeIO(wipe) * Math.PI));
           O.tubA.g.scale.x *= flip;
           if (flip < 0.04) O.tubA.g.visible = false;
@@ -600,6 +705,7 @@
     { "type": "checkbox", "id": "show_skyline", "label": "Rostocker Skyline aus dem Logo über dem Schriftzug", "info": "Bild: ed24-skyline.png unter Inhalte → Dateien.", "default": true },
     { "type": "checkbox", "id": "show_3d", "label": "Schwebende Produkte und Farbverlauf anzeigen", "default": true },
     { "type": "paragraph", "content": "Das große Produkt kommt aus den Kapiteln im „ED24 Produkt-Showcase“ (Feld Produktbild)." },
+    { "type": "textarea", "id": "flat_files", "label": "Flache Produkte (Tüten, Riegel, Shaker)", "info": "Diese Dateien schweben als flaches Bild. Alle anderen werden als runde 3D-Dose mit dem Foto als Etikett gezeigt." },
     { "type": "textarea", "id": "float_files", "label": "Schwebende Produkte (Dateinamen)", "info": "Freigestellte PNGs aus Inhalte → Dateien, mit Komma getrennt. Reihenfolge: 1–3 Hero, 4–7 Begleiter der Showcase-Kapitel, 8–13 Story. Leer lassen für die Bestseller-Auswahl." },
     { "type": "color", "id": "accent", "label": "Markenfarbe", "default": "#e30613" },
     { "type": "color", "id": "dark", "label": "Dunkle Farbe", "default": "#120405" }
