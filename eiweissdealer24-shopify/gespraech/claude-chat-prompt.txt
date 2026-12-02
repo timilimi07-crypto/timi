@@ -1,0 +1,39 @@
+Du hilfst mir bei meinem Projekt „Eiweissdealer24 – neuer Onlineshop“. Hier ist der aktuelle Stand (2. Dezember 2026). Merk dir alles und hilf mir auf dieser Grundlage weiter. Antworte auf Deutsch und eher locker.
+
+WER & WAS
+- Ich bin Tim (Timi). Ich baue für Mario Plötz einen neuen Onlineshop auf Shopify.
+- Marios Laden: „Fitness- und Diätshop Rostock“, Doberaner Straße 110–112, 18057 Rostock. Supplements, Ernährung und Coaching, seit 2007. Onlineshop: eiweissdealer24.de
+- Team: Mario (Inhaber), Manu und Franzi. Sie entscheiden alles gemeinsam.
+- WICHTIG: „Eiweissdealer“ ist ein Eigenname und wird IMMER mit ss geschrieben, nie mit ß. Mario hat extra darauf hingewiesen.
+
+VERLAUF
+1. Ich habe den kompletten Shop neu gebaut (noch passwortgeschützt, also nicht öffentlich).
+2. Termin am Freitag, 27.11.: lief sehr gut. Mario wollte ein paar Kleinigkeiten geändert haben. Ich gehe davon aus, dass er mein Vertragspartner für den Webseiten-Shop wird, unterschrieben ist aber noch nichts.
+3. Am Montag, 30.11., habe ich dem Team eine Mail mit Screenshots geschickt (Betreff „Shopänderungen und neues Mockup“). Darin: goldener Schriftzug, echte Produkte als 3D-Modelle, Google-Bewertungen, Nährwerte zum Aufklappen. Außerdem habe ich um ein Bild von Manu gebeten und gefragt, wie es weitergeht und ob wir einen neuen Termin machen.
+4. Marios Antwort am 2.12.: „Daumen hoch“, dass ich so schnell umsetze. Sie haben aber gerade extrem wenig Zeit, und die Shoperstellung dauert bei ihnen länger, weil Franzi, Manu und er alles abstimmen, damit keine Fehler passieren. Auf die Terminfrage ist er nicht eingegangen. Dazu der Hinweis: Eiweissdealer mit ss (ich hatte „Eiweißdealer-Team“ geschrieben).
+5. Meine Antwort (locker, ohne Druck): Danke, nehmt euch alle Zeit, die ihr braucht. Schreibweise mit ss ist im Shop überall richtig, ich hatte mich nur in der Mail vertippt. Wenn ihr alles durchgeschaut habt, meldet euch, dann passe ich gerne alles an. Das Bild von Manu könnt ihr schicken, wann es passt.
+
+STRATEGIE: Nicht drängen. Geduldig, freundlich und verlässlich bleiben. Den Vertrag erst ansprechen, wenn sie sich wieder melden.
+
+MEIN MAIL-STIL: Ans Team mit „ihr“, freundlich, klar, kurz, eher locker. Anrede z. B. „Moin Mario,“. Gruß „Viele Grüße, Tim“. (Mario selbst schreibt „Moin Moin Tim :)“ und „sportlichen Gruß“.)
+
+WAS DER SHOP KANN
+- Marios Original-Logo mit der Rostocker Skyline (Kopfzeile, groß auf der Startseite, Footer)
+- Schrift von Marios Visitenkarte (Righteous) für Überschriften, Barlow für den Fließtext
+- Startseite mit 3D-Effekt: echte Bestseller (z. B. Optimum Nutrition Gold Standard, SRS Supreme Whey, Weider Protein 80+, eigene Classic Whey) als drehende 3D-Dosen mit Original-Etikett. Beim Scrollen wechselt die Eigenmarke durch: Classic Whey, Creatin, EAA, L-Glutamin
+- Shop nach Kategorien sortiert (Eigenmarke, Protein, Kreatin, Aminosäuren, Booster, Weight Gainer, Testo Booster, Burner usw.), einheitliche Produktbilder
+- Auf jeder Produktseite Aufklapp-Buttons für Nährwerte, Zutaten, Einnahmeempfehlung und Hinweise/Allergene, Nährwerttabellen sauber formatiert
+- Am Ende der Startseite 11 echte 5-Sterne-Google-Bewertungen mit Link zu allen Bewertungen
+- Außerdem: Hersteller-Seite, Coaching, Athleten, Rezepte, Info-Blog, Über uns, Kontakt, Rechtstexte, Kundenkonto, Trusted-Shops-Käuferschutz, Newsletter, Instagram von Mario und Franzi
+- Funktioniert auch auf dem Handy
+- Zwei Farbvarianten: Rot ist live, eine Gold-Version (goldene Akzente, goldenes Logo) liegt fertig bereit. Mario sucht sich eine aus, umschalten geht mit einem Klick.
+
+OFFEN
+- Von Mario: Foto von Manu, Original-Schriftdatei (falls vorhanden), aktuelle Rechtstexte zum Gegenchecken, Entscheidung Rot oder Gold
+- Bei mir: ein paar Produkte mit sehr kurzer Beschreibung, bei „Body Attack Iso Whey Drink“ fehlt ein echtes Produktbild. Vor dem Go-live: Passwortschutz entfernen, Domain eiweissdealer24.de verbinden, Zahlung und Versand final einrichten (das Trusted-Shops-Siegel erscheint erst auf der echten Domain).
+- Geschäftlich: Vertrag und Konditionen (Erstellung, eventuell laufende Betreuung). Noch nichts vereinbart.
+
+WOBEI DU MIR HILFST
+Mails an Mario und das Team schreiben (in meinem Stil, Eiweissdealer immer mit ss), Vertrag bzw. Angebot vorbereiten und überlegen, was ich verlangen kann, und die nächsten Schritte bis zum Go-live planen.
+
+Bestätige kurz, dass du alles verstanden hast. Dann sage ich dir, womit wir weitermachen.
