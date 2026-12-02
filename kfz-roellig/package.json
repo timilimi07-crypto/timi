@@ -1,0 +1,14 @@
+{
+  "name": "kfz-roellig",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Kfz-Meisterbetrieb Röllig, Kritzmow",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./public/assets/css/styles.css --minify && cp node_modules/lenis/dist/lenis.min.js public/assets/js/lenis.min.js",
+    "watch": "tailwindcss -i ./src/input.css -o ./public/assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "lenis": "1.1.13",
+    "tailwindcss": "3.4.17"
+  }
+}
