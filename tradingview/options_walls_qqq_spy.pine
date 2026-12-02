@@ -21,21 +21,21 @@ manFactor = input.float(1.0, "Manueller Faktor", minval = 0.0001, step = 0.01, g
 tStart    = input.time(timestamp("02 Dec 2026 09:30 -0500"), "Start der Linien", group = grpG)
 tEnd      = input.time(timestamp("04 Dec 2026 16:00 -0500"), "Ende (Verfall)", group = grpG)
 hideAfter = input.bool(true, "Nach Verfall ausblenden", group = grpG)
-asOf      = input.string("", "Datenstand", group = grpG, tooltip = "Z. B. '02.12. 22:00' – erscheint in der Info-Box.")
+asOf      = input.string("01.12. Websuche, unbestätigt", "Datenstand", group = grpG, tooltip = "Z. B. '02.12. 22:00' – erscheint in der Info-Box.")
 
 // ───────────────────────── QQQ ─────────────────────────
 grpQ   = "QQQ → Nasdaq"
-qCalls = input.string("", "Call-Walls", group = grpQ, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
-qPuts  = input.string("", "Put-Walls", group = grpQ, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
+qCalls = input.string("680", "Call-Walls", group = grpQ, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
+qPuts  = input.string("650", "Put-Walls", group = grpQ, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
 qErLo  = input.float(0.0, "Expected Range unten", group = grpQ, inline = "qer")
 qErHi  = input.float(0.0, "oben", group = grpQ, inline = "qer")
 
 // ───────────────────────── SPY ─────────────────────────
 grpS   = "SPY → S&P 500"
-sCalls = input.string("", "Call-Walls", group = grpS, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
-sPuts  = input.string("", "Put-Walls", group = grpS, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
-sErLo  = input.float(0.0, "Expected Range unten", group = grpS, inline = "ser")
-sErHi  = input.float(0.0, "oben", group = grpS, inline = "ser")
+sCalls = input.string("750", "Call-Walls", group = grpS, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
+sPuts  = input.string("730", "Put-Walls", group = grpS, tooltip = "Strike [OI], Komma-getrennt, größte zuerst.")
+sErLo  = input.float(728.61, "Expected Range unten", group = grpS, inline = "ser")
+sErHi  = input.float(747.67, "oben", group = grpS, inline = "ser")
 
 // ───────────────────────── Stil ─────────────────────────
 grpC      = "Stil"
