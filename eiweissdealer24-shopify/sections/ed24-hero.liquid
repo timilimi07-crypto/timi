@@ -512,6 +512,8 @@
         [plane, body, lid, ring].forEach(function (m) { m.visible = false; g.add(m); });
         var apply = function (d) {
           if (!d || !d.ok) return;
+          // Zeitpunkt, ab dem das Produkt da ist: erst dann wird es weich eingeblendet (statt plötzlich aufzutauchen, wenn das Bild spät lädt).
+          if (!g.userData.born) g.userData.born = performance.now();
           if (d.flat) {
             pm.map = d.tex; pm.opacity = 1; pm.needsUpdate = true;
             plane.scale.set(d.w, d.h, 1); plane.visible = true;
@@ -531,7 +533,7 @@
           body.visible = true; lid.visible = d.lid > 0.01; ring.visible = false; plane.visible = false;
           g.userData.kind = 'tub';
         };
-        g.userData = { kind: 'flat', i: -1, apply: apply };
+        g.userData = { kind: 'flat', i: -1, apply: apply, born: 0, fp: -1, mats: [pm, side, capTop, lidMat, lidSide] };
         if (entry) self.loadProd(entry.s || '', !!entry.f, false, apply);
         return g;
       };
@@ -676,13 +678,31 @@
 
       this.visCount = 0;
       var L = M.mob ? 'm' : 'd', H0 = HERO[L], S0 = SHOW[L];
-      var pop = function (d) { return easeBack(clamp((intro - d) / 0.9)); };
+      // Weiches Einblenden am Anfang: nacheinander, ohne Überschwingen, mit Ausblenden der Transparenz.
+      // Startet erst, wenn das Produktbild wirklich geladen ist – so ploppt nichts nachträglich auf.
+      var pop = function (d, o) {
+        if (self.still) return 1;
+        var u = o.g.userData;
+        if (!u.born) return 0;
+        var p = clamp((now - Math.max(self.readyAt + d * 1000, u.born + d * 300)) / 1600);
+        var e = p * p * (3 - 2 * p);
+        e = 1 - Math.pow(1 - e, 2.2);
+        if (u.fp !== e) {
+          u.fp = e;
+          u.mats.forEach(function (m, mi) {
+            var tr = mi === 0 || e < 1;
+            if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; }
+            m.opacity = e;
+          });
+        }
+        return e <= 0 ? 0 : 0.72 + 0.28 * e;
+      };
       var bob = function (ph) { return Math.sin(t * 0.9 + ph) * 0.018; };
       var mx = mo.x * 0.03, my = -mo.y * 0.03, hp = easeIO(heroP);
       (function () {
         var a = H0.tubA, s = S0.tub;
         var x = lerp(a[0], s[0], hp), y = lerp(a[1], s[1], hp);
-        var sc = lerp(a[2], s[2], hp) * pop(0.15);
+        var sc = lerp(a[2], s[2], hp) * pop(0.15, O.tubA);
         var ry = lerp(a[4] + t * 0.35, Math.sin(t * 0.5) * 0.35, hp);
         self.setLabel(O.tubA.g, wipe >= 0 ? (wipe < 0.5 ? prevI : nextI) : sy < showTop ? 0 : prevI);
         if (sy > showEnd) y += (sy - showEnd) / (vh / 2);
@@ -697,14 +717,14 @@
       })();
       [['tubB', 0.3], ['tubC', 0.45], ['scoop', 0.6]].forEach(function (e2, j) {
         var k2 = e2[0], a = H0[k2], ex = EXIT[k2], q = easeIn(heroP);
-        self.place(O[k2], lerp(a[0], ex[0], q) + mx * (1 + j * 0.5), lerp(a[1], ex[1], q) + bob(j + 1) + my, a[2] * pop(e2[1]), a[3] + q * 2, a[4] + t * 0.3 * (j % 2 ? -1 : 1), a[5] + q * 1.5);
+        self.place(O[k2], lerp(a[0], ex[0], q) + mx * (1 + j * 0.5), lerp(a[1], ex[1], q) + bob(j + 1) + my, a[2] * pop(e2[1], O[k2]), a[3] + q * 2, a[4] + t * 0.3 * (j % 2 ? -1 : 1), a[5] + q * 1.5);
       });
       O.comps.forEach(function (o, j) {
         var r = S0.comp, x, y, s = r[2], rx = 0.3, ry = t * 0.4 + j, rz = -0.2;
         var enter = j === 0 ? 1 : clamp((sp - (j / N - half)) / (2 * half));
         var exit = j === N - 1 ? 0 : clamp((sp - ((j + 1) / N - half)) / (2 * half));
         if (j === 0 && sy < showTop) {
-          var a = H0.dumb; x = lerp(a[0], r[0], hp); y = lerp(a[1], r[1], hp); s = lerp(a[2], r[2], hp) * pop(0.75); rx = lerp(a[3], 0.3, hp); rz = lerp(a[5], -0.2, hp);
+          var a = H0.dumb; x = lerp(a[0], r[0], hp); y = lerp(a[1], r[1], hp); s = lerp(a[2], r[2], hp) * pop(0.75, o); rx = lerp(a[3], 0.3, hp); rz = lerp(a[5], -0.2, hp);
         } else if (sy < showTop || enter <= 0 || exit >= 1) { o.g.visible = false; return; }
         else {
           var ee = easeOut(enter), xe = easeIn(exit);
