@@ -7,8 +7,11 @@
 //  (NQ / MNQ / NAS100 bzw. ES / MES / US500).
 //
 //  Datenquelle : OptionCharts (optioncharts.io) – Open Interest je Strike
-//  Datenstand  : Schluss Freitag 20.11.2026 (KW 48)
-//                Verfälle 23.–27.11.2026, OI über alle 4 Verfälle summiert
+//  Datenstand  : Schluss Mittwoch 02.12.2026 (KW 49)
+//                Verfälle Do 03.12. + Fr 04.12.2026, OI über beide Verfälle
+//                summiert (Verfall Mi 02.12. ist bereits abgelaufen).
+//                Expected Move = Verfall Fr 04.12. ab Schlusskurs Mi
+//                (QQQ 664.97, SPY 737.97). Max Pain über Do + Fr.
 //
 //  WÖCHENTLICHES UPDATE – nur die Textfelder ersetzen:
 //   1. Indikator im Chart → Zahnrad (Einstellungen) → Tab "Eingaben".
@@ -34,10 +37,10 @@ float  i_fixES   = input.float(10.02, "Fix-Faktor US500 ÷ SPY", minval = 0.0001
 
 const string GRP_LVL = "Levels (Strike:Typ:OI)"
 const string TIP_LVL = "Eine Zeile pro Level: Strike:Typ:OI\nTyp = C (Call), P (Put), MP (Max Pain), OI optional.\nKommas als Trenner erlaubt, Leerzeichen egal."
-string i_qqqLevels = input.text_area("700:C:46697\n600:P:19652\n640:P:17201\n560:P:15195\n570:P:13639\n660:C:13916\n677:C:13114\n670:MP:0", "QQQ Levels", tooltip = TIP_LVL, group = GRP_LVL)
-string i_qqqEM     = input.string("586.16-649.32", "QQQ Expected Move (unten-oben)", group = GRP_LVL)
-string i_spyLevels = input.text_area("700:P:67612\n675:P:51274\n730:P:25368\n720:P:24113\n695:P:20316\n725:P:19595\n710:P:16690\n734:P:15125\n775:C:39017\n800:C:35752\n770:C:27958\n760:C:15992\n737:MP:0", "SPY Levels", tooltip = TIP_LVL, group = GRP_LVL)
-string i_spyEM     = input.string("670.99-723.87", "SPY Expected Move (unten-oben)", group = GRP_LVL)
+string i_qqqLevels = input.text_area("670:C:17225\n665:C:13978\n680:C:13438\n700:C:12683\n555:P:31957\n610:P:30839\n590:P:28769\n635:P:28039\n545:P:25670\n585:P:25351\n605:P:25335\n640:P:21793\n630:P:20673\n600:P:20007\n620:P:19335\n650:P:19225\n625:P:18824\n615:P:15134\n629:P:13366\n657:MP:0", "QQQ Levels", tooltip = TIP_LVL, group = GRP_LVL)
+string i_qqqEM     = input.string("654.96-674.98", "QQQ Expected Move (unten-oben)", group = GRP_LVL)
+string i_spyLevels = input.text_area("700:P:29415\n720:P:25412\n675:P:25080\n630:P:20044\n715:P:19122\n650:P:17708\n690:P:14406\n635:P:13052\n730:P:12873\n725:P:12285\n750:C:26193\n748:C:21674\n775:C:19992\n740:C:19697\n745:C:18641\n800:C:13640\n760:C:12682\n747:C:12474\n728:MP:0", "SPY Levels", tooltip = TIP_LVL, group = GRP_LVL)
+string i_spyEM     = input.string("731.66-744.28", "SPY Expected Move (unten-oben)", group = GRP_LVL)
 
 const string GRP_FLT = "Filter"
 int  i_wallOI = input.int(20000, "Wall ab OI", minval = 0, step = 1000, group = GRP_FLT, tooltip = "Ab diesem OI: durchgezogene Linie. Level ohne OI-Angabe gelten immer als Wall.")
