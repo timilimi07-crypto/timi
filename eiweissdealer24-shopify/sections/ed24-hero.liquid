@@ -165,7 +165,7 @@
     d: { tubA: [0.52, -0.3, 0.86, 0.22, -0.45, -0.16], tubB: [-0.56, 0.36, 0.74, 0.32, 0.6, 0.42], tubC: [0.73, 0.46, 0.6, -0.2, -0.3, -0.55], dumb: [-0.6, -0.56, 0.74, 0.5, 0.3, 0.28], scoop: [0.8, -0.64, 0.55, 0.7, 0.8, -0.35] },
     m: { tubA: [0.55, -0.64, 0.85, 0.22, -0.45, -0.16], tubB: [-0.55, 0.5, 0.7, 0.32, 0.6, 0.42], tubC: [0.62, 0.48, 0.56, -0.2, -0.3, -0.55], dumb: [-0.58, -0.74, 0.66, 0.5, 0.3, 0.28], scoop: [0.05, 0.28, 0.5, 0.7, 0.8, -0.35] }
   };
-  var SHOW = { d: { tub: [0.16, -0.06, 1.12], comp: [-0.14, -0.5, 0.82] }, m: { tub: [0, -0.04, 1.45], comp: [0.5, -0.34, 0.8] } };
+  var SHOW = { d: { tub: [0.16, -0.06, 1.12], comp: [-0.2, -0.52, 0.82] }, m: { tub: [0, -0.04, 1.45], comp: [0.5, -0.34, 0.8] } };
   var EXIT = { tubB: [-1.5, 1.5], tubC: [1.5, 1.5], scoop: [0.3, 1.7] };
   var FLOAT = [['f1', 0.08, 0.7, 1.3, 0.8, 0.7], ['f2', 0.2, -0.72, 0.85, 0.8, 0.6], ['f3', 0.42, 0.74, 1.15, 0.75, 0.55], ['f4', 0.55, -0.6, 1.4, 0.7, 0.5], ['f5', 0.75, 0.62, 0.9, 0.7, 0.6], ['f6', 0.9, -0.66, 1.25, 0.75, 0.55]];
   var QUALITY = [{ fx: 1.5, bg: 0.4 }, { fx: 1.25, bg: 0.33 }, { fx: 1, bg: 0.28 }, { fx: 0.8, bg: 0.22 }];
@@ -629,8 +629,12 @@
       if (!vis) return;
       this.visCount++;
       if (g.userData.kind === 'flat') { rx = Math.sin(rx) * 0.14; ry = Math.sin(ry) * 0.34; rz = Math.sin(rz) * 0.3; }
-      g.position.set(x * this.V.halfW, y * this.V.halfH, z || 0);
-      g.scale.setScalar(s * this.V.sf);
+      // Jedes Produkt hat seine eigene Tiefe, damit sich Dosen nie ineinander schieben.
+      // Position und Größe werden so ausgeglichen, dass es auf dem Bildschirm genau dort und so groß erscheint wie vorgesehen.
+      z = z || 0;
+      var k = (this.cam.position.z - z) / this.cam.position.z;
+      g.position.set(x * this.V.halfW * k, y * this.V.halfH * k, z);
+      g.scale.setScalar(s * this.V.sf * k);
       g.rotation.set(rx, ry, rz);
     }
 
@@ -716,9 +720,9 @@
           if (flip < 0.04) O.tubA.g.visible = false;
         }
       })();
-      [['tubB', 0.3], ['tubC', 0.45], ['scoop', 0.6]].forEach(function (e2, j) {
+      [['tubB', 0.3, -3], ['tubC', 0.45, -3], ['scoop', 0.6, 3]].forEach(function (e2, j) {
         var k2 = e2[0], a = H0[k2], ex = EXIT[k2], q = easeIn(heroP);
-        self.place(O[k2], lerp(a[0], ex[0], q) + mx * (1 + j * 0.5), lerp(a[1], ex[1], q) + bob(j + 1) + my, a[2] * pop(e2[1], O[k2]), a[3] + q * 2, a[4] + t * 0.3 * (j % 2 ? -1 : 1), a[5] + q * 1.5);
+        self.place(O[k2], lerp(a[0], ex[0], q) + mx * (1 + j * 0.5), lerp(a[1], ex[1], q) + bob(j + 1) + my, a[2] * pop(e2[1], O[k2]), a[3] + q * 2, a[4] + t * 0.3 * (j % 2 ? -1 : 1), a[5] + q * 1.5, e2[2]);
       });
       O.comps.forEach(function (o, j) {
         var r = S0.comp, x, y, s = r[2], rx = 0.3, ry = t * 0.4 + j, rz = -0.2;
@@ -733,13 +737,14 @@
           x = lerp(x, -1.6, xe); y = lerp(y, 1.3, xe); rx += xe * 2.5;
         }
         if (j === N - 1 && sy > showEnd) y += (sy - showEnd) / (vh / 2);
-        self.place(o, x + mx * 1.6, y + bob(j + 4) + my, s, rx, ry, rz, 0.8);
+        // Begleiter abwechselnd vor und hinter der großen Dose: Beim Kapitelwechsel kreuzen sie sich, ohne sich zu berühren.
+        self.place(o, x + mx * 1.6, y + bob(j + 4) + my, s, rx, ry, rz, j % 2 ? -3 : 3);
       });
       FLOAT.forEach(function (f, j) {
         var o = O[f[0]], anchor = M.storyTop + f[1] * M.storyH;
         var y = (-(anchor - vh / 2 - scrollY) * f[3]) / (vh / 2);
         if (!self.story || Math.abs(y) > 2.2) { o.g.visible = false; return; }
-        self.place(o, (M.mob ? f[2] * 1.3 : f[2]) + mx * 1.3, y, f[4] * (M.mob ? 0.7 : 1), 0.4 + scrollY * 0.0009 * f[5], scrollY * 0.0012 * f[5] + j, 0.3 * Math.sin(j) + scrollY * 0.0004 * f[5], -0.5);
+        self.place(o, (M.mob ? f[2] * 1.3 : f[2]) + mx * 1.3, y, f[4] * (M.mob ? 0.7 : 1), 0.4 + scrollY * 0.0009 * f[5], scrollY * 0.0012 * f[5] + j, 0.3 * Math.sin(j) + scrollY * 0.0004 * f[5], [2.5, -0.5, -3.5][j >> 1]);
       });
       if (this.visCount || this.lastVis) this.R.render(this.scene, this.cam);
       this.lastVis = this.visCount;
