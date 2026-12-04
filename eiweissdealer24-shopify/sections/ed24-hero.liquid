@@ -4,9 +4,6 @@
   Dieser Abschnitt steuert auch die 3D-Effekte von „ED24 Produkt-Showcase“ und „ED24 Story“.
   Reihenfolge auf der Startseite: Hero → Showcase → Story → Coaching-Panel.
 {%- endcomment -%}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
 
 <div
   class="ed24-hero"
@@ -113,7 +110,7 @@
 {% javascript %}
   // 3D-Bühne für die ED24-Startseite: Farbverlauf (WebGL) und 3D-Produkte (Three.js), gesteuert über die Scroll-Position.
   // Gezeichnet wird nur im Bereich der ED24-Abschnitte – nie über der Kopfzeile oder anderen Abschnitten.
-  var THREE_URL = 'https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js';
+  var THREE_URL = (window.ED24_LIBS || {}).three;
   var SKY = 'M0 20V14h8v-4h6v4h6V8l3-6 3 6v6h8v-3h8v3h6V6h2V3h2v3h2v8h8V9h8v5h6v-4l4-10 4 10v4h8v-2h8V7h4v7h8v-3h8v9z';
   var clamp = function (v, a, b) { a = a === undefined ? 0 : a; b = b === undefined ? 1 : b; return Math.min(b, Math.max(a, v)); };
   var lerp = function (a, b, t) { return a + (b - a) * t; };

@@ -3,9 +3,6 @@
   Alle Marken (Hersteller) des Shops fallen als Pillen in eine Box und lassen sich mit der Maus werfen.
   Die Marken kommen automatisch aus den Produkten.
 {%- endcomment -%}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
 
 <div class="ed24-brands" style="background-color: {{ section.settings.background }}; --ed24-accent: {{ section.settings.accent }};">
   <div class="ed24-brands__head">
@@ -64,7 +61,7 @@
 
 {% javascript %}
   // Marken-Box: die Hersteller fallen mit Physik (Matter.js) hinein; mit der Maus lassen sie sich werfen.
-  var MATTER_URL = 'https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js';
+  var MATTER_URL = (window.ED24_LIBS || {}).matter;
   var matterPromise = null;
   function ed24LoadMatter() {
     if (window.Matter) return Promise.resolve();

@@ -1,0 +1,16 @@
+{%- comment -%} ED24: Schriften lokal von Shopify (kein Google-Server, DSGVO). Eingebunden in layout/theme.liquid vor content_for_header. Dateien liegen unter Inhalte → Dateien (ed24-*.woff2, Quelle: Fontsource, SIL Open Font License). {%- endcomment -%}
+<link rel="preload" href="{{ 'ed24-righteous-400.woff2' | file_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ 'ed24-barlow-400.woff2' | file_url }}" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:'Righteous';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'ed24-righteous-400.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'ed24-barlow-400.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url({{ 'ed24-barlow-500.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url({{ 'ed24-barlow-600.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url({{ 'ed24-barlow-700.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url({{ 'ed24-barlowc-600.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url({{ 'ed24-barlowc-700.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url({{ 'ed24-barlowc-800.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:700;font-display:swap;src:url({{ 'ed24-barlowc-700i.woff2' | file_url }}) format('woff2')}
+  @font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-display:swap;src:url({{ 'ed24-barlowc-800i.woff2' | file_url }}) format('woff2')}
+</style>
+<script>window.ED24_LIBS={three:{{ 'ed24-three-0149.min.js' | file_url | json }},matter:{{ 'ed24-matter-0190.min.js' | file_url | json }}};</script>
