@@ -1,0 +1,5 @@
+# Netlify: Repo verbinden und als "Base directory" jordan-haustechnik eintragen –
+# oder einfach den Ordner jordan-haustechnik/site auf https://app.netlify.com/drop ziehen.
+[build]
+  publish = "site"
+  command = ""
