@@ -361,6 +361,23 @@ def footer():
 </button>'''
 
 
+def relativize(doc, path):
+    """Macht alle internen Links relativ (../), damit sie überall funktionieren:
+    auf Netlify, auf jedem anderen Server und beim direkten Öffnen der Dateien.
+    Die 404-Seite behält absolute Pfade, weil Netlify sie unter beliebigen Adressen zeigt."""
+    if path == '/404':
+        return doc
+    depth = len([p for p in path.strip('/').split('/') if p])
+    prefix = '../' * depth
+
+    def fix(m):
+        attr, target = m.group(1), m.group(2)
+        if target == '':
+            return f'{attr}="{prefix or "./"}"'
+        return f'{attr}="{prefix}{target}"'
+    return re.sub(r'\b(href|src|action)="/(?!/)([^"]*)"', fix, doc)
+
+
 def page(path, title, desc, body, current='', extra_head='', loader=False):
     out = os.path.join(SITE, '404.html') if path == '/404' else os.path.join(SITE, path.strip('/'), 'index.html')
     full_title = f'{title} – JORDAN Haustechnik Bargeshagen' if path != '/' else 'JORDAN Haustechnik Bargeshagen – Heizung, Sanitär, Lüftung seit 1994'
@@ -414,6 +431,7 @@ def page(path, title, desc, body, current='', extra_head='', loader=False):
 </body>
 </html>
 '''
+    doc = relativize(doc, path)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'w', encoding='utf-8') as f:
         f.write(doc)

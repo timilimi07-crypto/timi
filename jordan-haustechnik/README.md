@@ -81,4 +81,7 @@ Impressum und Datenschutz sind **unverändert** übernommen (dort stehen noch di
 
 Texte stehen in `_build/build.py`, Rechtstexte in `_build/impressum.html` und `_build/datenschutz.html`.
 Danach neu erzeugen: `python3 jordan-haustechnik/_build/build.py`
+
+Alle Links sind relativ: Die Seite funktioniert auf Netlify, auf jedem anderen Webserver und auch,
+wenn man `site/index.html` direkt per Doppelklick öffnet.
 Design: `site/css/style.css` · Effekte: `site/js/main.js`

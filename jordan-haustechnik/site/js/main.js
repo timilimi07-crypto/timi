@@ -371,7 +371,23 @@
     });
   }
 
+  /* ---------- Direkt geöffnete Dateien (file://): Ordner-Links auf index.html zeigen ---------- */
+  function fixLocalLinks() {
+    if (location.protocol !== 'file:') return;
+    $$('a[href]').forEach((a) => {
+      const h = a.getAttribute('href');
+      if (/^(https?:|mailto:|tel:|#)/.test(h)) return;
+      const parts = h.split('#');
+      const base = parts[0], hash = parts[1];
+      if (base === '' || base.endsWith('/') || base === '.' || base === '..') {
+        const dir = base === '' ? './' : (base.endsWith('/') ? base : base + '/');
+        a.setAttribute('href', dir + 'index.html' + (hash ? '#' + hash : ''));
+      }
+    });
+  }
+
   /* ---------- Start ---------- */
+  fixLocalLinks();
   initSmoothScroll();
   initLoader();
   splitTitles();
