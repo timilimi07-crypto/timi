@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- DEMO: Seite soll NICHT bei Google erscheinen. Vor dem Livegang entfernen! -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Casa Momo • Boutique Apartments in Graz</title>
+  <meta name="description" content="Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments.">
+  <meta name="theme-color" content="#0e1201">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Casa Momo • Boutique Apartments in Graz">
+  <meta property="og:description" content="Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments.">
+  <meta property="og:image" content="/img/interior-boutique-n3-living-room.webp">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/lenis.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function (d) {
+      var c = 'js';
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        c += ' motion';
+        try { if (!sessionStorage.getItem('casamomo-intro')) c += ' has-loader'; } catch (e) {}
+      }
+      d.documentElement.className = c;
+    })(document);
+  </script>
+</head>
+<body class="has-hero">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="loader" aria-hidden="true">
+  <div class="loader__logo"><span style="--i:0">CASA</span><span style="--i:1">MOMO</span></div>
+  <div class="loader__line"><i></i></div>
+  <div class="loader__count"><span data-loader-count>0</span> %</div>
+</div>
+<!-- DEMO-Hinweis: vor dem Livegang entfernen -->
+<div class="demo-bar"><strong>Entwurf / Demo</strong> – unverbindlicher Vorschlag für das neue Design von Casa Momo</div>
+<div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="logo" href="/" aria-label="Casa Momo – Home">CASA MOMO</a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__links"><li><a href="/apartments/"><span class="roll"><span data-text="Apartments">Apartments</span></span></a></li><li><a href="/about/"><span class="roll"><span data-text="About">About</span></span></a></li><li><a href="/contact/"><span class="roll"><span data-text="Contact">Contact</span></span></a></li></ul>
+      <a class="nav__phone" href="tel:+436641999605"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg><span class="nav__phone-text">+43 664 1999605</span><span class="visually-hidden"> (call)</span></a>
+      <a class="btn btn--small btn--header" href="/book/"><span>Book<span class="btn__label-long"> Now</span></span> <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><span data-toggle-label>Menu</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <ul><li><a class="mobile-menu__link" style="--i:0" href="/">Home</a></li><li><a class="mobile-menu__link" style="--i:1" href="/apartments/">Apartments</a></li><li><a class="mobile-menu__link" style="--i:2" href="/about/">About</a></li><li><a class="mobile-menu__link" style="--i:3" href="/contact/">Contact</a></li><li><a class="mobile-menu__link" style="--i:4" href="/book/">Book Now</a></li></ul>
+  <div class="mobile-menu__contact">
+    <a href="tel:+436641999605"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg> +43 664 1999605</a>
+    <a href="mailto:office@casamomo.at"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> office@casamomo.at</a>
+    <a href="https://www.instagram.com/casamomo.at/" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg> Instagram</a>
+  </div>
+</div>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <video autoplay muted loop playsinline preload="metadata" poster="/img/hero-poster.webp" aria-hidden="true">
+      <source src="/media/casa-momo-teaser.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero__content" data-hero-content>
+    <h1 id="hero-title" class="visually-hidden">Casa Momo – Designer Apartments in Graz</h1>
+    <p class="hero__word hero__word--top" aria-hidden="true"><span style="--i:0">C</span><span style="--i:1">A</span><span style="--i:2">S</span><span style="--i:3">A</span></p>
+    <div class="hero__bottom">
+      <div class="hero__info">
+        <p class="hero__tagline" data-hero style="--h:0">Boutique Apartments in the Historic Center of Graz</p>
+        <p class="hero__rating" data-hero style="--h:1"><span class="stars" aria-hidden="true">★★★★★</span> <strong>9.8</strong> Booking.com · <strong>4.91</strong> Airbnb</p>
+        <div class="btn-row" data-hero style="--h:2">
+          <a class="btn btn--cream" href="/book/">Book Your Stay <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn--ghost" href="/apartments/">View all 9 apartments</a>
+          <button class="icon-btn hero__video-btn" type="button" data-video-toggle><span class="visually-hidden">Pause video</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg></button>
+        </div>
+      </div>
+      <p class="hero__word hero__word--bottom" aria-hidden="true"><span style="--i:4">M</span><span style="--i:5">O</span><span style="--i:6">M</span><span style="--i:7">O</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="intro" aria-label="Introduction">
+  <div class="wrap">
+    <p class="statement" data-wordfill>Between quiet minimalism and warm coziness a space emerges where you can arrive, breathe and let go.</p>
+  </div>
+</section>
+<div class="section--dark">
+<section class="bleed" aria-label="Boutique N°3 – Living Room">
+  <div class="bleed__frame" data-bleed>
+    <div class="bleed__media"><img src="/img/interior-boutique-n3-living-room.webp" alt="Sunlit apartment interior with herringbone parquet floor, tall windows and a wooden desk with a table lamp" width="2000" height="1500" loading="lazy" decoding="async"></div>
+    <div class="bleed__caption"><span class="chip">Boutique N°3</span><span class="chip">Living Room</span></div>
+  </div>
+</section></div>
+
+<section class="section" aria-labelledby="apt-title">
+  <div class="wrap">
+    <div class="section-head" data-reveal-group>
+      <div>
+        <p class="eyebrow" data-reveal>Boutique · Loft · Garden · Urban</p>
+        <h2 id="apt-title" class="split">Apartments <span class="count-badge" data-count="9">9</span></h2>
+      </div>
+      <a class="btn btn--ghost" href="/apartments/" data-reveal>All Apartments <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+    </div>
+    <div class="apt-grid" data-reveal-group>
+<a class="apt-card" href="/apartments/boutique-n1/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/boutique-n1-cover.webp" alt="Boutique N°1 • bed with a navy headboard, tufted cushions and a green table lamp" width="1200" height="1200" loading="lazy" decoding="async"><span class="chip apt-card__type">Boutique</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Boutique N°1 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 60 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 3 guests</li><li class="is-highlight"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg> Free Parking</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/boutique-n2/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/boutique-n2-cover.webp" alt="Boutique N°2 • living room with a rust-orange velvet sofa, a green lounge chair and a sailing ship painting" width="1200" height="840" loading="lazy" decoding="async"><span class="chip apt-card__type">Boutique</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Boutique N°2 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 45 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 3 guests</li><li class="is-highlight"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg> Free Parking</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/boutique-n3/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/boutique-n3-cover.webp" alt="Boutique N°3 • dining table with wooden chairs and a mountain painting, seen through a doorway" width="1200" height="840" loading="lazy" decoding="async"><span class="chip apt-card__type">Boutique</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Boutique N°3 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 120 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 6 guests</li><li class="is-highlight"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg> Free Parking</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/boutique-n4/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/boutique-n4-cover.webp" alt="Boutique N°4 • living room with a grey sofa, round side tables, a yellow rug and a still-life painting" width="1200" height="1200" loading="lazy" decoding="async"><span class="chip apt-card__type">Boutique</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Boutique N°4 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 45 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 4 guests</li><li class="is-highlight"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg> Free Parking</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/loft-n1/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/loft-n1-cover.webp" alt="Loft N°1 • bed with linen and green velvet cushions under a skylight and an olive-green wall" width="1200" height="1200" loading="lazy" decoding="async"><span class="chip apt-card__type">Loft</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Loft N°1 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 45 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 4 guests</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M12 11c-3 0-6 4.5-6 7a2.5 2.5 0 0 0 3.5 2.3c1.7-.7 3.3-.7 5 0A2.5 2.5 0 0 0 18 18c0-2.5-3-7-6-7z"/></svg> Pets welcome</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/loft-n2/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/loft-n2-cover.webp" alt="Loft N°2 • attic dining corner with a blue table, wire chairs and dried eucalyptus" width="1200" height="840" loading="lazy" decoding="async"><span class="chip apt-card__type">Loft</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Loft N°2 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 60 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 4 guests</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/loft-n3/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/loft-n3-cover.webp" alt="Loft N°3 • wooden bed with an olive-green throw, a mushroom lamp and an old timber beam" width="1200" height="840" loading="lazy" decoding="async"><span class="chip apt-card__type">Loft</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Loft N°3 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 80 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 5 guests</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/garden-n1/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/garden-n1-cover.webp" alt="Garden N°1 • round wooden dining table with woven chairs, a flower bouquet and a sofa" width="1200" height="1200" loading="lazy" decoding="async"><span class="chip apt-card__type">Garden</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Garden N°1 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 40 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 3 guests</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M12 11c-3 0-6 4.5-6 7a2.5 2.5 0 0 0 3.5 2.3c1.7-.7 3.3-.7 5 0A2.5 2.5 0 0 0 18 18c0-2.5-3-7-6-7z"/></svg> Pets welcome</li></ul>
+    
+  </div>
+</a>
+<a class="apt-card" href="/apartments/urban-n1/" data-reveal data-tilt>
+  <div class="apt-card__img"><img src="/img/apartments/urban-n1-cover.webp" alt="Urban N°1 • living area with a brown sofa, a white arc lamp and a small dining table" width="1200" height="1200" loading="lazy" decoding="async"><span class="chip apt-card__type">Urban</span></div>
+  <div class="apt-card__body">
+    <h3 class="apt-card__title">Urban N°1 <span class="apt-card__go"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h3>
+    <ul class="facts"><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg> 40 m²</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg> up to 2 guests</li><li class="is-highlight"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg> Free Parking</li><li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M12 11c-3 0-6 4.5-6 7a2.5 2.5 0 0 0 3.5 2.3c1.7-.7 3.3-.7 5 0A2.5 2.5 0 0 0 18 18c0-2.5-3-7-6-7z"/></svg> Pets welcome</li></ul>
+    
+  </div>
+</a></div>
+  </div>
+</section>
+
+<section class="section section--dark" aria-labelledby="host-title">
+  <div class="wrap host">
+    <div data-reveal-group>
+      <p class="eyebrow" data-reveal>Your host</p>
+      <h2 id="host-title" class="split">Hi, I'm Moritz</h2>
+      <p class="lead" data-reveal>I am the head and heart behind Casa Momo and hosting is what I love most. I've enjoyed having guests for as long as I can remember.</p>
+      <p data-reveal>What I care about is simple: that you walk in and feel looked after. My apartments aren't staged. They're warm, lively homes you can truly settle into, where comfort always comes first. I fill them with timeless pieces and special finds that carry a story of their own, and that give each apartment its own character.</p>
+      <p data-reveal>I look after my guests personally and with real joy, before, during and after your stay.</p>
+      <p class="host__sign" data-reveal>– Moritz</p>
+      <div class="btn-row" data-reveal><a class="btn btn--cream" href="/book/">Book Your Stay <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="/about/">More about Casa Momo</a></div>
+    </div>
+    <div class="host__img" data-reveal="clip" data-parallax-host><img src="/img/moritz.webp" alt="Moritz, the host of Casa Momo, standing in one of the bright apartments" width="840" height="1200" loading="lazy" decoding="async" data-parallax="0.1"></div>
+  </div>
+</section>
+
+<section class="floating section--cream" aria-labelledby="feel-title" data-parallax-host>
+  <div class="float" style="left:-3%;top:12%;width:clamp(150px,22vw,330px)" data-parallax="0.18" data-rot="1"><img src="/img/deco/armchair.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="right:3%;top:4%;width:clamp(110px,15vw,220px)" data-parallax="-0.12" data-rot="-1"><img src="/img/deco/lamp.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="left:16%;bottom:6%;width:clamp(90px,11vw,170px)" data-parallax="0.25" data-rot="2"><img src="/img/deco/radio.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="right:12%;bottom:4%;width:clamp(80px,9vw,140px)" data-parallax="0.3" data-rot="-2"><img src="/img/deco/cactus.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="left:30%;top:2%;width:clamp(70px,8vw,120px)" data-parallax="-0.2" data-rot="1.5"><img src="/img/deco/painting.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="right:30%;bottom:-2%;width:clamp(80px,9vw,140px)" data-parallax="0.12" data-rot="1"><img src="/img/deco/lilies.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="left:4%;bottom:18%;width:clamp(60px,7vw,110px)" data-parallax="-0.28" data-rot="-1"><img src="/img/deco/vase.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div><div class="float" style="right:-1%;top:44%;width:clamp(90px,10vw,160px)" data-parallax="0.2" data-rot="2"><img src="/img/deco/cushion.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+  <div class="wrap floating__inner">
+    <h2 id="feel-title" class="floating__title split">Feel at Home. <em>Beautifully.</em></h2>
+    <p class="floating__quote" data-reveal>I believe a temporary home deserves just as much care as your own home.</p>
+  </div>
+</section>
+
+
+<section class="bleed" aria-label="Boutique N°1 – Living Room">
+  <div class="bleed__frame" data-bleed>
+    <div class="bleed__media"><img src="/img/interior-boutique-n1-living-room.webp" alt="Sunlit apartment interior with herringbone parquet floor, tall windows and a wooden desk in front of a weathered green wall" width="2000" height="1500" loading="lazy" decoding="async"></div>
+    <div class="bleed__caption"><span class="chip">Boutique N°1</span><span class="chip">Living Room</span></div>
+  </div>
+</section>
+
+
+<section class="stage" data-stage aria-labelledby="philo-title">
+  <div class="wrap stage__intro">
+    <p class="eyebrow">What Casa Momo stands for</p>
+    <h2 id="philo-title" class="split">My Philosophy</h2>
+  </div>
+  <div class="stage__slides">
+    <div class="stage__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+    
+      <article class="stage__slide">
+        <div class="wrap stage__grid">
+          <div class="stage__num" aria-hidden="true">1</div>
+          <div>
+            <svg class="stage__icon" viewBox="0 0 120 120" fill="none" stroke-width="2" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="44" cy="76" r="30"/><circle cx="34" cy="86" r="16"/><circle cx="28" cy="92" r="6"/></svg>
+            <h3 class="stage__title"><span>Design</span></h3>
+            <p class="stage__text" data-st>Lived-in, not staged. Old-building charm, clean lines and carefully chosen details, a signature style that runs through each of my apartments.</p>
+          </div>
+        </div>
+      </article>
+      <article class="stage__slide">
+        <div class="wrap stage__grid">
+          <div class="stage__num" aria-hidden="true">2</div>
+          <div>
+            <svg class="stage__icon" viewBox="0 0 120 120" fill="none" stroke-width="2" aria-hidden="true"><circle cx="60" cy="60" r="16"/><line x1="60" y1="60" x2="112.0" y2="60.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="110.2" y2="73.5" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="105.0" y2="86.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="96.8" y2="96.8" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="86.0" y2="105.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="73.5" y2="110.2" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="60.0" y2="112.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="46.5" y2="110.2" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="34.0" y2="105.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="23.2" y2="96.8" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="15.0" y2="86.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="9.8" y2="73.5" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="8.0" y2="60.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="9.8" y2="46.5" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="15.0" y2="34.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="23.2" y2="23.2" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="34.0" y2="15.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="46.5" y2="9.8" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="60.0" y2="8.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="73.5" y2="9.8" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="86.0" y2="15.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="96.8" y2="23.2" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="105.0" y2="34.0" stroke-dasharray="0 24 28"/><line x1="60" y1="60" x2="110.2" y2="46.5" stroke-dasharray="0 24 28"/></svg>
+            <h3 class="stage__title"><span>Warmth</span></h3>
+            <p class="stage__text" data-st>Every apartment has its own soul. Soft light, natural tones and a personal touch turn a place to stay into a feeling of home.</p>
+          </div>
+        </div>
+      </article>
+      <article class="stage__slide">
+        <div class="wrap stage__grid">
+          <div class="stage__num" aria-hidden="true">3</div>
+          <div>
+            <svg class="stage__icon" viewBox="0 0 120 120" fill="none" stroke-width="2" aria-hidden="true"><path d="M38 52h44l-8-30H46z"/><path d="M60 52v40"/><path d="M60 64c8 2 12 8 12 14"/><ellipse cx="60" cy="98" rx="20" ry="6"/></svg>
+            <h3 class="stage__title"><span>Vintage</span></h3>
+            <p class="stage__text" data-st>Flea-market finds, bentwood chairs and objects with a past. Timeless pieces that bring character, elegant yet easy to settle into.</p>
+          </div>
+        </div>
+      </article>
+  </div>
+</section>
+
+
+<section class="section section--cream" aria-labelledby="reviews-title" style="padding-top:clamp(3rem,6vw,5rem)">
+  <div class="marquee" aria-hidden="true"><div class="marquee__track"><span class="marquee__item">Recent Reviews <i>✦</i></span><span class="marquee__item">Recent Reviews <i>✦</i></span><span class="marquee__item">Recent Reviews <i>✦</i></span><span class="marquee__item">Recent Reviews <i>✦</i></span><span class="marquee__item">Recent Reviews <i>✦</i></span><span class="marquee__item">Recent Reviews <i>✦</i></span></div></div>
+  <div class="wrap">
+    <h2 id="reviews-title" class="visually-hidden">Recent Reviews</h2>
+    <div class="stats" data-reveal-group>
+      <div class="stat" data-reveal><div class="stat__num"><span data-count="1221">1,221</span></div><div class="stat__label">Verified reviews</div><div class="stat__stars" aria-hidden="true">★★★★★</div></div>
+      <div class="stat" data-reveal><div class="stat__num"><span data-count="9.8" data-decimals="1">9.8</span><small>/ 10</small></div><div class="stat__label">Booking.com</div><div class="stat__stars" aria-hidden="true">★★★★★</div></div>
+      <div class="stat" data-reveal><div class="stat__num"><span data-count="4.91" data-decimals="2">4.91</span><small>/ 5</small></div><div class="stat__label">Airbnb.com</div><div class="stat__stars" aria-hidden="true">★★★★★</div></div>
+    </div>
+    <div class="reviews" data-slider>
+      <div class="section-head" style="margin-bottom:1.5rem">
+        <p class="lead" style="margin:0">What guests say about their stay</p>
+        <div class="slider-nav">
+          <button class="icon-btn" type="button" data-slider-prev aria-label="Previous reviews"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="icon-btn" type="button" data-slider-next aria-label="Next reviews"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </div>
+      <div class="reviews__track" data-slider-track data-reveal-group tabindex="0" aria-label="Guest reviews">
+    <article class="review" data-reveal>
+      <div class="review__top"><span class="review__stars" aria-hidden="true">★★★★★</span><span class="review__score">5.00 <span class="muted">/ 5</span></span></div>
+      <p class="review__text">“Moritz is such a gentle and wonderful host! The apartment is absolutely beautiful, cozy, and stylish. It was so lovely that I almost preferred staying in rather than exploring the city. The kitchenware, fridge, and other amenities were well-equipped. If I return to Graz, I will definitely choose this place again!”</p>
+      <div class="review__who"><img src="/img/reviews/jiyeon.webp" alt="" width="160" height="160" loading="lazy" decoding="async"> Jiyeon</div>
+    </article>
+    <article class="review" data-reveal>
+      <div class="review__top"><span class="review__stars" aria-hidden="true">★★★★★</span><span class="review__score">5.00 <span class="muted">/ 5</span></span></div>
+      <p class="review__text">“A family of three adults and one infant stayed at Moritz&#x27;s Graz apartment for 2 weeks. We were very happy with the amount of space this apartment provided. The location was within walking distance to grocery stores, restaurants and the old town area. Moritz made our stay a pleasure with his thoughtfulness and helpfulness. He was very attentive to any questions we had and provided great recommendations. We have already recommended this Graz property to others.”</p>
+      <div class="review__who"><img src="/img/reviews/gary.webp" alt="" width="160" height="160" loading="lazy" decoding="async"> Gary</div>
+    </article>
+    <article class="review" data-reveal>
+      <div class="review__top"><span class="review__stars" aria-hidden="true">★★★★★</span><span class="review__score">5.00 <span class="muted">/ 5</span></span></div>
+      <p class="review__text">“I had a truly wonderful experience staying at this flat. The space was clean, well-maintained, and had everything I needed during my time in Graz. The host was responsive and helpful throughout my stay. It&#x27;s a great location, and I felt very comfortable here. I&#x27;d definitely recommend this place to anyone visiting Graz. Thank you for a pleasant and welcoming experience!”</p>
+      <div class="review__who"><img src="/img/reviews/abishek.webp" alt="" width="160" height="160" loading="lazy" decoding="async"> Abishek</div>
+    </article>
+    <article class="review" data-reveal>
+      <div class="review__top"><span class="review__stars" aria-hidden="true">★★★★★</span><span class="review__score">5.00 <span class="muted">/ 5</span></span></div>
+      <p class="review__text">“A beautifully renovated, spacious, and airy apartment with phenomenal views; great location close to the old town, train station, and multiple grocery stores (and a number of Christmas markets!). Highly walkable. Moritz was extremely helpful, responsive, and flexible with regards to check-out. The apartment has great amenities and is suitable not only for vacation, but also for remote working, with a couple of desks set up in different locations. I want to come back to Graz just to stay in this apartment again!”</p>
+      <div class="review__who"><img src="/img/reviews/monika.webp" alt="" width="160" height="160" loading="lazy" decoding="async"> Monika</div>
+    </article>
+    <article class="review" data-reveal>
+      <div class="review__top"><span class="review__stars" aria-hidden="true">★★★★★</span><span class="review__score">5.00 <span class="muted">/ 5</span></span></div>
+      <p class="review__text">“Moritz&#x27;s apartment is fantastic! The location couldn&#x27;t be better; you can leave your car in the parking space for the entire stay since everything is perfectly within walking distance. Communication with Moritz was seamless, and his recommendations were outstanding. We really enjoyed our time there. Many thanks, Moritz—we&#x27;ll be back!”</p>
+      <div class="review__who"><img src="/img/reviews/heike.webp" alt="" width="160" height="160" loading="lazy" decoding="async"> Heike</div>
+    </article></div>
+    </div>
+  </div>
+</section>
+
+<div class="scroll-rows section--dark" aria-hidden="true">
+  <div class="scroll-row" data-scroll-x="-0.35"><span>Boutique</span><em>·</em> <span>Loft</span><em>·</em> <span>Garden</span><em>·</em> <span>Urban</span><em>·</em> <span>Boutique</span><em>·</em> <span>Loft</span><em>·</em> <span>Garden</span><em>·</em> <span>Urban</span></div>
+  <div class="scroll-row" data-scroll-x="0.25" style="margin-left:-60vw"><span>Graz</span><em>·</em> <span>Schlossberg</span><em>·</em> <span>Old Town</span><em>·</em> <span>Mur Island</span><em>·</em> <span>Graz</span><em>·</em> <span>Schlossberg</span><em>·</em> <span>Old Town</span></div>
+</div>
+
+
+<section class="section" aria-labelledby="loc-title">
+  <div class="wrap locations">
+    <div data-reveal-group>
+      <p class="eyebrow" data-reveal>Graz · Old Town</p>
+      <h2 id="loc-title" class="split">Locations</h2>
+      <p class="lead" data-reveal>Casa Momo apartments all sit in Graz&#x27;s historic old town, steps from the sights and the city&#x27;s two favourite farmers&#x27; markets. Old-building charm, boutique comfort, and Graz at its best right outside your window.</p>
+      <ul class="place-list" data-reveal aria-label="Nearby places"><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Main Square</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Schlossberg</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Mur Island</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Stadtpark</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Lendplatz</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Opera</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Jakominiplatz</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Kunsthaus</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Main Station</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Volksgarten</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Augarten</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> University</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Dietrichsteinplatz</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> LKH</li><li class="chip chip--light"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> Technical University</li></ul>
+      <div class="btn-row" data-reveal><a class="btn btn--terra" href="/book/">Book Now <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="/apartments/">All Apartments</a></div>
+    </div>
+    <div class="locations__img" data-reveal="clip" data-parallax-host><img src="/img/locations-graz.webp" alt="Historic old-town building in Graz with ornate yellow facade and a corner bay window" width="1400" height="1400" loading="lazy" decoding="async" data-parallax="0.08"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__intro">
+        <a class="logo" href="/">CASA MOMO</a>
+        <p>Boutique Apartments in the Historic Center of Graz.</p>
+        <a class="btn btn--cream" href="/book/">Book Your Stay <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+      </div>
+      <div class="footer__col">
+        <h2><span>1</span> Menu</h2>
+        <ul>
+          <li><a href="/apartments/"><span class="roll"><span data-text="Apartments">Apartments</span></span></a></li>
+          <li><a href="/about/"><span class="roll"><span data-text="About">About</span></span></a></li>
+          <li><a href="/contact/"><span class="roll"><span data-text="Contact">Contact</span></span></a></li>
+          <li><a href="/book/"><span class="roll"><span data-text="Book Now">Book Now</span></span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2><span>2</span> Socials</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/casamomo.at/" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg> <span class="roll"><span data-text="Instagram">Instagram</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/moritz-steinlechner-045a4417b/" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2h.01M12 17v-3.8a2.5 2.5 0 0 1 5 0V17M12 10.5V17"/></svg> <span class="roll"><span data-text="LinkedIn">LinkedIn</span></span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2><span>3</span> Contact</h2>
+        <ul>
+          <li><a href="mailto:office@casamomo.at"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> <span class="roll"><span data-text="office@casamomo.at">office@casamomo.at</span></span></a></li>
+          <li><a href="tel:+436641999605"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg> <span class="roll"><span data-text="+43 664 1999605">+43 664 1999605</span></span></a></li>
+          <li><a href="https://maps.app.goo.gl/XUXToyq7AmszPGK69" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0c0 6.1-7.5 12.5-7.5 12.5z"/><circle cx="12" cy="9" r="2.6"/></svg> <span class="roll"><span data-text="Graz, Austria">Graz, Austria</span></span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true"><span>CASA</span><span>MOMO</span></div>
+    <div class="footer__bottom">
+      <p style="margin:0">©<span data-year>2026</span> Casa Momo</p>
+      <ul>
+        <li><a href="/imprint/">Imprint</a></li>
+        <li><a href="/terms/">Terms</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+      <p style="margin:0">Made with love by Timi</p>
+    </div>
+  </div>
+</footer>
+<div class="action-bar">
+  <a class="btn btn--cream" href="/book/">Book Now <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+  <a class="btn btn--call" href="tel:+436641999605"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg> Call</a>
+</div>
+<button class="to-top" type="button" aria-label="Back to top"><svg class="to-top__ring" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26"/></svg><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+<script src="/vendor/gsap.min.js" defer></script>
+<script src="/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/vendor/lenis.min.js" defer></script>
+<script src="/js/main.js" defer></script>
+</body>
+</html>

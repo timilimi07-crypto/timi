@@ -1,0 +1,5 @@
+# Netlify: Repo verbinden und als "Base directory" casamomo eintragen –
+# oder einfach den Ordner casamomo/site per Drag & Drop auf app.netlify.com/drop ziehen.
+[build]
+  publish = "site"
+  command = ""

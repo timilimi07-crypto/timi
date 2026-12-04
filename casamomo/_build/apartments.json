@@ -1,0 +1,1451 @@
+[
+ {
+  "slug": "boutique-n1",
+  "name": "Boutique N°1",
+  "type": "Boutique",
+  "title": "Boutique N°1 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Boutique N°1 in central Graz: 60 m² for up to 3 guests with a balcony, Schlossberg view, vintage finds and walls with a natural mossy patina.",
+  "short": "Boutique N°1 in central Graz: 60 m² for up to 3 guests with a balcony, Schlossberg view, vintage finds and walls with a natural mossy patina.",
+  "description": "Bedroom walls with a mossy patina no designer could fake; a homely living room opening into the big kitchen with balcony; and the Schlossberg in every window, Boutique N°1 is the most characterful of the bunch. Finds from decades past, as if someone with great taste had just stepped out.",
+  "features": [
+   [
+    "Apartment Size",
+    "60 m²"
+   ],
+   [
+    "Maximum Guests",
+    "3"
+   ],
+   [
+    "Parking",
+    "Free / Garage at Lendplatz (2 min walk)"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Shower, Separate Toilet"
+   ],
+   [
+    "Balcony/Garden",
+    "Balcony"
+   ],
+   [
+    "View",
+    "Schlossberg View & Courtyard View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes + Dryer"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 60,
+  "guests": 3,
+  "freeParking": true,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/XUXToyq7AmszPGK69",
+  "gallery": [
+   {
+    "raw": "CVXtCf6tZR6dJm2eWWVQtlAQ.webp",
+    "alt": "Boutique N°1 • yellow sideboard with a Marshall speaker, vintage toy cars and a colourful patchwork pouf",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n1-01.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "vdC19zZ0zxxk4ZeoeHw8fvtyjY.webp",
+    "alt": "Boutique N°1 • living room with herringbone parquet, a yellow armchair, a blue velvet sofa and an orange pendant lamp",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n1-02.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "SddmKT60VwqookDK5SjzoRisU.webp",
+    "alt": "Boutique N°1 • reading corner with a yellow armchair, a Berber rug and an abstract face painting",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n1-03.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "Kl8CafSwMaWFZNyMbuVHEagIE.webp",
+    "alt": "Boutique N°1 • bedroom with a navy double bed in front of a weathered green wall",
+    "cap": "Bedroom",
+    "file": "apartments/boutique-n1-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "udW0XMjifUBJrksLR03ScdX72U8.webp",
+    "alt": "Boutique N°1 • walnut sideboard with a vintage tube radio, candles and a round wall lamp",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n1-05.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "jucoMWZeVI2eh02fLXEfvUJsSg.webp",
+    "alt": "Boutique N°1 • workspace with a white desk, a green banker's lamp and hanging plants against a weathered wall",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n1-06.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   }
+  ],
+  "cover": "Boutique-1-Cover.webp",
+  "coverFile": "apartments/boutique-n1-cover.webp",
+  "coverSize": [
+   1200,
+   1200
+  ],
+  "mapFile": "maps/map-boutique-n1.webp"
+ },
+ {
+  "slug": "boutique-n2",
+  "name": "Boutique N°2",
+  "type": "Boutique",
+  "title": "Boutique N°2 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Boutique N°2 in Graz: 45 m² for up to 3 guests under an original 19th-century painted ceiling with a crystal chandelier and a Schlossberg view.",
+  "short": "Boutique N°2 in Graz: 45 m² for up to 3 guests under an original 19th-century painted ceiling with a crystal chandelier and a Schlossberg view.",
+  "description": "Look up. An original 19th-century painted ceiling, the only one in the house and a true rarity in Graz, crowned by an old crystal chandelier: Boutique N°2 feels like a small, artful museum you get to live in. Warm tones, Biedermeier pieces, and an original Moroccan Berber rug, with the Schlossberg in both windows.",
+  "features": [
+   [
+    "Apartment Size",
+    "45 m²"
+   ],
+   [
+    "Maximum Guests",
+    "3"
+   ],
+   [
+    "Parking",
+    "Free / Private Spot in the Courtyard"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Bathtub with Rain Shower"
+   ],
+   [
+    "Balcony/Garden",
+    "No"
+   ],
+   [
+    "View",
+    "Schlossberg View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 45,
+  "guests": 3,
+  "freeParking": true,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/XUXToyq7AmszPGK69",
+  "gallery": [
+   {
+    "raw": "Tk306tk71fxKBJpRBM9lu6Uh6A.webp",
+    "alt": "Boutique N°2 • kitchen with a white tulip table, wooden chairs, a cream retro fridge and a crystal chandelier",
+    "cap": "Kitchen",
+    "file": "apartments/boutique-n2-01.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "BK8LSh5XMUTucCiS4w1arJ4wGhg.webp",
+    "alt": "Boutique N°2 • kitchen counter with a ceramic hob, toaster, kettle and coffee machine",
+    "cap": "Kitchen",
+    "file": "apartments/boutique-n2-02.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "yNudECssqxztLJW6mMeqILWok.webp",
+    "alt": "Boutique N°2 • vintage tube radio and dark wooden vases on a white sideboard",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n2-03.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "4YS3HJWSXpRtkSp3jZq7p9p8l4.webp",
+    "alt": "Boutique N°2 • living room with a painted stucco ceiling, a crystal chandelier, a rust-orange sofa and herringbone parquet",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n2-04.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "PVXtHHmi5Uzt04vO6YoCWfdXUhM.webp",
+    "alt": "Boutique N°2 • crystal chandelier under a painted stucco ceiling",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n2-05.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "YIKJ4XHBplebfMhFaeN0MkhyUHs.webp",
+    "alt": "Boutique N°2 • rust-orange velvet sofa with a striped cushion",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n2-06.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "lppB0JY0syoaWfmbBZl9ORlpNIw.webp",
+    "alt": "Boutique N°2 • double bed with tufted cushions and reading lamps in front of an olive-green wall",
+    "cap": "Bedroom",
+    "file": "apartments/boutique-n2-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Boutique-2-Cover.webp",
+  "coverFile": "apartments/boutique-n2-cover.webp",
+  "coverSize": [
+   1200,
+   840
+  ],
+  "mapFile": "maps/map-boutique-n2.webp"
+ },
+ {
+  "slug": "boutique-n3",
+  "name": "Boutique N°3",
+  "type": "Boutique",
+  "title": "Boutique N°3 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Boutique N°3, the 120 m² flagship in Graz: two bedrooms for up to 6 guests, Portuguese tiles, a balcony and a reading chair facing the Schlossberg.",
+  "short": "Boutique N°3, the 120 m² flagship in Graz: two bedrooms for up to 6 guests, Portuguese tiles, a balcony and a reading chair facing the Schlossberg.",
+  "description": "The flagship, and one of the best-loved apartments in Graz. A hallway of Portuguese tiles leads to every room separately, and the bay-window reading chair faces straight onto the Schlossberg. Morning sun kisses every room, the kitchen opens onto a quiet balcony, and the whole place glows with warmth. Calm, natural, a little boho, with room for everyone to have their own corner.",
+  "features": [
+   [
+    "Apartment Size",
+    "120 m²"
+   ],
+   [
+    "Maximum Guests",
+    "6"
+   ],
+   [
+    "Parking",
+    "Free / Private Spot in the Courtyard"
+   ],
+   [
+    "Bedrooms",
+    "2"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed + 1 Queen-size Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Bathtub with Shower, Separate Toilet"
+   ],
+   [
+    "Balcony/Garden",
+    "Balcony"
+   ],
+   [
+    "View",
+    "Schlossberg View / Courtyard View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 120,
+  "guests": 6,
+  "freeParking": true,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/XUXToyq7AmszPGK69",
+  "gallery": [
+   {
+    "raw": "dDsnWofRRZTNASNrsBiXguTWKyI.webp",
+    "alt": "Boutique N°3 • lounge chair by the window with a view of the Schlossberg",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n3-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "8kKUGKbPABImwSI4tm1eG5MKtYk.webp",
+    "alt": "Boutique N°3 • hallway with patterned cement tiles, round mirrors and a woven pendant lamp",
+    "cap": "Hallway",
+    "file": "apartments/boutique-n3-02.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "SwORg5VZlucUolO0UJ3oGFSEl3o.webp",
+    "alt": "Boutique N°3 • wooden desk by tall windows with a white table lamp, a cactus and a radio",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n3-03.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "PfblBwMJxaQCSzeNrH7I4l6Pr8.webp",
+    "alt": "Boutique N°3 • living room with a white sofa, two mauve armchairs and a wooden coffee table",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n3-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "Y8w6L2bIArDiL0gle8yvtm68.webp",
+    "alt": "Boutique N°3 • cream writing desk with a wooden chair, a raffia table lamp and a cactus",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n3-05.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "CSvI3S5d7k0i0OlxelQHxyYTJ8.webp",
+    "alt": "Boutique N°3 • sunny living room with tall windows, a wall-mounted TV and herringbone parquet",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n3-06.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "0UjEmOZliMS0qXsxF272qnrE.webp",
+    "alt": "Boutique N°3 • dining room with a wooden table for six on patterned cement tiles",
+    "cap": "Dining Room",
+    "file": "apartments/boutique-n3-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "3deCEsqHsaxob6mYKISNkC1L0Rw.webp",
+    "alt": "Boutique N°3 • bright bedroom with a double bed, a rattan wall lamp and herringbone parquet",
+    "cap": "Bedroom 1",
+    "file": "apartments/boutique-n3-08.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "aB6rJSHwYeB5ErXEodQoUFRKioI.webp",
+    "alt": "Boutique N°3 • double bed with brown tufted cushions under a round woven mirror",
+    "cap": "Bedroom 2",
+    "file": "apartments/boutique-n3-09.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "HRvEn3ZEeRXpwYakeFMyahjncfE.webp",
+    "alt": "Boutique N°3 • bathroom with a glass shower, a bathtub and a white vanity",
+    "cap": "Bathroom",
+    "file": "apartments/boutique-n3-10.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "2jV0jiL5ol353kqMOftXVtI8Bs.webp",
+    "alt": "Boutique N°3 • small balcony with two lounge chairs, plants and wooden window frames",
+    "cap": "Balcony",
+    "file": "apartments/boutique-n3-11.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Boutique-3-Cover.webp",
+  "coverFile": "apartments/boutique-n3-cover.webp",
+  "coverSize": [
+   1200,
+   840
+  ],
+  "mapFile": "maps/map-boutique-n3.webp"
+ },
+ {
+  "slug": "boutique-n4",
+  "name": "Boutique N°4",
+  "type": "Boutique",
+  "title": "Boutique N°4 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Boutique N°4 in Graz: a sunny 45 m² apartment for up to 4 guests on the second floor, with warm ochre tones and the best view of the Schlossberg.",
+  "short": "Boutique N°4 in Graz: a sunny 45 m² apartment for up to 4 guests on the second floor, with warm ochre tones and the best view of the Schlossberg.",
+  "description": "The sunniest of them all, and the one with the best view. Up on the second floor, warm yellow and ochre tones turn the light into a soft, golden glow, and both rooms look out onto the Schlossberg from higher up than any other. Timeless old pieces meet modern touches, with room for the whole family. Cosy, bright, and full of soul.",
+  "features": [
+   [
+    "Apartment Size",
+    "45 m²"
+   ],
+   [
+    "Maximum Guests",
+    "4"
+   ],
+   [
+    "Parking",
+    "Free / Garage at Lendplatz (2 min walk)"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 Queen-size Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Bathtub with Shower"
+   ],
+   [
+    "Balcony/Garden",
+    "No"
+   ],
+   [
+    "View",
+    "Schlossberg View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 45,
+  "guests": 4,
+  "freeParking": true,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/XUXToyq7AmszPGK69",
+  "gallery": [
+   {
+    "raw": "Fj68yQogtw1yI2hXS0es4BkI.webp",
+    "alt": "Boutique N°4 • grey sofa next to a yellow serving trolley and dried grasses",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n4-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "svJT0D9MtukKfYp5RLRUpUPuRU.webp",
+    "alt": "Boutique N°4 • dining corner with a white tulip table, wooden chairs and herringbone parquet",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n4-02.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "ROcy27U5i0hhvCcejV0yILnVtJ0.webp",
+    "alt": "Boutique N°4 • shelf with a framed watercolour of Graz, vintage teacups and a plant",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n4-03.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "NGT8X6gCahF9Ueg5hBYFqOsCc.webp",
+    "alt": "Boutique N°4 • kitchen with a cream retro fridge, a yellow trolley and a wooden worktop",
+    "cap": "Kitchen",
+    "file": "apartments/boutique-n4-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "7z4webvodcUHcradsSYEVXEixs.webp",
+    "alt": "Boutique N°4 • antique writing desk with a table lamp, a coat stand and herringbone parquet",
+    "cap": "Living Area",
+    "file": "apartments/boutique-n4-05.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "z7DA75ED25fdm3GvsinNQPyV5E.webp",
+    "alt": "Boutique N°4 • view from the living area into the bedroom with a double bed and built-in shelves",
+    "cap": "Living Area/Bedroom",
+    "file": "apartments/boutique-n4-06.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "iHE9m0QhKpraoniaDU2USNDNcQ.webp",
+    "alt": "Boutique N°4 • bed with purple and cream Berber cushions",
+    "cap": "Bedroom",
+    "file": "apartments/boutique-n4-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "i9AMmMSlPWPW1DOeo27RvKZjhb4.webp",
+    "alt": "Boutique N°4 • living room with a grey sofa, a yellow rug, a still-life painting and a dining corner",
+    "cap": "Living Room",
+    "file": "apartments/boutique-n4-08.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Boutique-4-Cover.webp",
+  "coverFile": "apartments/boutique-n4-cover.webp",
+  "coverSize": [
+   1200,
+   1200
+  ],
+  "mapFile": "maps/map-boutique-n4.webp"
+ },
+ {
+  "slug": "loft-n1",
+  "name": "Loft N°1",
+  "type": "Loft",
+  "title": "Loft N°1 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Loft N°1 in Graz: a cosy 45 m² attic for up to 4 guests with old wooden beams, big skylights and a view of the Schlossberg. Pets welcome.",
+  "short": "Loft N°1 in Graz: a cosy 45 m² attic for up to 4 guests with old wooden beams, big skylights and a view of the Schlossberg. Pets welcome.",
+  "description": "Tucked right under the roof, with old wooden beams overhead and big skylights that pour in so much daylight you almost feel outdoors, Loft N°1 is the cosy attic hideaway. Watch the sky from the sofa or the dining table, then darken everything at the touch of a button for sleeping in. Warm wood and natural materials add a Mediterranean touch, with space enough for a family.",
+  "features": [
+   [
+    "Apartment Size",
+    "45 m²"
+   ],
+   [
+    "Maximum Guests",
+    "4"
+   ],
+   [
+    "Parking",
+    "Not Included / Blue Parking Zone"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 Queen-size Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Shower"
+   ],
+   [
+    "Balcony/Garden",
+    "French Balcony + Shared Courtyard"
+   ],
+   [
+    "View",
+    "Schlossberg View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "Yes"
+   ]
+  ],
+  "size": 45,
+  "guests": 4,
+  "freeParking": false,
+  "pets": true,
+  "maps": "https://maps.app.goo.gl/qF71zcVB6nT4mDKP8",
+  "gallery": [
+   {
+    "raw": "nz8zcKJyGTHAMI3iGBCmuam8vmY.webp",
+    "alt": "Loft N°1 • attic living room with a teal velvet sofa, a colourful Berber rug and a view into the bedroom",
+    "cap": "Living Room/Bedroom",
+    "file": "apartments/loft-n1-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "FqGxtfmqr3TlcaKPuDkYCSQHBIU.webp",
+    "alt": "Loft N°1 • attic bedroom with a double bed, a white wardrobe and an olive-green wall",
+    "cap": "Bedroom",
+    "file": "apartments/loft-n1-02.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "2xHCTBMpXtVodlF5OQINb1IbM.webp",
+    "alt": "Loft N°1 • bed with linen and green velvet cushions under a skylight",
+    "cap": "Bedroom",
+    "file": "apartments/loft-n1-03.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "JioOaUY0d9ikCGXCsQ1NwlRXCoQ.webp",
+    "alt": "Loft N°1 • attic living area with a white dining table, cream chairs and a wooden chest",
+    "cap": "Living Area",
+    "file": "apartments/loft-n1-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "fQN8e06ngR5g9HVzN295rzfDI.webp",
+    "alt": "Loft N°1 • wooden chest with a Marshall speaker, white hydrangeas and magazines",
+    "cap": "Living Area",
+    "file": "apartments/loft-n1-05.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "Aslgt46KIjlw9Z5Hfgix87qM0vM.webp",
+    "alt": "Loft N°1 • white table with a monstera plant below two framed sketches of Graz",
+    "cap": "Living Area",
+    "file": "apartments/loft-n1-06.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "406t4LmX8Pl4yMBYLnsjYb79YNk.webp",
+    "alt": "Loft N°1 • open white kitchen under the sloped roof with hydrangeas in the foreground",
+    "cap": "Open Kitchen",
+    "file": "apartments/loft-n1-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Loft-1-Cover.webp",
+  "coverFile": "apartments/loft-n1-cover.webp",
+  "coverSize": [
+   1200,
+   1200
+  ],
+  "mapFile": "maps/map-loft-n1.webp"
+ },
+ {
+  "slug": "loft-n2",
+  "name": "Loft N°2",
+  "type": "Loft",
+  "title": "Loft N°2 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Loft N°2 in Graz: a freshly renovated 60 m² attic for up to 4 guests with terrazzo floors, wooden beams, blue tiles and a Schlossberg view.",
+  "short": "Loft N°2 in Graz: a freshly renovated 60 m² attic for up to 4 guests with terrazzo floors, wooden beams, blue tiles and a Schlossberg view.",
+  "description": "The newest of them all, freshly renovated from top to bottom: terrazzo floors, soaring ceilings, and a palette of blue and terracotta with a subtle retro touch. Plants hang down from the old wooden beams, natural stone meets blue mosaic tiles, and the sleek new kitchen comes with its own bar. A design lover's loft, with the Schlossberg from the French balcony and a sofa bed good enough to call a second bedroom.",
+  "features": [
+   [
+    "Apartment Size",
+    "60 m²"
+   ],
+   [
+    "Maximum Guests",
+    "4"
+   ],
+   [
+    "Parking",
+    "Not Included / Blue Parking Zone"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed + 1 King-size Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Bathtub with Shower, Separate Toilet"
+   ],
+   [
+    "Balcony/Garden",
+    "French Balcony + Shared Courtyard"
+   ],
+   [
+    "View",
+    "Schlossberg View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 60,
+  "guests": 4,
+  "freeParking": false,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/qF71zcVB6nT4mDKP8",
+  "gallery": [
+   {
+    "raw": "lwLSQphr65Ltj12NJsZ1o9WyFU.webp",
+    "alt": "Loft N°2 • open attic loft with wooden roof beams, a lounge area, a blue dining table and a kitchen",
+    "cap": "Living Area/Kitchen",
+    "file": "apartments/loft-n2-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "bunhhDsLyFwOlu2xeG0SgXZL3Io.webp",
+    "alt": "Loft N°2 • chrome wire chair with a cognac cushion at the blue dining table",
+    "cap": "Living Area",
+    "file": "apartments/loft-n2-02.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "AVu7rPv8AksGnjd2bljkruErQ.webp",
+    "alt": "Loft N°2 • blue dining table with a metal vase and dried eucalyptus",
+    "cap": "Living Area",
+    "file": "apartments/loft-n2-03.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "T3Y2WkFnCn9t9jJGksFl5pgcIHM.webp",
+    "alt": "Loft N°2 • wooden kitchen with a retro fridge, bar stools and hanging plants",
+    "cap": "Kitchen",
+    "file": "apartments/loft-n2-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "PeMyfJGCNMblvwM27xZCtmdhnvY.webp",
+    "alt": "Loft N°2 • exposed wooden roof beams with a hanging fern and pothos",
+    "cap": "Living Area",
+    "file": "apartments/loft-n2-05.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "UpoP9myEI52yLd3kNd4h1odo.webp",
+    "alt": "Loft N°2 • attic bedroom with a rattan headboard, a rust-orange bedspread and mushroom lamps",
+    "cap": "Bedroom",
+    "file": "apartments/loft-n2-06.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "fIN1bM81kRdfkMkrHx9W0Ooiagw.webp",
+    "alt": "Loft N°2 • navy velvet armchair in front of a balcony door with a view over the rooftops",
+    "cap": "Living Area",
+    "file": "apartments/loft-n2-07.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "nbkDLRczNtAVmZaCTq8eBHgO4uk.webp",
+    "alt": "Loft N°2 • bathroom with a bathtub and blue glazed tiles",
+    "cap": "Bathroom",
+    "file": "apartments/loft-n2-08.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   }
+  ],
+  "cover": "Loft-2-Cover.webp",
+  "coverFile": "apartments/loft-n2-cover.webp",
+  "coverSize": [
+   1200,
+   840
+  ],
+  "mapFile": "maps/map-loft-n2.webp"
+ },
+ {
+  "slug": "loft-n3",
+  "name": "Loft N°3",
+  "type": "Loft",
+  "title": "Loft N°3 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Loft N°3 in Graz: an 80 m² loft for up to 5 guests with 5-metre ceilings, two bedrooms and a glass front facing the Schlossberg clock tower.",
+  "short": "Loft N°3 in Graz: an 80 m² loft for up to 5 guests with 5-metre ceilings, two bedrooms and a glass front facing the Schlossberg clock tower.",
+  "description": "Ceilings soaring up to five meters, a freestanding old wooden beam, and a vast glass front that slides wide open onto the treetops, the Schlossberg, and its famous clock tower: Loft N°3 is the showstopper, and the biggest of the lofts. An architect's dream with a homely heart: natural wood, brushed steel, and a concrete-look floor, warmed up by cacti that add a touch of the south and a big kitchen island built for long evenings.",
+  "features": [
+   [
+    "Apartment Size",
+    "80 m²"
+   ],
+   [
+    "Maximum Guests",
+    "5"
+   ],
+   [
+    "Parking",
+    "Not Included / Blue Parking Zone"
+   ],
+   [
+    "Bedrooms",
+    "2"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed + 1 Double Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Rain Shower"
+   ],
+   [
+    "Balcony/Garden",
+    "Shared Courtyard"
+   ],
+   [
+    "View",
+    "Schlossberg View & Garden View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes + Dryer"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "No"
+   ]
+  ],
+  "size": 80,
+  "guests": 5,
+  "freeParking": false,
+  "pets": false,
+  "maps": "https://maps.app.goo.gl/qF71zcVB6nT4mDKP8",
+  "gallery": [
+   {
+    "raw": "sXyrAPMPoUMCYGjfPIyJx3amvwg.webp",
+    "alt": "Loft N°3 • wooden bed with an olive-green throw, a mushroom lamp and an old timber beam",
+    "cap": "Bedroom 1",
+    "file": "apartments/loft-n3-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "hZ5TB6PIYRt3MqCObLfiYn6s.webp",
+    "alt": "Loft N°3 • attic living area with a cognac leather sofa, a wooden coffee table, cacti and an open kitchen",
+    "cap": "Living Area/Kitchen",
+    "file": "apartments/loft-n3-02.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "qwRejN5TtWCwmjC2Jwm9SUPiO0.webp",
+    "alt": "Loft N°3 • round wooden dining table with leather chairs, white lilies and a tall cactus",
+    "cap": "Living Area/Kitchen",
+    "file": "apartments/loft-n3-03.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "vf0onciWvWGmwfKq6Y9QFhaCXU.webp",
+    "alt": "Loft N°3 • green wall shelf with a French press, pepper mills and orange cocottes",
+    "cap": "Kitchen",
+    "file": "apartments/loft-n3-04.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "OBkuzCtzXWXWeKoPkEo45ZbwU.webp",
+    "alt": "Loft N°3 • hallway with timber beams leading into the bright living room",
+    "cap": "Hallway",
+    "file": "apartments/loft-n3-05.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "DZATTesPIFVKCQegZ1qyS5fxT4.webp",
+    "alt": "Loft N°3 • cactus collection under the sloped roof in front of a white plaster relief",
+    "cap": "Living Area",
+    "file": "apartments/loft-n3-06.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "EhTy5di4LURI10mIFJtt597mQc.webp",
+    "alt": "Loft N°3 • white lilies in a glass vase with the living room in the background",
+    "cap": "Living Room",
+    "file": "apartments/loft-n3-07.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "9KzLSbnYT803jKpQLxT3gNRSs.webp",
+    "alt": "Loft N°3 • kitchen island with a wooden worktop, a steel extractor hood and a fridge",
+    "cap": "Kitchen",
+    "file": "apartments/loft-n3-08.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "JqOHOf6ZvC5oNisPwds74MVMtI.webp",
+    "alt": "Loft N°3 • second bedroom with a Berber cushion, a tufted throw and a small side table",
+    "cap": "Bedroom 2",
+    "file": "apartments/loft-n3-09.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "mPT7aUKaM1DY8qd1QoRoRsoqdhg.webp",
+    "alt": "Loft N°3 • bathroom with a round illuminated mirror and a glass shower with green tiles",
+    "cap": "Bathroom",
+    "file": "apartments/loft-n3-10.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "CXVZUbKqe66jGWoahi9mCUlk.webp",
+    "alt": "Loft N°3 • rain shower on green glazed tiles with amber soap bottles",
+    "cap": "Bathroom",
+    "file": "apartments/loft-n3-11.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Loft-3-Cover.webp",
+  "coverFile": "apartments/loft-n3-cover.webp",
+  "coverSize": [
+   1200,
+   840
+  ],
+  "mapFile": "maps/map-loft-n3.webp"
+ },
+ {
+  "slug": "garden-n1",
+  "name": "Garden N°1",
+  "type": "Garden",
+  "title": "Garden N°1 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Garden N°1 in Graz: a quiet 40 m² apartment for up to 3 guests with a private garden, earthy tones and Moroccan textiles. Pets welcome.",
+  "short": "Garden N°1 in Graz: a quiet 40 m² apartment for up to 3 guests with a private garden, earthy tones and Moroccan textiles. Pets welcome.",
+  "description": "A quiet green hideaway in the middle of the city, where both rooms open straight onto the garden and you wake up to birdsong instead of traffic. Earthy tones, wooden furniture, and Moroccan textiles give Garden N°1 a calm, southern soul, made for settling in and staying a while. Small but cleverly laid out, with a separate kitchen, a separate bedroom, and a walk-in wardrobe.",
+  "features": [
+   [
+    "Apartment Size",
+    "40 m²"
+   ],
+   [
+    "Maximum Guests",
+    "3"
+   ],
+   [
+    "Parking",
+    "Not Included / Blue Parking Zone"
+   ],
+   [
+    "Bedrooms",
+    "1"
+   ],
+   [
+    "Bed Sizes",
+    "1 Double Bed + 1 Sofa Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Bathtub with Shower, Separate Toilet"
+   ],
+   [
+    "Balcony/Garden",
+    "Private Garden"
+   ],
+   [
+    "View",
+    "Garden View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "Yes"
+   ]
+  ],
+  "size": 40,
+  "guests": 3,
+  "freeParking": false,
+  "pets": true,
+  "maps": "https://maps.app.goo.gl/gsTpTBghN79yWwYd8",
+  "gallery": [
+   {
+    "raw": "GEDnMhX09LpDdm8wwD4hFXk3Y.webp",
+    "alt": "Garden N°1 • round wooden dining table with a flower bouquet and woven chairs",
+    "cap": "Living Room",
+    "file": "apartments/garden-n1-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "v7G7guRXGiCAmvrgqiu2e1rI.webp",
+    "alt": "Garden N°1 • living room with a wall-mounted TV, a dining corner and a yellow pendant lamp",
+    "cap": "Living Room",
+    "file": "apartments/garden-n1-02.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "9Jq0aoGXdo8u1KerNcrbySp6UU.webp",
+    "alt": "Garden N°1 • bed with linen cushions and a Berber pillow next to a ceramic table lamp",
+    "cap": "Bedroom",
+    "file": "apartments/garden-n1-03.webp",
+    "size": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "raw": "RHF2jCG6LyoMx5SOaQ227lTMCKA.webp",
+    "alt": "Garden N°1 • living room with a daybed sofa and a glass door to the garden",
+    "cap": "Living Room",
+    "file": "apartments/garden-n1-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "ZuDHEeeJ0Q4jI0sqKHPQcSybHM.webp",
+    "alt": "Garden N°1 • grey daybed sofa with a Berber cushion, a woven floor lamp and plants",
+    "cap": "Living Room",
+    "file": "apartments/garden-n1-05.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "lnEhTaVJauvgo7GtjZge8uk2g.webp",
+    "alt": "Garden N°1 • brass tap on a white washbasin",
+    "cap": "Bathroom",
+    "file": "apartments/garden-n1-06.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "TDDxswpRfXZlEcn0ZLAzxHEEg4.webp",
+    "alt": "Garden N°1 • kitchen hallway with a colourful Berber runner and a view into the bathroom",
+    "cap": "Kitchen",
+    "file": "apartments/garden-n1-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Garden-1-Cover.webp",
+  "coverFile": "apartments/garden-n1-cover.webp",
+  "coverSize": [
+   1200,
+   1200
+  ],
+  "mapFile": "maps/map-garden-n1.webp"
+ },
+ {
+  "slug": "urban-n1",
+  "name": "Urban N°1",
+  "type": "Urban",
+  "title": "Urban N°1 • Designer Apartment in Graz • Casa Momo",
+  "meta": "Urban N°1 in Graz: a modern 40 m² studio for 2 guests with a private entrance, a terrace, air conditioning and a garage in the building. Pets welcome.",
+  "short": "Urban N°1 in Graz: a modern 40 m² studio for 2 guests with a private entrance, a terrace, air conditioning and a garage in the building. Pets welcome.",
+  "description": "Modern, central, and entirely your own: Urban N°1 has a private entrance on the ground floor and a wall of glass that floods the open loft with daylight, or closes off completely when you want your privacy. Clean Scandi furniture, air conditioning for summer nights, and more storage than you'd expect. A sunny little terrace in the quiet courtyard and a secure space in the building's own garage make it perfect for business travellers and longer stays.",
+  "features": [
+   [
+    "Apartment Size",
+    "40 m²"
+   ],
+   [
+    "Maximum Guests",
+    "2"
+   ],
+   [
+    "Parking",
+    "Free / Garage in the Building"
+   ],
+   [
+    "Bedrooms",
+    "Studio"
+   ],
+   [
+    "Bed Sizes",
+    "1 King-size Bed"
+   ],
+   [
+    "Bathrooms",
+    "1 Shower"
+   ],
+   [
+    "Balcony/Garden",
+    "Private Terrace"
+   ],
+   [
+    "View",
+    "Courtyard View"
+   ],
+   [
+    "Kitchen",
+    "Fully Equipped"
+   ],
+   [
+    "Fresh Linen",
+    "Yes"
+   ],
+   [
+    "Washing machine",
+    "Yes"
+   ],
+   [
+    "TV",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Free"
+   ],
+   [
+    "Pets allowed",
+    "Yes"
+   ]
+  ],
+  "size": 40,
+  "guests": 2,
+  "freeParking": true,
+  "pets": true,
+  "maps": "https://maps.app.goo.gl/PnMZzJoy1ukhHyGj8",
+  "gallery": [
+   {
+    "raw": "9OrQiaj4lNEyhV8d08LicaU4Jw.webp",
+    "alt": "Urban N°1 • studio with a double bed, a round coffee table and a framed illustration",
+    "cap": "Bedroom/Living Area",
+    "file": "apartments/urban-n1-01.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "I8EuozDE05NegCLk0f2YPigvE.webp",
+    "alt": "Urban N°1 • bed with patterned cushions below a framed illustration",
+    "cap": "Bedroom/Living Area",
+    "file": "apartments/urban-n1-02.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "kwYogg277VHPzmik3xu1utViJw.webp",
+    "alt": "Urban N°1 • living area with a brown sofa, a round coffee table and a white arc lamp",
+    "cap": "Living Area",
+    "file": "apartments/urban-n1-03.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "NNIIqbFopH4FG1Jqxry9dARjno.webp",
+    "alt": "Urban N°1 • black TV console with ceramic vases",
+    "cap": "Living Area",
+    "file": "apartments/urban-n1-04.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "qcnFE17o78OMM6vYC731rdjFXc.webp",
+    "alt": "Urban N°1 • walk-in shower with beige tiles and a corner shelf",
+    "cap": "Bathroom",
+    "file": "apartments/urban-n1-05.webp",
+    "size": [
+     1200,
+     1500
+    ]
+   },
+   {
+    "raw": "433ZjBLhRTS4biMW50m4oMi8Eeo.webp",
+    "alt": "Urban N°1 • bathroom with a washbasin cabinet and a separate toilet",
+    "cap": "Bathroom",
+    "file": "apartments/urban-n1-06.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   },
+   {
+    "raw": "xg02kbaoTL9IlqA9S52GvaKUl8.webp",
+    "alt": "Urban N°1 • terrace with a yellow string chair and plants",
+    "cap": "Balcony",
+    "file": "apartments/urban-n1-07.webp",
+    "size": [
+     1500,
+     1050
+    ]
+   }
+  ],
+  "cover": "Urban-1-Cover.webp",
+  "coverFile": "apartments/urban-n1-cover.webp",
+  "coverSize": [
+   1200,
+   1200
+  ],
+  "mapFile": "maps/map-urban-n1.webp"
+ }
+]
