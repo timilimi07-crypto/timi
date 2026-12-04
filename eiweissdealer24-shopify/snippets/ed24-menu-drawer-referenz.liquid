@@ -1,0 +1,78 @@
+{%- comment -%}
+  ED24 Handy-Menü (Referenz, kein eigenes Snippet)
+  Diese drei Blöcke stecken im Theme in snippets/header-drawer.liquid (Horizon):
+  1) KOPF: direkt vor der Zeile "      <nav" (nach dem Schließen-Button)
+  2) FUSS: direkt nach der Zeile "      </nav>"
+  3) STYLE: ganz am Ende der Datei, nach {% endstylesheet %}
+  Gold-Theme: Logo "eiweissdealer24-logo-gold.png", --ed24-dr-acc:#d4ad57
+  und zusätzlich: .ed24-dr__btn:not(.ed24-dr__btn--line), …[href*="angebote"]::after {color:#111}
+{%- endcomment -%}
+
+{%- comment -%} ===== 1) KOPF ===== {%- endcomment -%}
+      {%- comment -%} ED24: Kopf des Menüs mit Marios Logo {%- endcomment -%}
+      {%- assign ed24_dl = images['eiweissdealer24-logo-original.png'] -%}
+      <div class="ed24-dr__head menu-drawer__animated-element" style="--menu-drawer-animation-index: 0;">
+        <a class="ed24-dr__logo" href="{{ routes.root_url }}">
+          {%- if ed24_dl != blank -%}<img src="{{ ed24_dl | image_url: width: 560 }}" alt="Eiweissdealer24" width="{{ ed24_dl.width }}" height="{{ ed24_dl.height }}" loading="lazy">{%- else -%}EIWEISSDEALER<span>24</span>{%- endif -%}
+        </a>
+        <p class="ed24-dr__claim">Fitness- &amp; Diätshop · seit 2007</p>
+      </div>
+
+{%- comment -%} ===== 2) FUSS ===== {%- endcomment -%}
+      {%- comment -%} ED24: Fuß des Menüs mit Buttons, Laden-Infos und Instagram {%- endcomment -%}
+      <div class="ed24-dr__foot menu-drawer__animated-element" style="--menu-drawer-animation-index: {{ linklist.links.size | plus: 1 }};">
+        <div class="ed24-dr__cta">
+          <a class="ed24-dr__btn" href="/pages/shop">Jetzt shoppen</a>
+          <a class="ed24-dr__btn ed24-dr__btn--line" href="{{ routes.account_url }}">Mein Konto</a>
+        </div>
+        <div class="ed24-dr__info">
+          <p class="ed24-dr__label">Besuch uns im Laden</p>
+          <p class="ed24-dr__addr">Doberaner Straße 110–112, 18057 Rostock</p>
+          <p class="ed24-dr__hours">Mo – Fr 10 – 19 Uhr · Sa 10 – 15 Uhr</p>
+          <div class="ed24-dr__links">
+            <a href="tel:+493812033871">0381 – 203 38 71</a>
+            <a href="https://www.instagram.com/mario_eiweissdealer24" target="_blank" rel="noopener">Instagram Mario</a>
+            <a href="https://www.instagram.com/franzi_eiweissdealer24" target="_blank" rel="noopener">Instagram Franzi</a>
+          </div>
+        </div>
+      </div>
+
+{%- comment -%} ===== 3) STYLE ===== {%- endcomment -%}
+{%- comment -%} ED24: Handy-Menü im Look von Eiweissdealer24 (Righteous, Markenrot, Nummern, Laden-Infos). Farbe: --ed24-dr-acc {%- endcomment -%}
+<style>
+  .header-drawer{--ed24-dr-acc:#e30613}
+  .header-drawer .menu-drawer{background:radial-gradient(120% 55% at 100% 105%,color-mix(in srgb,var(--ed24-dr-acc) 38%,transparent),transparent 62%),radial-gradient(90% 40% at 0% 0%,rgba(255,255,255,.06),transparent 70%),#0b0b0c;color:#fff;padding:0 22px calc(18px + env(safe-area-inset-bottom));border-right:0}
+  .header-drawer .menu-drawer > .menu-drawer__close-button{position:absolute;top:16px;right:16px;z-index:3;display:grid;place-items:center;width:42px;height:42px;padding:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff}
+  .header-drawer .menu-drawer > .menu-drawer__close-button:hover{background:var(--ed24-dr-acc)}
+  .ed24-dr__head{padding:22px 56px 18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .ed24-dr__logo{display:block;width:min(230px,70%);color:#fff;text-decoration:none;font-family:'Righteous',sans-serif;font-size:22px}
+  .ed24-dr__logo span{color:var(--ed24-dr-acc)}
+  .ed24-dr__logo img{display:block;width:100%;height:auto}
+  .header-drawer .ed24-dr__claim{margin:10px 0 0;font-family:'Barlow',sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:rgba(255,255,255,.6)}
+  .header-drawer .menu-drawer__navigation{margin-top:6px}
+  .header-drawer .menu-drawer__menu{counter-reset:ed24m;padding:0}
+  .header-drawer .menu-drawer__menu > li{counter-increment:ed24m;border-bottom:1px solid rgba(255,255,255,.08)}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist{min-height:0;padding:15px 0;gap:14px;justify-content:flex-start;font-family:'Righteous',sans-serif;font-weight:400;font-style:normal;font-size:25px;line-height:1.05;letter-spacing:.02em;text-transform:uppercase;color:#fff;transition:color .2s,padding .25s}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist::before{content:counter(ed24m,decimal-leading-zero);flex:none;width:22px;font-family:'Barlow',sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--ed24-dr-acc)}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist:hover,.header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist[aria-current]{color:var(--ed24-dr-acc);padding-left:6px}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist .svg-wrapper{margin-left:auto;display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--ed24-dr-acc) 18%,transparent);color:var(--ed24-dr-acc)}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist .svg-wrapper{padding:0!important;margin-right:0!important;translate:none!important}
+  .header-drawer .menu-drawer__menu .menu-drawer__menu-item--mainlist .svg-wrapper svg{display:block;width:12px;height:12px;margin:0!important;position:static!important}
+  .header-drawer .menu-drawer__menu a.menu-drawer__menu-item--mainlist[href*="angebote"]{color:var(--ed24-dr-acc)}
+  .header-drawer .menu-drawer__menu a.menu-drawer__menu-item--mainlist[href*="angebote"]::after{content:'Sale';margin-left:auto;padding:5px 10px;border-radius:999px;background:var(--ed24-dr-acc);color:#fff;font-family:'Barlow',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em}
+  .header-drawer .menu-drawer__submenu{background:#0b0b0c;padding:0 22px}
+  .header-drawer .menu-drawer__back-button{font-family:'Righteous',sans-serif;text-transform:uppercase;font-size:20px;color:var(--ed24-dr-acc)}
+  .header-drawer .menu-drawer__menu-item--child,.header-drawer .menu-drawer__menu-item--parent{font-family:'Barlow',sans-serif;font-size:18px;font-weight:600;color:#fff}
+  .ed24-dr__foot{margin-top:auto;padding-top:26px}
+  .ed24-dr__cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ed24-dr__btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 10px;border-radius:999px;background:var(--ed24-dr-acc);color:#fff;font-family:'Righteous',sans-serif;font-size:14px;letter-spacing:.03em;white-space:nowrap;text-transform:uppercase;text-decoration:none;text-align:center}
+  .ed24-dr__btn--line{background:transparent;border:1.5px solid rgba(255,255,255,.55)}
+  .ed24-dr__info{margin-top:22px;padding:18px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font-family:'Barlow',sans-serif}
+  .header-drawer .ed24-dr__info p{margin:0;font-size:15px;line-height:1.45;color:#fff}
+  .header-drawer .ed24-dr__info .ed24-dr__label{margin-bottom:6px;font-family:'Righteous',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ed24-dr-acc)}
+  .header-drawer .ed24-dr__info .ed24-dr__hours{margin-top:4px;color:rgba(255,255,255,.65);font-size:14px}
+  .ed24-dr__links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .ed24-dr__links a{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:600;text-decoration:none}
+  .ed24-dr__links a:hover{background:var(--ed24-dr-acc)}
+  .header-drawer .menu-drawer__utility-links:not(:has(*)){display:none}
+</style>
