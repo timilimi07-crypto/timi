@@ -1,0 +1,93 @@
+{%- comment -%}
+  ED24 Widerrufsfunktion („Vertrag widerrufen“, § 356a BGB, gilt seit 19.06.2026)
+  Formular auf der Seite /pages/vertrag-widerrufen. Die Erklärung kommt als Kontaktanfrage
+  (Betreff „Widerruf“) im Shop-Postfach an. Der Kunde bekommt sofort eine Bestätigung auf der Seite;
+  die Eingangsbestätigung per E-Mail muss unverzüglich verschickt werden (manuell oder per App).
+{%- endcomment -%}
+<section class="ed24-wd" style="--ed24-acc: {{ section.settings.accent }};">
+  <div class="ed24-wd__in">
+    <p class="ed24-wd__kicker">Widerrufsfunktion</p>
+    <h1 class="ed24-wd__h">Vertrag widerrufen</h1>
+    <div class="ed24-wd__intro">
+      <p>Hier können Sie den Widerruf eines bei uns geschlossenen Vertrags erklären. Bitte geben Sie Ihren Namen, Ihre E-Mail-Adresse und Angaben zu Ihrer Bestellung an und klicken Sie auf „Widerruf bestätigen“.</p>
+      <p>Den Eingang Ihres Widerrufs bestätigen wir Ihnen unverzüglich per E-Mail, mit Inhalt der Erklärung sowie Datum und Uhrzeit des Eingangs. Alle Informationen zu Ihrem Widerrufsrecht finden Sie in unserer <a href="/pages/widerruf">Widerrufsbelehrung</a>.</p>
+    </div>
+
+    {%- form 'contact', id: 'ed24-widerruf-form', class: 'ed24-wd__form' -%}
+      {%- if form.posted_successfully? -%}
+        <div class="ed24-wd__ok" role="status" tabindex="-1">
+          <p class="ed24-wd__okh">Ihr Widerruf ist bei uns eingegangen.</p>
+          <p>Eingang: {{ 'now' | date: '%d.%m.%Y um %H:%M Uhr' }}. Sie erhalten zusätzlich eine Eingangsbestätigung per E-Mail. Bitte bewahren Sie diese auf.</p>
+        </div>
+      {%- else -%}
+        {%- if form.errors -%}
+          <p class="ed24-wd__err" role="alert">Bitte prüfen Sie Ihre Angaben: {{ form.errors | default_errors }}</p>
+        {%- endif -%}
+        <input type="hidden" name="contact[Betreff]" value="WIDERRUF – Widerrufserklärung über die Widerrufsfunktion">
+        <div class="ed24-wd__grid">
+          <label class="ed24-wd__f">
+            <span>Vor- und Nachname *</span>
+            <input type="text" name="contact[Name]" required autocomplete="name">
+          </label>
+          <label class="ed24-wd__f">
+            <span>E-Mail-Adresse für die Bestätigung *</span>
+            <input type="email" name="contact[email]" required autocomplete="email" spellcheck="false">
+          </label>
+          <label class="ed24-wd__f">
+            <span>Bestellnummer *</span>
+            <input type="text" name="contact[Bestellnummer]" required placeholder="z. B. #1001">
+          </label>
+          <label class="ed24-wd__f">
+            <span>Bestellt am</span>
+            <input type="date" name="contact[Bestellt am]">
+          </label>
+          <label class="ed24-wd__f ed24-wd__f--full">
+            <span>Was möchten Sie widerrufen? *</span>
+            <select name="contact[Umfang]" required>
+              <option value="Gesamte Bestellung">Die gesamte Bestellung</option>
+              <option value="Einzelne Artikel (siehe Nachricht)">Nur einzelne Artikel (bitte unten angeben)</option>
+            </select>
+          </label>
+          <label class="ed24-wd__f ed24-wd__f--full">
+            <span>Artikel bzw. Nachricht (optional)</span>
+            <textarea name="contact[body]" rows="4"></textarea>
+          </label>
+        </div>
+        <p class="ed24-wd__note">Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf der oben angegebenen Waren. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs (siehe <a href="/pages/datenschutz">Datenschutzerklärung</a>).</p>
+        <button type="submit" class="ed24-wd__btn">Widerruf bestätigen</button>
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+</section>
+
+<style>
+  .ed24-wd{--ed24-acc:#e30613;background:#0b0b0c;color:#e7e7ea;padding:clamp(40px,7vw,96px) 16px;font-family:'Barlow',sans-serif}
+  .ed24-wd__in{max-width:760px;margin:0 auto}
+  .ed24-wd__kicker{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ed24-acc)}
+  .ed24-wd__h{margin:0 0 18px;font-family:'Righteous',sans-serif;font-weight:400;font-size:clamp(34px,6vw,56px);line-height:1;text-transform:uppercase;color:#fff}
+  .ed24-wd__intro p{margin:0 0 12px;font-size:17px;line-height:1.55}
+  .ed24-wd a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .ed24-wd__form{margin-top:28px;padding:clamp(18px,4vw,32px);border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+  .ed24-wd__grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .ed24-wd__f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#fff}
+  .ed24-wd__f--full{grid-column:1/-1}
+  .ed24-wd__f input,.ed24-wd__f select,.ed24-wd__f textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:#141416;color:#fff;font:inherit;font-weight:400;font-size:16px}
+  .ed24-wd__f input:focus,.ed24-wd__f select:focus,.ed24-wd__f textarea:focus{outline:2px solid var(--ed24-acc);outline-offset:1px;border-color:transparent}
+  .ed24-wd__note{margin:18px 0;font-size:14px;line-height:1.5;color:rgba(255,255,255,.7)}
+  .ed24-wd__btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--ed24-acc);color:#fff;font-family:'Righteous',sans-serif;font-size:17px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+  .ed24-wd__btn:hover{filter:brightness(1.1)}
+  .ed24-wd__ok{padding:6px 2px}
+  .ed24-wd__okh{margin:0 0 8px;font-family:'Righteous',sans-serif;font-size:22px;color:#fff}
+  .ed24-wd__err{margin:0 0 16px;padding:12px 14px;border-radius:12px;background:rgba(227,6,19,.15);color:#fff}
+  @media (max-width:640px){.ed24-wd__grid{grid-template-columns:1fr}}
+</style>
+
+{% schema %}
+{
+  "name": "ED24 Widerrufsfunktion",
+  "settings": [
+    { "type": "color", "id": "accent", "label": "Akzentfarbe", "default": "#e30613" }
+  ],
+  "presets": [{ "name": "ED24 Widerrufsfunktion" }]
+}
+{% endschema %}

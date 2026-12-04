@@ -1,0 +1,37 @@
+{%- comment -%} ED24: Zwei-Klick-Videos (YouTube lädt erst nach Klick, youtube-nocookie) und Cookie-Einstellungen-Link {%- endcomment -%}
+<style>
+  .ed24-yt{position:relative;margin:18px 0 8px;border-radius:18px;overflow:hidden;background:radial-gradient(120% 90% at 80% 100%,rgba(227,6,19,.45),transparent 60%),#121214;aspect-ratio:16/9;max-width:760px}
+  .ed24-yt>a{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center;color:#fff!important;text-decoration:none!important}
+  .ed24-yt__play{width:74px;height:74px;border-radius:50%;background:#e30613;box-shadow:0 10px 30px rgba(0,0,0,.4);position:relative}
+  .ed24-yt__play::after{content:'';position:absolute;left:29px;top:22px;border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+  .ed24-yt__t{font-family:'Righteous',sans-serif;font-size:clamp(16px,2.4vw,22px);line-height:1.2}
+  .ed24-yt__n{max-width:520px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.72)}
+  .ed24-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+<script>
+  (function () {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('.ed24-yt > a');
+      if (a) {
+        e.preventDefault();
+        var box = a.parentNode, id = box.getAttribute('data-yt');
+        if (!id || !/^[\w-]{6,20}$/.test(id)) return;
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+        f.title = a.querySelector('.ed24-yt__t') ? a.querySelector('.ed24-yt__t').textContent : 'Video';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        box.innerHTML = ''; box.appendChild(f);
+        return;
+      }
+      var c = e.target.closest && e.target.closest('[data-ed24-cookies]');
+      if (c) {
+        e.preventDefault();
+        var open = function () { if (window.privacyBanner && window.privacyBanner.showPreferences) { window.privacyBanner.showPreferences(); return true; } return false; };
+        if (!open() && window.Shopify && Shopify.loadFeatures) {
+          Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.1' }], function () { if (!open()) location.href = '/pages/datenschutz'; });
+        } else if (!window.privacyBanner) { location.href = '/pages/datenschutz'; }
+      }
+    });
+  })();
+</script>
