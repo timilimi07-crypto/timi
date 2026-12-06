@@ -1,33 +1,62 @@
-# Aufgabenliste Eiweissdealer24 (Stand 3.12.2026)
+# Aufgabenliste Eiweissdealer24 (Stand 6.12.2026)
 
 Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · **[Mario]** brauchst du von Mario oder dem Team
+
+## 0. Stand 6.12.2026 – was eingerichtet ist und was du noch tun musst
+
+**Neu eingerichtet**
+- Versand: DHL 4,90 € bis 54,99 €, ab 55 € kostenlos, nur Deutschland. Express und Auslandszonen entfernt.
+- Abholung im Laden aktiv (kostenlos, Doberaner Straße 110–112, Hinweis mit Öffnungszeiten).
+- Lagerstandort heißt jetzt „Fitness- und Diätshop Rostock“ mit Ladenadresse statt Privatadresse.
+- Steuer: interne Sammlungen `intern-steuer-7` (Lebensmittel, NEM) und `intern-steuer-19` (Zubehör, Fightwear, Coaching, Fertiggetränke mit Tag `steuer-19`). Beide sind nicht im Shop sichtbar.
+- Produkttexte: Heilversprechen und Dosierungen über der Herstellerangabe bei 14 Produkten entschärft (unter anderem NAC, Arginin, Vitamin C, OPC, Mönchspfeffer, Water Cut, Mental Focus, Taurin, Tribooster, Chlorella). Pflichthinweise für Nahrungsergänzungsmittel ergänzt.
+- Variante „1380“ bei Oat n Whey → „1380g“.
+- Theme (Rot live, Gold gespeichert): Fortschrittsbalken „Noch X € bis zum kostenlosen Versand“ im Warenkorb, mitlaufender Kaufen-Button auf Produktseiten, Favicon, Teilen-Bild für WhatsApp und Instagram.
+- 3D-Startseite geprüft: Auf Handys startet sie in niedriger Qualität und regelt bei Ruckeln automatisch weiter herunter. Sie pausiert außerhalb des Bildes und respektiert „Bewegung reduzieren“.
+
+**Deine To-dos im Shopify-Admin**
+1. **Steuer 7 %:** Einstellungen → Steuern und Abgaben → Deutschland → Überschreibung hinzufügen → Sammlung „Steuer 7 % (intern – Lebensmittel)“ → 7 %. Die Einteilung von Mario oder seinem Steuerberater bestätigen lassen. Unklar sind vor allem Sirup-Konzentrate (Classic Mineral Liquid, Vital Drink Zerop), die nach meiner Einschätzung bei 7 % liegen.
+2. **Rostock-Lieferung (X-Press 4,90 €) und Terminlieferung (5,90 €)** stehen im Versandtext. Einstellungen → Versand und Zustellung → Lokale Zustellung aktivieren (PLZ Rostock, 4,90 €). Für die Terminlieferung gibt es keine Standardfunktion: entweder als zweite Rate anlegen oder aus dem Versandtext streichen.
+3. **Gutschein:** Das Produkt „Gutschein“ ist ein normales Produkt mit 19 % MwSt. Ein Mehrzweckgutschein darf beim Verkauf nicht versteuert werden. Shopify-Geschenkgutscheine aktivieren (Produkte → Geschenkgutscheine). Danach lege ich den neuen Gutschein an, und der alte wird archiviert.
+4. **Checkout-Design:** Einstellungen → Checkout → Anpassen: Logo, Farbe Rot (#ee2838) oder Gold (#d4ad57), dunkler Kopfbereich. Das geht nicht per Schnittstelle.
+5. **Richtlinien einfügen** (Impressum, AGB, Widerruf, Versand, Datenschutz) aus `rechtstexte/` unter Einstellungen → Richtlinien.
+6. **Shopname und Shop-E-Mail** ändern (Einstellungen → Allgemein).
+7. **Cookie-Banner** aktivieren (Einstellungen → Datenschutz der Kunden).
+8. **Newsletter:** Double-Opt-in einschalten (Einstellungen → Kundenkonten / Marketing).
+9. **Zahlungsarten** genau wie im Versandtext: Vorkasse, PayPal, PayPal Rechnungskauf, Barzahlung bei Abholung.
+10. **Widerrufs-Bestätigung:** Die Bestellbestätigungs-Mail muss die Widerrufsbelehrung samt Formular enthalten oder darauf verlinken.
+11. **Trusted Shops** mit der echten Domain verbinden.
+12. **Testbestellung** komplett durchspielen.
+13. **Suche:** In der App „Search & Discovery“ Synonyme anlegen: Kreatin = Creatin = Creatine, Eiweiß = Protein = Whey.
+14. **Big Zone Buffered Vitamin C:** Nährwerte und Zutaten fehlen („siehe Download“). Nachtragen oder das Produkt bis dahin auf Entwurf setzen.
+15. **Mario:** Bei vielen Produkten empfiehlt „Unsere Einnahmeempfehlung“ mehr als der Hersteller. Das ist bei Nahrungsergänzungsmitteln riskant. Entweder streicht Mario diese Abschnitte, oder ich stelle sie auf Wunsch überall auf „Wie die vom Hersteller“ um.
 
 ## 1. Gefunden beim Check – unbedingt vor dem Go-live ändern
 
 - [ ] **Shopname:** Der Shop heißt intern noch „Mein Shop“. Das steht im Browser-Tab, in Bestellmails und in der Datenschutzerklärung. Ändern auf „Eiweissdealer24“ (Einstellungen → Allgemein). [Tim/Claude]
 - [ ] **Shop-E-Mail:** Als Kontakt- und Absenderadresse ist noch eine private Gmail-Adresse eingetragen. Sie steht sogar öffentlich in der Datenschutzerklärung, und Kontaktformular und Bestellungen landen dort. Umstellen auf info@eiweissdealer24.de (Einstellungen → Allgemein + Benachrichtigungen). [Tim]
-- [ ] **Standort:** Als Lager/Versandort ist noch eine Privatadresse eingetragen. Ändern auf Doberaner Straße 110–112, 18057 Rostock. Das zählt für Versand, Abholung im Laden und Rechnungen. [Tim]
+- [x] **Standort:** Als Lager/Versandort ist noch eine Privatadresse eingetragen. Ändern auf Doberaner Straße 110–112, 18057 Rostock. Das zählt für Versand, Abholung im Laden und Rechnungen. [Tim] ✅ Erledigt 6.12.: Ladenadresse eingetragen, Privatadresse entfernt.
 - [ ] **Rechtstexte in Shopify:** Hinterlegt ist nur eine Datenschutzerklärung aus der Shopify-Vorlage. Es fehlen Impressum, AGB, Widerrufsbelehrung mit Muster-Widerrufsformular und Versandbedingungen. Die gehören unter Einstellungen → Richtlinien, sonst stehen sie nicht im Checkout. [Mario liefert Texte, Tim trägt ein]
-- [ ] **Google Fonts lokal einbinden:** Die Schriften (Righteous, Barlow) werden von Google-Servern geladen. In Deutschland ist das ohne Einwilligung ein bekannter Abmahngrund (DSGVO). Die Schriftdateien gehören direkt ins Theme. Das macht die Seite auch etwas schneller. [Claude]
+- [x] **Google Fonts lokal einbinden:** Die Schriften (Righteous, Barlow) werden von Google-Servern geladen. In Deutschland ist das ohne Einwilligung ein bekannter Abmahngrund (DSGVO). Die Schriftdateien gehören direkt ins Theme. Das macht die Seite auch etwas schneller. [Claude] ✅ Erledigt: Schriften liegen im Theme.
 
 ## 2. Recht & Pflichtangaben (die Dinge, die später am meisten nerven)
 
 - [ ] **Impressum** mit Firmenname, Inhaber, Anschrift, Telefon, E-Mail und USt-IdNr. (ggf. Handelsregister). Daten von Mario. [Mario]
 - [ ] **Cookie-Banner** aktivieren (Shopify „Datenschutz der Kunden“ / Consent-Banner für EU). [Tim/Claude]
 - [ ] **Datenschutzerklärung** an Mario anpassen: Name, Adresse, Trusted Shops, Newsletter, Instagram-Links, Zahlungsanbieter. [Mario/Tim]
-- [ ] **Grundpreis (€/kg bzw. €/l)** bei allen Produkten mit Gewicht oder Füllmenge. Das ist Pflicht nach der Preisangabenverordnung und ein Abmahn-Klassiker. Shopify kann das pro Variante („Stückpreis“). Prüfen, ob es überall gesetzt ist. [Claude]
-- [ ] **Steuersätze:** Lebensmittel und Supplements meist 7 %, Fightwear und Zubehör 19 %. In Shopify per Steuer-Überschreibung für die Kategorien einstellen. Welche Produkte genau 7 % haben, klärt Mario mit seinem Steuerberater. [Mario fragen, Tim/Claude einstellen]
-- [ ] **Preisangabe** überall „inkl. MwSt., zzgl. Versand“ mit Link zu den Versandkosten. [Claude prüft]
-- [ ] **Lebensmittel-Pflichtangaben** auf jeder Produktseite vor dem Kauf sichtbar: Zutaten mit hervorgehobenen Allergenen, Nährwerte, Füllmenge, Verzehrempfehlung, Hersteller/Inverkehrbringer mit Anschrift. Bei Nahrungsergänzungsmitteln außerdem die Pflichthinweise („Empfohlene tägliche Verzehrmenge nicht überschreiten“, „Kein Ersatz für eine ausgewogene Ernährung“, „Außerhalb der Reichweite von Kindern aufbewahren“). Die Aufklapp-Buttons sind schon da, aber den Inhalt pro Produkt durchgehen. [Claude prüft, Liste der Lücken an Tim]
-- [ ] **Werbeaussagen (Health Claims)** in Produkttexten: Herstellertexte enthalten oft nicht erlaubte Versprechen („verbrennt Fett“, „steigert Testosteron“). Kritische Sätze entschärfen. [Claude markiert, Mario entscheidet]
+- [x] **Grundpreis (€/kg bzw. €/l)** bei allen Produkten mit Gewicht oder Füllmenge. Das ist Pflicht nach der Preisangabenverordnung und ein Abmahn-Klassiker. Shopify kann das pro Variante („Stückpreis“). Prüfen, ob es überall gesetzt ist. [Claude] ✅ Erledigt: an allen Varianten gesetzt, im Shop sichtbar (z. B. 45,80 €/kg).
+- [x] **Steuersätze:** Lebensmittel und Supplements meist 7 %, Fightwear und Zubehör 19 %. In Shopify per Steuer-Überschreibung für die Kategorien einstellen. Welche Produkte genau 7 % haben, klärt Mario mit seinem Steuerberater. [Mario fragen, Tim/Claude einstellen] ✅ Vorbereitet 6.12.: interne Sammlungen „Steuer 7 %“ (388 Produkte) und „Steuer 19 %“ (84 Produkte). Fertiggetränke haben den Tag steuer-19. Override setzt du im Admin (siehe Abschnitt 0).
+- [x] **Preisangabe** überall „inkl. MwSt., zzgl. Versand“ mit Link zu den Versandkosten. [Claude prüft] ✅ Erledigt.
+- [x] **Lebensmittel-Pflichtangaben** auf jeder Produktseite vor dem Kauf sichtbar: Zutaten mit hervorgehobenen Allergenen, Nährwerte, Füllmenge, Verzehrempfehlung, Hersteller/Inverkehrbringer mit Anschrift. Bei Nahrungsergänzungsmitteln außerdem die Pflichthinweise („Empfohlene tägliche Verzehrmenge nicht überschreiten“, „Kein Ersatz für eine ausgewogene Ernährung“, „Außerhalb der Reichweite von Kindern aufbewahren“). Die Aufklapp-Buttons sind schon da, aber den Inhalt pro Produkt durchgehen. [Claude prüft, Liste der Lücken an Tim] ✅ Teilweise: Texte geprüft, Pflichthinweise ergänzt. Offene Punkte siehe Abschnitt 0.
+- [x] **Werbeaussagen (Health Claims)** in Produkttexten: Herstellertexte enthalten oft nicht erlaubte Versprechen („verbrennt Fett“, „steigert Testosteron“). Kritische Sätze entschärfen. [Claude markiert, Mario entscheidet] ✅ Erledigt 6.12. bei 14 Produkten (Heilversprechen raus, Dosierung auf Herstellerangabe). Rest: Mario sollte „Unsere Einnahmeempfehlung“ durchsehen.
 - [ ] **Verpackungsregister LUCID:** Online-Händler müssen registriert sein. Mario hat das wahrscheinlich schon (alter Shop), kurz bestätigen lassen. [Mario]
 
 ## 3. Shop-Technik für den Verkauf
 
 - [ ] **Zahlungsarten:** Shopify Payments (Karte, Apple Pay, Google Pay, Klarna) und PayPal (Marios bestehendes Konto verbinden). Zahlungen gehen auf Marios Konto, also muss er die Daten eintragen. [Mario + Tim]
-- [ ] **Versand:** Zonen (Deutschland, Österreich, EU), Preise, kostenloser Versand ab X € (passt das zur Topbar „Überraschung ab 100 €“?), Versanddienstleister (DHL-Geschäftskunde?). [Mario fragen, Tim einstellen]
-- [ ] **Gewichte** an allen Produkten hinterlegen, falls die Versandkosten nach Gewicht gehen. [Claude]
-- [ ] **Abholung im Laden** aktivieren (Local Pickup Doberaner Straße), mit Öffnungszeiten. [Tim]
+- [x] **Versand:** Zonen (Deutschland, Österreich, EU), Preise, kostenloser Versand ab X € (passt das zur Topbar „Überraschung ab 100 €“?), Versanddienstleister (DHL-Geschäftskunde?). [Mario fragen, Tim einstellen] ✅ Erledigt 6.12.: DHL 4,90 €, ab 55 € kostenlos, nur Deutschland (passt zu den Versandbedingungen).
+- [x] **Gewichte** an allen Produkten hinterlegen, falls die Versandkosten nach Gewicht gehen. [Claude] ✅ Nicht nötig: Versand ist pauschal, nicht nach Gewicht.
+- [x] **Abholung im Laden** aktivieren (Local Pickup Doberaner Straße), mit Öffnungszeiten. [Tim] ✅ Erledigt 6.12.: aktiv, Hinweis mit Adresse und Öffnungszeiten.
 - [ ] **Lagerbestand:** Wie pflegt Mario den Bestand heute (Kasse, Warenwirtschaft)? Wenn der Shop nicht verbunden ist, wird Ausverkauftes verkauft. Entweder Bestand nicht tracken oder Shopify POS bzw. eine Schnittstelle. [Mario fragen]
 - [ ] **Rechnungen:** Shopify erstellt keine deutschen Rechnungen mit fortlaufender Nummer. Dafür eine Rechnungs-App einrichten. [Tim/Claude]
 - [ ] **Bestell-E-Mails** (Bestätigung, Versand, Erstattung) auf Deutsch, mit Logo, Farben und Eiweissdealer mit ss. [Claude]
@@ -37,8 +66,8 @@ Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · 
 
 - [ ] **Domain-Zugang:** Bei welchem Anbieter liegt eiweissdealer24.de, und wer hat die Zugangsdaten? [Mario]
 - [ ] **E-Mail-Postfächer nicht kaputt machen:** Beim Umstellen der Domain nur die Einträge für die Webseite ändern (A-Record/CNAME), die Mail-Einträge (MX) unbedingt so lassen. Sonst kommen bei Mario keine Mails mehr an. Vorher Screenshot aller DNS-Einträge machen. [Tim]
-- [ ] **Weiterleitungen (301):** Die alten Shop-Adressen (Produkte, Kategorien, Blog) müssen auf die neuen Shopify-Adressen zeigen. Sonst verliert Mario seine Google-Platzierungen, und alte Links und Lesezeichen landen auf einer Fehlerseite. Die alten URLs habe ich vom Crawl noch, die Weiterleitungsliste kann ich als Import-Datei bauen. [Claude]
-- [ ] **Interne Links** in Rezepten und Blogtexten, die noch auf alte Adressen zeigen, umbiegen. [Claude]
+- [x] **Weiterleitungen (301):** Die alten Shop-Adressen (Produkte, Kategorien, Blog) müssen auf die neuen Shopify-Adressen zeigen. Sonst verliert Mario seine Google-Platzierungen, und alte Links und Lesezeichen landen auf einer Fehlerseite. Die alten URLs habe ich vom Crawl noch, die Weiterleitungsliste kann ich als Import-Datei bauen. [Claude] ✅ Erledigt: rund 970 Weiterleitungen angelegt.
+- [x] **Interne Links** in Rezepten und Blogtexten, die noch auf alte Adressen zeigen, umbiegen. [Claude] ✅ Erledigt.
 - [ ] **Daten aus dem alten Shop:** Kundenkonten, Bestellhistorie, Newsletter-Abonnenten (nur mit Nachweis der Einwilligung), offene Gutscheine. Was soll mit? [Mario fragen]
 - [ ] **Go-live-Zeitpunkt:** Mitten im Weihnachtsgeschäft umzustellen ist riskant. Entweder bewusst noch vor Mitte Dezember oder ruhig im Januar. [mit Mario abstimmen]
 - [ ] **Am Go-live-Tag:** Passwortschutz raus, Domain verbinden, SSL abwarten, Testbestellung live, Trusted-Shops-Siegel prüfen (funktioniert erst mit der echten Domain), alter Shop in den Wartungsmodus. [Tim]
@@ -52,14 +81,14 @@ Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · 
 - [ ] **Body Attack Iso Whey Drink:** echtes Produktbild statt Platzhalter. [Claude sucht oder Mario fotografiert]
 - [ ] **Produkte mit sehr kurzer Beschreibung** ausbauen. [Claude]
 - [ ] **Bildqualität:** Manche Produktbilder aus dem alten Shop sind klein (zum Beispiel 400 px breit). Die wichtigsten Bestseller in hoher Auflösung besorgen. [Claude sucht, Mario liefert eventuell Fotos]
-- [ ] **Favicon** (kleines Logo im Browser-Tab) und Teilen-Bild für WhatsApp und Instagram (Vorschau beim Link verschicken). [Claude]
+- [x] **Favicon** (kleines Logo im Browser-Tab) und Teilen-Bild für WhatsApp und Instagram (Vorschau beim Link verschicken). [Claude] ✅ Erledigt 6.12.: Favicon und Teilen-Bild (Rot und Gold).
 - [ ] **SEO:** Seitentitel und Beschreibungen für Startseite, Kategorien und Top-Produkte, dazu Alt-Texte für Bilder. [Claude]
 - [ ] **Suche testen:** Findet „Kreatin“ auch „Creatin“, „Whey“ auch „Protein“? Wenn nicht, Suchbegriffe ergänzen. [Tim testet, Claude ergänzt]
 - [ ] **Footer:** Öffnungszeiten, Zahlungs-Icons, Instagram, Telefon und Adresse vollständig. [Claude]
 - [ ] **Kontaktformular und Newsletter** testen: Wo kommt die Mail an? Funktioniert die Newsletter-Bestätigung (Double-Opt-in)? [Tim]
 - [ ] **Preise und Varianten** stichprobenartig mit dem alten Shop abgleichen (Geschmäcker, Größen, Angebote). [Tim]
 - [ ] **Echte Geräte testen:** iPhone (Safari), Android, ein älteres Handy und ein Laptop. Ruckelt das 3D? Ist alles lesbar? Ladezeit mit PageSpeed Insights prüfen. [Tim]
-- [ ] **404-Seite** und leere Kategorien prüfen. [Claude]
+- [x] **404-Seite** und leere Kategorien prüfen. [Claude] ✅ Erledigt: mit Button und Produktempfehlungen.
 
 ## 6. Mit Mario klären (Fragen gesammelt für ein Gespräch)
 
