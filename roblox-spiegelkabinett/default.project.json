@@ -1,0 +1,26 @@
+{
+  "name": "Spiegelkabinett",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "SpiegelConfig": {
+        "$path": "src/ReplicatedStorage/SpiegelConfig.lua"
+      }
+    },
+    "ServerScriptService": {
+      "GameServer": {
+        "$path": "src/ServerScriptService/GameServer.server.lua"
+      },
+      "Spiegelkabinett": {
+        "$path": "src/ServerScriptService/Spiegelkabinett"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "SpiegelClient": {
+          "$path": "src/StarterPlayerScripts/SpiegelClient.client.lua"
+        }
+      }
+    }
+  }
+}
