@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mitarbeiter gewinnen – Gesprächsleitfaden JORDAN Haustechnik</title>
+<style>
+  @font-face { font-family: "Inter"; src: url("../site/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Fraunces"; src: url("../site/fonts/fraunces-latin-wght-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  :root { --ink: #0f1d2a; --red: #d3123a; --red-dark: #a80c2c; --soft: #fde8ec; --paper: #f3f5f8; --line: #dbe2e9; --muted: #45525f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Inter", Arial, sans-serif; font-size: 10.6pt; line-height: 1.5; color: #14212d; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2, h3 { margin: 0; letter-spacing: -.02em; line-height: 1.12; }
+  h1 { font-size: 28pt; font-weight: 900; }
+  h2 { font-size: 17pt; font-weight: 800; margin: 0 0 3mm; display: flex; align-items: center; gap: 3mm; }
+  h2 .n { display: inline-grid; place-items: center; width: 9mm; height: 9mm; border-radius: 50%; background: var(--red); color: #fff; font-size: 11pt; flex: none; }
+  h3 { font-size: 12pt; font-weight: 800; margin: 0 0 1.5mm; }
+  em.acc { font-family: "Fraunces", Georgia, serif; font-style: italic; font-weight: 500; color: var(--red); }
+  p { margin: 0 0 2.5mm; }
+  ul { margin: 0; padding-left: 4.5mm; }
+  li { margin-bottom: 1.4mm; }
+  li::marker { color: var(--red); }
+  section { margin-bottom: 6mm; break-inside: avoid; }
+  .break { break-before: page; }
+
+  .cover { background: var(--ink); color: #fff; border-radius: 5mm; padding: 9mm 10mm 8mm; margin-bottom: 6mm; position: relative; overflow: hidden; }
+  .cover::after { content: ""; position: absolute; right: -18mm; top: -18mm; width: 60mm; height: 60mm; border-radius: 50%; background: var(--red); opacity: .9; }
+  .cover .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 8.5pt; font-weight: 700; color: #ff8a9e; margin-bottom: 4mm; }
+  .cover h1 em.acc { color: #ff6d86; }
+  .cover p { color: #dfe7ee; max-width: 120mm; margin-top: 4mm; font-size: 11pt; }
+  .cover .meta { margin-top: 4mm; font-size: 9pt; color: #b3c0cc; }
+
+  .quote { border-left: 4px solid var(--red); background: var(--soft); padding: 4mm 5.5mm; border-radius: 0 3mm 3mm 0; font-size: 13pt; font-weight: 700; line-height: 1.35; color: var(--ink); margin: 3mm 0 4mm; }
+  .quote small { display: block; font-weight: 500; font-size: 9.5pt; color: var(--red-dark); margin-top: 2mm; }
+  .box { background: var(--paper); border: 1px solid var(--line); border-radius: 3mm; padding: 4.5mm 5mm; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .grid2 > .box { break-inside: avoid; }
+  .alert { background: #fff; border: 2px solid var(--red); border-radius: 3mm; padding: 4.5mm 5mm; }
+  .alert h3 { color: var(--red-dark); }
+  .tag { display: inline-block; font-size: 7.5pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: .6mm 2.2mm; border-radius: 99px; background: var(--red); color: #fff; vertical-align: middle; margin-left: 1.5mm; }
+  .tag--ok { background: #1d6b35; }
+  .tag--grey { background: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 9.8pt; }
+  th, td { text-align: left; padding: 2.2mm 2.5mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--ink); color: #fff; font-weight: 700; }
+  th:first-child { border-radius: 2mm 0 0 0; } th:last-child { border-radius: 0 2mm 0 0; }
+
+  .q { display: grid; grid-template-columns: 5mm 1fr; gap: 2mm; margin-bottom: 1.6mm; break-inside: avoid; }
+  .q .cb { width: 4mm; height: 4mm; border: 1.5px solid var(--ink); border-radius: 1mm; margin-top: 1mm; }
+  .q .line { border-bottom: 1px dotted #9aa7b3; height: 5.5mm; margin-top: 1mm; }
+
+  .calc { display: grid; grid-template-columns: 1fr 42mm; gap: 2.5mm 4mm; align-items: end; }
+  .calc .blank { border-bottom: 1.5px solid var(--ink); height: 7mm; text-align: right; font-weight: 700; padding-right: 1mm; }
+  .calc .sum { font-weight: 800; }
+
+  .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm; }
+  .tier { border: 1px solid var(--line); border-radius: 3mm; padding: 4.5mm; background: #fff; break-inside: avoid; }
+  .tier.hl { border: 2px solid var(--red); background: var(--soft); }
+  .tier h3 { font-size: 13pt; }
+  .tier .sub { font-size: 8.8pt; color: var(--muted); margin-bottom: 2.5mm; }
+  .tier ul { font-size: 9.5pt; }
+  .tier .price { margin-top: 3mm; padding-top: 2.5mm; border-top: 1px solid var(--line); font-size: 9.5pt; color: var(--muted); }
+  .tier .price b { display: inline-block; min-width: 14mm; border-bottom: 1.5px solid var(--ink); }
+
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 8mm 1fr; gap: 2mm; margin-bottom: 2.5mm; }
+  .steps li::before { content: counter(s); display: grid; place-items: center; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 800; font-size: 9pt; }
+  .intern { background: var(--ink); color: #fff; border-radius: 4mm; padding: 6mm 6.5mm; }
+  .intern h2 { color: #fff; }
+  .intern .box { background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.18); color: #eef2f6; }
+  .intern h3 { color: #ff8a9e; }
+  .intern li::marker { color: #ff8a9e; }
+  .small { font-size: 8.8pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="eyebrow">Gesprächsleitfaden · JORDAN Haustechnik GmbH</div>
+  <h1>Nicht neue Kunden –<br><em class="acc">neue Mitarbeiter.</em></h1>
+  <p>Der Inhaber hat genug Aufträge. Ihm fehlen Monteure, Installateure und Azubis. Dieser Leitfaden zeigt, wie die Website und ein paar einfache Maßnahmen Bewerber bringen – und wie du dabei sein Partner wirst.</p>
+  <div class="meta">Erstellt von Timi · Dezember 2026</div>
+</div>
+
+<section>
+  <h2><span class="n">1</span>Die Kernbotschaft</h2>
+  <div class="quote">„Sie brauchen keine neue Website – Sie brauchen Leute. Ich sorge dafür, dass sich Monteure und Azubis bei Ihnen melden. Die Website ist nur das Werkzeug dafür.“
+    <small>Verkaufe ein Ergebnis (Bewerbungen, Einstellungen), keine Website.</small></div>
+  <p>Ein Inhaber, der „ich brauche Leute“ sagt, hat ein dringendes Problem. Für die Lösung zahlt er eher als für „eine schönere Seite“. Rechne es mit ihm gemeinsam aus – mit <b>seinen</b> Zahlen (siehe Abschnitt 5).</p>
+</section>
+
+<section>
+  <h2><span class="n">2</span>Erst fragen, dann vorschlagen</h2>
+  <p>Lass ihn zuerst reden. Das baut Vertrauen auf – und du bekommst die Inhalte für die Karriere-Seite.</p>
+  <div class="q"><span class="cb"></span><div><b>Welche Stellen sind am dringendsten – und wie viele Leute?</b><div class="line"></div></div></div>
+  <div class="q"><span class="cb"></span><div><b>Was zahlt er? Gibt es Firmenwagen, Werkzeug, Weiterbildung, Prämien?</b><div class="line"></div></div></div>
+  <div class="q"><span class="cb"></span><div><b>Wie haben seine jetzigen Leute damals zu ihm gefunden?</b><div class="line"></div></div></div>
+  <div class="q"><span class="cb"></span><div><b>Was mögen Mitarbeiter an der Firma? Was ist anders als bei der Konkurrenz?</b><div class="line"></div></div></div>
+  <div class="q"><span class="cb"></span><div><b>Würde er Azubis, Quereinsteiger oder ältere Monteure nehmen?</b><div class="line"></div></div></div>
+  <div class="q"><span class="cb"></span><div><b>Wer ruft Bewerber zurück – und wie schnell?</b><div class="line"></div></div></div>
+</section>
+
+<section class="break">
+  <h2><span class="n">3</span>Fehler, die ihn heute Bewerber kosten</h2>
+  <div class="alert" style="margin-bottom:4mm">
+    <h3>Widersprüchliche Kontaktdaten auf der jetzigen Website <span class="tag">Dringend</span></h3>
+    <p>Ein Bewerber, der von der Job-Seite aus anruft, erreicht womöglich niemanden. Das ist dein stärkstes Argument – zeig es ihm direkt am Handy.</p>
+    <table>
+      <tr><th>Angabe</th><th>Varianten auf der alten Seite</th></tr>
+      <tr><td><b>Telefon</b></td><td>038203 912040 · 038203 626 10 (Job-Seiten) · (03 82 03) 636 10 (Impressum)</td></tr>
+      <tr><td><b>Fax</b></td><td>038203 912042 · 038203 635 76</td></tr>
+      <tr><td><b>Adresse</b></td><td>Reuterstrasse 1b, Bargeshagen · Reutershagen 1B, Admannshagen-Bargeshagen</td></tr>
+      <tr><td><b>E-Mail</b></td><td>info@jordan-ht.de · info@jordan-haustechnik.biz</td></tr>
+    </table>
+  </div>
+  <div class="grid2">
+    <div class="box"><h3>Kein Gehalt angegeben</h3><p>Stellenanzeigen mit Gehaltsspanne bekommen deutlich mehr Bewerbungen. Schon „ab … € / Stunde“ hilft.</p></div>
+    <div class="box"><h3>Stockfotos statt echter Leute</h3><p>Echte Fotos vom Chef, vom Team, von Fahrzeugen und Baustellen wirken viel glaubwürdiger.</p></div>
+    <div class="box"><h3>Tippfehler und Sie/du gemischt</h3><p>„Kosteneffizenz“, „Seit vielen 1994“, „Mehrfamileinhäuser“ … Auf den Job-Seiten mal „Sie“, mal „du“.</p></div>
+    <div class="box"><h3>Langsame Seite</h3><p>Startseite über 3 MB, Logo allein 650 KB. Auf dem Handy im Funkloch springt ein Bewerber ab.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">4</span>Tipps, die du ihm vermitteln kannst</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>Bewerben so einfach wie WhatsApp</h3>
+      <ul>
+        <li>Kurzbewerbung in 60 Sekunden am Handy, ohne Lebenslauf <span class="tag tag--ok">in Demo</span></li>
+        <li>Button „Per WhatsApp bewerben“</li>
+        <li>Jeden Bewerber <b>am selben Tag</b> zurückrufen – sonst ist er bei der Konkurrenz</li>
+        <li>Kennenlernen nach Feierabend anbieten <span class="tag tag--ok">in Demo</span></li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Mehr Reichweite für die Stellen</h3>
+      <ul>
+        <li><b>Google for Jobs:</b> Stellen direkt in der Google-Suche <span class="tag tag--ok">in Demo</span></li>
+        <li>Kostenlos: Jobbörse der Arbeitsagentur, Lehrstellenbörse der Handwerkskammer, Indeed, Kleinanzeigen</li>
+        <li>Facebook-/Instagram-Anzeigen im Umkreis Rostock – erreicht Monteure, die nicht aktiv suchen (bei Jobanzeigen schränkt Meta die Zielgruppen-Auswahl ein, z.&nbsp;B. kein Alter)</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Werbung, die schon unterwegs ist</h3>
+      <ul>
+        <li>Firmenwagen beschriften: „Wir stellen ein: Monteure &amp; Azubis“ + QR-Code zur Bewerbung</li>
+        <li>Bauzaun-Banner auf jeder Baustelle</li>
+        <li><b>Mitarbeiter werben Mitarbeiter:</b> Prämie für jeden, der jemanden mitbringt</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Azubis gewinnen</h3>
+      <ul>
+        <li>Eigene Azubi-Seite in Schüler-Sprache: was man lernt, was man verdient</li>
+        <li>Wenn er das anbietet: Führerschein-Zuschuss, Übernahme-Zusage</li>
+        <li><b>Schülerpraktika und Ferienjobs</b> – der beste Weg zu Azubis</li>
+        <li>Kontakt zu Schulen in der Umgebung, Azubi-Aktionen der Handwerkskammer</li>
+        <li>Kurze Videos: „Ein Tag als Anlagenmechaniker“</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box" style="margin-top:4mm">
+    <h3>Ruf als Arbeitgeber</h3>
+    <p style="margin:0">Google-Bewertungen sammeln – auch von Mitarbeitern. Ein kurzes Video oder Zitat vom Chef: „Bei uns ist man jeden Abend zu Hause.“ Die Vorteile, die schon auf der Seite stehen, sind stark: übertariflich, regionale Baustellen, Leistungsprämie, Arbeiten auf Augenhöhe, gutes Betriebsklima.</p>
+  </div>
+</section>
+
+<section class="break">
+  <h2><span class="n">5</span>Was kostet ihn eine unbesetzte Stelle?</h2>
+  <p>Gemeinsam mit ihm ausfüllen. Dann wirkt dein Preis klein im Vergleich zu einer einzigen Einstellung.</p>
+  <div class="box">
+    <div class="calc">
+      <span>Aufträge, die er pro Monat ablehnen oder verschieben muss</span><span class="blank"></span>
+      <span>Durchschnittlicher Wert eines Auftrags</span><span class="blank">€</span>
+      <span>Umsatz, den ein zusätzlicher Monteur pro Jahr bringt</span><span class="blank">€</span>
+      <span class="sum">Entgangener Umsatz pro Jahr</span><span class="blank sum">€</span>
+      <span class="sum">Kosten für Website + Recruiting (dein Angebot)</span><span class="blank sum">€</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">6</span>Das Angebot in 3 Stufen</h2>
+  <div class="tiers">
+    <div class="tier">
+      <h3>Start</h3>
+      <div class="sub">Einmalig</div>
+      <ul>
+        <li>Neue Website mit Karriere-Bereich vorne</li>
+        <li>Kontaktdaten und Fehler korrigiert</li>
+        <li>Kurzbewerbung + WhatsApp</li>
+        <li>Stellen in Google for Jobs</li>
+      </ul>
+      <div class="price">Preis: <b></b> €</div>
+    </div>
+    <div class="tier hl">
+      <h3>Plus <span class="tag">Empfehlung</span></h3>
+      <div class="sub">Start + monatliche Betreuung</div>
+      <ul>
+        <li>Anzeigen auf Facebook/Instagram und Jobbörsen</li>
+        <li>Azubi-Seite und Praktikums-Aktion</li>
+        <li>Monatlicher Bericht: Bewerbungen pro Kanal</li>
+      </ul>
+      <div class="price">Preis: <b></b> € / Monat<br><span class="small">+ Werbebudget: <b></b> € / Monat</span></div>
+    </div>
+    <div class="tier">
+      <h3>Partner</h3>
+      <div class="sub">Plus + Erfolgsbonus</div>
+      <ul>
+        <li>Alles aus „Plus“</li>
+        <li>Fotos/Videos vom Team, Fahrzeug-QR, Bauzaun</li>
+        <li>Bonus nur bei Einstellung – du verdienst mit, wenn es klappt</li>
+      </ul>
+      <div class="price">Preis: <b></b> € / Monat<br><span class="small">+ <b></b> € pro Einstellung</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="intern">
+  <h2><span class="n">7</span>Nur für dich: So wirst du sein Partner</h2>
+  <div class="grid2">
+    <div class="box"><h3>Messbares Ziel</h3><p style="margin:0">Zum Beispiel „In 3 Monaten X Bewerbungen“. Jeden Monat zeigen, über welchen Weg welche Bewerbung kam.</p></div>
+    <div class="box"><h3>Kleines Risiko</h3><p style="margin:0">3-Monats-Testphase mit festem, kleinem Betrag. Optional Bonus pro Einstellung.</p></div>
+    <div class="box"><h3>Betreuung statt Einmal-Rechnung</h3><p style="margin:0">Du kümmerst dich um Seite, Anzeigen und Auswertung. Er muss nur Bewerber anrufen.</p></div>
+    <div class="box"><h3>Vorab etwas schenken</h3><p style="margin:0">Den Fehler mit den Telefonnummern zeigen und die fertige Job-Seite aus der Demo. Er sieht sofort: Du kennst dich aus.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">8</span>Nächste Schritte</h2>
+  <ol class="steps">
+    <li><span><b>Gespräch führen</b> – Fragen aus Abschnitt 2 stellen, Rechnung aus Abschnitt 5 ausfüllen.</span></li>
+    <li><span><b>Kontaktdaten-Fehler zeigen</b> – am Handy, auf der echten Job-Seite.</span></li>
+    <li><span><b>Demo zeigen</b> – Job-Seite und Kurzbewerbung auf dem Handy.</span></li>
+    <li><span><b>Stufe wählen lassen</b> – „Plus“ empfehlen, Testphase 3 Monate anbieten.</span></li>
+    <li><span><b>Inhalte einsammeln</b> – Gehalt, Vorteile, Fotos, bestätigte Kontaktdaten.</span></li>
+    <li><span><b>Website auf Karriere umbauen</b> – Startseite „Wir stellen ein“, Azubi-Seite, WhatsApp-Bewerbung.</span></li>
+  </ol>
+</section>
+
+</body>
+</html>
