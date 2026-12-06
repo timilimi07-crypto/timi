@@ -88,6 +88,14 @@ Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · 
 - [ ] **Kontaktformular und Newsletter** testen: Wo kommt die Mail an? Funktioniert die Newsletter-Bestätigung (Double-Opt-in)? [Tim]
 - [ ] **Preise und Varianten** stichprobenartig mit dem alten Shop abgleichen (Geschmäcker, Größen, Angebote). [Tim]
 - [ ] **Echte Geräte testen:** iPhone (Safari), Android, ein älteres Handy und ein Laptop. Ruckelt das 3D? Ist alles lesbar? Ladezeit mit PageSpeed Insights prüfen. [Tim]
+  - Checkliste pro Gerät (iPhone Safari, Android Chrome, iPad hochkant und quer, älteres Handy):
+    1. Startseite langsam ganz nach unten scrollen. Bleibt das 3D flüssig? Tauchen die Produkt-Kapitel nacheinander auf, ohne lange schwarze Lücke?
+    2. Menü öffnen, Unterkategorie antippen, Suche nach „whey“.
+    3. Kategorie öffnen, Filter benutzen, ein Produkt antippen.
+    4. Produktseite: Geschmack und Größe wählen. Läuft der Kaufen-Button beim Scrollen unten mit? Öffnen sich die Nährwerte?
+    5. In den Warenkorb legen: Erscheint der Balken „Noch X € bis kostenlos“, und stimmt er nach dem Ändern der Menge?
+    6. Bis zur Kasse gehen (Testmodus), Cookie-Banner und Newsletter-Formular prüfen.
+    7. PageSpeed Insights (pagespeed.web.dev) nach dem Go-live für Startseite und eine Produktseite laufen lassen.
 - [x] **404-Seite** und leere Kategorien prüfen. [Claude] ✅ Erledigt: mit Button und Produktempfehlungen.
 
 ## 6. Mit Mario klären (Fragen gesammelt für ein Gespräch)
