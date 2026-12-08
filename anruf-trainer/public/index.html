@@ -69,6 +69,13 @@
             <div style="margin: 0.5rem 0"><span class="badge" id="call-difficulty"></span></div>
             <div class="call-status" id="call-status"></div>
             <div class="call-timer" id="call-timer">00:00</div>
+            <button class="mic-btn" id="mic-btn" type="button" aria-label="Sprechen">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4"/></svg>
+            </button>
+            <div class="mic-hint" id="mic-hint"></div>
+            <label class="toggle"><input type="checkbox" id="auto-listen" checked /> Automatisch zuhören</label>
+            <label class="toggle"><input type="checkbox" id="voice-on" checked /> Inhaber spricht laut</label>
+            <select class="voice-select" id="voice-select" aria-label="Stimme des Inhabers"></select>
             <div class="controls">
               <button class="btn btn-danger btn-lg" id="hangup-btn" type="button">Auflegen &amp; auswerten</button>
               <button class="btn btn-ghost small" id="cancel-btn" type="button">Abbrechen ohne Auswertung</button>

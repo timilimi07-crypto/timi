@@ -3,6 +3,7 @@
 import { DEFAULT_PROFILES, DIFFICULTIES } from "./profiles.js";
 import { ApiError, apiJson, clearPassword, getPassword, setPassword, streamFeedback } from "./api.js";
 import { $, OUTCOME_TEXT, esc, formatTime, initials, renderFeedback } from "./ui.js";
+import { Listener, canListen, canSpeak, germanVoices, onVoicesReady, pickVoice, ring, speak, stopSpeaking } from "./speech.js";
 
 // ---------- Zustand ----------
 const state = {
@@ -14,6 +15,15 @@ const state = {
   busy: false,
   startedAt: 0,
   timer: null,
+  callId: 0, // zählt Anrufe, damit alte Antworten einen neuen Anruf nicht stören
+  speaking: false,
+  interim: "", // was die Spracherkennung gerade hört
+};
+
+const settings = {
+  autoListen: localStorage.getItem("anruf-trainer.autoListen") !== "0",
+  voiceOn: localStorage.getItem("anruf-trainer.voiceOn") !== "0",
+  voiceName: localStorage.getItem("anruf-trainer.voiceName") || "",
 };
 
 const allProfiles = () => [...DEFAULT_PROFILES];
@@ -35,7 +45,11 @@ function route() {
 
 window.addEventListener("hashchange", () => {
   if (location.hash === "#/anruf" || location.hash === "#/auswertung") return;
-  if (state.profile && !state.ended && state.messages.length > 0) stopCall();
+  if (state.profile && !state.ended) {
+    state.ended = true;
+    state.callId++;
+  }
+  stopCall();
   route();
 });
 
@@ -143,6 +157,7 @@ function renderChat({ typing = false, note = "" } = {}) {
         }</span>${esc(m.content)}</div>`,
     )
     .join("");
+  if (state.interim) html += `<div class="bubble me interim"><span class="who">Du (spricht …)</span>${esc(state.interim)}</div>`;
   if (typing) html += `<div class="bubble owner typing" aria-label="Inhaber antwortet"><span></span><span></span><span></span></div>`;
   if (note) html += note;
   log.innerHTML = html;
@@ -153,14 +168,134 @@ function updateInputs() {
   const locked = state.busy || state.ended;
   $("#chat-input").disabled = locked;
   $("#send-btn").disabled = locked;
+  updateMic();
 }
 
+// ----- Spracheingabe -----
+const MIC_ERRORS = {
+  "not-allowed": "Mikrofon ist blockiert. Klick oben in der Adresszeile auf das Schloss und erlaube das Mikrofon.",
+  "service-not-allowed": "Mikrofon ist blockiert. Erlaube den Zugriff in den Browser-Einstellungen.",
+  "audio-capture": "Kein Mikrofon gefunden. Ist eins angeschlossen?",
+  "no-speech": "Nichts gehört. Klick aufs Mikrofon und sprich.",
+  network: "Die Spracherkennung braucht Internet. Bitte Verbindung prüfen oder tippen.",
+};
+let micError = "";
+
+const listener = new Listener({
+  onInterim: (text) => {
+    state.interim = text;
+    if (state.profile) renderChat();
+  },
+  onFinal: (text) => {
+    state.interim = "";
+    sendUserText(text);
+  },
+  onState: () => updateMic(),
+  onError: (error) => {
+    micError = MIC_ERRORS[error] || `Spracherkennung: ${error}`;
+    updateMic();
+  },
+});
+
+function updateMic() {
+  const btn = $("#mic-btn");
+  const hint = $("#mic-hint");
+  btn.classList.toggle("listening", listener.active);
+  $("#call-avatar").classList.toggle("speaking", state.speaking);
+  if (!canListen) {
+    btn.disabled = true;
+    hint.textContent = "Spracheingabe gibt es nur in Google Chrome. Du kannst unten tippen.";
+    return;
+  }
+  if (state.ended) {
+    btn.disabled = true;
+    hint.textContent = "Gespräch beendet.";
+  } else if (listener.active) {
+    btn.disabled = false;
+    hint.textContent = "Ich höre zu … Wenn du eine kurze Pause machst, wird abgeschickt.";
+  } else if (state.speaking) {
+    btn.disabled = false;
+    hint.textContent = "Der Inhaber spricht. Klick, um ihn zu unterbrechen.";
+  } else if (state.busy) {
+    btn.disabled = true;
+    hint.textContent = "Der Inhaber überlegt …";
+  } else {
+    btn.disabled = false;
+    hint.textContent = micError || "Klick aufs Mikrofon und sprich.";
+  }
+}
+
+$("#mic-btn").addEventListener("click", () => {
+  micError = "";
+  if (listener.active) {
+    listener.stop(); // sofort abschicken
+  } else if (state.speaking) {
+    stopSpeaking();
+    state.speaking = false;
+    listener.start();
+  } else if (!state.busy && !state.ended) {
+    listener.start();
+  }
+  updateMic();
+});
+
+// ----- Sprachausgabe -----
+function fillVoiceSelect() {
+  const select = $("#voice-select");
+  const voices = germanVoices();
+  if (!canSpeak || voices.length === 0) {
+    select.hidden = true;
+    return;
+  }
+  select.hidden = false;
+  select.innerHTML =
+    `<option value="">Stimme: automatisch</option>` +
+    voices.map((v) => `<option value="${esc(v.name)}">${esc(v.name)}</option>`).join("");
+  select.value = voices.some((v) => v.name === settings.voiceName) ? settings.voiceName : "";
+}
+onVoicesReady(fillVoiceSelect);
+
+$("#voice-select").addEventListener("change", (event) => {
+  settings.voiceName = event.target.value;
+  localStorage.setItem("anruf-trainer.voiceName", settings.voiceName);
+});
+$("#auto-listen").checked = settings.autoListen;
+$("#auto-listen").addEventListener("change", (event) => {
+  settings.autoListen = event.target.checked;
+  localStorage.setItem("anruf-trainer.autoListen", settings.autoListen ? "1" : "0");
+});
+$("#voice-on").checked = settings.voiceOn;
+$("#voice-on").addEventListener("change", (event) => {
+  settings.voiceOn = event.target.checked;
+  localStorage.setItem("anruf-trainer.voiceOn", settings.voiceOn ? "1" : "0");
+  if (!settings.voiceOn) stopSpeaking();
+});
+
+// Inhaber spricht die Antwort. Danach (falls eingeschaltet) wieder zuhören.
+async function sayAndListen(text, callId) {
+  if (settings.voiceOn && canSpeak) {
+    state.speaking = true;
+    updateMic();
+    const { voice, pitch } = pickVoice(state.profile.stimme, settings.voiceName);
+    await speak(text, { voice, pitch });
+    if (callId !== state.callId) return;
+    state.speaking = false;
+    updateMic();
+  }
+  if (callId === state.callId && settings.autoListen && !state.ended && !state.busy && !listener.active) {
+    listener.start();
+  }
+}
+
+// ----- Ablauf des Anrufs -----
 function startCall(profile) {
   stopCall();
-  Object.assign(state, { profile, messages: [], outcome: null, ended: false, busy: false });
+  const callId = ++state.callId;
+  Object.assign(state, { profile, messages: [], outcome: null, ended: false, busy: false, interim: "" });
+  micError = "";
   $("#call-avatar").textContent = initials(profile.name);
   $("#call-name").textContent = profile.name;
-  $("#call-meta").textContent = `${profile.ort} · ${profile.ansprechpartner}`;
+  $("#call-meta").textContent = [profile.ort, profile.ansprechpartner].filter(Boolean).join(" · ");
   const badge = $("#call-difficulty");
   badge.className = `badge ${state.difficulty}`;
   badge.textContent = DIFFICULTIES[state.difficulty].label;
@@ -177,40 +312,54 @@ function startCall(profile) {
 
   setStatus("Es klingelt …");
   renderChat();
-  requestReply();
+  // Freizeichen abspielen, während die KI schon die Begrüßung vorbereitet.
+  const ringing = ring(2, () => callId !== state.callId);
+  requestReply({ waitFor: ringing });
 }
 
-function stopCall() {
+function stopTimer() {
   clearInterval(state.timer);
   state.timer = null;
 }
 
-async function requestReply() {
+function stopCall() {
+  stopTimer();
+  listener.abort();
+  stopSpeaking();
+  state.speaking = false;
+  state.interim = "";
+}
+
+async function requestReply({ waitFor = null } = {}) {
+  const callId = state.callId;
   state.busy = true;
   updateInputs();
-  renderChat({ typing: true });
+  renderChat({ typing: !waitFor });
   try {
     const data = await apiJson("/api/chat", {
       profile: profileForApi(state.profile),
       difficulty: state.difficulty,
       messages: state.messages,
     });
-    if (!state.profile) return;
+    if (waitFor) await waitFor;
+    if (callId !== state.callId) return;
     state.messages.push({ role: "assistant", content: data.reply });
     state.busy = false;
     renderChat();
     setStatus("Im Gespräch");
     if (data.outcome) endByOwner(data.outcome);
+    updateInputs();
+    if (!settings.voiceOn && !state.ended) $("#chat-input").focus();
+    sayAndListen(data.reply, callId);
   } catch (error) {
+    if (callId !== state.callId) return;
     state.busy = false;
+    updateInputs();
     if (error instanceof ApiError && error.status === 401) return;
     renderChat({
       note: `<div class="bubble system">⚠️ ${esc(error.message)}<br><button class="btn small" type="button" data-retry>Nochmal versuchen</button></div>`,
     });
     setStatus("Verbindungsproblem");
-  } finally {
-    updateInputs();
-    if (!state.busy && !state.ended) $("#chat-input").focus();
   }
 }
 
@@ -221,6 +370,10 @@ $("#chat-log").addEventListener("click", (event) => {
 function sendUserText(text) {
   const content = text.trim();
   if (!content || state.busy || state.ended) return;
+  if (listener.active) listener.abort();
+  stopSpeaking();
+  state.speaking = false;
+  state.interim = "";
   state.messages.push({ role: "user", content });
   renderChat();
   requestReply();
@@ -237,7 +390,8 @@ $("#chat-form").addEventListener("submit", (event) => {
 function endByOwner(outcome) {
   state.ended = true;
   state.outcome = outcome;
-  stopCall();
+  stopTimer();
+  listener.abort();
   const info = OUTCOME_TEXT[outcome] || { text: "Gespräch beendet.", kind: "neutral" };
   setStatus("Gespräch beendet");
   $("#outcome-slot").innerHTML = `
@@ -246,11 +400,13 @@ function endByOwner(outcome) {
       <button class="btn btn-primary" type="button" data-feedback>Zur Auswertung</button>
     </div>`;
   $("#hangup-btn").textContent = "Zur Auswertung";
-  updateInputs();
 }
 
 $("#outcome-slot").addEventListener("click", (event) => {
-  if (event.target.closest("[data-feedback]")) showFeedback();
+  if (event.target.closest("[data-feedback]")) {
+    stopCall();
+    showFeedback();
+  }
 });
 
 $("#hangup-btn").addEventListener("click", () => {
@@ -259,6 +415,7 @@ $("#hangup-btn").addEventListener("click", () => {
     return;
   }
   state.ended = true;
+  state.callId++;
   stopCall();
   showFeedback();
 });
@@ -266,6 +423,7 @@ $("#hangup-btn").addEventListener("click", () => {
 $("#cancel-btn").addEventListener("click", () => {
   if (state.messages.some((m) => m.role === "user") && !confirm("Gespräch ohne Auswertung abbrechen?")) return;
   state.ended = true;
+  state.callId++;
   stopCall();
   location.hash = "#/";
 });
