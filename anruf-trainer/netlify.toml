@@ -1,0 +1,22 @@
+# Einstellungen für Netlify.
+# Wichtig: In Netlify unter "Base directory" den Ordner "anruf-trainer" eintragen.
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  # Kein Build-Schritt nötig, nur die Pakete für die Functions installieren.
+  command = "npm install"
+
+[functions]
+  node_bundler = "esbuild"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Einfache Sicherheits-Header für alle Seiten.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "same-origin"
+    Permissions-Policy = "microphone=(self)"
