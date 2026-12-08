@@ -2,7 +2,8 @@
 
 import { DEFAULT_PROFILES, DIFFICULTIES } from "./profiles.js";
 import { ApiError, apiJson, clearPassword, getPassword, setPassword, streamFeedback } from "./api.js";
-import { $, OUTCOME_TEXT, esc, formatTime, initials, renderFeedback } from "./ui.js";
+import { $, OUTCOME_TEXT, esc, formatTime, initials, renderFeedback, scoreClass } from "./ui.js";
+import { addHistoryEntry, clearHistory, deleteCustomProfile, deleteHistoryEntry, loadCustomProfiles, loadHistory, saveCustomProfile } from "./storage.js";
 import { Listener, canListen, canSpeak, germanVoices, onVoicesReady, pickVoice, ring, speak, stopSpeaking } from "./speech.js";
 
 // ---------- Zustand ----------
@@ -26,7 +27,7 @@ const settings = {
   voiceName: localStorage.getItem("anruf-trainer.voiceName") || "",
 };
 
-const allProfiles = () => [...DEFAULT_PROFILES];
+const allProfiles = () => [...DEFAULT_PROFILES, ...loadCustomProfiles().map((p) => ({ ...p, custom: true }))];
 
 // ---------- Ansichten ----------
 function show(view) {
@@ -38,7 +39,16 @@ function show(view) {
 
 function route() {
   if (!getPassword()) return show("login");
-  if (state.ended === false && state.profile && location.hash === "#/anruf") return show("call");
+  const hash = location.hash;
+  if (state.ended === false && state.profile && hash === "#/anruf") return show("call");
+  if (hash.startsWith("#/verlauf/")) {
+    const entry = loadHistory().find((e) => e.id === hash.slice("#/verlauf/".length));
+    if (entry) return showHistoryEntry(entry);
+  }
+  if (hash.startsWith("#/verlauf")) {
+    renderHistory();
+    return show("history");
+  }
   renderHome();
   show("home");
 }
@@ -111,14 +121,24 @@ function renderHome() {
             <div class="meta">${esc(p.branche)} · ${esc(p.ort)}</div>
           </div>
         </div>
+        ${p.custom ? `<div class="custom-tag">Eigenes Profil</div>` : ""}
         <div class="problem"><b>Website:</b> ${esc(p.problem)}</div>
         <div class="problem muted"><b>Inhaber:</b> ${esc(p.charakter)}</div>
         <div class="actions">
           <button class="btn btn-primary" type="button" data-call="${esc(p.id)}">Anrufen</button>
+          ${
+            p.custom
+              ? `<button class="btn btn-ghost small" type="button" data-edit="${esc(p.id)}">Bearbeiten</button>
+                 <button class="btn btn-ghost small" type="button" data-delete="${esc(p.id)}">Löschen</button>`
+              : ""
+          }
         </div>
       </article>`,
     )
-    .join("");
+    .join("") +
+    `<button class="card add-card" type="button" data-add>
+      <div><div class="plus">+</div><strong>Eigene Firma anlegen</strong><div class="small">Name, Branche, Ort, Website-Problem, Charakter</div></div>
+    </button>`;
 }
 
 $("#difficulty").addEventListener("click", (event) => {
@@ -130,11 +150,50 @@ $("#difficulty").addEventListener("click", (event) => {
 });
 
 $("#profile-grid").addEventListener("click", (event) => {
-  const button = event.target.closest("[data-call]");
-  if (!button) return;
-  const profile = allProfiles().find((p) => p.id === button.dataset.call);
-  if (profile) startCall(profile);
+  const call = event.target.closest("[data-call]");
+  const edit = event.target.closest("[data-edit]");
+  const del = event.target.closest("[data-delete]");
+  if (call) {
+    const profile = allProfiles().find((p) => p.id === call.dataset.call);
+    if (profile) startCall(profile);
+  } else if (edit) {
+    openProfileDialog(allProfiles().find((p) => p.id === edit.dataset.edit));
+  } else if (del) {
+    const profile = allProfiles().find((p) => p.id === del.dataset.delete);
+    if (profile && confirm(`Profil „${profile.name}“ löschen?`)) {
+      deleteCustomProfile(profile.id);
+      renderHome();
+    }
+  } else if (event.target.closest("[data-add]")) {
+    openProfileDialog(null);
+  }
 });
+
+// ---------- Eigene Profile ----------
+const PROFILE_FIELDS = ["id", "name", "branche", "ort", "ansprechpartner", "problem", "charakter", "stimme"];
+
+function openProfileDialog(profile) {
+  const form = $("#profile-form");
+  form.reset();
+  $("#profile-dialog-title").textContent = profile ? "Firma bearbeiten" : "Eigene Firma anlegen";
+  for (const field of PROFILE_FIELDS) {
+    form.elements[field].value = profile?.[field] ?? (field === "stimme" ? "m" : "");
+  }
+  $("#profile-dialog").showModal();
+}
+
+$("#profile-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const form = event.target;
+  const profile = {};
+  for (const field of PROFILE_FIELDS) profile[field] = form.elements[field].value.trim();
+  if (!profile.id) delete profile.id;
+  saveCustomProfile(profile);
+  $("#profile-dialog").close();
+  renderHome();
+});
+
+$("#profile-cancel").addEventListener("click", () => $("#profile-dialog").close());
 
 // ---------- Gespräch ----------
 function profileForApi(p) {
@@ -459,9 +518,9 @@ async function showFeedback() {
         if (el) el.textContent = `Schreibt … (${chars} Zeichen)`;
       },
     );
-    const entry = { ...call, feedback, date: new Date().toISOString() };
+    const entry = addHistoryEntry({ ...call, feedback, date: new Date().toISOString() });
     root.innerHTML = renderFeedback(feedback, entry);
-    root.dataset.profileId = call.profile.id;
+    root._entry = entry;
   } catch (error) {
     if (error instanceof ApiError && error.status === 401) return;
     root.innerHTML = `
@@ -485,9 +544,93 @@ $("#feedback-root").addEventListener("click", (event) => {
   const action = event.target.closest("[data-action]")?.dataset.action;
   const root = $("#feedback-root");
   if (action === "feedback-retry") root._retry?.();
-  if (action === "retry") {
-    const profile = allProfiles().find((p) => p.id === root.dataset.profileId);
-    if (profile) startCall(profile);
+  if (action === "retry" && root._entry) {
+    // Aktuelle Fassung des Profils nehmen, falls es inzwischen bearbeitet wurde.
+    const entry = root._entry;
+    const profile = allProfiles().find((p) => p.id === entry.profile.id) || entry.profile;
+    state.difficulty = entry.difficulty;
+    localStorage.setItem("anruf-trainer.difficulty", state.difficulty);
+    startCall(profile);
+  }
+  if (action === "delete-entry" && root._entry && confirm("Dieses Gespräch aus dem Verlauf löschen?")) {
+    deleteHistoryEntry(root._entry.id);
+    location.hash = "#/verlauf";
+  }
+});
+
+// ---------- Verlauf ----------
+function showHistoryEntry(entry) {
+  const root = $("#feedback-root");
+  root.innerHTML =
+    renderFeedback(entry.feedback, entry) +
+    `<p class="no-print" style="margin-top:1rem"><a href="#/verlauf">← Zurück zum Verlauf</a> ·
+      <button class="btn btn-ghost small" type="button" data-action="delete-entry">Aus Verlauf löschen</button></p>`;
+  root._entry = entry;
+  show("feedback");
+}
+
+// Kleines Liniendiagramm der Noten (älteste links, neueste rechts).
+function notesChart(entries) {
+  const notes = entries.slice(0, 30).reverse().map((e) => Number(e.feedback?.note) || 0);
+  if (notes.length < 2) return "";
+  const w = 800, h = 180, pad = 28;
+  const x = (i) => pad + (i * (w - 2 * pad)) / (notes.length - 1);
+  const y = (n) => h - pad - ((n - 1) * (h - 2 * pad)) / 9;
+  const points = notes.map((n, i) => `${x(i).toFixed(1)},${y(n).toFixed(1)}`).join(" ");
+  const grid = [1, 4, 7, 10]
+    .map((n) => `<line x1="${pad}" x2="${w - pad}" y1="${y(n)}" y2="${y(n)}" stroke="#e3e6eb"/><text x="4" y="${y(n) + 4}" font-size="11" fill="#5d6573">${n}</text>`)
+    .join("");
+  const dots = notes
+    .map((n, i) => `<circle cx="${x(i)}" cy="${y(n)}" r="4.5" fill="${n >= 7 ? "#16794a" : n >= 4 ? "#d98a00" : "#c4321f"}"/>`)
+    .join("");
+  return `<div class="card" style="margin-bottom:1.25rem">
+      <h3>Noten der letzten ${notes.length} Gespräche</h3>
+      <svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Verlauf der Noten">
+        ${grid}<polyline points="${points}" fill="none" stroke="#2459e0" stroke-width="2.5"/>${dots}
+      </svg>
+    </div>`;
+}
+
+function renderHistory() {
+  const entries = loadHistory();
+  const root = $("#history-root");
+  if (entries.length === 0) {
+    root.innerHTML = `<div class="card empty"><h2>Noch keine Gespräche</h2><p>Nach deinem ersten Übungsanruf siehst du hier deine Noten.</p><a class="btn btn-primary" href="#/">Jetzt üben</a></div>`;
+    return;
+  }
+  const avg = (list) => (list.reduce((sum, e) => sum + (Number(e.feedback?.note) || 0), 0) / list.length).toFixed(1);
+  const reached = entries.filter((e) => e.feedback?.ziel_erreicht).length;
+  root.innerHTML = `
+    <div class="stats">
+      <div class="card stat"><div class="num">${entries.length}</div><div class="label">Übungsgespräche</div></div>
+      <div class="card stat"><div class="num">${avg(entries.slice(0, 5))}</div><div class="label">Durchschnittsnote (letzte 5)</div></div>
+      <div class="card stat"><div class="num">${Math.round((reached / entries.length) * 100)} %</div><div class="label">Ziel erreicht (Termin / Entwurf)</div></div>
+    </div>
+    ${notesChart(entries)}
+    <div class="history-list">
+      ${entries
+        .map((e) => {
+          const note = Number(e.feedback?.note) || 0;
+          return `<button class="history-item" type="button" data-entry="${esc(e.id)}">
+            <span class="mini-score ${scoreClass(note)}" style="background:${note >= 7 ? "var(--good)" : note >= 4 ? "#d98a00" : "var(--bad)"}">${note}</span>
+            <span><strong>${esc(e.profile?.name)}</strong><br><span class="small muted">${esc(
+              new Date(e.date).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }),
+            )} · ${formatTime(e.duration || 0)} Min.</span></span>
+            <span class="badge ${esc(e.difficulty)}">${esc(e.difficulty)}</span>
+            <span class="small ${e.feedback?.ziel_erreicht ? "" : "muted"}">${e.feedback?.ziel_erreicht ? "✓ " : ""}${esc(e.feedback?.ergebnis)}</span>
+          </button>`;
+        })
+        .join("")}
+    </div>
+    <p style="margin-top:1.5rem"><button class="btn btn-ghost small" type="button" data-clear>Ganzen Verlauf löschen</button></p>`;
+}
+
+$("#history-root").addEventListener("click", (event) => {
+  const item = event.target.closest("[data-entry]");
+  if (item) location.hash = `#/verlauf/${item.dataset.entry}`;
+  if (event.target.closest("[data-clear]") && confirm("Wirklich alle gespeicherten Gespräche löschen?")) {
+    clearHistory();
+    renderHistory();
   }
 });
 

@@ -19,6 +19,8 @@
         </a>
         <nav class="nav">
           <a href="#/" data-nav="home">Training</a>
+          <a href="#/verlauf" data-nav="history">Verlauf</a>
+          <a href="spickzettel.html" target="_blank" rel="noopener">Spickzettel</a>
         </nav>
         <button class="btn btn-ghost small" id="logout-btn" type="button">Abmelden</button>
       </div>
@@ -57,6 +59,17 @@
         <div class="difficulty" id="difficulty"></div>
         <div class="section-title"><h2>Firmen</h2></div>
         <div class="profile-grid" id="profile-grid"></div>
+      </section>
+
+      <!-- Verlauf -->
+      <section data-view="history" hidden>
+        <div class="page-head">
+          <div>
+            <h1>Dein Fortschritt</h1>
+            <p class="muted">Alle Übungsgespräche mit Note. Gespeichert nur hier im Browser.</p>
+          </div>
+        </div>
+        <div id="history-root"></div>
       </section>
 
       <!-- Gespräch -->
@@ -102,6 +115,52 @@
         <div id="feedback-root"></div>
       </section>
     </main>
+
+    <!-- Formular: eigene Firma anlegen oder bearbeiten -->
+    <dialog id="profile-dialog">
+      <form id="profile-form" method="dialog">
+        <h2 id="profile-dialog-title">Eigene Firma anlegen</h2>
+        <p class="muted small">Je genauer du Problem und Charakter beschreibst, desto echter wird das Gespräch.</p>
+        <input type="hidden" name="id" />
+        <div class="two-col">
+          <div class="field">
+            <label for="pf-name">Name der Firma *</label>
+            <input id="pf-name" name="name" required maxlength="120" placeholder="z. B. Dachdeckerei Krüger" />
+          </div>
+          <div class="field">
+            <label for="pf-branche">Branche</label>
+            <input id="pf-branche" name="branche" maxlength="200" placeholder="z. B. Dachdecker, 6 Mitarbeiter" />
+          </div>
+          <div class="field">
+            <label for="pf-ort">Ort</label>
+            <input id="pf-ort" name="ort" maxlength="200" placeholder="z. B. Bad Doberan" />
+          </div>
+          <div class="field">
+            <label for="pf-ansprechpartner">Wer geht ans Telefon?</label>
+            <input id="pf-ansprechpartner" name="ansprechpartner" maxlength="200" placeholder="z. B. Herr Krüger, der Chef" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="pf-problem">Problem mit der Website * <span class="hint">Was ist veraltet, kaputt oder fehlt?</span></label>
+          <textarea id="pf-problem" name="problem" required maxlength="600" placeholder="z. B. Website von 2012, auf dem Handy nicht lesbar, keine Telefonnummer auf der Startseite"></textarea>
+        </div>
+        <div class="field">
+          <label for="pf-charakter">Charakter des Inhabers * <span class="hint">Wie tickt er/sie? Was ist ihm/ihr wichtig?</span></label>
+          <textarea id="pf-charakter" name="charakter" required maxlength="600" placeholder="z. B. Gemütlich, aber sparsam. Hat genug Aufträge, sucht aber dringend einen Azubi."></textarea>
+        </div>
+        <div class="field">
+          <label for="pf-stimme">Stimme</label>
+          <select id="pf-stimme" name="stimme">
+            <option value="m">männlich</option>
+            <option value="w">weiblich</option>
+          </select>
+        </div>
+        <div class="dialog-actions">
+          <button class="btn btn-ghost" type="button" id="profile-cancel">Abbrechen</button>
+          <button class="btn btn-primary" type="submit">Speichern</button>
+        </div>
+      </form>
+    </dialog>
 
     <script type="module" src="js/app.js"></script>
   </body>
