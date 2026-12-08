@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lerngeister</title>
-<meta name="claude:search" content="Ein Lern-Timer, den man beim Lernen anlässt: Lernzeit einstellen, starten, und wenn die Zeit um ist, gibt es Funken als Belohnung. Mit den Funken schaltet man nach und nach zwölf Lerngeister frei, kleine gezeichnete Geister mit eigenen Fähigkeiten wie Bonusfunken, Regenrauschen oder Ruhemodus. Der Hintergrund lässt sich wechseln: Nachthimmel, Polarlicht, Wald, Meer, Dämmerung, Bibliothek, eigener Farbverlauf oder eigenes Bild. Ähnlich wie ein Pomodoro-Timer mit Sammelspiel.">
+<meta name="claude:search" content="Ein Lern-Timer, den man beim Lernen anlässt: Lernzeit einstellen, starten, und wenn die Zeit um ist, gibt es Funken als Belohnung. Mit den Funken schaltet man nach und nach zwölf Lerngeister frei, kleine gezeichnete Geister mit eigenen Fähigkeiten wie Bonusfunken oder Regenrauschen. Während der Lernzeit zeigt ein schwarz-weißer Vollbildschirm nur den großen Countdown und daneben eine To-do-Liste zum Abhaken. Der Hintergrund lässt sich wechseln: Nachthimmel, Polarlicht, Wald, Meer, Dämmerung, Bibliothek, eigener Farbverlauf oder eigenes Bild. Ähnlich wie ein Pomodoro-Timer mit Sammelspiel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -99,9 +99,35 @@ dialog::backdrop{background:rgba(5,4,15,.7)}
 .lines span:last-child{white-space:nowrap;font-weight:800}
 .new{margin-top:14px;padding:14px;border-radius:16px;background:color-mix(in srgb,var(--nc,#fff) 18%,transparent);border:1px solid var(--nc,#fff)}
 .new .gh{width:96px;margin:0 auto;animation:float 3s ease-in-out infinite}
-body.focus header .stats,body.focus .side,body.focus .lower,body.focus .goal,body.focus .presets{display:none}
-body.focus .main{grid-template-columns:minmax(0,1fr)}
-body.focus .timer{min-height:70vh;justify-content:center;background:transparent;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+/* learning screen: plain black and white, timer left, to-dos right */
+.fs{position:fixed;inset:0;z-index:40;background:#000;color:#fff;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);overflow:auto}
+.fsT{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px max(16px,3vw)}
+.fsL{font-weight:800;font-size:17px;color:#bbb}
+.fsTime{font-family:Fredoka,Nunito,sans-serif;font-weight:500;font-size:clamp(84px,15vw,260px);line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.fsBar{width:min(560px,80%);height:4px;background:#333;border-radius:4px;overflow:hidden}
+.fsBar i{display:block;height:100%;background:#fff;width:0;transition:width .3s linear}
+.fs button{color:#fff;background:#000;border:1px solid #555;border-radius:12px}
+.fs button:hover{background:#1a1a1a;border-color:#fff}
+.fs button.on{background:#fff;color:#000;border-color:#fff}
+.fs button:focus-visible,.fs input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.fsD{border-left:1px solid #2a2a2a;padding:32px max(16px,2.5vw);display:flex;flex-direction:column;gap:14px;min-height:0}
+.fsH{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.fsH span{color:#999;font-weight:700;white-space:nowrap}
+.fs form{display:flex;gap:8px}
+.fs form input{flex:1;font:inherit;font-size:16px;color:#fff;background:#000;border:1px solid #555;border-radius:12px;min-height:44px;padding:0 12px}
+.fs form input::placeholder{color:#888}
+#td{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
+#td li{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;border-bottom:1px solid #222;padding:4px 0}
+#td .ck{width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%}
+#td .ck span{width:22px;height:22px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center}
+#td .ck.on{background:#000;color:#fff;border-color:#555}
+#td .ck.on span{background:#fff}
+#td .ck.on span::after{content:"";width:10px;height:6px;border:solid #000;border-width:0 0 2.5px 2.5px;transform:translate(0,-1px) rotate(-45deg)}
+#td .tx{overflow-wrap:anywhere;font-size:17px}
+#td .done .tx{color:#777;text-decoration:line-through}
+#td .x{border-color:transparent;color:#888;font-size:22px;padding:0}
+.fsE{color:#888;margin:0}
+@media(max-width:760px){.fs{grid-template-columns:minmax(0,1fr);align-content:start}.fsT{min-height:52svh}.fsD{border-left:0;border-top:1px solid #2a2a2a}#td{overflow:visible}}
 .hide{display:none!important}
 </style>
 </head>
@@ -130,7 +156,7 @@ body.focus .timer{min-height:70vh;justify-content:center;background:transparent;
       <div class="top"><span id="goalTxt">0 von 60 Min Tagesziel</span><label class="mins">Ziel <input type="number" id="goal" min="5" max="600" step="5" value="60"> Min</label></div>
       <div class="bar"><i id="goalBar" style="width:0"></i></div>
     </div>
-    <p class="hint">Lass die Seite offen, solange du lernst. Ist die Zeit um, gibt es Funken, und mit genug Funken wacht ein neuer Lerngeist auf.</p>
+    <p class="hint">Beim Start wird der Bildschirm schwarz: großer Timer, daneben deine To-dos. Ist die Zeit um, gibt es Funken, und mit genug Funken wacht ein neuer Lerngeist auf.</p>
   </section>
 
   <section class="panel side" aria-label="Deine Lerngeister">
@@ -159,6 +185,16 @@ body.focus .timer{min-height:70vh;justify-content:center;background:transparent;
 </div>
 </div>
 
+<div id="fs" class="fs hide" role="region" aria-label="Lernzeit">
+  <div class="fsT"><div class="fsL" id="fsL">Lernzeit</div><div class="fsTime" id="fsTime">25:00</div><div class="fsBar"><i id="fsBar"></i></div><div class="row" id="fsC"></div></div>
+  <div class="fsD">
+    <div class="fsH"><h2>To-dos</h2><span id="tdCount"></span></div>
+    <form id="tdForm"><input id="tdIn" maxlength="140" autocomplete="off" placeholder="Neue Aufgabe" aria-label="Neue Aufgabe"><button>Hinzufügen</button></form>
+    <ul id="td"></ul>
+    <div><button id="tdClear">Erledigte entfernen</button></div>
+  </div>
+</div>
+
 <dialog id="dlg"><div id="dlgBody"></div><div class="row" id="dlgBtns" style="margin-top:16px"></div></dialog>
 
 <script>
@@ -167,7 +203,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const G=[
  {id:'flaemmchen',n:'Flämmchen',c:'#ff9a3c',a:'flame',need:0,ab:'Glut',d:'+10 % Funken für jede Lernzeit.'},
- {id:'nebelchen',n:'Nebelchen',c:'#b9c7ff',a:'mist',need:30,ab:'Ruhemodus',d:'Blendet auf Knopfdruck alles außer dem Timer aus.'},
+ {id:'nebelchen',n:'Nebelchen',c:'#b9c7ff',a:'mist',need:30,ab:'Aufräumer',d:'+3 Funken für jedes To-do, das du während der Lernzeit abhakst.'},
  {id:'murmel',n:'Murmel',c:'#6fd3c1',a:'drop',need:80,ab:'Regenrauschen',d:'Spielt beim Lernen leises Regenrauschen ab.'},
  {id:'tickel',n:'Tickel',c:'#ffd84d',a:'clock',need:150,ab:'Pausenglocke',d:'Bietet nach jeder Lernzeit eine 5-Minuten-Pause an. +5 Funken.'},
  {id:'funkel',n:'Funkelfee',c:'#ff7ad9',a:'wand',need:240,ab:'Serienzauber',d:'+3 Funken pro Tag deiner Lernserie, bis zu +30.'},
@@ -181,7 +217,7 @@ const G=[
 ];
 const SC=[['mitternacht','Mitternacht'],['polarlicht','Polarlicht'],['wald','Abendwald'],['meer','Meer'],['daemmerung','Dämmerung'],['bibliothek','Bibliothek'],['farbe','Farbverlauf'],['bild','Eigenes Bild']];
 const KEY='lerngeister-v1',IMG='lerngeister-bild';
-const def=()=>({v:1,updatedAt:0,funken:0,active:'flaemmchen',xp:{},goal:60,dur:25,log:[],bg:{k:'mitternacht',c1:'#3b1f6e',c2:'#0f6a6e',dim:15},timer:null});
+const def=()=>({v:1,updatedAt:0,funken:0,active:'flaemmchen',xp:{},goal:60,dur:25,log:[],todos:[],bg:{k:'mitternacht',c1:'#3b1f6e',c2:'#0f6a6e',dim:15},timer:null});
 let S=def(),bgImg=null,sel=null,ref=null,busy=false,dirty=false,ac=null,rain=null,wl=null,cancelArm=0,uid=0;
 try{const r=JSON.parse(localStorage.getItem(KEY));if(r&&r.v===1)S=Object.assign(def(),r)}catch(e){}
 try{bgImg=localStorage.getItem(IMG)}catch(e){}
@@ -279,15 +315,20 @@ function renderCtrl(){
  $('#presets').innerHTML=[15,25,45,60].map(m=>`<button data-m="${m}" class="${S.dur===m?'on':''}" ${T?'disabled':''}>${m} Min</button>`).join('')+`<label class="mins"><input type="number" id="mins" min="1" max="240" value="${S.dur}" ${T?'disabled':''} aria-label="Eigene Minuten"> Min</label>`;
  let c='';
  if(!T)c='<button class="go" data-a="start">Lernen starten</button>';
- else{c=T.paused?'<button class="go" data-a="resume">Weiter</button>':'<button class="go" data-a="pause">Pause</button>';c+=`<button data-a="cancel">${cancelArm>Date.now()?'Wirklich abbrechen?':'Abbrechen'}</button>`}
  $('#ctrl').innerHTML=c;
- let e='';
- if(a==='nebelchen')e+=`<button data-a="focus" class="${document.body.classList.contains('focus')?'on':''}">${document.body.classList.contains('focus')?'Ruhemodus beenden':'Ruhemodus'}</button>`;
- if(a==='murmel')e+=`<button data-a="rain" class="${rain?'on':''}">${rain?'Regen aus':'Regen an'}</button>`;
- $('#extra').innerHTML=e;
- if(a!=='nebelchen')document.body.classList.remove('focus');
+ $('#extra').innerHTML='';
+ let f='';
+ if(T){f=T.paused?'<button data-a="resume">Weiter</button>':'<button data-a="pause">Pause</button>';f+=`<button data-a="cancel">${cancelArm>Date.now()?'Wirklich abbrechen?':'Abbrechen'}</button>`;if(a==='murmel'&&T.mode==='learn')f+=`<button data-a="rain" class="${rain?'on':''}">${rain?'Regen aus':'Regen an'}</button>`}
+ $('#fsC').innerHTML=f;
+ $('#fs').classList.toggle('hide',!T);
 }
-function renderAll(){renderBg();renderGhosts();renderStats();renderCtrl();tick()}
+function renderTodos(){
+ const L=S.todos,n=L.filter(t=>t.done).length;
+ $('#tdCount').textContent=L.length?`${n} von ${L.length} erledigt`:'';
+ $('#td').innerHTML=L.length?L.map(t=>`<li class="${t.done?'done':''}"><button class="ck${t.done?' on':''}" data-td="${esc(t.id)}" aria-pressed="${t.done}" aria-label="Erledigt"><span></span></button><span class="tx">${esc(t.t)}</span><button class="x" data-tdx="${esc(t.id)}" aria-label="Löschen">×</button></li>`).join(''):'<li style="display:block;border:0"><p class="fsE">Schreib auf, was du in dieser Lernzeit schaffen willst, und hak es ab.</p></li>';
+ $('#tdClear').classList.toggle('hide',!n);
+}
+function renderAll(){renderBg();renderGhosts();renderStats();renderCtrl();renderTodos();tick()}
 
 /* ---------- sound ---------- */
 function audio(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){ac=null}}
@@ -298,7 +339,9 @@ async function wake(){try{wl=await navigator.wakeLock.request('screen')}catch(e)
 function unwake(){try{wl&&wl.release()}catch(e){}wl=null}
 
 /* ---------- timer ---------- */
-function start(mode,m){S.timer={mode,dur:m,endAt:Date.now()+m*60000,left:0,paused:false,pauses:0};audio();wake();if(mode==='learn'&&S.active==='murmel')rainOn();save();renderCtrl();tick()}
+function fsOn(){try{const d=document.documentElement;if(!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen().catch(()=>{})}catch(e){}}
+function fsOff(){try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
+function start(mode,m){S.timer={mode,dur:m,endAt:Date.now()+m*60000,left:0,paused:false,pauses:0,todo:0};fsOn();audio();wake();if(mode==='learn'&&S.active==='murmel')rainOn();save();renderCtrl();tick()}
 function tick(){
  const T=S.timer,C=879.6;
  if(!T){$('#time').textContent=fmt(S.dur*60000);$('#status').textContent='Bereit zum Lernen';$('#prg').style.strokeDashoffset=C;document.title='Lerngeister';return}
@@ -307,10 +350,13 @@ function tick(){
  $('#time').textContent=fmt(rem);
  $('#status').textContent=T.paused?'Pausiert':T.mode==='break'?'Kurze Pause':'Du lernst';
  $('#prg').style.strokeDashoffset=(C*(rem/(T.dur*60000))).toFixed(1);
+ $('#fsTime').textContent=fmt(rem);
+ $('#fsL').textContent=T.paused?'Pausiert':T.mode==='break'?'Pause':'Lernzeit';
+ $('#fsBar').style.width=(100-rem/(T.dur*60000)*100).toFixed(2)+'%';
  document.title=fmt(rem)+' · Lerngeister';
 }
 function finish(){
- const T=S.timer;S.timer=null;chime();rainOff();unwake();document.body.classList.remove('focus');
+ const T=S.timer;S.timer=null;chime();rainOff();unwake();fsOff();$('#fs').classList.add('hide');
  if(T.mode==='learn')reward(T);
  else{save();renderCtrl();tick();dlg(`<h2>Pause vorbei</h2><p class="lbl">Bereit für die nächste Runde?</p>`,[['Weiter lernen','start'],['Später','close']])}
 }
@@ -321,6 +367,7 @@ function reward(T){
  const add=(t,v)=>L.push([t?a.ab+' ('+t+')':a.ab,v]);
  switch(a.id){
   case'flaemmchen':pct+=10;add('','+10 %');break;
+  case'nebelchen':{const n=T.todo||0;if(n){flat+=3*n;add(n+(n===1?' To-do':' To-dos'),'+'+3*n)}break}
   case'tickel':flat+=5;add('Pünktlich','+5');break;
   case'funkel':{const st=Math.min(30,3*(streak()+(tb?0:1)));flat+=st;add('Serie','+'+st);break}
   case'eulix':if(h>=20){mult=2;add('nach 20 Uhr','×2')}break;
@@ -348,6 +395,9 @@ function dlg(html,btns){const d=$('#dlg');$('#dlgBody').innerHTML=html;$('#dlgBt
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
  if(t.dataset.m){S.dur=+t.dataset.m;save();renderCtrl();tick()}
+ else if(t.dataset.td){const x=S.todos.find(o=>o.id===t.dataset.td);if(x){x.done=!x.done;if(S.timer&&S.timer.mode==='learn')S.timer.todo=Math.max(0,(S.timer.todo||0)+(x.done?1:-1));save();renderTodos()}}
+ else if(t.dataset.tdx){S.todos=S.todos.filter(o=>o.id!==t.dataset.tdx);save();renderTodos()}
+ else if(t.id==='tdClear'){S.todos=S.todos.filter(o=>!o.done);save();renderTodos()}
  else if(t.dataset.g){sel=t.dataset.g;renderGhosts()}
  else if(t.dataset.pick){S.active=t.dataset.pick;sel=null;save();renderGhosts();renderCtrl()}
  else if(t.dataset.k){S.bg.k=t.dataset.k;if(t.dataset.k==='bild'&&!bgImg){$('#file').click();return}save();renderBg()}
@@ -357,8 +407,7 @@ document.addEventListener('click',e=>{
   if(a==='start')start('learn',S.dur);
   if(a==='pause'&&T){T.left=T.endAt-Date.now();T.paused=true;T.pauses++;rainOff();save()}
   if(a==='resume'&&T){T.endAt=Date.now()+T.left;T.paused=false;if(T.mode==='learn'&&S.active==='murmel')rainOn();save()}
-  if(a==='cancel'&&T){if(cancelArm>Date.now()){S.timer=null;cancelArm=0;rainOff();unwake();document.body.classList.remove('focus');save()}else{cancelArm=Date.now()+3000;setTimeout(renderCtrl,3100)}}
-  if(a==='focus')document.body.classList.toggle('focus');
+  if(a==='cancel'&&T){if(cancelArm>Date.now()){S.timer=null;cancelArm=0;rainOff();unwake();fsOff();save()}else{cancelArm=Date.now()+3000;setTimeout(renderCtrl,3100)}}
   if(a==='rain')rain?rainOff():rainOn();
   renderCtrl();tick()}
 });
@@ -371,7 +420,7 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('input',e=>{if(e.target.id==='dim'){S.bg.dim=+e.target.value;document.documentElement.style.setProperty('--dim',S.bg.dim/100)}});
 $('#dim').addEventListener('change',save);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.body.classList.remove('focus');renderCtrl()}});
+$('#tdForm').addEventListener('submit',e=>{e.preventDefault();const i=$('#tdIn'),v=i.value.trim();if(!v)return;S.todos.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),t:v.slice(0,140),done:false});i.value='';save();renderTodos();i.focus()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S.timer&&!S.timer.paused)wake()});
 setInterval(tick,250);
 renderAll();
