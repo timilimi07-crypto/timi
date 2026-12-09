@@ -12,12 +12,13 @@ import { fileURLToPath } from "node:url";
 import chat from "./netlify/functions/chat.mjs";
 import feedback from "./netlify/functions/feedback.mjs";
 import login from "./netlify/functions/login.mjs";
+import tts from "./netlify/functions/tts.mjs";
 
 const PORT = Number(process.env.PORT) || 8888;
 const here = fileURLToPath(new URL(".", import.meta.url));
 const publicDir = join(here, "public");
 
-const routes = { "/api/chat": chat, "/api/feedback": feedback, "/api/login": login };
+const routes = { "/api/chat": chat, "/api/feedback": feedback, "/api/login": login, "/api/tts": tts };
 
 const types = {
   ".html": "text/html; charset=utf-8",
@@ -73,4 +74,5 @@ server.listen(PORT, () => {
   console.log(`\nAnruf-Trainer läuft: http://localhost:${PORT}\n`);
   if (!process.env.ANTHROPIC_API_KEY) console.warn("Achtung: ANTHROPIC_API_KEY fehlt in .env");
   if (!process.env.APP_PASSWORD) console.warn("Achtung: APP_PASSWORD fehlt in .env");
+  if (!process.env.ELEVENLABS_API_KEY) console.warn("Hinweis: kein ELEVENLABS_API_KEY, der Inhaber spricht mit der Browser-Stimme");
 });

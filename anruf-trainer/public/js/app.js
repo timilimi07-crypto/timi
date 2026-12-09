@@ -1,10 +1,10 @@
 // Hauptlogik der App: Anmeldung, Firmenauswahl, Gespräch, Auswertung.
 
 import { DEFAULT_PROFILES, DIFFICULTIES } from "./profiles.js";
-import { ApiError, apiJson, clearPassword, getPassword, setPassword, streamFeedback } from "./api.js";
+import { ApiError, apiJson, clearPassword, fetchSpeech, getPassword, setPassword, streamFeedback } from "./api.js";
 import { $, OUTCOME_TEXT, esc, formatTime, initials, renderFeedback, scoreClass } from "./ui.js";
 import { addHistoryEntry, clearHistory, deleteCustomProfile, deleteHistoryEntry, loadCustomProfiles, loadHistory, saveCustomProfile } from "./storage.js";
-import { Listener, canListen, canSpeak, germanVoices, onVoicesReady, pickVoice, ring, speak, stopSpeaking } from "./speech.js";
+import { Listener, canListen, canSpeak, germanVoices, onVoicesReady, pickVoice, playAudio, ring, speak, stopSpeaking } from "./speech.js";
 
 // ---------- Zustand ----------
 const state = {
@@ -24,7 +24,8 @@ const state = {
 const settings = {
   autoListen: localStorage.getItem("anruf-trainer.autoListen") !== "0",
   voiceOn: localStorage.getItem("anruf-trainer.voiceOn") !== "0",
-  voiceName: localStorage.getItem("anruf-trainer.voiceName") || "",
+  voiceName: localStorage.getItem("anruf-trainer.voiceName") || "", // leer = echte Stimme
+  phone: localStorage.getItem("anruf-trainer.phone") !== "0", // Telefonklang
 };
 
 const allProfiles = () => [...DEFAULT_PROFILES, ...loadCustomProfiles().map((p) => ({ ...p, custom: true }))];
@@ -289,8 +290,7 @@ $("#mic-btn").addEventListener("click", () => {
   if (listener.active) {
     listener.stop(); // sofort abschicken
   } else if (state.speaking) {
-    stopSpeaking();
-    state.speaking = false;
+    interruptSpeech();
     listener.start();
   } else if (!state.busy && !state.ended) {
     listener.start();
@@ -299,24 +299,41 @@ $("#mic-btn").addEventListener("click", () => {
 });
 
 // ----- Sprachausgabe -----
+// Echte Stimme (ElevenLabs): null = noch unbekannt, true = klappt, false = nicht verfügbar
+let realVoiceAvailable = null;
+let voiceNote = "";
+
+function updateVoiceNote() {
+  const note = $("#voice-note");
+  note.textContent = voiceNote;
+  note.hidden = !voiceNote;
+}
+
 function fillVoiceSelect() {
   const select = $("#voice-select");
-  const voices = germanVoices();
-  if (!canSpeak || voices.length === 0) {
-    select.hidden = true;
-    return;
-  }
-  select.hidden = false;
+  const voices = canSpeak ? germanVoices() : [];
+  const realLabel =
+    realVoiceAvailable === false ? "Echte Stimme (nicht verfügbar)" : "Stimme: echt (ElevenLabs)";
   select.innerHTML =
-    `<option value="">Stimme: automatisch</option>` +
-    voices.map((v) => `<option value="${esc(v.name)}">${esc(v.name)}</option>`).join("");
+    `<option value="">${realLabel}</option>` +
+    (voices.length
+      ? `<optgroup label="Browser-Stimmen (roboterhaft)">${voices
+          .map((v) => `<option value="${esc(v.name)}">${esc(v.name)}</option>`)
+          .join("")}</optgroup>`
+      : "");
   select.value = voices.some((v) => v.name === settings.voiceName) ? settings.voiceName : "";
 }
+fillVoiceSelect();
 onVoicesReady(fillVoiceSelect);
 
 $("#voice-select").addEventListener("change", (event) => {
   settings.voiceName = event.target.value;
   localStorage.setItem("anruf-trainer.voiceName", settings.voiceName);
+  if (!settings.voiceName) {
+    realVoiceAvailable = null; // nochmal probieren
+    voiceNote = "";
+    updateVoiceNote();
+  }
 });
 $("#auto-listen").checked = settings.autoListen;
 $("#auto-listen").addEventListener("change", (event) => {
@@ -327,17 +344,76 @@ $("#voice-on").checked = settings.voiceOn;
 $("#voice-on").addEventListener("change", (event) => {
   settings.voiceOn = event.target.checked;
   localStorage.setItem("anruf-trainer.voiceOn", settings.voiceOn ? "1" : "0");
-  if (!settings.voiceOn) stopSpeaking();
+  if (!settings.voiceOn) interruptSpeech();
+});
+$("#phone-sound").checked = settings.phone;
+$("#phone-sound").addEventListener("change", (event) => {
+  settings.phone = event.target.checked;
+  localStorage.setItem("anruf-trainer.phone", settings.phone ? "1" : "0");
 });
 
+const useRealVoice = () => settings.voiceOn && !settings.voiceName && realVoiceAvailable !== false;
+
+// Holt die echte Stimme schon, bevor sie gebraucht wird (z. B. während es klingelt).
+function startSpeechFetch(text) {
+  const controller = new AbortController();
+  const gender = state.profile.stimme === "w" ? "w" : "m";
+  const promise = fetchSpeech(text, gender, controller.signal);
+  promise.catch(() => {}); // Fehler werden später behandelt
+  return { promise, controller };
+}
+
+let pendingSpeech = null;
+
+// Bricht die laufende Sprachausgabe ab (auch eine, die noch geladen wird).
+function interruptSpeech() {
+  pendingSpeech?.controller.abort();
+  pendingSpeech = null;
+  stopSpeaking();
+  state.speaking = false;
+}
+
+// Spricht mit der echten Stimme. Gibt false zurück, wenn die Browser-Stimme einspringen soll.
+async function speakReal(pending, callId) {
+  pendingSpeech = pending;
+  try {
+    const audio = await pending.promise;
+    if (callId !== state.callId || !state.speaking) return true;
+    realVoiceAvailable = true;
+    await playAudio(audio, { phone: settings.phone });
+    return true;
+  } catch (error) {
+    if (error?.name === "AbortError" || callId !== state.callId || !state.speaking) return true;
+    if (error instanceof ApiError && error.status === 401) return true;
+    if (["not_configured", "quota", "blocked", "key", "voice"].includes(error.code)) {
+      realVoiceAvailable = false;
+      fillVoiceSelect();
+    }
+    voiceNote =
+      error.code === "not_configured"
+        ? "Es ist keine echte Stimme eingerichtet, deshalb spricht die Browser-Stimme. Wie du ElevenLabs einrichtest, steht in der README."
+        : error.message;
+    updateVoiceNote();
+    return false;
+  } finally {
+    if (pendingSpeech === pending) pendingSpeech = null;
+  }
+}
+
 // Inhaber spricht die Antwort. Danach (falls eingeschaltet) wieder zuhören.
-async function sayAndListen(text, callId) {
-  if (settings.voiceOn && canSpeak) {
+async function sayAndListen(text, callId, pending = null) {
+  if (settings.voiceOn) {
     state.speaking = true;
     updateMic();
-    const { voice, pitch } = pickVoice(state.profile.stimme, settings.voiceName);
-    await speak(text, { voice, pitch });
+    let done = false;
+    if (useRealVoice()) done = await speakReal(pending || startSpeechFetch(text), callId);
+    else pending?.controller.abort();
     if (callId !== state.callId) return;
+    if (!done && state.speaking && canSpeak) {
+      const { voice, pitch } = pickVoice(state.profile.stimme, settings.voiceName);
+      await speak(text, { voice, pitch });
+      if (callId !== state.callId) return;
+    }
     state.speaking = false;
     updateMic();
   }
@@ -384,8 +460,7 @@ function stopTimer() {
 function stopCall() {
   stopTimer();
   listener.abort();
-  stopSpeaking();
-  state.speaking = false;
+  interruptSpeech();
   state.interim = "";
 }
 
@@ -400,8 +475,13 @@ async function requestReply({ waitFor = null } = {}) {
       difficulty: state.difficulty,
       messages: state.messages,
     });
+    // Echte Stimme schon laden, während es noch klingelt.
+    const pending = useRealVoice() ? startSpeechFetch(data.reply) : null;
     if (waitFor) await waitFor;
-    if (callId !== state.callId) return;
+    if (callId !== state.callId) {
+      pending?.controller.abort();
+      return;
+    }
     state.messages.push({ role: "assistant", content: data.reply });
     state.busy = false;
     renderChat();
@@ -409,7 +489,7 @@ async function requestReply({ waitFor = null } = {}) {
     if (data.outcome) endByOwner(data.outcome);
     updateInputs();
     if (!settings.voiceOn && !state.ended) $("#chat-input").focus();
-    sayAndListen(data.reply, callId);
+    sayAndListen(data.reply, callId, pending);
   } catch (error) {
     if (callId !== state.callId) return;
     state.busy = false;
@@ -430,8 +510,7 @@ function sendUserText(text) {
   const content = text.trim();
   if (!content || state.busy || state.ended) return;
   if (listener.active) listener.abort();
-  stopSpeaking();
-  state.speaking = false;
+  interruptSpeech();
   state.interim = "";
   state.messages.push({ role: "user", content });
   renderChat();

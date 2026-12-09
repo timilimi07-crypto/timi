@@ -4,9 +4,10 @@
 const PASSWORD_KEY = "anruf-trainer.password";
 
 export class ApiError extends Error {
-  constructor(message, status = 0) {
+  constructor(message, status = 0, code = "") {
     super(message);
     this.status = status;
+    this.code = code;
   }
 }
 
@@ -14,15 +15,17 @@ export const getPassword = () => localStorage.getItem(PASSWORD_KEY) || "";
 export const setPassword = (pw) => localStorage.setItem(PASSWORD_KEY, pw);
 export const clearPassword = () => localStorage.removeItem(PASSWORD_KEY);
 
-async function post(path, body) {
+async function post(path, body, signal) {
   let res;
   try {
     res = await fetch(path, {
       method: "POST",
       headers: { "content-type": "application/json", "x-app-password": getPassword() },
       body: JSON.stringify(body),
+      signal,
     });
-  } catch {
+  } catch (error) {
+    if (error?.name === "AbortError") throw error;
     throw new ApiError("Keine Verbindung zum Server. Bist du online?");
   }
   if (!res.ok) {
@@ -37,9 +40,15 @@ async function post(path, body) {
       res.status === 504 || res.status === 502
         ? "Der Server hat zu lange gebraucht. Bitte nochmal versuchen."
         : `Fehler ${res.status}`;
-    throw new ApiError(data?.error || fallback, res.status);
+    throw new ApiError(data?.error || fallback, res.status, data?.code || "");
   }
   return res;
+}
+
+// Echte Stimme: holt die gesprochene Antwort als Audiodatei.
+export async function fetchSpeech(text, gender, signal) {
+  const res = await post("/api/tts", { text, gender }, signal);
+  return res.arrayBuffer();
 }
 
 export async function apiJson(path, body) {

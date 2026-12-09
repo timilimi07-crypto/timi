@@ -15,6 +15,7 @@ export const LIMITS = {
   maxFieldChars: 600, // so lang darf ein Feld im Firmenprofil sein
   chatMaxTokens: 300, // Länge einer Antwort des Inhabers (kurz wie am Telefon)
   feedbackMaxTokens: 2500, // Länge der Auswertung
+  ttsMaxChars: 600, // so viel Text darf eine Antwort für die echte Stimme haben
 };
 
 // Antwort im JSON-Format.

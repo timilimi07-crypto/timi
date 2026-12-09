@@ -8,7 +8,8 @@ mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipp
 
 - **Firmen auswählen:** fünf fertige Profile und beliebig viele eigene.
 - **Schwierigkeit wählen:** leicht, mittel oder schwer.
-- **Telefonieren:** Du sprichst ins Mikrofon, der Inhaber antwortet mit Stimme. Tippen geht auch.
+- **Telefonieren:** Du sprichst ins Mikrofon, der Inhaber antwortet mit einer echt klingenden Stimme
+  (ElevenLabs), auf Wunsch mit Telefonklang. Tippen geht auch.
 - **Auswertung:** Note von 1 bis 10, was gut lief, Einwände mit besseren Antworten und Beispielsätzen,
   und ob du das Ziel erreicht hast.
 - **Verlauf:** Alle Übungsgespräche mit Note werden in deinem Browser gespeichert, mit Fortschritts-Diagramm.
@@ -20,6 +21,7 @@ mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipp
 
 1. [Was du brauchst](#1-was-du-brauchst)
 2. [Claude-API-Key besorgen](#2-claude-api-key-besorgen)
+   und [ElevenLabs-Key für die echte Stimme](#2b-elevenlabs-key-für-die-echte-stimme)
 3. [Die App auf deinem Rechner testen](#3-die-app-auf-deinem-rechner-testen)
 4. [Die App mit Netlify online stellen](#4-die-app-mit-netlify-online-stellen)
 5. [So benutzt du die App](#5-so-benutzt-du-die-app)
@@ -54,6 +56,30 @@ ein paar Cent, die von deinem Guthaben abgebucht werden.
 > **Wichtig:** Gib den Key nie weiter und schreib ihn nie direkt in den Code.
 > Er gehört nur in die Datei `.env` (auf deinem Rechner) und in die Netlify-Einstellungen.
 
+## 2b. ElevenLabs-Key für die echte Stimme
+
+Ohne ElevenLabs spricht der Inhaber mit der eingebauten Browser-Stimme. Die klingt roboterhaft.
+Mit ElevenLabs klingt er wie ein echter Mensch.
+
+1. Öffne **https://elevenlabs.io** und lege ein Konto an. Der Gratis-Tarif reicht zum Ausprobieren.
+2. Klicke unten links auf dein Profil, dann **API Keys** (oder **Developers → API Keys**), dann **Create API Key**.
+   Wenn du Berechtigungen auswählen kannst: **Text to Speech** muss erlaubt sein.
+3. Kopiere den Key und speichere ihn sicher, genau wie den Claude-Key.
+
+**Wie lange reicht das?** Der Gratis-Tarif hat ungefähr 10.000 Zeichen im Monat. Ein Übungsanruf braucht
+etwa 1.000 bis 1.500 Zeichen, also reicht das für ungefähr 6 bis 10 Anrufe. Danach spricht die App automatisch
+wieder mit der Browser-Stimme, bis das Guthaben im nächsten Monat wieder da ist. Für mehr Anrufe gibt es den kleinsten
+bezahlten Tarif (etwa 5 Dollar im Monat).
+
+**Andere Stimmen wählen (optional):** Die App nutzt zwei Standard-Stimmen von ElevenLabs (eine männliche, eine weibliche).
+Du kannst in ElevenLabs unter **Voices** eine andere Stimme suchen, zum Beispiel mit dem Filter **Sprache: Deutsch**.
+Kopiere die **Voice ID** und trage sie in Netlify als `ELEVENLABS_VOICE_MALE` oder `ELEVENLABS_VOICE_FEMALE` ein
+(siehe 4.2). Je nach Tarif sind Stimmen aus der Voice Library erst nutzbar, wenn du sie zu „My Voices“ hinzufügst.
+
+**Modell (optional):** Standard ist `eleven_multilingual_v2`, das natürlichste Modell. Mit
+`ELEVENLABS_MODEL=eleven_flash_v2_5` antwortet die Stimme schneller und verbraucht etwa halb so viel Guthaben,
+klingt aber etwas weniger natürlich.
+
 ## 3. Die App auf deinem Rechner testen
 
 Dieser Schritt ist freiwillig. Du kannst auch direkt mit Schritt 4 weitermachen.
@@ -75,6 +101,7 @@ Dieser Schritt ist freiwillig. Du kannst auch direkt mit Schritt 4 weitermachen.
    ```
    ANTHROPIC_API_KEY=sk-ant-dein-key
    APP_PASSWORD=dein-passwort
+   ELEVENLABS_API_KEY=dein-elevenlabs-key
    ```
    Die Datei `.env` wird **nicht** zu GitHub hochgeladen. Dafür sorgt die Datei `.gitignore`.
 6. **App starten:**
@@ -100,7 +127,7 @@ aktualisiert Netlify die App automatisch.
    - **Branch to deploy:** der Branch, auf dem die App liegt (zum Beispiel `master`, wenn der Code dort gelandet ist).
    - **Base directory:** `anruf-trainer` ← **wichtig**, weil im Repository noch andere Projekte liegen.
    - **Build command** und **Publish directory:** leer lassen. Netlify liest sie aus der Datei `netlify.toml`.
-6. Trage **vor** dem ersten Veröffentlichen die beiden Umgebungsvariablen ein
+6. Trage **vor** dem ersten Veröffentlichen die Umgebungsvariablen ein
    (auf derselben Seite unter **Add environment variables**, oder danach wie in 4.2 beschrieben).
 7. Klicke auf **Deploy**.
 
@@ -108,12 +135,16 @@ aktualisiert Netlify die App automatisch.
 
 1. Öffne in Netlify dein Projekt.
 2. Gehe zu **Project configuration** (manchmal **Site configuration**), dann **Environment variables**.
-3. Klicke auf **Add a variable** und lege diese zwei Variablen an:
+3. Klicke auf **Add a variable** und lege diese Variablen an:
 
-   | Key                 | Value                          |
-   | ------------------- | ------------------------------ |
-   | `ANTHROPIC_API_KEY` | dein Claude-API-Key (`sk-ant-…`) |
-   | `APP_PASSWORD`      | das Passwort für die App       |
+   | Key                  | Value                            |
+   | -------------------- | -------------------------------- |
+   | `ANTHROPIC_API_KEY`  | dein Claude-API-Key (`sk-ant-…`) |
+   | `APP_PASSWORD`       | das Passwort für die App         |
+   | `ELEVENLABS_API_KEY` | dein ElevenLabs-Key (für die echte Stimme) |
+
+   Optional, nur wenn du andere Stimmen oder ein anderes Modell willst (siehe 2b):
+   `ELEVENLABS_VOICE_MALE`, `ELEVENLABS_VOICE_FEMALE`, `ELEVENLABS_MODEL`.
 
    Wenn Netlify nach dem **Scope** fragt, muss mindestens **Functions** ausgewählt sein.
    Wenn du gefragt wirst, ob der Wert geheim ist („Contains secret values“), wähle **Ja**.
@@ -145,8 +176,10 @@ Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Pas
    Unter **Spickzettel** findest du den Leitfaden fürs echte Telefonat.
 
 **Tipps:**
-- Unter dem Mikrofon kannst du die **Stimme** des Inhabers wählen. Die Auswahl hängt von deinem Computer ab.
-  In Chrome klingen die Stimmen „Google Deutsch“ und unter Windows „Microsoft Katja“ oder „Microsoft Conrad“ gut.
+- Unter dem Mikrofon steht die **Stimme** auf „echt (ElevenLabs)“. Dort kannst du auch eine Browser-Stimme
+  wählen, falls dein ElevenLabs-Guthaben aufgebraucht ist.
+- **Telefonklang** macht die Stimme dumpfer, wie durch einen Telefonhörer. Das wirkt oft echter.
+  Ausschalten, wenn du den Inhaber schlecht verstehst.
 - Mit **Eigene Firma anlegen** übst du einen echten Anruf, bevor du ihn machst. Beschreib das Problem der Website
   und den Charakter des Inhabers möglichst genau.
 - Verlauf und eigene Profile liegen nur in **diesem** Browser auf **diesem** Gerät.
@@ -158,18 +191,21 @@ Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Pas
 - **Netlify:** Der Gratis-Tarif reicht für diese App locker. Sie braucht keine Datenbank und keinen eigenen Server.
 - **Claude API:** Ein Übungsgespräch mit Auswertung kostet ungefähr 5 bis 15 Cent, je nach Länge.
   Den aktuellen Verbrauch siehst du in der Claude Console unter **Usage**.
+- **ElevenLabs:** Gratis für etwa 6 bis 10 Anrufe im Monat (siehe 2b). Den Verbrauch siehst du in ElevenLabs
+  unter deinem Profil. Ist das Guthaben weg, spricht die App mit der Browser-Stimme, es entstehen keine Extrakosten.
 
 **Schutz vor fremder Nutzung:**
 - Die KI-Funktionen (Gespräch und Auswertung) funktionieren **nur mit dem richtigen Passwort**.
   Das Passwort wird bei jeder Anfrage auf dem Server geprüft. Ohne Passwort entstehen keine Kosten.
 - Die Seiten selbst (auch der Spickzettel) kann jeder sehen, der die Adresse kennt. Sie enthalten aber nichts Geheimes.
-- Der API-Key liegt nur bei Netlify und wird **nie** an den Browser geschickt.
+- Die API-Keys (Claude und ElevenLabs) liegen nur bei Netlify und werden **nie** an den Browser geschickt.
 - Die Antworten sind begrenzt: Der Inhaber antwortet kurz (höchstens etwa 300 Tokens), ein Gespräch darf
   höchstens 60 Beiträge haben, und jeder Beitrag höchstens 1500 Zeichen.
 - Wähle ein Passwort, das man nicht erraten kann, und setze in der Claude Console ein **Ausgabenlimit** (siehe Schritt 2).
 - Wenn das Passwort in falsche Hände gerät: in Netlify ändern und neu deployen (siehe 4.2).
 
-**Hinweis zum Datenschutz:** Was du im Gespräch sagst, wird zur Auswertung an Claude (Anthropic) geschickt.
+**Hinweis zum Datenschutz:** Was du im Gespräch sagst, wird zur Auswertung an Claude (Anthropic) geschickt,
+und die Antworten des Inhabers gehen zum Vorlesen an ElevenLabs.
 Gib im Training also keine echten Kundendaten ein, die dort nicht hingehören.
 
 ## 7. Selbst anpassen
@@ -197,6 +233,10 @@ Nach einer Änderung: lokal mit `npm run dev` testen, dann zu GitHub hochladen. 
 | „Mikrofon ist blockiert“ | In Chrome links neben der Adresse auf das Symbol klicken und **Mikrofon: Zulassen** wählen. Seite neu laden. |
 | „Die Spracherkennung braucht Internet“ | Chrome schickt die Sprache zur Erkennung an Google. Ohne Internet klappt nur Tippen. |
 | Der Inhaber spricht nicht | Haken bei **Inhaber spricht laut** prüfen, Lautstärke prüfen, eine andere Stimme wählen. |
+| Die Stimme klingt roboterhaft | Die echte Stimme ist nicht aktiv. Unter dem Mikrofon steht dann ein gelber Hinweis mit dem Grund. Meist fehlt `ELEVENLABS_API_KEY` in Netlify (danach neu deployen) oder das Guthaben ist aufgebraucht. |
+| „ElevenLabs blockiert das Gratis-Konto …“ | ElevenLabs sperrt Gratis-Konten manchmal, wenn die Anfragen von einem Server kommen (wie bei Netlify). Dann hilft nur der kleinste bezahlte Tarif. |
+| „Die eingestellte ElevenLabs-Stimme gibt es nicht“ | Die Voice ID in `ELEVENLABS_VOICE_MALE` / `_FEMALE` prüfen oder die Variable löschen (dann gilt die Standard-Stimme). |
+| Die Stimme antwortet etwas verzögert | Das ist die Zeit, die ElevenLabs zum Erzeugen braucht. Schneller wird es mit `ELEVENLABS_MODEL=eleven_flash_v2_5`. |
 | Die App hört ihre eigene Stimme | Headset benutzen oder **Automatisch zuhören** ausschalten und den Knopf selbst drücken. |
 | Die App schickt zu früh ab | In `public/js/speech.js` den Wert `SILENCE_MS` erhöhen, zum Beispiel auf `2500`. |
 | Netlify zeigt „Page not found“ | **Base directory** muss `anruf-trainer` sein (Project configuration → Build & deploy). |
@@ -213,7 +253,7 @@ anruf-trainer/
 │   └── js/
 │       ├── app.js          Ablauf der App
 │       ├── profiles.js     Die fünf Startprofile
-│       ├── speech.js       Mikrofon, Stimme, Freizeichen
+│       ├── speech.js       Mikrofon, Stimme, Telefonklang, Freizeichen
 │       ├── api.js          Verbindung zum Server
 │       ├── storage.js      Speichern im Browser (Verlauf, eigene Profile)
 │       └── ui.js           Anzeige der Auswertung und kleine Helfer
@@ -221,7 +261,8 @@ anruf-trainer/
 │   ├── functions/          Das Backend: läuft bei Netlify, nicht im Browser
 │   │   ├── login.mjs       Prüft das Passwort
 │   │   ├── chat.mjs        Holt die nächste Antwort des Inhabers von Claude
-│   │   └── feedback.mjs    Holt die Auswertung von Claude
+│   │   ├── feedback.mjs    Holt die Auswertung von Claude
+│   │   └── tts.mjs         Holt die echte Stimme von ElevenLabs
 │   └── lib/
 │       ├── prompts.mjs     Die Anweisungen an die KI
 │       └── shared.mjs      Passwortprüfung, Grenzen, Fehlermeldungen

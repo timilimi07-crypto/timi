@@ -1,7 +1,8 @@
-// Sprache im Browser (Web Speech API, am besten in Google Chrome):
-//  - Listener: Mikrofon -> Text (Spracherkennung)
-//  - speak():  Text -> Stimme (Sprachausgabe)
-//  - ring():   Freizeichen am Anfang des Anrufs
+// Sprache im Browser:
+//  - Listener:    Mikrofon -> Text (Spracherkennung von Chrome)
+//  - playAudio(): spielt die echte Stimme von ElevenLabs ab, auf Wunsch mit Telefonklang
+//  - speak():     Ersatz-Stimme des Browsers, falls ElevenLabs nicht eingerichtet ist
+//  - ring():      Freizeichen am Anfang des Anrufs
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
@@ -161,20 +162,100 @@ export function speak(text, { voice, pitch = 1, rate = 1.05 } = {}) {
   });
 }
 
+// Stoppt jede Sprachausgabe (echte Stimme und Browser-Stimme).
 export function stopSpeaking() {
   speaking = null;
   if (canSpeak) speechSynthesis.cancel();
+  stopAudio();
+}
+
+// ---------- Echte Stimme abspielen ----------
+
+let audioCtx = null;
+
+async function getAudioContext() {
+  audioCtx ||= new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === "suspended") await audioCtx.resume();
+  return audioCtx;
+}
+
+// Weiche Verzerrung, wie bei einem kleinen Telefonlautsprecher.
+function softClipCurve(amount) {
+  const n = 1024;
+  const curve = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const x = (i * 2) / n - 1;
+    curve[i] = Math.tanh(amount * x) / Math.tanh(amount);
+  }
+  return curve;
+}
+
+// Telefonklang: Ein Telefon überträgt nur etwa 300 bis 3400 Hz.
+// Tiefe Töne und Höhen fallen weg, die Mitten werden betont.
+function phoneChain(ctx, input) {
+  const highpass = ctx.createBiquadFilter();
+  highpass.type = "highpass";
+  highpass.frequency.value = 320;
+  const lowpass = ctx.createBiquadFilter();
+  lowpass.type = "lowpass";
+  lowpass.frequency.value = 3300;
+  const presence = ctx.createBiquadFilter();
+  presence.type = "peaking";
+  presence.frequency.value = 1700;
+  presence.Q.value = 1;
+  presence.gain.value = 5;
+  const shaper = ctx.createWaveShaper();
+  shaper.curve = softClipCurve(1.8);
+  const compressor = ctx.createDynamicsCompressor();
+  compressor.threshold.value = -24;
+  compressor.ratio.value = 4;
+  const volume = ctx.createGain();
+  volume.gain.value = 0.95;
+  input.connect(highpass).connect(lowpass).connect(presence).connect(shaper).connect(compressor).connect(volume);
+  return volume;
+}
+
+let current = null;
+
+// Spielt eine Audiodatei (z. B. MP3 von ElevenLabs). Das Promise ist erfüllt,
+// wenn fertig abgespielt oder abgebrochen wurde.
+export async function playAudio(arrayBuffer, { phone = true } = {}) {
+  const ctx = await getAudioContext();
+  const buffer = await ctx.decodeAudioData(arrayBuffer);
+  stopAudio();
+  return new Promise((resolve) => {
+    const source = ctx.createBufferSource();
+    source.buffer = buffer;
+    const output = phone ? phoneChain(ctx, source) : source;
+    output.connect(ctx.destination);
+    const entry = { source, resolve };
+    current = entry;
+    source.onended = () => {
+      if (current === entry) current = null;
+      resolve();
+    };
+    source.start();
+  });
+}
+
+export function stopAudio() {
+  if (!current) return;
+  const entry = current;
+  current = null;
+  try {
+    entry.source.stop();
+  } catch {
+    // war schon zu Ende
+  }
+  entry.resolve();
 }
 
 // ---------- Freizeichen ----------
 
-let audioCtx = null;
-
 // Spielt das deutsche Freizeichen (425 Hz) so oft wie angegeben.
 export async function ring(times = 2, isCancelled = () => false) {
   try {
-    audioCtx ||= new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === "suspended") await audioCtx.resume();
+    await getAudioContext();
   } catch {
     return;
   }
