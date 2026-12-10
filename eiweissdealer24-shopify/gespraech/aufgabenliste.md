@@ -96,6 +96,7 @@ Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · 
     5. In den Warenkorb legen: Erscheint der Balken „Noch X € bis kostenlos“, und stimmt er nach dem Ändern der Menge?
     6. Bis zur Kasse gehen (Testmodus), Cookie-Banner und Newsletter-Formular prüfen.
     7. PageSpeed Insights (pagespeed.web.dev) nach dem Go-live für Startseite und eine Produktseite laufen lassen.
+  - ✅ **Automatischer Test 10.12.2026** (Claude, Browser-Simulation iPhone 13, iPhone SE, Pixel 7, iPad hochkant und quer): Startseite, Kategorie, Produkt, Suche, Warenkorb, Kontakt und 404 laden fehlerfrei. Variantenwahl, mitlaufender Kaufen-Button, Warenkorb und Versandbalken funktionieren. Gleich behoben: Warenkorb öffnet sich jetzt nach „In den Warenkorb“ automatisch, „Inkl. Zollgebühren und Steuern“ heißt jetzt „Inkl. MwSt.“, auf dem iPhone SE ließ sich die Startseite 2 px seitlich verschieben. Offen bleiben nur Kleinigkeiten: einige kleine Tipp-Ziele (Bild-Punkte am Produktfoto, Link „Versandkosten“). Der Test ersetzt keinen echten Gerätetest, weil das 3D-Ruckeln und Safari-Eigenheiten nur auf echter Hardware sichtbar sind.
 - [x] **404-Seite** und leere Kategorien prüfen. [Claude] ✅ Erledigt: mit Button und Produktempfehlungen.
 
 ## 6. Mit Mario klären (Fragen gesammelt für ein Gespräch)
