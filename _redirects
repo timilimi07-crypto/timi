@@ -1,0 +1,10 @@
+# Netlify-Weiterleitungen von der alten Website (vor dem Livegang ausfüllen)
+# Format:  /alte-adresse   /neues-ziel   301
+# Zeilen mit # sind Kommentare und werden ignoriert. Beispiele (anpassen bzw. ergänzen):
+#
+# /speisekarte.html      /#speisekarte    301
+# /speisekarte.htm       /#speisekarte    301
+# /partyservice.html     /#partyservice   301
+# /familienfeiern.html   /#feiern         301
+# /anfahrt.html          /#anfahrt        301
+# /impressum.htm         /impressum.html  301

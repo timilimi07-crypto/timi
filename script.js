@@ -304,27 +304,17 @@ const OEFFNUNGSZEITEN = {
 
       if (!MOTION) return;
 
-      // Hero: Inhalt gleitet nach oben weg, die Sonne geht unter, der Himmel wird dunkler
+      // Hero: Inhalt gleitet beim Scrollen sanft nach oben weg
       if (hero && y < heroH) {
         const p = y / heroH;
         if (heroContent) {
           heroContent.style.transform = `translate3d(0, ${(y * 0.32).toFixed(1)}px, 0)`;
           heroContent.style.opacity = Math.max(0, 1 - p * 1.4).toFixed(3);
         }
-        if (dusk) dusk.style.opacity = Math.min(p * 1.1, 0.9).toFixed(3);
       }
 
-      // Griechisches Schriftband: Zeilen laufen beim Scrollen gegenläufig seitwärts
-      for (const row of scrollRows) {
-        const r = row.parentElement.getBoundingClientRect();
-        if (r.bottom < -50 || r.top > vh + 50) continue;
-        const speed = parseFloat(row.dataset.scrollX) || 0;
-        row.style.setProperty('--sx', `${((vh - r.top) * speed).toFixed(1)}px`);
-      }
     }
     const heroContent = $('[data-hero-content]');
-    const dusk = $('[data-dusk]');
-    const scrollRows = $$('[data-scroll-x]');
     let heroH = hero ? hero.offsetHeight : 1;
     window.addEventListener('resize', () => { heroH = hero ? hero.offsetHeight : 1; }, { passive: true });
 
@@ -357,7 +347,7 @@ const OEFFNUNGSZEITEN = {
     if (lenis) lenis.stop();
     const count = $('[data-loader-count]', loader);
     const t0 = performance.now();
-    const MIN = 1300, MAX = 4500;            // nie kürzer als 1,3 s, nie länger als 4,5 s
+    const MIN = 800, MAX = 3000;             // kurz halten: mind. 0,8 s, höchstens 3 s
     let ready = false, shown = 0, done = false;
 
     const markReady = () => { ready = true; };
@@ -455,9 +445,26 @@ const OEFFNUNGSZEITEN = {
     }
     tl.to({}, { duration: HOLD });            // kurz stehen lassen, bevor es weitergeht
 
+    // Fortschrittspunkte 01–04
+    const progress = document.createElement('div');
+    progress.className = 'stage__progress';
+    progress.setAttribute('aria-hidden', 'true');
+    progress.innerHTML = slides.map(() => '<i></i>').join('');
+    stage.appendChild(progress);
+    const dots = $$('i', progress);
+    const setDot = (k) => dots.forEach((d, j) => d.classList.toggle('is-active', j === k));
+    setDot(0);
+
     ST.create({
       trigger: stage,
       start: 'top top',
+      onUpdate: (self) => {
+        // Wechsel i liegt bei HOLD + (i-1)·STEP; ab seiner Mitte (+0,5) gilt der neue Teller als aktiv
+        const t = self.progress * tl.duration();
+        let k = 0;
+        for (let i = 1; i < n; i++) if (t >= HOLD + (i - 1) * STEP + 0.5) k = i;
+        setDot(k);
+      },
       end: () => `+=${(n - 1) * vh() * 0.65}`,   // kompakt: ca. ⅔ Bildschirm pro Wechsel
       pin: true,
       scrub: 0.8,

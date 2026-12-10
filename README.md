@@ -5,15 +5,20 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 
 ```
 xanthi-demo/
-├── index.html    Inhalte inkl. kompletter SPEISEKARTE, SEO-Meta-Tags, JSON-LD, SVG-Grafiken
-├── style.css     Design-Tokens, Layout (mobile-first), Animationen
-├── script.js     OBEN: Hinweisfeld (Betriebsurlaub) + Öffnungszeiten für den Live-Status
-│                 UNTEN: Live-Status, Speisekarten-Tabs, Scroll-Animationen, Navigation
-├── fonts/        Cormorant Garamond, Inter, GFS Didot (griechisch), lokal (SIL Open Font License)
-├── vendor/       GSAP + ScrollTrigger (fixierte Bühne) und Lenis (sanftes Scrollen), lokal gehostet
-├── favicon.svg
-├── robots.txt    Demo: alles gesperrt
-└── netlify.toml  Netlify-Konfiguration (noindex-Header, Caching)
+├── index.html        Startseite inkl. kompletter SPEISEKARTE, SEO-Meta-Tags, JSON-LD, SVG-Grafiken
+├── impressum.html    Impressum (Muster, gelbe Felder ausfüllen)
+├── datenschutz.html  Datenschutzerklärung (Muster, gelbe Felder ausfüllen)
+├── 404.html          Fehlerseite im Xanthi-Design (Netlify nutzt sie automatisch)
+├── style.css         Design-Tokens, Layout (mobile-first), Animationen
+├── script.js         OBEN: Hinweisfeld (Betriebsurlaub) + Öffnungszeiten für den Live-Status
+│                     UNTEN: Live-Status, Speisekarten-Tabs, Scroll-Animationen, Navigation
+├── fonts/            Noto Serif Display (inkl. Griechisch) + Inter, lokal (SIL Open Font License)
+├── vendor/           GSAP + ScrollTrigger (fixierte Bühne) und Lenis (sanftes Scrollen), lokal gehostet
+├── favicon.svg, favicon-32.png, apple-touch-icon.png
+├── _redirects        Weiterleitungen von der alten Website (Vorlage)
+├── robots.txt        Demo: alles gesperrt
+├── netlify.toml      Netlify-Konfiguration (noindex-Header, Caching)
+└── LIVEGANG.md       Schritt-für-Schritt-Checkliste für die Veröffentlichung
 ```
 
 ## Speisekarte pflegen
@@ -63,6 +68,8 @@ Parken mit Kennzeichen-Eintrag (Fair Parken), Terrasse, Kinderwagen/Kinder, Guts
 Repo in Netlify verbinden. Build-Befehl und Base directory leer lassen, Publish directory `.`.
 
 ## Vor dem Livegang
+
+Alle Schritte stehen ausführlich in **LIVEGANG.md**. Kurzfassung:
 
 1. `noindex` entfernen (Meta-Tag in `index.html`, Header in `netlify.toml`, `robots.txt` öffnen).
 2. Alle gelb markierten `[Platzhalter]` ersetzen, Foto-Platzhalter gegen echte Fotos (WebP, mit Alt-Text) tauschen.
