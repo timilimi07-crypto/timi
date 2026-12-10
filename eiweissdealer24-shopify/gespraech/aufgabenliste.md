@@ -97,6 +97,19 @@ Wer: **[Tim]** machst du selbst · **[Claude]** kann ich für dich erledigen · 
     6. Bis zur Kasse gehen (Testmodus), Cookie-Banner und Newsletter-Formular prüfen.
     7. PageSpeed Insights (pagespeed.web.dev) nach dem Go-live für Startseite und eine Produktseite laufen lassen.
   - ✅ **Automatischer Test 10.12.2026** (Claude, Browser-Simulation iPhone 13, iPhone SE, Pixel 7, iPad hochkant und quer): Startseite, Kategorie, Produkt, Suche, Warenkorb, Kontakt und 404 laden fehlerfrei. Variantenwahl, mitlaufender Kaufen-Button, Warenkorb und Versandbalken funktionieren. Gleich behoben: Warenkorb öffnet sich jetzt nach „In den Warenkorb“ automatisch, „Inkl. Zollgebühren und Steuern“ heißt jetzt „Inkl. MwSt.“, auf dem iPhone SE ließ sich die Startseite 2 px seitlich verschieben. Offen bleiben nur Kleinigkeiten: einige kleine Tipp-Ziele (Bild-Punkte am Produktfoto, Link „Versandkosten“). Der Test ersetzt keinen echten Gerätetest, weil das 3D-Ruckeln und Safari-Eigenheiten nur auf echter Hardware sichtbar sind.
+- ✅ **Design-Check mit Impeccable 10.12.2026** (Bewertung 26 von 40, „solide, aber ungleichmäßig“). Gleich umgesetzt und live (Gold-Theme nur gespeichert):
+  - Bessere Lesbarkeit: rote Überschriften-Zeilen, graue Texte und Preis-Buttons der Produkt-Szenen haben jetzt genug Kontrast. Tastatur-Fokus ist deutlich sichtbar.
+  - Preise größer: 15 px auf Produktkarten, 22 px fett auf der Produktseite. Hinweis „inkl. MwSt.“ 13 px statt 12 px.
+  - „Jetzt zum Checkout“ ist jetzt ein umrandeter Zweitbutton, damit er nicht mit „In den Warenkorb“ konkurriert. Im Warenkorb steht „Zur Kasse“ statt „Auschecken“, „an der Kasse“ statt „beim Checkout“.
+  - Größere Tipp-Flächen: Bild-Punkte am Produktfoto, Link „Versandkosten“, Button „Filtern“.
+  - „Jetzt geöffnet / geschlossen“ rechnet immer mit deutscher Zeit, auch wenn die Uhr des Besuchers anders eingestellt ist.
+  - Coaching-Kacheln auf kleinen Handys ohne hässliche Silbentrennung.
+  - Oat'n Whey: Erdbeer-Bild und „Erdbeere“ entfernt (nicht lieferbar), Foto wechselt jetzt mit der Geschmacksauswahl.
+- [ ] **Shopname ändern** (wichtigster Punkt aus dem Design-Check): In jedem Browser-Tab und bei Google steht noch „Mein Shop“. Admin → Einstellungen → Allgemein → Shopname „Eiweissdealer24“. [Tim]
+- [ ] **Varianten-Fotos zuordnen:** Bei fast allen Produkten mit mehreren Geschmäckern ist kein Foto der Variante zugeordnet. Folge: Beim Wechsel des Geschmacks bleibt das erste Bild stehen. Lässt sich teilweise automatisch zuordnen (Dateiname „chocolate“ → Schokolade usw.). [Claude, nach OK]
+- [ ] **Filter in Kategorien:** Bisher nur „Verfügbarkeit“ und „Preis“. Hersteller, Produktart (Whey, Isolat, Vegan) und Geschmack als Filter in der App „Search & Discovery“ einschalten. [Tim, 5 Minuten]
+- [ ] **Sortierung in Kategorien:** Standard ist „A–Z“, dadurch stehen ausverkaufte Produkte oft oben. Besser „Bestseller“. [Claude, nach OK]
+- [ ] **Offene Design-Ideen (Entscheidung Mario/Tim):** Startseite kürzen (Handy ca. 19 Bildschirme lang, Ziel-Kacheln erst nach 11), Hauptmenü von 10 auf ca. 5 Punkte bündeln, Einzeiler im Hero („Sportnahrung, Eigenmarke & Coaching aus Rostock – seit 2007, online oder im Laden abholen“), Abholung im Laden und Beratungstelefon direkt auf jeder Produktseite, Kontaktseite mit Adresse/Öffnungszeiten, „Überraschung ab 100 €“ konkret benennen.
 - [x] **404-Seite** und leere Kategorien prüfen. [Claude] ✅ Erledigt: mit Button und Produktempfehlungen.
 
 ## 6. Mit Mario klären (Fragen gesammelt für ein Gespräch)
