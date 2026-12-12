@@ -14,6 +14,7 @@ import {
   readBody,
 } from "../lib/shared.mjs";
 import { FEEDBACK_SCHEMA, FEEDBACK_SYSTEM, feedbackUserPrompt } from "../lib/prompts.mjs";
+import { buildScenario, cleanScenario } from "../lib/scenarios.mjs";
 
 export default async (req) => {
   if (req.method !== "POST") return json({ error: "Nur POST erlaubt." }, 405);
@@ -30,6 +31,7 @@ export default async (req) => {
     return json({ error: "Du hast in diesem Gespräch noch nichts gesagt." }, 400);
   }
   const outcome = typeof body?.outcome === "string" ? body.outcome : null;
+  const details = buildScenario(cleanScenario(body?.scenario), profile.stimme);
 
   let stream;
   try {
@@ -44,7 +46,7 @@ export default async (req) => {
       },
       system: FEEDBACK_SYSTEM,
       messages: [
-        { role: "user", content: feedbackUserPrompt(profile, difficulty, messages, outcome) },
+        { role: "user", content: feedbackUserPrompt(profile, difficulty, messages, outcome, details) },
       ],
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",

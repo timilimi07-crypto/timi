@@ -5,6 +5,8 @@
 //   ELEVENLABS_API_KEY       Pflicht, sonst nutzt die App die Browser-Stimme
 //   ELEVENLABS_VOICE_MALE    optional: Stimmen-ID für Männer
 //   ELEVENLABS_VOICE_FEMALE  optional: Stimmen-ID für Frauen
+//   ELEVENLABS_VOICE_MALE2   optional: zweite Männerstimme (z. B. Vorzimmer)
+//   ELEVENLABS_VOICE_FEMALE2 optional: zweite Frauenstimme (z. B. Vorzimmer)
 //   ELEVENLABS_MODEL         optional: Modell (Standard: eleven_multilingual_v2)
 import { LIMITS, checkPassword, json, readBody } from "../lib/shared.mjs";
 
@@ -12,6 +14,14 @@ import { LIMITS, checkPassword, json, readBody } from "../lib/shared.mjs";
 const DEFAULT_VOICES = {
   m: "JBFqnCBsd6RMkjVDRZzb", // George: ruhig, etwas älter
   w: "EXAVITQu4vr4xnSDxMaL", // Sarah: freundlich, klar
+  m2: "nPczCjzI2devNBz1zQrb", // Brian: zweite Männerstimme
+  w2: "FGY2WhTYpPnrIDTdsKH5", // Laura: zweite Frauenstimme
+};
+const VOICE_ENV = {
+  m: "ELEVENLABS_VOICE_MALE",
+  w: "ELEVENLABS_VOICE_FEMALE",
+  m2: "ELEVENLABS_VOICE_MALE2",
+  w2: "ELEVENLABS_VOICE_FEMALE2",
 };
 const DEFAULT_MODEL = "eleven_multilingual_v2";
 
@@ -52,11 +62,9 @@ export default async (req) => {
   const body = await readBody(req);
   const text = String(body?.text ?? "").trim().slice(0, LIMITS.ttsMaxChars);
   if (!text) return json({ error: "Kein Text." }, 400);
-  const gender = body?.gender === "w" ? "w" : "m";
-
-  const voiceId =
-    (gender === "w" ? process.env.ELEVENLABS_VOICE_FEMALE : process.env.ELEVENLABS_VOICE_MALE) ||
-    DEFAULT_VOICES[gender];
+  // "m", "w" oder die zweiten Stimmen "m2", "w2".
+  const gender = Object.hasOwn(VOICE_ENV, body?.gender) ? body.gender : "m";
+  const voiceFor = (g) => process.env[VOICE_ENV[g]] || DEFAULT_VOICES[g];
   const model = process.env.ELEVENLABS_MODEL || DEFAULT_MODEL;
 
   const payload = {
@@ -73,16 +81,24 @@ export default async (req) => {
   if (/v2_5/.test(model)) payload.language_code = "de";
 
   const base = process.env.ELEVENLABS_BASE_URL || "https://api.elevenlabs.io";
+  const request = (voiceId) =>
+    fetch(`${base}/v1/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_128`, {
+      method: "POST",
+      headers: { "xi-api-key": key, "content-type": "application/json", accept: "audio/mpeg" },
+      body: JSON.stringify(payload),
+    });
+
   let res;
   try {
-    res = await fetch(
-      `${base}/v1/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_128`,
-      {
-        method: "POST",
-        headers: { "xi-api-key": key, "content-type": "application/json", accept: "audio/mpeg" },
-        body: JSON.stringify(payload),
-      },
-    );
+    res = await request(voiceFor(gender));
+    // Zweite Stimme nicht verfügbar: dann die normale Stimme nehmen.
+    if (!res.ok && gender.length === 2 && (res.status === 400 || res.status === 404)) {
+      const detail = (await res.clone().json().catch(() => null))?.detail;
+      if (res.status === 404 || detail?.status === "voice_not_found") {
+        console.error("Zweite Stimme nicht gefunden, nehme Standardstimme:", gender);
+        res = await request(voiceFor(gender[0]));
+      }
+    }
   } catch (error) {
     console.error("ElevenLabs nicht erreichbar:", error);
     return json({ error: "ElevenLabs ist nicht erreichbar.", code: "other" }, 502);

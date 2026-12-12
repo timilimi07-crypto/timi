@@ -11,6 +11,8 @@ export const canSpeak = "speechSynthesis" in window;
 
 // So lange Stille (in ms), dann gilt dein Satz als fertig und wird abgeschickt.
 const SILENCE_MS = 1800;
+// Wörter, die du am Stück sagen kannst, bevor dich jemand unterbricht.
+export const countWords = (text) => (String(text).match(/[\p{L}\p{N}]+/gu) || []).length;
 
 export class Listener {
   constructor({ onInterim, onFinal, onState, onError }) {
@@ -22,7 +24,8 @@ export class Listener {
     this.active = false;
   }
 
-  start() {
+  // silenceMs: nach so viel Stille wird abgeschickt (Anrufbeantworter: länger).
+  start({ silenceMs = SILENCE_MS } = {}) {
     if (!canListen || this.active) return;
     const rec = new Recognition();
     rec.lang = "de-DE";
@@ -31,11 +34,12 @@ export class Listener {
     rec.maxAlternatives = 1;
 
     let finalText = "";
+    let latest = ""; // zuletzt Gehörtes, auch wenn noch nicht endgültig
     let silenceTimer = null;
     let aborted = false;
     const resetSilence = () => {
       clearTimeout(silenceTimer);
-      silenceTimer = setTimeout(() => rec.stop(), SILENCE_MS);
+      silenceTimer = setTimeout(() => rec.stop(), silenceMs);
     };
 
     rec.onresult = (event) => {
@@ -45,7 +49,8 @@ export class Listener {
         if (result.isFinal) finalText += result[0].transcript + " ";
         else interim += result[0].transcript;
       }
-      this.onInterim?.((finalText + interim).trim());
+      latest = (finalText + interim).trim();
+      this.onInterim?.(latest);
       resetSilence();
     };
     rec.onerror = (event) => {
@@ -57,7 +62,8 @@ export class Listener {
       this.active = false;
       this.rec = null;
       this.onState?.(false);
-      const text = finalText.trim();
+      // Beim Abbrechen mitten im Satz ist das letzte Stück evtl. noch nicht endgültig.
+      const text = finalText.trim().length >= latest.length ? finalText.trim() : latest;
       if (!aborted && text) this.onFinal?.(text);
       else this.onInterim?.("");
     };
@@ -273,4 +279,24 @@ export async function ring(times = 2, isCancelled = () => false) {
     osc.stop(t + 1.1);
     await new Promise((r) => setTimeout(r, i < times - 1 ? 2200 : 1300));
   }
+}
+
+// Piepton des Anrufbeantworters: Jetzt kannst du sprechen.
+export async function beep() {
+  try {
+    await getAudioContext();
+  } catch {
+    return;
+  }
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.frequency.value = 1000;
+  gain.gain.value = 0;
+  osc.connect(gain).connect(audioCtx.destination);
+  const t = audioCtx.currentTime;
+  gain.gain.setTargetAtTime(0.1, t, 0.005);
+  gain.gain.setTargetAtTime(0, t + 0.5, 0.005);
+  osc.start(t);
+  osc.stop(t + 0.6);
+  await new Promise((r) => setTimeout(r, 700));
 }

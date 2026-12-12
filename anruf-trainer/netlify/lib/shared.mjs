@@ -80,6 +80,7 @@ export function cleanProfile(p) {
     ansprechpartner: clip(p.ansprechpartner, 200),
     problem: clip(p.problem, max),
     charakter: clip(p.charakter, max),
+    stimme: p.stimme === "w" ? "w" : "m",
   };
   if (!profile.name || !profile.problem || !profile.charakter) return null;
   return profile;

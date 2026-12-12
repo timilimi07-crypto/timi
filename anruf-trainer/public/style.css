@@ -197,6 +197,8 @@ label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3r
 .difficulty button.selected[data-level="leicht"] { border-color: var(--good); background: var(--good-soft); }
 .difficulty button.selected[data-level="mittel"] { border-color: var(--warn); background: var(--warn-soft); }
 .difficulty button.selected[data-level="schwer"] { border-color: var(--bad); background: var(--bad-soft); }
+.situation button.selected { border-color: var(--accent); background: var(--accent-soft); }
+.situation-badge { background: var(--accent-soft); color: var(--accent); }
 
 .profile-grid {
   display: grid;
@@ -309,6 +311,10 @@ label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3r
 .bubble.owner { background: var(--bg); align-self: flex-start; border-bottom-left-radius: 4px; }
 .bubble.me { background: var(--accent); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
 .bubble.interim { opacity: 0.6; font-style: italic; }
+.bubble.owner.vorzimmer { background: #eef2e8; }
+.bubble.owner.band { background: #f1ecf7; font-style: italic; }
+.cut-tag { display: inline-block; margin-left: 0.4rem; padding: 0 0.4rem; border-radius: 6px; background: rgba(255, 255, 255, 0.25); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.backstage { background: var(--bg); border-radius: 10px; padding: 0.75rem 1rem; }
 .bubble.system { align-self: center; background: transparent; color: var(--muted); font-size: 0.875rem; text-align: center; }
 .typing span { display: inline-block; width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: var(--muted); animation: blink 1.2s infinite; }
 .typing span:nth-child(2) { animation-delay: 0.2s; }
@@ -411,6 +417,7 @@ dialog form { padding: 1.5rem; }
   display: grid; place-items: center;
 }
 .cheat .say { margin: 0.5rem 0; font-style: normal; }
+.cheat h3 { margin: 1.25rem 0 0.25rem; }
 .cheat table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .cheat th, .cheat td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .cheat th { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }

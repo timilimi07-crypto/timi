@@ -53,10 +53,12 @@
         <div class="page-head">
           <div>
             <h1>Wen rufst du an?</h1>
-            <p class="muted">Wähle die Schwierigkeit und eine Firma. Die KI spielt den Inhaber.</p>
+            <p class="muted">Wähle Schwierigkeit, Situation und eine Firma. Die KI spielt den Inhaber.</p>
           </div>
         </div>
         <div class="difficulty" id="difficulty"></div>
+        <div class="section-title"><h2>Situation</h2></div>
+        <div class="difficulty situation" id="situation"></div>
         <div class="section-title"><h2>Firmen</h2></div>
         <div class="profile-grid" id="profile-grid"></div>
       </section>
@@ -79,7 +81,7 @@
             <div class="avatar" id="call-avatar"></div>
             <h2 id="call-name"></h2>
             <div class="small muted" id="call-meta"></div>
-            <div style="margin: 0.5rem 0"><span class="badge" id="call-difficulty"></span></div>
+            <div style="margin: 0.5rem 0"><span class="badge" id="call-difficulty"></span> <span class="badge situation-badge" id="call-situation"></span></div>
             <div class="call-status" id="call-status"></div>
             <div class="call-timer" id="call-timer">00:00</div>
             <button class="mic-btn" id="mic-btn" type="button" aria-label="Sprechen">

@@ -1,15 +1,56 @@
 // Hauptlogik der App: Anmeldung, Firmenauswahl, Gespräch, Auswertung.
 
-import { DEFAULT_PROFILES, DIFFICULTIES } from "./profiles.js";
+import { DEFAULT_PROFILES, DIFFICULTIES, RANDOM_WEIGHTS, SITUATIONS } from "./profiles.js";
 import { ApiError, apiJson, clearPassword, fetchSpeech, getPassword, setPassword, streamFeedback } from "./api.js";
-import { $, OUTCOME_TEXT, esc, formatTime, initials, renderFeedback, scoreClass } from "./ui.js";
+import {
+  $,
+  CUT_OFF,
+  HANDOVER,
+  OUTCOME_TEXT,
+  bubblesHtml,
+  esc,
+  firstSpeaker,
+  formatTime,
+  initials,
+  renderFeedback,
+  scoreClass,
+  situationName,
+  toBubbles,
+} from "./ui.js";
 import { addHistoryEntry, clearHistory, deleteCustomProfile, deleteHistoryEntry, loadCustomProfiles, loadHistory, saveCustomProfile } from "./storage.js";
-import { Listener, canListen, canSpeak, germanVoices, onVoicesReady, pickVoice, playAudio, ring, speak, stopSpeaking } from "./speech.js";
+import {
+  Listener,
+  beep,
+  canListen,
+  canSpeak,
+  countWords,
+  germanVoices,
+  onVoicesReady,
+  pickVoice,
+  playAudio,
+  ring,
+  speak,
+  stopSpeaking,
+} from "./speech.js";
+
+// Nach so vielen Wörtern am Stück fällt dir der Inhaber ins Wort.
+const CUT_WORDS = { leicht: 90, mittel: 65, schwer: 45 };
+// Auf dem Anrufbeantworter darf man länger nachdenken, bevor die Aufnahme endet.
+const VOICEMAIL_SILENCE_MS = 4000;
 
 // ---------- Zustand ----------
 const state = {
   difficulty: localStorage.getItem("anruf-trainer.difficulty") || "mittel",
+  situation: localStorage.getItem("anruf-trainer.situation") || "zufall",
   profile: null,
+  scenario: null, // { typ, seed, vorgeschichte } dieses Anrufs
+  surprise: false, // Situation wurde ausgewürfelt
+  cast: null, // wer mit welcher Stimme spricht (kommt vom Server)
+  backstage: [], // Laune, Hauptbedenken … (für die Auswertung)
+  speaker: { key: "inhaber", label: "Inhaber" }, // wer gerade am anderen Ende ist
+  recording: false, // Anrufbeantworter nimmt auf
+  hangupAfter: false, // nach der Nachricht direkt auswerten
+  cutPending: false, // du wirst gerade unterbrochen
   messages: [], // { role: "assistant" | "user", content }
   outcome: null,
   ended: false,
@@ -111,6 +152,15 @@ function renderHome() {
     )
     .join("");
 
+  $("#situation").innerHTML = Object.entries(SITUATIONS)
+    .map(
+      ([key, d]) => `
+      <button type="button" data-situation="${key}" class="${key === state.situation ? "selected" : ""}">
+        <strong>${esc(d.label)}</strong><span>${esc(d.hint)}</span>
+      </button>`,
+    )
+    .join("");
+
   $("#profile-grid").innerHTML = allProfiles()
     .map(
       (p) => `
@@ -147,6 +197,14 @@ $("#difficulty").addEventListener("click", (event) => {
   if (!button) return;
   state.difficulty = button.dataset.level;
   localStorage.setItem("anruf-trainer.difficulty", state.difficulty);
+  renderHome();
+});
+
+$("#situation").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-situation]");
+  if (!button) return;
+  state.situation = button.dataset.situation;
+  localStorage.setItem("anruf-trainer.situation", state.situation);
   renderHome();
 });
 
@@ -198,8 +256,8 @@ $("#profile-cancel").addEventListener("click", () => $("#profile-dialog").close(
 
 // ---------- Gespräch ----------
 function profileForApi(p) {
-  const { name, branche, ort, ansprechpartner, problem, charakter } = p;
-  return { name, branche, ort, ansprechpartner, problem, charakter };
+  const { name, branche, ort, ansprechpartner, problem, charakter, stimme } = p;
+  return { name, branche, ort, ansprechpartner, problem, charakter, stimme };
 }
 
 function setStatus(text) {
@@ -209,16 +267,10 @@ function setStatus(text) {
 function renderChat({ typing = false, note = "" } = {}) {
   const log = $("#chat-log");
   let html = `<div class="bubble system">📞 Du rufst bei ${esc(state.profile.name)} an …</div>`;
-  html += state.messages
-    .map(
-      (m) =>
-        `<div class="bubble ${m.role === "user" ? "me" : "owner"}"><span class="who">${
-          m.role === "user" ? "Du" : "Inhaber"
-        }</span>${esc(m.content)}</div>`,
-    )
-    .join("");
+  html += bubblesHtml(toBubbles(state.messages, state.scenario, state.cast));
+  if (state.recording) html += `<div class="bubble system">🔴 Piep. Die Aufnahme läuft.</div>`;
   if (state.interim) html += `<div class="bubble me interim"><span class="who">Du (spricht …)</span>${esc(state.interim)}</div>`;
-  if (typing) html += `<div class="bubble owner typing" aria-label="Inhaber antwortet"><span></span><span></span><span></span></div>`;
+  if (typing) html += `<div class="bubble owner typing" aria-label="Antwort kommt"><span></span><span></span><span></span></div>`;
   if (note) html += note;
   log.innerHTML = html;
   log.scrollTop = log.scrollHeight;
@@ -245,12 +297,30 @@ const listener = new Listener({
   onInterim: (text) => {
     state.interim = text;
     if (state.profile) renderChat();
+    // Zu lange am Stück geredet: Der Inhaber fällt dir ins Wort.
+    if (!state.recording && !state.cutPending && listener.active && countWords(text) > CUT_WORDS[state.difficulty]) {
+      state.cutPending = true;
+      listener.stop();
+    }
   },
   onFinal: (text) => {
     state.interim = "";
-    sendUserText(text);
+    const cut = state.cutPending;
+    state.cutPending = false;
+    sendUserText(text, { cut });
   },
-  onState: () => updateMic(),
+  onState: (active) => {
+    if (active) state.cutPending = false;
+    updateMic();
+    // Auflegen während der Aufnahme, aber nichts gesagt.
+    if (!active && state.hangupAfter) {
+      setTimeout(() => {
+        if (!state.hangupAfter) return;
+        state.hangupAfter = false;
+        alert("Du hast noch nichts aufs Band gesprochen.");
+      }, 0);
+    }
+  },
   onError: (error) => {
     micError = MIC_ERRORS[error] || `Spracherkennung: ${error}`;
     updateMic();
@@ -267,18 +337,27 @@ function updateMic() {
     hint.textContent = "Spracheingabe gibt es nur in Google Chrome. Du kannst unten tippen.";
     return;
   }
+  const who =
+    state.speaker.key !== "inhaber" ? state.speaker.label : state.speaker.label === "Inhaberin" ? "Die Inhaberin" : "Der Inhaber";
   if (state.ended) {
     btn.disabled = true;
     hint.textContent = "Gespräch beendet.";
+  } else if (listener.active && state.recording) {
+    btn.disabled = false;
+    hint.textContent = "Aufnahme läuft … Sprich deine Nachricht. Klick aufs Mikrofon, wenn du fertig bist.";
   } else if (listener.active) {
     btn.disabled = false;
     hint.textContent = "Ich höre zu … Wenn du eine kurze Pause machst, wird abgeschickt.";
   } else if (state.speaking) {
     btn.disabled = false;
-    hint.textContent = "Der Inhaber spricht. Klick, um ihn zu unterbrechen.";
+    hint.textContent =
+      state.speaker.key === "band" ? "Die Ansage läuft …" : `${who} spricht. Klick, um zu unterbrechen.`;
   } else if (state.busy) {
     btn.disabled = true;
-    hint.textContent = "Der Inhaber überlegt …";
+    hint.textContent = state.messages.length === 0 ? "Es klingelt …" : `${who} überlegt …`;
+  } else if (state.recording) {
+    btn.disabled = false;
+    hint.textContent = micError || "Klick aufs Mikrofon und sprich deine Nachricht aufs Band.";
   } else {
     btn.disabled = false;
     hint.textContent = micError || "Klick aufs Mikrofon und sprich.";
@@ -291,9 +370,9 @@ $("#mic-btn").addEventListener("click", () => {
     listener.stop(); // sofort abschicken
   } else if (state.speaking) {
     interruptSpeech();
-    listener.start();
+    listen();
   } else if (!state.busy && !state.ended) {
-    listener.start();
+    listen();
   }
   updateMic();
 });
@@ -353,29 +432,30 @@ $("#phone-sound").addEventListener("change", (event) => {
 });
 
 const useRealVoice = () => settings.voiceOn && !settings.voiceName && realVoiceAvailable !== false;
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // Holt die echte Stimme schon, bevor sie gebraucht wird (z. B. während es klingelt).
-function startSpeechFetch(text) {
+// voice: "m", "w" oder die zweiten Stimmen "m2", "w2".
+function startSpeechFetch(text, voice) {
   const controller = new AbortController();
-  const gender = state.profile.stimme === "w" ? "w" : "m";
-  const promise = fetchSpeech(text, gender, controller.signal);
+  const promise = fetchSpeech(text, voice, controller.signal);
   promise.catch(() => {}); // Fehler werden später behandelt
   return { promise, controller };
 }
 
-let pendingSpeech = null;
+const pendingSpeech = new Set();
 
 // Bricht die laufende Sprachausgabe ab (auch eine, die noch geladen wird).
 function interruptSpeech() {
-  pendingSpeech?.controller.abort();
-  pendingSpeech = null;
+  for (const pending of pendingSpeech) pending.controller.abort();
+  pendingSpeech.clear();
   stopSpeaking();
   state.speaking = false;
 }
 
 // Spricht mit der echten Stimme. Gibt false zurück, wenn die Browser-Stimme einspringen soll.
 async function speakReal(pending, callId) {
-  pendingSpeech = pending;
+  pendingSpeech.add(pending);
   try {
     const audio = await pending.promise;
     if (callId !== state.callId || !state.speaking) return true;
@@ -396,37 +476,124 @@ async function speakReal(pending, callId) {
     updateVoiceNote();
     return false;
   } finally {
-    if (pendingSpeech === pending) pendingSpeech = null;
+    pendingSpeech.delete(pending);
   }
 }
 
-// Inhaber spricht die Antwort. Danach (falls eingeschaltet) wieder zuhören.
-async function sayAndListen(text, callId, pending = null) {
+// Mit welcher Stimme spricht wer?
+function voiceFor(speakerKey) {
+  if (speakerKey === "vorzimmer") return state.cast?.vorzimmer?.voice || "w";
+  return state.cast?.inhaber?.voice || (state.profile.stimme === "w" ? "w" : "m");
+}
+
+// Zerlegt eine Antwort in Teile mit Sprecher. Beim Durchstellen sind es zwei.
+function replyParts(reply) {
+  const parts = [];
+  reply.split(HANDOVER).forEach((text, i) => {
+    if (i > 0) state.speaker = { key: "inhaber", label: state.cast?.inhaber?.label || "Inhaber" };
+    if (text.trim()) parts.push({ text: text.trim(), voice: voiceFor(state.speaker.key) });
+  });
+  return parts;
+}
+
+function updateCallStatus() {
+  if (state.ended) return;
+  if (state.recording) return setStatus("Aufnahme läuft");
+  const { key, label } = state.speaker;
+  setStatus(key === "vorzimmer" ? `Am Telefon: ${label}` : key === "band" ? "Anrufbeantworter" : `Im Gespräch mit ${label === "Inhaberin" ? "der Inhaberin" : "dem Inhaber"}`);
+}
+
+// Zuhören starten (auf dem Anrufbeantworter mit längerer Pause).
+function listen() {
+  listener.start(state.recording ? { silenceMs: VOICEMAIL_SILENCE_MS } : {});
+}
+
+// Die Gegenseite spricht ihre Antwort. Danach (falls eingeschaltet) wieder zuhören.
+async function sayAndListen(parts, callId, pendings = []) {
   if (settings.voiceOn) {
     state.speaking = true;
     updateMic();
-    let done = false;
-    if (useRealVoice()) done = await speakReal(pending || startSpeechFetch(text), callId);
-    else pending?.controller.abort();
-    if (callId !== state.callId) return;
-    if (!done && state.speaking && canSpeak) {
-      const { voice, pitch } = pickVoice(state.profile.stimme, settings.voiceName);
-      await speak(text, { voice, pitch });
+    for (let i = 0; i < parts.length; i++) {
+      if (i > 0) {
+        setStatus("Wird durchgestellt …");
+        await wait(1200);
+        if (callId !== state.callId) return;
+        updateCallStatus();
+      }
+      if (callId !== state.callId || !state.speaking) break;
+      const part = parts[i];
+      let done = false;
+      if (useRealVoice()) done = await speakReal(pendings[i] || startSpeechFetch(part.text, part.voice), callId);
       if (callId !== state.callId) return;
+      if (!done && state.speaking && canSpeak) {
+        const { voice, pitch } = pickVoice(part.voice[0], settings.voiceName);
+        // Zweite Stimme im Browser: etwas andere Tonhöhe, damit man sie unterscheidet.
+        await speak(part.text, { voice, pitch: part.voice.length > 1 ? pitch * 1.15 : pitch });
+        if (callId !== state.callId) return;
+      }
     }
     state.speaking = false;
     updateMic();
   }
-  if (callId === state.callId && settings.autoListen && !state.ended && !state.busy && !listener.active) {
-    listener.start();
+  for (const pending of pendings) pending?.controller.abort(); // nicht mehr gebrauchte Stimmen
+  if (callId !== state.callId || state.ended) return;
+  // Anrufbeantworter: nach der Ansage kommt der Piepton.
+  if (state.scenario.typ === "anrufbeantworter" && !state.messages.some((m) => m.role === "user")) {
+    startRecording(callId);
+    return;
   }
+  if (settings.autoListen && !state.busy && !listener.active) listen();
+}
+
+async function startRecording(callId) {
+  await beep();
+  if (callId !== state.callId || state.ended) return;
+  state.recording = true;
+  updateCallStatus();
+  $("#hangup-btn").textContent = "Nachricht beenden & auswerten";
+  renderChat();
+  updateMic();
+  if (settings.autoListen && canListen) listen();
+  else $("#chat-input").focus();
 }
 
 // ----- Ablauf des Anrufs -----
-function startCall(profile) {
+
+// Würfelt eine Situation aus (Gewichte in profiles.js).
+function randomSituation() {
+  const entries = Object.entries(RANDOM_WEIGHTS);
+  let r = Math.random() * entries.reduce((sum, [, w]) => sum + w, 0);
+  for (const [key, weight] of entries) {
+    r -= weight;
+    if (r < 0) return key;
+  }
+  return "direkt";
+}
+
+// options.typ: Situation ("zufall" = auswürfeln). Ohne Angabe gilt die Auswahl auf der Startseite.
+// options.vorgeschichte: was beim ersten Anruf passiert ist (für den zweiten Anruf).
+function startCall(profile, { typ = "", vorgeschichte = "" } = {}) {
   stopCall();
   const callId = ++state.callId;
-  Object.assign(state, { profile, messages: [], outcome: null, ended: false, busy: false, interim: "" });
+  const wanted = typ || state.situation;
+  const chosen = wanted === "zufall" || !SITUATIONS[wanted] ? randomSituation() : wanted;
+  const scenario = { typ: chosen, seed: Math.floor(Math.random() * 2 ** 31), vorgeschichte };
+  Object.assign(state, {
+    profile,
+    scenario,
+    surprise: wanted === "zufall",
+    cast: null,
+    backstage: [],
+    speaker: firstSpeaker(scenario, null),
+    messages: [],
+    outcome: null,
+    ended: false,
+    busy: false,
+    interim: "",
+    recording: false,
+    hangupAfter: false,
+    cutPending: false,
+  });
   micError = "";
   $("#call-avatar").textContent = initials(profile.name);
   $("#call-name").textContent = profile.name;
@@ -434,6 +601,7 @@ function startCall(profile) {
   const badge = $("#call-difficulty");
   badge.className = `badge ${state.difficulty}`;
   badge.textContent = DIFFICULTIES[state.difficulty].label;
+  $("#call-situation").textContent = state.surprise ? "Situation: Überraschung" : situationName(scenario);
   $("#outcome-slot").innerHTML = "";
   $("#hangup-btn").textContent = "Auflegen & auswerten";
   location.hash = "#/anruf";
@@ -448,7 +616,9 @@ function startCall(profile) {
   setStatus("Es klingelt …");
   renderChat();
   // Freizeichen abspielen, während die KI schon die Begrüßung vorbereitet.
-  const ringing = ring(2, () => callId !== state.callId);
+  // Beim Anrufbeantworter klingelt es länger, sonst mal kürzer, mal länger.
+  const rings = chosen === "anrufbeantworter" ? 5 : 1 + Math.floor(Math.random() * 3);
+  const ringing = ring(rings, () => callId !== state.callId);
   requestReply({ waitFor: ringing });
 }
 
@@ -473,23 +643,29 @@ async function requestReply({ waitFor = null } = {}) {
     const data = await apiJson("/api/chat", {
       profile: profileForApi(state.profile),
       difficulty: state.difficulty,
+      scenario: state.scenario,
       messages: state.messages,
     });
+    if (callId !== state.callId) return;
+    if (data.cast) state.cast = data.cast;
+    if (data.backstage) state.backstage = data.backstage;
+    if (state.messages.length === 0) state.speaker = firstSpeaker(state.scenario, state.cast);
+    const parts = replyParts(data.reply);
     // Echte Stimme schon laden, während es noch klingelt.
-    const pending = useRealVoice() ? startSpeechFetch(data.reply) : null;
+    const pendings = useRealVoice() ? parts.map((part) => startSpeechFetch(part.text, part.voice)) : [];
     if (waitFor) await waitFor;
     if (callId !== state.callId) {
-      pending?.controller.abort();
+      for (const pending of pendings) pending.controller.abort();
       return;
     }
     state.messages.push({ role: "assistant", content: data.reply });
     state.busy = false;
     renderChat();
-    setStatus("Im Gespräch");
+    updateCallStatus();
     if (data.outcome) endByOwner(data.outcome);
     updateInputs();
     if (!settings.voiceOn && !state.ended) $("#chat-input").focus();
-    sayAndListen(data.reply, callId, pending);
+    sayAndListen(parts, callId, pendings);
   } catch (error) {
     if (callId !== state.callId) return;
     state.busy = false;
@@ -506,13 +682,26 @@ $("#chat-log").addEventListener("click", (event) => {
   if (event.target.closest("[data-retry]")) requestReply();
 });
 
-function sendUserText(text) {
+// cut: Du wurdest unterbrochen, weil du zu lange am Stück geredet hast.
+function sendUserText(text, { cut = false } = {}) {
   const content = text.trim();
   if (!content || state.busy || state.ended) return;
   if (listener.active) listener.abort();
   interruptSpeech();
   state.interim = "";
-  state.messages.push({ role: "user", content });
+  state.messages.push({ role: "user", content: cut ? `${content} ${CUT_OFF}` : content });
+  // Anrufbeantworter: Nach deiner Nachricht ist der Anruf vorbei.
+  if (state.recording) {
+    state.recording = false;
+    renderChat();
+    endByOwner("nachricht");
+    if (state.hangupAfter) {
+      state.hangupAfter = false;
+      stopCall();
+      showFeedback();
+    }
+    return;
+  }
   renderChat();
   requestReply();
 }
@@ -524,9 +713,11 @@ $("#chat-form").addEventListener("submit", (event) => {
   input.value = "";
 });
 
-// Der Inhaber hat das Gespräch beendet (aufgelegt, Termin, Entwurf, Angebot).
+// Das Gespräch ist von der anderen Seite aus vorbei (aufgelegt, Termin, Entwurf …)
+// oder deine Nachricht auf dem Anrufbeantworter ist fertig.
 function endByOwner(outcome) {
   state.ended = true;
+  state.recording = false;
   state.outcome = outcome;
   stopTimer();
   listener.abort();
@@ -548,6 +739,12 @@ $("#outcome-slot").addEventListener("click", (event) => {
 });
 
 $("#hangup-btn").addEventListener("click", () => {
+  // Während der Aufnahme: erst das Gesagte abschicken, dann auswerten.
+  if (state.recording && listener.active) {
+    state.hangupAfter = true;
+    listener.stop();
+    return;
+  }
   if (!state.messages.some((m) => m.role === "user")) {
     alert("Sag erst etwas, bevor du auflegst. Sonst gibt es nichts auszuwerten.");
     return;
@@ -572,6 +769,10 @@ async function showFeedback() {
   const call = {
     profile: state.profile,
     difficulty: state.difficulty,
+    scenario: state.scenario,
+    surprise: state.surprise,
+    cast: state.cast,
+    backstage: state.backstage,
     messages: [...state.messages],
     outcome: state.outcome,
     duration: Math.round((Date.now() - state.startedAt) / 1000),
@@ -589,6 +790,7 @@ async function showFeedback() {
       {
         profile: profileForApi(call.profile),
         difficulty: call.difficulty,
+        scenario: call.scenario,
         messages: call.messages,
         outcome: call.outcome,
       },
@@ -610,10 +812,7 @@ async function showFeedback() {
         <a class="btn" href="#/">Zur Startseite</a>
       </div>`;
     root._retry = () => {
-      state.profile = call.profile;
-      state.difficulty = call.difficulty;
-      state.messages = call.messages;
-      state.outcome = call.outcome;
+      Object.assign(state, call);
       showFeedback();
     };
   }
@@ -623,19 +822,60 @@ $("#feedback-root").addEventListener("click", (event) => {
   const action = event.target.closest("[data-action]")?.dataset.action;
   const root = $("#feedback-root");
   if (action === "feedback-retry") root._retry?.();
-  if (action === "retry" && root._entry) {
+  if ((action === "retry" || action === "followup") && root._entry) {
     // Aktuelle Fassung des Profils nehmen, falls es inzwischen bearbeitet wurde.
     const entry = root._entry;
     const profile = allProfiles().find((p) => p.id === entry.profile.id) || entry.profile;
     state.difficulty = entry.difficulty;
     localStorage.setItem("anruf-trainer.difficulty", state.difficulty);
-    startCall(profile);
+    if (action === "followup") {
+      startCall(profile, followUp(entry));
+    } else {
+      // Gleiche Situation nochmal (bei „Zufall“ wird neu gewürfelt).
+      const typ = entry.surprise ? "zufall" : entry.scenario?.typ || "direkt";
+      startCall(profile, { typ, vorgeschichte: entry.scenario?.vorgeschichte || "" });
+    }
   }
   if (action === "delete-entry" && root._entry && confirm("Dieses Gespräch aus dem Verlauf löschen?")) {
     deleteHistoryEntry(root._entry.id);
     location.hash = "#/verlauf";
   }
 });
+
+// Zweiter Anruf: Was beim ersten Anruf passiert ist, aus Sicht des Inhabers.
+function followUp(entry) {
+  switch (entry.outcome) {
+    case "angebot":
+      return {
+        typ: "nachfass",
+        vorgeschichte:
+          "Im ersten Anruf hast du um ein Angebot für eine neue Website gebeten. Das Angebot kam vor ein paar Tagen per Mail.",
+      };
+    case "rueckruf":
+      return {
+        typ: "direkt",
+        vorgeschichte:
+          "Beim ersten Anruf passte es nicht oder du warst nicht da. Es wurde vereinbart, dass die Firma noch einmal anruft. Das ist jetzt dieser Anruf.",
+      };
+    case "nachricht": {
+      const message = entry.messages
+        .filter((m) => m.role === "user")
+        .map((m) => m.content.replace(CUT_OFF, "").trim())
+        .join(" ")
+        .slice(0, 450);
+      return {
+        typ: "direkt",
+        vorgeschichte: `Vor zwei Tagen hat dir jemand diese Nachricht auf den Anrufbeantworter gesprochen: „${message}“ Du hast nicht zurückgerufen.`,
+      };
+    }
+    default:
+      return {
+        typ: "nachfass",
+        vorgeschichte:
+          "Im ersten Anruf hast du erlaubt, dass dir ein kostenloser Website-Entwurf geschickt wird. Der Entwurf kam vor ein paar Tagen per Mail.",
+      };
+  }
+}
 
 // ---------- Verlauf ----------
 function showHistoryEntry(entry) {
@@ -683,7 +923,7 @@ function renderHistory() {
     <div class="stats">
       <div class="card stat"><div class="num">${entries.length}</div><div class="label">Übungsgespräche</div></div>
       <div class="card stat"><div class="num">${avg(entries.slice(0, 5))}</div><div class="label">Durchschnittsnote (letzte 5)</div></div>
-      <div class="card stat"><div class="num">${Math.round((reached / entries.length) * 100)} %</div><div class="label">Ziel erreicht (Termin / Entwurf)</div></div>
+      <div class="card stat"><div class="num">${Math.round((reached / entries.length) * 100)} %</div><div class="label">Ziel erreicht</div></div>
     </div>
     ${notesChart(entries)}
     <div class="history-list">
@@ -694,7 +934,7 @@ function renderHistory() {
             <span class="mini-score ${scoreClass(note)}" style="background:${note >= 7 ? "var(--good)" : note >= 4 ? "#d98a00" : "var(--bad)"}">${note}</span>
             <span><strong>${esc(e.profile?.name)}</strong><br><span class="small muted">${esc(
               new Date(e.date).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }),
-            )} · ${formatTime(e.duration || 0)} Min.</span></span>
+            )} · ${formatTime(e.duration || 0)} Min. · ${esc(situationName(e.scenario))}</span></span>
             <span class="badge ${esc(e.difficulty)}">${esc(e.difficulty)}</span>
             <span class="small ${e.feedback?.ziel_erreicht ? "" : "muted"}">${e.feedback?.ziel_erreicht ? "✓ " : ""}${esc(e.feedback?.ergebnis)}</span>
           </button>`;

@@ -88,3 +88,16 @@ export const DIFFICULTIES = {
   mittel: { label: "Mittel", hint: "Skeptisch, ein paar Einwände" },
   schwer: { label: "Schwer", hint: "Genervt, will auflegen" },
 };
+
+// Anruf-Situationen. "zufall" würfelt bei jedem Anruf eine der ersten vier aus.
+export const SITUATIONS = {
+  zufall: { label: "Zufall", hint: "Wie im echten Leben: Du weißt vorher nicht, was passiert" },
+  direkt: { label: "Chef geht ran", hint: "Der Inhaber nimmt selbst ab" },
+  vorzimmer: { label: "Vorzimmer", hint: "Ehefrau, Büro oder Azubi geht ran" },
+  zeitpunkt: { label: "Schlechter Zeitpunkt", hint: "Der Inhaber hat gerade gar keine Zeit" },
+  anrufbeantworter: { label: "Anrufbeantworter", hint: "Keiner geht ran: Nachricht aufs Band" },
+  nachfass: { label: "Zweiter Anruf", hint: "Entwurf ist verschickt, jetzt geht es um den Auftrag" },
+};
+
+// Wie oft welche Situation bei "Zufall" vorkommt.
+export const RANDOM_WEIGHTS = { direkt: 35, vorzimmer: 25, zeitpunkt: 20, anrufbeantworter: 20 };

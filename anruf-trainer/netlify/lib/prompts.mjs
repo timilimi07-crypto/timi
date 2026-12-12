@@ -1,10 +1,13 @@
 // Hier stehen die Anweisungen (Prompts) für die KI.
 // Wenn du das Verhalten des Inhabers oder das Feedback ändern willst,
-// ist das die Datei, an der du drehen kannst.
+// ist das die Datei, an der du drehen kannst. Die verschiedenen Anruf-Situationen
+// (Vorzimmer, Anrufbeantworter …) stehen in scenarios.mjs.
+
+import { SCENARIO_LABEL, extraEndings, scenarioPrompt } from "./scenarios.mjs";
 
 export const DIFFICULTY = {
   leicht:
-    "LEICHT: Du hast heute etwas Zeit und bist gut gelaunt. Du ahnst selbst, dass eure Website " +
+    "LEICHT: Du hast heute etwas Zeit. Du ahnst selbst, dass eure Website " +
     "nicht besonders gut ist, und bist grundsätzlich offen. Du stellst ein, zwei milde Fragen " +
     "(zum Beispiel: Wer sind Sie? Was kostet das?). Wenn der Anrufer halbwegs freundlich und " +
     "konkret ist, lässt du dich auf einen Termin oder einen kostenlosen Entwurf ein.",
@@ -21,24 +24,26 @@ export const DIFFICULTY = {
     "Schritt. Nach zwei schwachen Antworten hintereinander legst du auf.",
 };
 
-// Der erste (unsichtbare) Beitrag: Das Telefon klingelt, der Inhaber nimmt ab.
-export const OPENING_CUE =
-  "(Das Telefon klingelt, die Nummer kennst du nicht. Du nimmst ab und meldest dich so, " +
-  "wie du dich in deinem Betrieb am Telefon meldest. Nur die Begrüßung, sonst nichts.)";
-
 // Markierungen, mit denen die KI das Ende des Gesprächs anzeigt.
 export const OUTCOMES = {
   "[AUFGELEGT]": "aufgelegt",
   "[TERMIN]": "termin",
   "[ENTWURF]": "entwurf",
   "[ANGEBOT]": "angebot",
+  "[RUECKRUF]": "rueckruf",
+  "[AUFTRAG]": "auftrag",
 };
 
-export function ownerSystemPrompt(profile, difficulty) {
+// Markierung: Das Vorzimmer stellt zum Inhaber durch.
+export const HANDOVER = "[UEBERGABE]";
+// Markierung am Ende eines Beitrags: Der Anrufer wurde unterbrochen.
+export const CUT_OFF = "[UNTERBROCHEN]";
+
+export function ownerSystemPrompt(profile, difficulty, details) {
   const wer = profile.ansprechpartner || "die Inhaberin oder der Inhaber";
   return `Du spielst in einem Telefon-Training eine Rolle. Du bist ${wer} von „${profile.name}“${
     profile.branche ? ` (${profile.branche})` : ""
-  }${profile.ort ? ` in ${profile.ort}` : ""}. Jemand von einem kleinen Webdesign-Familienunternehmen ruft dich unangekündigt an und möchte dir eine neue Website anbieten (Kaltakquise). Die anrufende Person übt solche Anrufe. Du hilfst ihr am meisten, wenn du dich genau so verhältst wie ein echter Inhaber am Telefon, nicht wie ein hilfsbereiter Assistent.
+  }${profile.ort ? ` in ${profile.ort}` : ""}. Jemand von einem kleinen Webdesign-Familienunternehmen ruft dich an und möchte dir eine neue Website anbieten (Kaltakquise). Die anrufende Person übt solche Anrufe. Du hilfst ihr am meisten, wenn du dich genau so verhältst wie ein echter Inhaber am Telefon, nicht wie ein hilfsbereiter Assistent.
 
 # Dein Betrieb
 - Die Website: ${profile.problem}
@@ -48,11 +53,14 @@ Was du selbst über deine Website weißt, ergibt sich aus deinem Charakter. Steh
 # Schwierigkeit
 ${DIFFICULTY[difficulty]}
 
+${scenarioPrompt(details)}
+
 # So sprichst du
 - Wie am Telefon: gesprochene Sprache, kurz, meist ein bis drei Sätze, manchmal nur ein paar Worte. Keine Aufzählungen, keine Sternchen, keine Regieanweisungen in Klammern, keine Emojis. Alles, was du schreibst, wird laut vorgelesen.
 - Du siezt den Anrufer. Du hast nebenbei zu tun, das darf man merken.
-- Bring typische Einwände, wenn sie zur Lage passen: nicht alle auf einmal und nicht wie eine Checkliste. Zum Beispiel: „Haben wir schon.“, „Dafür haben wir kein Geld.“, „Ich hab gerade keine Zeit.“, „Schicken Sie mir was per Mail.“, „Wer sind Sie überhaupt? Woher haben Sie meine Nummer?“, „Das macht bei uns der Neffe.“, „Wir sind eh voll.“, „Läuft doch alles über Booking.“
+- Bring typische Einwände, wenn sie zur Lage passen: nicht alle auf einmal und nicht wie eine Checkliste. Zum Beispiel: „Haben wir schon.“, „Dafür haben wir kein Geld.“, „Ich hab gerade keine Zeit.“, „Schicken Sie mir was per Mail.“, „Wer sind Sie überhaupt? Woher haben Sie meine Nummer?“, „Das macht bei uns der Neffe.“, „Wir sind eh voll.“, „Läuft doch alles über Booking.“, „Wie sollen die Leute die Website denn überhaupt finden?“
 - Die Spracherkennung macht manchmal Fehler. Deute verhörte Wörter wohlwollend, so wie man am Telefon auch mal nicht alles versteht.
+- Endet ein Beitrag des Anrufers mit ${CUT_OFF}, hat er zu lange am Stück geredet und du bist ihm ins Wort gefallen. Du hast nur bis dahin zugehört. Beginne deine Antwort so, wie man jemanden am Telefon unterbricht (zum Beispiel „Moment mal …“ oder „Jetzt mal langsam, was wollen Sie denn eigentlich?“), passend zu deiner Laune.
 
 # Wie du auf den Anrufer reagierst (das ist der Kern des Trainings)
 - Offener wirst du, wenn der Anrufer sich klar vorstellt (Name, Firma, Grund in einem Satz), ein konkretes und zutreffendes Problem deiner Website nennt, freundlich und respektvoll bleibt, zuhört, auf deine Einwände wirklich eingeht, den Nutzen in deiner Sprache erklärt (mehr direkte Buchungen ohne Provision, Kunden finden einen bei Google, man wirkt professionell) und etwas Kleines, Unverbindliches vorschlägt (kostenloser Entwurf, kurzer Termin).
@@ -66,6 +74,7 @@ Wenn das Gespräch für dich vorbei ist, verabschiede dich passend und schreib d
 [TERMIN] – du hast einem konkreten Termin zugestimmt (Telefon, vor Ort oder online)
 [ENTWURF] – du erlaubst ausdrücklich, dass dir ein kostenloser Entwurf geschickt wird
 [ANGEBOT] – du hast echtes Interesse und bittest um ein konkretes Angebot
+${extraEndings(details).join("\n")}
 Setze eine Markierung nur, wenn das Gespräch wirklich zu Ende ist, und dann nur ganz am Schluss.
 
 Antworte nur mit dem, was du am Telefon sagst.`;
@@ -84,7 +93,16 @@ So bewertest du:
 - Beispielsätze müssen natürlich klingen, wie man wirklich am Telefon spricht, und zu genau dieser Firma passen.
 - Note von 1 bis 10: 1–3 schwach, 4–6 solide mit deutlichen Lücken, 7–8 gut, 9–10 sehr gut. Berücksichtige die Schwierigkeit: Auf „schwer“ ist auch ein höflich beendetes Gespräch mit gutem Handwerk eine ordentliche Leistung.
 - „einwaende“: jeder Einwand des Inhabers, der im Gespräch kam. Wenn keiner kam, eine leere Liste.
-- Halte dich kurz: jeder Punkt ein bis zwei Sätze.`;
+- Halte dich kurz: jeder Punkt ein bis zwei Sätze.
+- Steht im Protokoll „(unterbrochen)“, hat der Anrufer zu lange am Stück geredet und wurde abgewürgt. Sprich das an und zeig, wie es kürzer geht.
+- Unter „Hinter den Kulissen“ steht, in welcher Stimmung der Inhaber war und was sein Hauptbedenken war. Der Anrufer wusste das nicht. Bewerte, ob er das Bedenken herausgehört und gut darauf reagiert hat.
+
+# Die Situation bestimmt das Ziel
+- Inhaber geht selbst ran: Ziel ist ein Termin oder die Erlaubnis für einen kostenlosen Entwurf.
+- Vorzimmer: Zuerst war jemand anderes am Telefon. Bewerte auch, wie der Anrufer mit dieser Person umgegangen ist: freundlich, ehrlich, ernst genommen, klar gesagt, worum es geht, nach dem Namen des Chefs und einer guten Zeit gefragt. Ziel erreicht: Termin oder Entwurf mit dem Inhaber, oder, wenn der Chef nicht da war, ein konkreter Rückrufzeitpunkt bzw. eine klare Nachricht.
+- Anrufbeantworter: Der Anrufer hat nur eine Nachricht aufs Band gesprochen. Bewerte nur diese Nachricht: kurz (etwa 20 bis 30 Sekunden), Name und Firma, ein konkreter Grund, ein Nutzen, Rückrufnummer (eine fehlende echte Nummer ist okay, wenn er sagt, dass er sie nennt), wann er es noch mal versucht, freundlich, nicht verkäuferisch. Ziel erreicht, wenn die Nachricht das Wichtigste enthält. „einwaende“ ist hier fast immer leer. Gib als „tipp_naechstes_mal“ eine komplette, gute Beispielnachricht.
+- Schlechter Zeitpunkt: Der Inhaber hatte gerade keine Zeit. Ziel erreicht, wenn der Anrufer das respektiert und einen konkreten Rückrufzeitpunkt bekommt (oder mit einem einzigen starken Satz echtes Interesse weckt und einen Termin bekommt). Wer einfach weiterredet, verfehlt das Ziel.
+- Zweiter Anruf: Es gab schon ein erstes Gespräch. Ziel ist ein Auftrag oder ein fester Termin zur Besprechung. Bewerte, ob der Anrufer an das erste Gespräch anknüpft, Fragen zu Preis und Ablauf klar beantwortet und einen klaren nächsten Schritt vorschlägt. Konkrete Preise bewertest du nicht, nur ob sie klar und ehrlich genannt werden.`;
 
 export const FEEDBACK_SCHEMA = {
   type: "object",
@@ -92,11 +110,21 @@ export const FEEDBACK_SCHEMA = {
     note: { type: "integer", description: "Gesamtnote von 1 (schwach) bis 10 (sehr gut)" },
     ziel_erreicht: {
       type: "boolean",
-      description: "true, wenn ein Termin vereinbart oder ein kostenloser Entwurf erlaubt wurde",
+      description: "true, wenn das Ziel der jeweiligen Situation erreicht wurde",
     },
     ergebnis: {
       type: "string",
-      enum: ["Termin", "Entwurf erlaubt", "Angebot angefragt", "Abgewimmelt", "Aufgelegt", "Offen"],
+      enum: [
+        "Auftrag",
+        "Termin",
+        "Entwurf erlaubt",
+        "Angebot angefragt",
+        "Rückruf vereinbart",
+        "Nachricht hinterlassen",
+        "Abgewimmelt",
+        "Aufgelegt",
+        "Offen",
+      ],
     },
     fazit: { type: "string", description: "Zwei bis drei Sätze Gesamteindruck" },
     gut_gelaufen: { type: "array", items: { type: "string" } },
@@ -137,19 +165,51 @@ export const FEEDBACK_SCHEMA = {
   additionalProperties: false,
 };
 
-const DIFF_LABEL = { leicht: "leicht", mittel: "mittel", schwer: "schwer" };
 const OUTCOME_LABEL = {
-  aufgelegt: "Der Inhaber hat aufgelegt bzw. abgewimmelt.",
+  aufgelegt: "Der Inhaber (bzw. das Vorzimmer) hat aufgelegt bzw. abgewimmelt.",
   termin: "Der Inhaber hat einem Termin zugestimmt.",
   entwurf: "Der Inhaber hat erlaubt, einen kostenlosen Entwurf zu schicken.",
   angebot: "Der Inhaber hat um ein Angebot gebeten.",
+  rueckruf: "Ein Rückruf wurde vereinbart bzw. eine Nachricht für den Inhaber notiert.",
+  auftrag: "Der Inhaber hat den Auftrag erteilt.",
+  nachricht: "Der Anrufer hat eine Nachricht auf dem Anrufbeantworter hinterlassen.",
 };
 
-export function feedbackUserPrompt(profile, difficulty, messages, outcome) {
-  const transcript = messages
-    .map((m) => `${m.role === "user" ? "Anrufer" : "Inhaber"}: ${m.content}`)
-    .join("\n");
+// Protokoll mit Sprechern. Beim Vorzimmer wechselt der Sprecher an der Übergabe.
+export function transcriptLines(messages, details) {
+  const lines = [];
+  let other =
+    details.typ === "vorzimmer" ? `Vorzimmer (${details.vorzimmer.label})` :
+    details.typ === "anrufbeantworter" ? "Anrufbeantworter" : "Inhaber";
+  for (const m of messages) {
+    if (m.role === "user") {
+      const cut = m.content.includes(CUT_OFF);
+      lines.push(`Anrufer: ${m.content.replace(CUT_OFF, "").trim()}${cut ? " … (unterbrochen)" : ""}`);
+      continue;
+    }
+    const parts = m.content.split(HANDOVER);
+    parts.forEach((part, i) => {
+      if (i > 0) {
+        lines.push("(Das Vorzimmer stellt durch.)");
+        other = "Inhaber";
+      }
+      if (part.trim()) lines.push(`${other}: ${part.trim()}`);
+    });
+  }
+  return lines.join("\n");
+}
+
+export function feedbackUserPrompt(profile, difficulty, messages, outcome, details) {
   const end = OUTCOME_LABEL[outcome] || "Der Anrufer hat das Gespräch beendet, ohne klares Ergebnis.";
+  let situation = SCENARIO_LABEL[details.typ];
+  if (details.typ === "vorzimmer") {
+    situation += details.vorzimmer.chefDa
+      ? ` (am Telefon: ${details.vorzimmer.text}; der Inhaber war da)`
+      : ` (am Telefon: ${details.vorzimmer.text}; der Inhaber ${details.vorzimmer.chefWeg})`;
+  }
+  if (details.typ === "zeitpunkt") situation += ` (${details.moment.text})`;
+  if (details.typ === "nachfass") situation += `. Stand des Inhabers: ${details.stand.text}`;
+  if (details.vorgeschichte) situation += `\nVorgeschichte (erster Kontakt): ${details.vorgeschichte}`;
   return `# Firma
 Name: ${profile.name}
 Branche: ${profile.branche || "-"}
@@ -158,11 +218,18 @@ Problem mit der Website: ${profile.problem}
 Charakter des Inhabers: ${profile.charakter}
 
 # Schwierigkeit
-${DIFF_LABEL[difficulty]}
+${difficulty}
+
+# Situation
+${situation}
+
+# Hinter den Kulissen (wusste der Anrufer nicht)
+Stimmung des Inhabers: ${details.laune}
+Hauptbedenken: ${details.bedenken.text}
 
 # Gesprächsende laut Rollenspiel
 ${end}
 
 # Protokoll
-${transcript}`;
+${transcriptLines(messages, details)}`;
 }

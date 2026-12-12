@@ -33,14 +33,73 @@ export function scoreClass(note) {
 }
 
 export const OUTCOME_TEXT = {
+  auftrag: { text: "Auftrag! Der Inhaber sagt zu.", kind: "good" },
   termin: { text: "Termin vereinbart!", kind: "good" },
   entwurf: { text: "Du darfst einen kostenlosen Entwurf schicken!", kind: "good" },
   angebot: { text: "Der Inhaber möchte ein Angebot.", kind: "neutral" },
-  aufgelegt: { text: "Der Inhaber hat aufgelegt.", kind: "bad" },
+  rueckruf: { text: "Rückruf vereinbart.", kind: "good" },
+  nachricht: { text: "Nachricht hinterlassen.", kind: "neutral" },
+  aufgelegt: { text: "Es wurde aufgelegt.", kind: "bad" },
 };
 
+// Markierungen im Gesprächsverlauf (siehe netlify/lib/prompts.mjs).
+export const HANDOVER = "[UEBERGABE]";
+export const CUT_OFF = "[UNTERBROCHEN]";
+
+// Wer am anderen Ende spricht, bevor durchgestellt wird.
+export function firstSpeaker(scenario, cast) {
+  if (scenario?.typ === "vorzimmer") return { key: "vorzimmer", label: cast?.vorzimmer?.label || "Vorzimmer" };
+  if (scenario?.typ === "anrufbeantworter") return { key: "band", label: "Anrufbeantworter" };
+  return { key: "inhaber", label: cast?.inhaber?.label || "Inhaber" };
+}
+
+// Zerlegt den Verlauf in Sprechblasen. Beim Vorzimmer wechselt der Sprecher an der Übergabe.
+export function toBubbles(messages, scenario, cast) {
+  const bubbles = [];
+  let speaker = firstSpeaker(scenario, cast);
+  for (const m of messages) {
+    if (m.role === "user") {
+      const cut = m.content.includes(CUT_OFF);
+      bubbles.push({ cls: "me", who: "Du", text: m.content.replace(CUT_OFF, "").trim(), cut });
+      continue;
+    }
+    m.content.split(HANDOVER).forEach((part, i) => {
+      if (i > 0) {
+        speaker = { key: "inhaber", label: cast?.inhaber?.label || "Inhaber" };
+        bubbles.push({ cls: "system", text: "… wird durchgestellt …" });
+      }
+      if (part.trim()) bubbles.push({ cls: `owner ${speaker.key}`, who: speaker.label, text: part.trim() });
+    });
+  }
+  return bubbles;
+}
+
+export function bubblesHtml(bubbles) {
+  return bubbles
+    .map((b) =>
+      b.cls === "system"
+        ? `<div class="bubble system">${esc(b.text)}</div>`
+        : `<div class="bubble ${b.cls}"><span class="who">${esc(b.who)}</span>${esc(b.text)}${
+            b.cut ? ` …<span class="cut-tag">unterbrochen</span>` : ""
+          }</div>`,
+    )
+    .join("");
+}
+
+const SITUATION_NAME = {
+  direkt: "Chef geht ran",
+  vorzimmer: "Vorzimmer",
+  zeitpunkt: "Schlechter Zeitpunkt",
+  anrufbeantworter: "Anrufbeantworter",
+  nachfass: "Zweiter Anruf",
+};
+export const situationName = (scenario) => SITUATION_NAME[scenario?.typ] || SITUATION_NAME.direkt;
+
+// Ergebnisse, nach denen ein zweiter Anruf sinnvoll ist.
+export const FOLLOW_UP = ["entwurf", "angebot", "rueckruf", "nachricht"];
+
 // Baut die Auswertung als HTML.
-export function renderFeedback(fb, { profile, difficulty, messages, date }) {
+export function renderFeedback(fb, { profile, difficulty, messages, date, scenario, cast, backstage, outcome }) {
   const note = Math.max(1, Math.min(10, Number(fb.note) || 1));
   const list = (items) =>
     items?.length ? `<ul>${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : `<p class="muted">–</p>`;
@@ -60,24 +119,25 @@ export function renderFeedback(fb, { profile, difficulty, messages, date }) {
         .join("")
     : `<p class="muted">Es kamen keine echten Einwände.</p>`;
 
-  const transcript = messages
-    .map(
-      (m) =>
-        `<div class="bubble ${m.role === "user" ? "me" : "owner"}"><span class="who">${
-          m.role === "user" ? "Du" : "Inhaber"
-        }</span>${esc(m.content)}</div>`,
-    )
-    .join("");
+  const transcript = bubblesHtml(toBubbles(messages, scenario, cast));
+  const behind = backstage?.length
+    ? `<div class="feedback-section backstage">
+          <h3>Hinter den Kulissen</h3>
+          <p class="small muted">Das wusstest du beim Anruf nicht. So war der Inhaber heute drauf:</p>
+          ${list(backstage)}
+        </div>`
+    : "";
 
   return `
     <div class="page-head">
       <div>
         <h1>Auswertung</h1>
-        <p class="muted">${esc(profile.name)} · <span class="badge ${esc(difficulty)}">${esc(difficulty)}</span>${
+        <p class="muted">${esc(profile.name)} · <span class="badge ${esc(difficulty)}">${esc(difficulty)}</span> · ${esc(situationName(scenario))}${
           date ? ` · ${esc(new Date(date).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }))}` : ""
         }</p>
       </div>
       <div class="no-print" style="display:flex; gap:.5rem">
+        ${FOLLOW_UP.includes(outcome) ? `<button class="btn" data-action="followup" type="button">Zweiten Anruf üben</button>` : ""}
         <button class="btn" data-action="retry" type="button">Nochmal anrufen</button>
         <a class="btn btn-primary" href="#/">Andere Firma</a>
       </div>
@@ -106,8 +166,9 @@ export function renderFeedback(fb, { profile, difficulty, messages, date }) {
           <h3>Für den nächsten Anruf</h3>
           ${list(fb.verbesserungen)}
         </div>
+        ${behind}
         <div class="feedback-section">
-          <h3>Starker Einstieg für diese Firma</h3>
+          <h3>${scenario?.typ === "anrufbeantworter" ? "So könnte deine Nachricht klingen" : "Starker Einstieg für diese Firma"}</h3>
           <div class="say">„${esc(fb.tipp_naechstes_mal)}“</div>
         </div>
         <details class="transcript">

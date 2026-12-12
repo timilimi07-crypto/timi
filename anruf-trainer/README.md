@@ -8,6 +8,10 @@ mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipp
 
 - **Firmen auswählen:** fünf fertige Profile und beliebig viele eigene.
 - **Schwierigkeit wählen:** leicht, mittel oder schwer.
+- **Situation wählen:** Inhaber geht selbst ran, Vorzimmer (Ehefrau, Büro, Azubi), schlechter Zeitpunkt,
+  Anrufbeantworter oder zweiter Anruf nach dem Entwurf. Bei **Zufall** weißt du vorher nicht, was passiert.
+- **Jeder Anruf ist anders:** Der Inhaber hat jedes Mal eine andere Laune und ein anderes Hauptbedenken.
+  Wer zu lange am Stück redet, wird unterbrochen.
 - **Telefonieren:** Du sprichst ins Mikrofon, der Inhaber antwortet mit einer echt klingenden Stimme
   (ElevenLabs), auf Wunsch mit Telefonklang. Tippen geht auch.
 - **Auswertung:** Note von 1 bis 10, was gut lief, Einwände mit besseren Antworten und Beispielsätzen,
@@ -74,7 +78,8 @@ bezahlten Tarif (etwa 5 Dollar im Monat).
 **Andere Stimmen wählen (optional):** Die App nutzt zwei Standard-Stimmen von ElevenLabs (eine männliche, eine weibliche).
 Du kannst in ElevenLabs unter **Voices** eine andere Stimme suchen, zum Beispiel mit dem Filter **Sprache: Deutsch**.
 Kopiere die **Voice ID** und trage sie in Netlify als `ELEVENLABS_VOICE_MALE` oder `ELEVENLABS_VOICE_FEMALE` ein
-(siehe 4.2). Je nach Tarif sind Stimmen aus der Voice Library erst nutzbar, wenn du sie zu „My Voices“ hinzufügst.
+(siehe 4.2). Für das Vorzimmer gibt es eine zweite Männer- und eine zweite Frauenstimme, damit man es vom Chef
+unterscheiden kann: `ELEVENLABS_VOICE_MALE2` und `ELEVENLABS_VOICE_FEMALE2`. Je nach Tarif sind Stimmen aus der Voice Library erst nutzbar, wenn du sie zu „My Voices“ hinzufügst.
 
 **Modell (optional):** Standard ist `eleven_multilingual_v2`, das natürlichste Modell. Mit
 `ELEVENLABS_MODEL=eleven_flash_v2_5` antwortet die Stimme schneller und verbraucht etwa halb so viel Guthaben,
@@ -144,7 +149,7 @@ aktualisiert Netlify die App automatisch.
    | `ELEVENLABS_API_KEY` | dein ElevenLabs-Key (für die echte Stimme) |
 
    Optional, nur wenn du andere Stimmen oder ein anderes Modell willst (siehe 2b):
-   `ELEVENLABS_VOICE_MALE`, `ELEVENLABS_VOICE_FEMALE`, `ELEVENLABS_MODEL`.
+   `ELEVENLABS_VOICE_MALE`, `ELEVENLABS_VOICE_FEMALE`, `ELEVENLABS_VOICE_MALE2`, `ELEVENLABS_VOICE_FEMALE2`, `ELEVENLABS_MODEL`.
 
    Wenn Netlify nach dem **Scope** fragt, muss mindestens **Functions** ausgewählt sein.
    Wenn du gefragt wirst, ob der Wert geheim ist („Contains secret values“), wähle **Ja**.
@@ -163,17 +168,31 @@ Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Pas
 ## 5. So benutzt du die App
 
 1. **Anmelden** mit dem Passwort. Der Browser merkt es sich, bis du auf **Abmelden** klickst.
-2. **Schwierigkeit wählen** (leicht, mittel, schwer) und bei einer Firma auf **Anrufen** klicken.
-3. Es **klingelt**, dann meldet sich der Inhaber.
+2. **Schwierigkeit und Situation wählen** und bei einer Firma auf **Anrufen** klicken.
+3. Es **klingelt**, dann meldet sich der Inhaber, jemand aus dem Vorzimmer oder der Anrufbeantworter.
 4. **Sprechen:** Nach jeder Antwort hört die App automatisch zu (der Mikrofon-Knopf wird rot).
    Sprich deinen Satz. Wenn du kurz still bist, wird er abgeschickt. Mit einem Klick auf den roten Knopf
    schickst du sofort ab. Spricht der Inhaber gerade, unterbricht ein Klick ihn.
    **Tippen** geht jederzeit unten im Textfeld.
-5. **Ende:** Der Inhaber kann auflegen, einen Termin zusagen, einen Entwurf erlauben oder um ein Angebot bitten.
-   Du kannst auch selbst auf **Auflegen & auswerten** klicken.
+5. **Ende:** Der Inhaber kann auflegen, einen Termin zusagen, einen Entwurf erlauben, um ein Angebot bitten
+   oder einen Rückruf vereinbaren. Du kannst auch selbst auf **Auflegen & auswerten** klicken.
 6. **Auswertung lesen:** Note, was gut lief, Einwände mit besseren Antworten und ein Einstiegssatz für das nächste Mal.
+   Unter **Hinter den Kulissen** steht, wie der Inhaber heute drauf war und was ihn eigentlich gestört hat.
+   Nach einem Entwurf, Angebot, Rückruf oder einer Nachricht auf dem Band kannst du direkt den **zweiten Anruf üben**.
 7. Unter **Verlauf** siehst du alle Gespräche und deinen Fortschritt.
    Unter **Spickzettel** findest du den Leitfaden fürs echte Telefonat.
+
+**Die Situationen:**
+- **Chef geht ran:** der normale Anruf.
+- **Vorzimmer:** Erst geht die Ehefrau, das Büro oder der Azubi ran. Sei freundlich und ehrlich, dann wirst du
+  durchgestellt. Manchmal ist der Chef nicht da: Dann frag, wann er gut zu erreichen ist, und hinterlass eine Nachricht.
+- **Schlechter Zeitpunkt:** Der Inhaber hat gerade überhaupt keine Zeit. Ziel: das respektieren und einen Rückruf vereinbaren.
+- **Anrufbeantworter:** Nach dem Piepton sprichst du deine Nachricht. Wenn du etwa 4 Sekunden still bist oder
+  aufs Mikrofon klickst, ist sie fertig.
+- **Zweiter Anruf:** Der Entwurf ist verschickt. Jetzt kommen Fragen zu Preis und Ablauf, und es geht um den Auftrag.
+- **Zufall:** Die App würfelt zwischen den ersten vier aus.
+- **Unterbrechen:** Redest du zu lange am Stück (leicht etwa 90, mittel 65, schwer 45 Wörter), fällt dir der Inhaber
+  ins Wort. Das passiert nur beim Sprechen, nicht beim Tippen.
 
 **Tipps:**
 - Unter dem Mikrofon steht die **Stimme** auf „echt (ElevenLabs)“. Dort kannst du auch eine Browser-Stimme
@@ -214,6 +233,9 @@ Gib im Training also keine echten Kundendaten ein, die dort nicht hingehören.
 | --- | --- |
 | Die fünf Startprofile | `public/js/profiles.js` |
 | Wie sich der Inhaber verhält, die Schwierigkeitsstufen, wie streng die Auswertung ist | `netlify/lib/prompts.mjs` |
+| Situationen, Launen, Hauptbedenken, wer im Vorzimmer sitzt | `netlify/lib/scenarios.mjs` |
+| Wie oft welche Situation bei „Zufall“ kommt | `public/js/profiles.js` (`RANDOM_WEIGHTS`) |
+| Ab wie vielen Wörtern du unterbrochen wirst | `public/js/app.js` (oben, `CUT_WORDS`) |
 | Modell, Antwortlänge, Grenzen gegen Missbrauch | `netlify/lib/shared.mjs` (oben, `MODEL` und `LIMITS`) |
 | Spickzettel | `public/spickzettel.html` |
 | Farben und Aussehen | `public/style.css` (oben, die Farben unter `:root`) |
@@ -265,6 +287,7 @@ anruf-trainer/
 │   │   └── tts.mjs         Holt die echte Stimme von ElevenLabs
 │   └── lib/
 │       ├── prompts.mjs     Die Anweisungen an die KI
+│       ├── scenarios.mjs   Situationen und Zufall (Laune, Vorzimmer …)
 │       └── shared.mjs      Passwortprüfung, Grenzen, Fehlermeldungen
 ├── dev-server.mjs          Nur zum lokalen Testen (npm run dev)
 ├── netlify.toml            Einstellungen für Netlify
