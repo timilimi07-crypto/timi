@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Kunden und Bestellungen übernehmen – Eiweissdealer24</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+  @page { size: A4; margin: 14mm 14mm 13mm; }
+  :root { --red:#e30613; --ink:#141416; --muted:#5d5d66; --line:#d9d9de; --soft:#f5f5f7; }
+  * { box-sizing:border-box; }
+  html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { margin:0; font-family:'Barlow',Arial,sans-serif; font-size:10.2pt; line-height:1.45; color:var(--ink); }
+  h1 { font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:800; font-style:italic; text-transform:uppercase; font-size:26pt; margin:0; line-height:1.05; }
+  h1 span { color:var(--red); }
+  h2 { break-after:avoid; font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:800; font-style:italic; text-transform:uppercase; font-size:14pt; margin:16px 0 6px; display:flex; align-items:center; gap:8px; break-after:avoid; }
+  h2 .no { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:var(--red); color:#fff; font-style:normal; font-size:11.5pt; flex:none; }
+  h3 { font-size:10.4pt; margin:8px 0 3px; break-after:avoid; }
+  p { margin:0 0 6px; }
+  ul, ol { margin:0 0 6px; padding-left:18px; }
+  li { margin:2px 0; }
+  .head { border-bottom:2px solid var(--red); padding-bottom:8px; margin-bottom:6px; }
+  .sub { color:var(--muted); margin-top:2px; }
+  .who { display:inline-block; font-size:8pt; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:1px 7px; border-radius:99px; margin-left:4px; vertical-align:2px; font-style:normal; font-family:'Barlow',Arial,sans-serif; }
+  .w-m { background:#fde7e8; color:#a1040d; }
+  .w-t { background:#e8eefc; color:#1d3f9a; }
+  .w-c { background:#e7f6ec; color:#166534; }
+  .box { border:1px solid var(--line); border-radius:8px; padding:8px 11px; margin:6px 0; break-inside:avoid; }
+  .warn { border-color:#f3c2c5; background:#fff6f6; }
+  .tip { background:var(--soft); }
+  .box b.t { display:block; margin-bottom:2px; }
+  table { width:100%; border-collapse:collapse; font-size:9.6pt; margin:4px 0 6px; }
+  th { text-align:left; font-size:8.6pt; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); border-bottom:1.5px solid var(--ink); padding:4px; }
+  td { padding:5px 4px; border-bottom:1px solid var(--line); vertical-align:top; }
+  code { font-family:Consolas,monospace; font-size:9pt; background:var(--soft); padding:0 3px; border-radius:3px; }
+  .path { font-weight:600; }
+  .mail { border-left:3px solid var(--red); padding:6px 11px; background:var(--soft); font-size:9.6pt; break-inside:avoid; }
+  .check li { list-style:none; margin-left:-16px; }
+  .check li::before { content:"☐ "; font-size:11pt; }
+  .pb { page-break-before:always; }
+  .foot { margin-top:14px; font-size:8.4pt; color:var(--muted); border-top:1px solid var(--line); padding-top:6px; }
+</style></head>
+<body>
+
+<div class="head">
+  <h1>Kunden &amp; Bestellungen <span>übernehmen</span></h1>
+  <div class="sub">Schritt für Schritt vom alten Shopware-Shop in den neuen Shopify-Shop von Eiweissdealer24</div>
+</div>
+
+<p><b>Wer macht was:</b> <span class="who w-m">Mario</span> hat den Zugang zum alten Shop und entscheidet. <span class="who w-t">Tim</span> organisiert und richtet ein. <span class="who w-c">Claude</span> bereitet die Dateien vor und importiert.</p>
+
+<div class="box tip"><b class="t">Gut zu wissen vorab</b>
+Im neuen Shop gibt es <b>keine Passwörter</b>. Kunden melden sich mit ihrer E-Mail-Adresse an und bekommen einen Code zugeschickt. Wer schon im alten Shop Kunde war, meldet sich einfach mit derselben E-Mail an. Niemand muss ein neues Konto anlegen oder eine Einladung bekommen. Der Kunden-Import ist deshalb praktisch (Adressen und Kundenliste sind gleich da), aber kein Muss.</div>
+
+<h2><span class="no">1</span> Vorher mit Mario klären <span class="who w-t">Tim</span><span class="who w-m">Mario</span></h2>
+<ul class="check">
+  <li>Wie viele Kunden gibt es im alten Shop? (In Shopware unter <span class="path">Kunden</span> zu sehen.)</li>
+  <li>Sollen die <b>alten Bestellungen</b> mit in den neuen Shop, oder reicht es, wenn sie im alten System bleiben?</li>
+  <li>Welche Kunden haben dem <b>Newsletter zugestimmt</b>, mit Bestätigungs-Mail (Double-Opt-in)? Nur diese dürfen Werbe-Mails bekommen.</li>
+  <li>Gibt es noch <b>offene Gutscheine</b> oder Guthaben aus dem alten Shop?</li>
+  <li>Wann ist der <b>Starttermin</b>? Der Export passiert am Tag davor, damit keine Bestellung fehlt.</li>
+</ul>
+
+<h2><span class="no">2</span> Daten aus Shopware exportieren <span class="who w-m">Mario</span><span class="who w-t">Tim</span></h2>
+<p>Im Admin-Bereich des alten Shops (je nach Shopware-Version):</p>
+<table>
+  <tr><th style="width:24%">Version</th><th>Wo</th></tr>
+  <tr><td>Shopware 6</td><td><span class="path">Einstellungen → Shop → Import/Export → Reiter „Export“</span>. Dort nacheinander die Profile für Kunden, Bestellungen und Newsletter-Empfänger wählen und „Export starten“. Die fertigen Dateien unten in der Liste herunterladen.</td></tr>
+  <tr><td>Shopware 5</td><td><span class="path">Inhalte → Import/Export</span> (Plugin „Import/Export“). Profil „Kunden“, „Bestellungen“ bzw. „Newsletter-Empfänger“ wählen, Format CSV, exportieren.</td></tr>
+</table>
+<p><b>Ergebnis:</b> bis zu drei CSV-Dateien: Kunden, Bestellungen (nur falls gewünscht) und Newsletter-Empfänger.</p>
+<div class="box warn"><b class="t">Achtung, Kundendaten</b>Die Dateien enthalten persönliche Daten. Nicht per WhatsApp oder offen per Mail herumschicken, sondern zum Beispiel über einen geteilten Ordner mit Passwort, und nach dem Import löschen.</div>
+
+<h2><span class="no">3</span> Datei für Shopify vorbereiten <span class="who w-c">Claude</span></h2>
+<p>Shopware und Shopify benennen die Spalten unterschiedlich. Die Kundendatei wird deshalb in Shopifys Format umgebaut:</p>
+<ul>
+  <li>Vorname, Nachname, E-Mail, Telefon, Firma, Straße, PLZ, Ort, Land</li>
+  <li><b>Newsletter-Haken</b> (<code>Accepts Email Marketing</code>) nur bei Kunden mit nachgewiesener Einwilligung, alle anderen auf „nein“</li>
+  <li>Markierung <code>Altkunde-Shopware</code>, damit man die übernommenen Kunden später leicht wiederfindet</li>
+  <li>Doppelte E-Mail-Adressen und Testkunden werden aussortiert</li>
+</ul>
+
+<div style="break-inside:avoid"><h2><span class="no">4</span> Kunden in Shopify importieren <span class="who w-c">Claude</span><span class="who w-t">Tim</span></h2>
+<ol>
+  <li>Im Shopify-Admin auf <span class="path">Kunden</span> gehen.</li>
+  <li>Oben rechts auf <span class="path">Importieren</span> klicken.</li>
+  <li>Die vorbereitete CSV-Datei auswählen.</li>
+  <li>Häkchen bei <span class="path">„Kunden mit gleicher E-Mail-Adresse überschreiben“</span> setzen, falls sich schon jemand im neuen Shop angemeldet hat.</li>
+  <li><span class="path">Kunden importieren</span> klicken. Nach ein paar Minuten kommt eine Bestätigung per Mail.</li>
+  <li>Stichprobe: 3–4 bekannte Kunden in der Liste suchen und prüfen, ob Adresse und Newsletter-Status stimmen.</li>
+</ol></div>
+<p><b>Dauer:</b> etwa eine Stunde Vorbereitung, der Import selbst nur Minuten.</p>
+
+
+<h2><span class="no">5</span> Alte Bestellungen übernehmen (optional) <span class="who w-c">Claude</span></h2>
+<p>Shopify kann alte Bestellungen nicht per CSV-Datei importieren. Drei Wege:</p>
+<table>
+  <tr><th style="width:30%">Weg</th><th style="width:16%">Kosten</th><th>Wie</th></tr>
+  <tr><td><b>Über die Shopify-Schnittstelle</b> (empfohlen)</td><td>kostenlos</td><td>Claude liest den Bestell-Export und legt jede Bestellung als <b>bereits erledigte, alte Bestellung</b> an: ohne Mail an den Kunden, ohne Änderung am Lagerbestand, mit Markierung <code>Shopware-Import</code>.</td></tr>
+  <tr><td>App „Matrixify“</td><td>ca. 20–50 $ einmalig</td><td>Import per Excel-Datei, falls ihr es selbst machen wollt.</td></tr>
+  <tr><td>Umzugsdienst (Cart2Cart, LitExtension)</td><td>ca. 50–300 €</td><td>Holt alles direkt aus Shopware. Bequem, aber teurer.</td></tr>
+</table>
+<p><b>Dauer:</b> je nach Menge eine Stunde bis ein halber Tag, inklusive Prüfung.</p>
+<div class="box tip"><b class="t">Tipp</b>Die alten Bestellungen müssen aus steuerlichen Gründen ohnehin <b>bis zu 10 Jahre aufbewahrt</b> werden. Den Shopware-Export (oder den Zugang zum alten System) deshalb sicher archivieren, auch wenn die Bestellungen nicht in Shopify übernommen werden.</div>
+
+<h2><span class="no">6</span> Offene Gutscheine neu anlegen <span class="who w-t">Tim</span></h2>
+<ol>
+  <li>Im Shopify-Admin auf <span class="path">Rabatte → Rabatt erstellen → Betrag für Bestellung</span>.</li>
+  <li>Denselben Code wie im alten Shop eintragen, Wert und Ablaufdatum übernehmen.</li>
+  <li>Unter Nutzungslimits „Nur einmal pro Kunde“ bzw. „Insgesamt einmal“ setzen.</li>
+</ol>
+
+<h2><span class="no">7</span> Kunden über den neuen Shop informieren <span class="who w-m">Mario</span><span class="who w-t">Tim</span></h2>
+<div class="box warn"><b class="t">Wichtig: Werbe-Mails nur mit Einwilligung</b>
+Eine Rundmail „Unser neuer Shop ist da“ zählt als Werbung. Sie darf nur an Kunden gehen, die dem Newsletter zugestimmt haben (Double-Opt-in). Eine Mail an alle Kunden ohne Einwilligung kann eine Abmahnung nach sich ziehen. Es gibt eine Ausnahme für Bestandskunden, die aber an mehrere Bedingungen geknüpft ist, deshalb im Zweifel nicht.</div>
+<div style="break-inside:avoid"><h3>Newsletter-Abonnenten: per Mail</h3>
+<p>Über die kostenlose App <b>Shopify Email</b> (im Admin unter <span class="path">Marketing</span>) an alle Kunden mit Newsletter-Haken schicken. Vorschlag:</p>
+<div class="mail">
+<b>Betreff:</b> Unser neuer Onlineshop ist da!<br><br>
+Moin,<br>
+eiweissdealer24.de hat ein neues Zuhause: schneller, übersichtlicher und perfekt fürs Handy. Eure Lieblingsprodukte findet ihr wie gewohnt, mit allen Nährwerten auf einen Blick.<br><br>
+<b>Neu beim Anmelden:</b> Ihr braucht kein Passwort mehr. Einfach auf „Mein Konto“ klicken, eure E-Mail eingeben, und ihr bekommt einen Code zugeschickt. Fertig.<br><br>
+Natürlich bekommt ihr alles auch weiterhin bei uns im Laden in der Doberaner Straße 110–112.<br><br>
+Sportlichen Gruß<br>
+Mario, Manu &amp; Franzi
+</div></div>
+<h3>Alle anderen Kunden: ohne Mail</h3>
+<ul>
+  <li><b>Im Laden:</b> Aushang an der Kasse, Hinweis auf dem Kassenbon oder ein kleiner Flyer in die Tüte</li>
+  <li><b>Instagram und Facebook:</b> Beitrag und Story zum Start</li>
+  <li><b>Im Shop selbst:</b> Banner oben „Neuer Shop – Anmeldung jetzt ohne Passwort“ für die ersten Wochen</li>
+  <li><b>Google-Profil:</b> einen Beitrag zum neuen Shop posten</li>
+</ul>
+
+<h2><span class="no">8</span> Datenschutz <span class="who w-m">Mario</span></h2>
+<ul>
+  <li>In der <b>Datenschutzerklärung</b> muss Shopify als Shopsystem genannt sein. Bei Rechtstexte-Diensten (z. B. IT-Recht Kanzlei, Händlerbund, eRecht24) ist das meist nur ein Häkchen.</li>
+  <li>Die Vereinbarung zur Auftragsverarbeitung mit Shopify ist in Shopifys Bedingungen enthalten und wird mit dem Konto akzeptiert.</li>
+  <li>Die Export-Dateien nach dem Import löschen (siehe Schritt 2), das Archiv für die Aufbewahrungspflicht sicher ablegen.</li>
+</ul>
+
+<h2>Zeitplan rund um den Start</h2>
+<table>
+  <tr><th style="width:24%">Wann</th><th>Was</th></tr>
+  <tr><td>1–2 Wochen vorher</td><td>Schritt 1 mit Mario klären, Gutscheine anlegen (Schritt 6), Datenschutzerklärung anpassen</td></tr>
+  <tr><td>Tag vor dem Start</td><td>Letzter Export aus Shopware (Schritt 2), Dateien vorbereiten (Schritt 3)</td></tr>
+  <tr><td>Starttag</td><td>Kunden und ggf. Bestellungen importieren (Schritt 4 und 5), Stichprobe, Domain umstellen, Shop live</td></tr>
+  <tr><td>1–3 Tage danach</td><td>Newsletter an Abonnenten, Aushang im Laden, Social-Media-Beitrag (Schritt 7)</td></tr>
+</table>
+
+<div class="foot">Stand: Dezember 2026. Menüpunkte können sich bei Shopware und Shopify leicht ändern. Keine Rechtsberatung: Bei Fragen zu Newsletter-Einwilligungen und Datenschutz im Zweifel kurz beim Rechtstexte-Dienst nachfragen.</div>
+
+</body></html>
