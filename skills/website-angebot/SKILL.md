@@ -77,6 +77,11 @@ Lies `references/angebot-json.md` und schreib eine `angebot.json` in den Arbeits
 - **Optionen**: Betreuung pro Monat. Hosting und Domain kurz erklären.
 - **Ablauf** in 3–5 Schritten mit grober Dauer.
 - **Konditionen** aus `references/preise.md`. Den § 19-Hinweis setzt das Skript selbst.
+- **Design des Unternehmens (Pflicht)**: Jedes Angebot muss aussehen, als käme es aus der Welt *dieses* Unternehmens: mit seinen Farben, seinen Schriften und seinem Logo. Ein Einheits-PDF wirkt wie ein Formular. Ein PDF im eigenen Look zeigt dem Inhaber sofort, dass Tim sein Geschäft verstanden hat. Setz dafür `"design": "analyse/analyse.json"`, dann übernimmt das Skript, was die Analyse gefunden hat: Kopfband mit Kundenlogo, Markenfarben, Überschriften in der Markenschrift, eingebettete Schriftdateien. Prüf den Vorschlag gegen die Screenshots und korrigier mit `designAnpassung`, was nicht stimmt. Typische Fälle:
+  - Die erkannte Akzentfarbe ist ein Grau oder Weiß statt der Markenfarbe → `akzentfarbe` / `zweitfarbe` auf die Farben von Logo oder Buttons setzen.
+  - Das Logo ist ein Icon statt des Logos, fehlt oder ist weiß auf Weiß → Logo-Datei aus der Seite holen und als `logo: {"typ": "bild", "src": "<url oder datei>"}` setzen (`"hellerHintergrund": true` legt ein dunkles Logo auf ein weißes Feld im Band).
+  - Wenn die Demo-Seite noch kein eigenes Design hat, nimm das von der alten Website oder dem Logo des Unternehmens.
+  Gibt das Skript beim PDF „Schriften geladen: keine" aus, nutzt es eine Ersatzschrift. Sag Tim das, wenn die Markenschrift wichtig ist.
 - **Vorschaubild**: Setz `vorschauBild` auf den Desktop-Screenshot aus der Analyse (`analyse/desktop.png`). Der Kunde sieht dann seine Seite schon auf Seite 1, das verkauft besser als jeder Text. Wenn der Screenshot nur einen Ladebildschirm oder ein Cookie-Banner zeigt, nimm stattdessen `desktop-1.png` oder lass das Feld weg.
 
 Dann das PDF erzeugen:
@@ -85,7 +90,7 @@ Dann das PDF erzeugen:
 NODE_PATH=$(npm root -g) node <skill-pfad>/scripts/make-angebot.js <arbeitsordner>/angebot.json <arbeitsordner>/Angebot_<Unternehmen>_<Nummer>.pdf
 ```
 
-Prüf das Ergebnis, bevor du es schickst: Mach mit Playwright einen Screenshot der erzeugten HTML-Datei (liegt neben dem PDF) oder wandle Seite 1 des PDFs in ein Bild um (`pdftoppm -png -r 60`) und schau es an. Das Skript legt Seite 1 als Anschreiben an (Text, Nutzen, Vorschaubild) und Seite 2 mit Paketen, Ablauf, Konditionen und Unterschrift. Achte darauf, dass nichts abgeschnitten ist, die drei Pakete nebeneinander passen und es bei genau 2 Seiten bleibt (`pdfinfo` zeigt die Seitenzahl). Bei zu viel Text: Leistungen kürzen, nicht die Schrift verkleinern.
+Prüf das Ergebnis, bevor du es schickst: Mach mit Playwright einen Screenshot der erzeugten HTML-Datei (liegt neben dem PDF) oder wandle Seite 1 des PDFs in ein Bild um (`pdftoppm -png -r 60`) und schau es an. Das Skript legt Seite 1 als Anschreiben an (Text, Nutzen, Vorschaubild) und Seite 2 mit Paketen, Ablauf, Konditionen und Unterschrift. Achte darauf, dass das PDF erkennbar im Look des Unternehmens ist (Logo, Farben, Schrift), nichts abgeschnitten ist, die drei Pakete nebeneinander passen und es bei genau 2 Seiten bleibt (`pdfinfo` zeigt die Seitenzahl). Bei zu viel Text: Leistungen kürzen, nicht die Schrift verkleinern.
 
 ### 5. Übergeben
 

@@ -15,7 +15,6 @@
   "angebotsnummer": "2026-001",
   "datum": "15.12.2026",
   "gueltigBis": "14.01.2027",
-  "akzentfarbe": "#1d3a5f",
   "betreff": "Angebot: Ihre neue Website für das Xanthi",
   "anrede": "Moin,",
   "einleitung": [
@@ -115,5 +114,6 @@
   ],
   "schluss": "Wenn Sie Fragen haben oder etwas anders haben möchten, melden Sie sich gern. Ich passe das Angebot an.",
   "gruss": "Viele Grüße\nTim",
-  "vorschauBild": "analyse/desktop.png"
+  "vorschauBild": "analyse/desktop.png",
+  "design": "analyse/analyse.json"
 }

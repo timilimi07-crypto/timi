@@ -21,7 +21,8 @@
   "angebotsnummer": "2026-012",
   "datum": "15.12.2026",
   "gueltigBis": "14.01.2027",
-  "akzentfarbe": "#1f4e79",
+  "design": "analyse/analyse.json",
+  "designAnpassung": { "zweitfarbe": "#a8552f" },
   "kleinunternehmer": true,
 
   "betreff": "Angebot: Ihre neue Website",
@@ -70,5 +71,15 @@ Hinweise:
 - `preis` als Zahl wird als „1.290 €" formatiert. Als Text (z. B. „ab 49 € / Monat") bleibt er, wie er ist.
 - Bei `kleinunternehmer: true` (Standard) hängt das Skript den § 19-UStG-Hinweis an die Konditionen und schreibt „Endpreis" unter die Preise.
 - `vorschauBild`: Pfad zu einem Screenshot (relativ zur JSON-Datei oder absolut). Er erscheint unten auf Seite 1 und wird ins PDF eingebettet.
-- `akzentfarbe`: am besten die Hauptfarbe von Tims eigener Marke oder eine ruhige Farbe passend zum Kunden.
+- `design`: Pfad zur `analyse.json` (nimmt deren `design`-Teil) oder direkt ein Objekt mit diesen Feldern:
+  - `akzentfarbe`: Markenfarbe für Überschriften und Preise. Ist sie zu hell für Text auf Weiß, nimmt das Skript automatisch `dunkel`.
+  - `zweitfarbe`: zweite Markenfarbe für Empfehlungs-Badge, Rahmen und Ablauf-Nummern.
+  - `dunkel`: dunkle Markenfarbe, Hintergrund des Kopfbands.
+  - `bandfarbe`: nur wenn das Kopfband eine andere Farbe haben soll.
+  - `schriftUeberschrift`, `schriftText`: CSS-Schriftfamilien (z. B. `"Cormorant Garamond", serif`).
+  - `fontFaceCss`: @font-face-Regeln mit absoluten URLs. Das Skript lädt die Dateien und bettet sie ins PDF ein.
+  - `googleFonts`: Links zu Google-Fonts-Stylesheets (Fallback).
+  - `logo`: `{"typ":"bild","src":"<url|datei>","hellerHintergrund":false}` oder `{"typ":"svg","svg":"<svg…>"}` oder `{"typ":"text","text":"XANTHI","unterzeile":"Der Mecklenburger Grieche","schrift":"…"}`.
+- `designAnpassung`: einzelne Werte aus `design` überschreiben, ohne die Analyse anzufassen.
+- `akzentfarbe` (oben in der JSON): alter Weg ohne `design`, geht weiterhin.
 Ein vollständiges Beispiel (Restaurant Xanthi) liegt in `beispiel-xanthi.json`.
