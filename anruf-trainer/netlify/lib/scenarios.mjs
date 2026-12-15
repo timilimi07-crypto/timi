@@ -122,9 +122,9 @@ export function cleanScenario(s) {
 }
 
 // Leitet alle Details der Situation aus Typ und Zufallszahl ab.
-// stimme: Stimme des Inhabers ("m" oder "w").
-export function buildScenario(scenario, stimme) {
-  const owner = stimme === "w" ? "w" : "m";
+// profile: das geprüfte Firmenprofil (Stimme, ob eigene Einwände festgelegt sind).
+export function buildScenario(scenario, profile) {
+  const owner = profile.stimme === "w" ? "w" : "m";
   const rand = random(scenario.seed);
   const details = {
     typ: scenario.typ,
@@ -132,6 +132,8 @@ export function buildScenario(scenario, stimme) {
     bedenken: pick(rand, BEDENKEN),
     werbeanrufe: pick(rand, WERBEANRUFE),
   };
+  // Hat das Profil eigene Einwände, wird kein zufälliges Hauptbedenken dazugewürfelt.
+  if (profile.einwaende) details.bedenken = null;
   // Wer spricht mit welcher Stimme (für die echte Stimme im Browser).
   details.cast = { inhaber: { label: owner === "w" ? "Inhaberin" : "Inhaber", voice: owner } };
 
@@ -161,7 +163,8 @@ export function buildScenario(scenario, stimme) {
 
 // Für die Auswertung: Was der Anrufer vorher nicht wusste.
 export function backstage(details) {
-  const list = [`Stimmung: ${details.laune}.`, `Hauptbedenken: ${details.bedenken.kurz}.`];
+  const list = [`Stimmung: ${details.laune}.`];
+  if (details.bedenken) list.push(`Hauptbedenken: ${details.bedenken.kurz}.`);
   if (details.vorzimmer) {
     list.push(
       details.vorzimmer.chefDa
@@ -193,9 +196,12 @@ export function openingCue(details) {
 // Zusätzlicher Abschnitt für die Rollenanweisung, je nach Situation.
 export function scenarioPrompt(details) {
   const tagesform = `# Deine Tagesform heute
-- Stimmung: ${details.laune}. Das färbt dein Verhalten, ändert aber nichts an der Schwierigkeit.
-- Dein Hauptbedenken bei diesem Thema: ${details.bedenken.text}. Bring das im Gespräch irgendwann ins Spiel. Andere Einwände kommen nur, wenn sie wirklich passen; nimm nicht jedes Mal dieselben.
-- Werbeanrufe heute: ${details.werbeanrufe}.`;
+- Stimmung: ${details.laune}. Das färbt dein Verhalten nur leicht; dein Charakter und die Schwierigkeit gehen vor.
+${
+  details.bedenken
+    ? `- Dein Hauptbedenken bei diesem Thema: ${details.bedenken.text}. Bring das im Gespräch irgendwann ins Spiel. Andere Einwände kommen nur, wenn sie wirklich passen; nimm nicht jedes Mal dieselben.\n`
+    : ""
+}- Werbeanrufe heute: ${details.werbeanrufe}.`;
 
   let lage = "";
   if (details.typ === "vorzimmer") {

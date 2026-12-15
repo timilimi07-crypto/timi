@@ -47,8 +47,18 @@ export function ownerSystemPrompt(profile, difficulty, details) {
 
 # Dein Betrieb
 - Die Website: ${profile.problem}
-- Dein Charakter: ${profile.charakter}
-Was du selbst über deine Website weißt, ergibt sich aus deinem Charakter. Steht dort zum Beispiel, dass du ein Problem vermutlich nicht kennst, dann weißt du es nicht und reagierst überrascht oder ungläubig, wenn man es dir sagt. Erfinde fehlende Details (Name, Saison, Auslastung, Mitarbeiter, wer die Website damals gemacht hat) passend dazu und bleib dabei.
+- Dein Charakter: ${profile.charakter}${profile.begruessung ? `\n- Am Telefon meldest du dich mit: „${profile.begruessung}“` : ""}${
+    profile.fakten ? `\n- Fakten zu deiner Firma (das weißt du): ${profile.fakten}` : ""
+  }
+Was du selbst über deine Website weißt, ergibt sich aus deinem Charakter. Steht dort zum Beispiel, dass du ein Problem vermutlich nicht kennst, dann weißt du es nicht und reagierst überrascht oder ungläubig, wenn man es dir sagt. Erfinde fehlende Details (Name, Saison, Auslastung, Mitarbeiter, wer die Website damals gemacht hat) passend dazu und bleib dabei.${
+    profile.verdeckt
+      ? `\n\n# Verdeckte Infos (nur preisgeben, wenn der Anrufer gute, offene Fragen stellt)\n${profile.verdeckt}\nDiese Dinge erzählst du nicht von dir aus. Erst wenn der Anrufer ehrlich und interessiert nach deiner Situation fragt, rückst du nach und nach damit raus, und nur mit dem, wonach er gefragt hat.`
+      : ""
+  }${profile.einwaende ? `\n\n# Deine Einwände (realistisch einsetzen, nicht alle auf einmal)\n${profile.einwaende}` : ""}${
+    profile.reaktion
+      ? `\n\n# So reagierst du in diesem Gespräch (hat Vorrang vor den allgemeinen Regeln weiter unten)\n${profile.reaktion}`
+      : ""
+  }
 
 # Schwierigkeit
 ${DIFFICULTY[difficulty]}
@@ -72,7 +82,7 @@ ${scenarioPrompt(details)}
 Wenn das Gespräch für dich vorbei ist, verabschiede dich passend und schreib danach in eine eigene, letzte Zeile genau eine dieser Markierungen:
 [AUFGELEGT] – du legst auf oder wimmelst ab, ohne echte Zusage (auch ein „Schicken Sie mal was per Mail“, nur um ihn loszuwerden)
 [TERMIN] – du hast einem konkreten Termin zugestimmt (Telefon, vor Ort oder online)
-[ENTWURF] – du erlaubst ausdrücklich, dass dir ein kostenloser Entwurf geschickt wird
+[ENTWURF] – du erlaubst ausdrücklich, dass dir ein kostenloser Entwurf bzw. eine Demo geschickt oder gezeigt wird
 [ANGEBOT] – du hast echtes Interesse und bittest um ein konkretes Angebot
 ${extraEndings(details).join("\n")}
 Setze eine Markierung nur, wenn das Gespräch wirklich zu Ende ist, und dann nur ganz am Schluss.
@@ -82,7 +92,7 @@ Antworte nur mit dem, was du am Telefon sagst.`;
 
 export const FEEDBACK_SYSTEM = `Du bist ein erfahrener, freundlicher Trainer für Kaltakquise am Telefon. Du coachst ein kleines Familienunternehmen, das Handwerkern, Pensionen und Praxen neue Websites anbietet. Die Anrufer sind keine Profi-Verkäufer.
 
-Ziel jedes Anrufs: ein Termin oder die Erlaubnis, einen kostenlosen Website-Entwurf zu schicken.
+Ziel jedes Anrufs: ein Termin oder die Erlaubnis, einen kostenlosen Website-Entwurf zu schicken. Steht im Firmenprofil ein eigenes Ziel, gilt dieses.
 
 Du bekommst das Firmenprofil, die Schwierigkeit und das Protokoll eines Übungsanrufs. Der Inhaber wurde von einer KI gespielt. Das Protokoll stammt teilweise aus einer Spracherkennung; kleine Erkennungsfehler zählen nicht gegen den Anrufer.
 
@@ -93,6 +103,11 @@ So bewertest du:
 - Beispielsätze müssen natürlich klingen, wie man wirklich am Telefon spricht, und zu genau dieser Firma passen.
 - Note von 1 bis 10: 1–3 schwach, 4–6 solide mit deutlichen Lücken, 7–8 gut, 9–10 sehr gut. Berücksichtige die Schwierigkeit: Auf „schwer“ ist auch ein höflich beendetes Gespräch mit gutem Handwerk eine ordentliche Leistung.
 - „einwaende“: jeder Einwand des Inhabers, der im Gespräch kam. Wenn keiner kam, eine leere Liste.
+- „ziel_begruendung“: in ein bis zwei Sätzen, warum das Ziel erreicht wurde oder nicht.
+- „teilnoten“ (je 1 bis 10): Einstieg (die ersten 15 Sekunden: Name, Firma, Grund, Neugier geweckt?), Bedarfsanalyse (offene Fragen zur Situation des Inhabers gestellt und zugehört?), Einwandbehandlung, Nutzen statt Produkt (spricht er über das, was dem Inhaber wirklich fehlt, statt über „schöne Website“?), Abschluss (klarer, kleiner nächster Schritt?). Gab es einen Teil gar nicht, weil das Gespräch vorher endete, bewerte ihn niedrig und sag in der Begründung warum.
+- „gut_gelaufen“: die bis zu drei besten Momente, jeweils mit kurzem Zitat aus dem Gespräch.
+- „fehler“: die bis zu drei größten Fehler, jeweils mit wörtlichem Zitat, was daran schlecht war und eine konkrete bessere Formulierung. Einwände, die schon unter „einwaende“ stehen, nicht doppelt aufführen.
+- „verdeckte_infos“: Nur wenn das Profil verdeckte Infos enthält. Für jede einzelne: herausgefunden ja oder nein, und wie (welche Frage hat sie geöffnet) bzw. mit welcher Frage man sie bekommen hätte. Sonst eine leere Liste.
 - Halte dich kurz: jeder Punkt ein bis zwei Sätze.
 - Steht im Protokoll „(unterbrochen)“, hat der Anrufer zu lange am Stück geredet und wurde abgewürgt. Sprich das an und zeig, wie es kürzer geht.
 - Unter „Hinter den Kulissen“ steht, in welcher Stimmung der Inhaber war und was sein Hauptbedenken war. Der Anrufer wusste das nicht. Bewerte, ob er das Bedenken herausgehört und gut darauf reagiert hat.
@@ -126,8 +141,48 @@ export const FEEDBACK_SCHEMA = {
         "Offen",
       ],
     },
+    ziel_begruendung: { type: "string", description: "Warum das Ziel erreicht wurde oder nicht" },
     fazit: { type: "string", description: "Zwei bis drei Sätze Gesamteindruck" },
-    gut_gelaufen: { type: "array", items: { type: "string" } },
+    teilnoten: {
+      type: "object",
+      properties: {
+        einstieg: { type: "integer" },
+        bedarfsanalyse: { type: "integer" },
+        einwandbehandlung: { type: "integer" },
+        nutzen: { type: "integer" },
+        abschluss: { type: "integer" },
+      },
+      required: ["einstieg", "bedarfsanalyse", "einwandbehandlung", "nutzen", "abschluss"],
+      additionalProperties: false,
+    },
+    gut_gelaufen: { type: "array", items: { type: "string" }, description: "Bis zu drei beste Momente mit Zitat" },
+    fehler: {
+      type: "array",
+      description: "Bis zu drei größte Fehler",
+      items: {
+        type: "object",
+        properties: {
+          zitat: { type: "string", description: "Was der Anrufer wörtlich gesagt hat" },
+          problem: { type: "string", description: "Warum das ungünstig war" },
+          besser: { type: "string", description: "Konkrete bessere Formulierung" },
+        },
+        required: ["zitat", "problem", "besser"],
+        additionalProperties: false,
+      },
+    },
+    verdeckte_infos: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          info: { type: "string", description: "Die verdeckte Info, kurz" },
+          herausgefunden: { type: "boolean" },
+          wie: { type: "string", description: "Welche Frage sie geöffnet hat oder hätte" },
+        },
+        required: ["info", "herausgefunden", "wie"],
+        additionalProperties: false,
+      },
+    },
     einwaende: {
       type: "array",
       items: {
@@ -156,8 +211,12 @@ export const FEEDBACK_SCHEMA = {
     "note",
     "ziel_erreicht",
     "ergebnis",
+    "ziel_begruendung",
     "fazit",
+    "teilnoten",
     "gut_gelaufen",
+    "fehler",
+    "verdeckte_infos",
     "einwaende",
     "verbesserungen",
     "tipp_naechstes_mal",
@@ -215,7 +274,11 @@ Name: ${profile.name}
 Branche: ${profile.branche || "-"}
 Ort: ${profile.ort || "-"}
 Problem mit der Website: ${profile.problem}
-Charakter des Inhabers: ${profile.charakter}
+Charakter des Inhabers: ${profile.charakter}${profile.fakten ? `\nFakten: ${profile.fakten}` : ""}${
+    profile.einwaende ? `\nVorgesehene Einwände: ${profile.einwaende}` : ""
+  }${profile.reaktion ? `\nWie der Inhaber reagieren sollte: ${profile.reaktion}` : ""}${
+    profile.ziel ? `\n\n# Ziel des Anrufers (gilt statt des Standardziels)\n${profile.ziel}` : ""
+  }${profile.verdeckt ? `\n\n# Verdeckte Infos (gibt der Inhaber nur auf gute Fragen preis)\n${profile.verdeckt}` : ""}
 
 # Schwierigkeit
 ${difficulty}
@@ -224,8 +287,7 @@ ${difficulty}
 ${situation}
 
 # Hinter den Kulissen (wusste der Anrufer nicht)
-Stimmung des Inhabers: ${details.laune}
-Hauptbedenken: ${details.bedenken.text}
+Stimmung des Inhabers: ${details.laune}${details.bedenken ? `\nHauptbedenken: ${details.bedenken.text}` : ""}
 
 # Gesprächsende laut Rollenspiel
 ${end}

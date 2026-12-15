@@ -230,6 +230,21 @@ label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3r
 .profile-card .actions { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.25rem; }
 .profile-card .actions .btn-primary { flex: 1; }
 .custom-tag { font-size: 0.7rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
+.secret-tag { color: var(--warn); }
+.profile-extra { margin: 0.5rem 0 1rem; border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 0.9rem; }
+.profile-extra summary { cursor: pointer; font-weight: 600; }
+.part-scores { display: grid; gap: 0.45rem; }
+.part-score { display: grid; grid-template-columns: 210px 1fr 2rem; align-items: center; gap: 0.75rem; font-size: 0.92rem; }
+.part-score .bar { height: 8px; background: var(--bg); border-radius: 99px; overflow: hidden; }
+.part-score .bar span { display: block; height: 100%; border-radius: 99px; }
+.part-score .bar .s-high { background: var(--good); }
+.part-score .bar .s-mid { background: #d98a00; }
+.part-score .bar .s-low { background: var(--bad); }
+.part-score strong { text-align: right; }
+.hidden-infos { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.hidden-infos li { padding: 0.55rem 0.75rem; border-radius: 8px; }
+.hidden-infos li.found { background: var(--good-soft); }
+.hidden-infos li.missed { background: var(--bad-soft); }
 
 .add-card {
   border: 2px dashed var(--line);

@@ -173,6 +173,7 @@ function renderHome() {
           </div>
         </div>
         ${p.custom ? `<div class="custom-tag">Eigenes Profil</div>` : ""}
+        ${p.verdeckt ? `<div class="custom-tag secret-tag">Mit verdeckten Infos: Frag gut nach!</div>` : ""}
         <div class="problem"><b>Website:</b> ${esc(p.problem)}</div>
         <div class="problem muted"><b>Inhaber:</b> ${esc(p.charakter)}</div>
         <div class="actions">
@@ -229,7 +230,23 @@ $("#profile-grid").addEventListener("click", (event) => {
 });
 
 // ---------- Eigene Profile ----------
-const PROFILE_FIELDS = ["id", "name", "branche", "ort", "ansprechpartner", "problem", "charakter", "stimme"];
+const PROFILE_FIELDS = [
+  "id",
+  "name",
+  "branche",
+  "ort",
+  "ansprechpartner",
+  "problem",
+  "charakter",
+  "stimme",
+  "begruessung",
+  "fakten",
+  "verdeckt",
+  "einwaende",
+  "reaktion",
+  "ziel",
+];
+const EXTRA_FIELDS = ["begruessung", "fakten", "verdeckt", "einwaende", "reaktion", "ziel"];
 
 function openProfileDialog(profile) {
   const form = $("#profile-form");
@@ -238,6 +255,8 @@ function openProfileDialog(profile) {
   for (const field of PROFILE_FIELDS) {
     form.elements[field].value = profile?.[field] ?? (field === "stimme" ? "m" : "");
   }
+  // Erweiterte Felder aufklappen, wenn schon etwas drinsteht.
+  $("#profile-extra").open = EXTRA_FIELDS.some((field) => profile?.[field]);
   $("#profile-dialog").showModal();
 }
 
@@ -257,7 +276,8 @@ $("#profile-cancel").addEventListener("click", () => $("#profile-dialog").close(
 // ---------- Gespräch ----------
 function profileForApi(p) {
   const { name, branche, ort, ansprechpartner, problem, charakter, stimme } = p;
-  return { name, branche, ort, ansprechpartner, problem, charakter, stimme };
+  const extra = Object.fromEntries(EXTRA_FIELDS.filter((field) => p[field]).map((field) => [field, p[field]]));
+  return { name, branche, ort, ansprechpartner, problem, charakter, stimme, ...extra };
 }
 
 function setStatus(text) {

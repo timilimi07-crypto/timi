@@ -35,7 +35,7 @@ export function scoreClass(note) {
 export const OUTCOME_TEXT = {
   auftrag: { text: "Auftrag! Der Inhaber sagt zu.", kind: "good" },
   termin: { text: "Termin vereinbart!", kind: "good" },
-  entwurf: { text: "Du darfst einen kostenlosen Entwurf schicken!", kind: "good" },
+  entwurf: { text: "Du darfst einen kostenlosen Entwurf bzw. eine Demo zeigen!", kind: "good" },
   angebot: { text: "Der Inhaber möchte ein Angebot.", kind: "neutral" },
   rueckruf: { text: "Rückruf vereinbart.", kind: "good" },
   nachricht: { text: "Nachricht hinterlassen.", kind: "neutral" },
@@ -120,6 +120,50 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
     : `<p class="muted">Es kamen keine echten Einwände.</p>`;
 
   const transcript = bubblesHtml(toBubbles(messages, scenario, cast));
+  const PARTS = [
+    ["einstieg", "Einstieg (erste 15 Sek.)"],
+    ["bedarfsanalyse", "Bedarfsanalyse / Fragen"],
+    ["einwandbehandlung", "Einwandbehandlung"],
+    ["nutzen", "Nutzen statt Produkt"],
+    ["abschluss", "Abschluss"],
+  ];
+  const parts = fb.teilnoten
+    ? `<div class="feedback-section">
+          <h3>Teilnoten</h3>
+          <div class="part-scores">${PARTS.map(([key, label]) => {
+            const n = Math.max(1, Math.min(10, Number(fb.teilnoten[key]) || 1));
+            return `<div class="part-score"><span>${esc(label)}</span><span class="bar"><span class="${scoreClass(n)}" style="width:${n * 10}%"></span></span><strong>${n}</strong></div>`;
+          }).join("")}</div>
+        </div>`
+    : "";
+  const mistakes = fb.fehler?.length
+    ? `<div class="feedback-section">
+          <h3>Die größten Fehler und wie es besser geht</h3>
+          ${fb.fehler
+            .map(
+              (f) => `
+            <div class="objection">
+              <div class="quote">„${esc(f.zitat)}“</div>
+              <dl>
+                <dt>Problem</dt><dd>${esc(f.problem)}</dd>
+                <dt>Besser</dt><dd><div class="say">„${esc(f.besser)}“</div></dd>
+              </dl>
+            </div>`,
+            )
+            .join("")}
+        </div>`
+    : "";
+  const hidden = fb.verdeckte_infos?.length
+    ? `<div class="feedback-section">
+          <h3>Verdeckte Infos: ${fb.verdeckte_infos.filter((v) => v.herausgefunden).length} von ${fb.verdeckte_infos.length} herausgefunden</h3>
+          <ul class="hidden-infos">${fb.verdeckte_infos
+            .map(
+              (v) =>
+                `<li class="${v.herausgefunden ? "found" : "missed"}"><strong>${v.herausgefunden ? "✓" : "✗"} ${esc(v.info)}</strong><br><span class="small muted">${esc(v.wie)}</span></li>`,
+            )
+            .join("")}</ul>
+        </div>`
+    : "";
   const behind = backstage?.length
     ? `<div class="feedback-section backstage">
           <h3>Hinter den Kulissen</h3>
@@ -148,20 +192,24 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
         <div class="score ${scoreClass(note)}"><div>${note}<small>/10</small></div></div>
         <div class="goal ${fb.ziel_erreicht ? "yes" : "no"}">${fb.ziel_erreicht ? "✓ Ziel erreicht" : "✗ Ziel nicht erreicht"}</div>
         <div class="small muted">Ergebnis: <strong>${esc(fb.ergebnis)}</strong></div>
+        ${fb.ziel_begruendung ? `<p class="small" style="text-align:left">${esc(fb.ziel_begruendung)}</p>` : ""}
       </aside>
       <div class="card">
         <div class="feedback-section">
           <h2>Fazit</h2>
           <p>${esc(fb.fazit)}</p>
         </div>
+        ${parts}
         <div class="feedback-section">
-          <h3>Was gut lief</h3>
+          <h3>${fb.fehler ? "Die besten Momente" : "Was gut lief"}</h3>
           ${list(fb.gut_gelaufen)}
         </div>
+        ${mistakes}
         <div class="feedback-section">
           <h3>Einwände und bessere Antworten</h3>
           ${objections}
         </div>
+        ${hidden}
         <div class="feedback-section">
           <h3>Für den nächsten Anruf</h3>
           ${list(fb.verbesserungen)}

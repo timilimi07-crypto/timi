@@ -1,4 +1,4 @@
-// Die fünf Startprofile. Eigene Profile legst du in der App an,
+// Die Startprofile. Eigene Profile legst du in der App an,
 // sie werden im Browser gespeichert (nicht hier).
 //
 // Felder:
@@ -9,6 +9,14 @@
 //   stimme          "w" oder "m": für die Sprachausgabe
 //   problem         Was mit der Website los ist
 //   charakter       Wie der Inhaber tickt
+//
+// Optional, für ausführliche Szenarien (siehe Paul Althans unten):
+//   begruessung     Wie er sich am Telefon meldet
+//   fakten          Echte Fakten, die er über seine Firma weiß
+//   verdeckt        Infos, die er nur auf gute, offene Fragen preisgibt
+//   einwaende       Seine typischen Einwände
+//   reaktion        Wie er auf bestimmte Themen reagiert
+//   ziel            Ziel des Anrufs, falls anders als Termin oder kostenloser Entwurf
 
 export const DEFAULT_PROFILES = [
   {
@@ -82,6 +90,59 @@ export const DEFAULT_PROFILES = [
       "das man den anderen zeigen kann.",
   },
 ];
+
+// Ausführliches Szenario: Bauunternehmen, das Mitarbeiter sucht, keine Kunden.
+DEFAULT_PROFILES.push({
+  id: "althans",
+  name: "Paul Althans GmbH & Co KG",
+  branche: "Bauunternehmen: Tiefbau, Hochbau, Schlüsselfertigbau",
+  ort: "Ribnitz-Damgarten",
+  ansprechpartner: "der Geschäftsführer, Mitte 50",
+  stimme: "m",
+  begruessung: "Althans, guten Tag?",
+  problem:
+    "paulalthans.de ist bewusst minimal: Startseite mit Drohnenvideo, Logo und „JETZT BEWERBEN“-Button, " +
+    "dazu eine Stellenseite mit Bewerbungsformular. Mehr nicht.",
+  charakter:
+    "Bodenständig, direkt, wenig Zeit, steht gerade zwischen zwei Baustellenterminen. Spricht norddeutsch-knapp, " +
+    "siezt, ist nicht unfreundlich, aber ungeduldig bei Gelaber.",
+  fakten:
+    "Adresse: Am Tannenberg 3, Ribnitz-Damgarten. Leistungen: Tiefbau (Erdbau, Rohrleitungs- und Kanalbau, " +
+    "Straßen- und Pflasterbau, Wasserbau), Hochbau (Maurer, Stahlbeton/Schalung) und Schlüsselfertigbau. " +
+    "Einsatzgebiet: überwiegend im Umkreis von 50 km, Region Fischland-Darß-Zingst bis Rostock. " +
+    "Die Website hat nur die Startseite und eine Stellenseite (Facharbeiter, Poliere, Meister Tiefbau und Hochbau) " +
+    "mit Bewerbungsformular. Ihr sucht aktiv Facharbeiter, Poliere, Meister und Quereinsteiger. " +
+    "Ihr bietet gute Bezahlung, 30 Tage Urlaub, einen modernen Fuhrpark und Arbeitskleidung.",
+  verdeckt:
+    "1. Über die Website kommen vielleicht 1 bis 2 Bewerbungen im Quartal, meist unpassend. Die meisten Leute " +
+    "kommen über Mundpropaganda.\n" +
+    "2. Zwei Stellen im Tiefbau sind seit über einem halben Jahr unbesetzt; das kostet euch Aufträge.\n" +
+    "3. Azubis habt ihr seit Jahren kaum noch gefunden, ihr sucht auch nicht aktiv danach.\n" +
+    "4. Die Website hat damals „ein Bekannter“ gemacht. Um Impressum und Datenschutz hat sich lange niemand gekümmert.\n" +
+    "5. Kunden habt ihr genug (Ausschreibungen, Stammkunden, Empfehlungen). Kundengewinnung interessiert dich nicht.",
+  einwaende:
+    "1. Gleich am Anfang: „Worum geht's? Ich hab wenig Zeit.“\n" +
+    "2. „Wir brauchen keine neue Website, wir haben genug zu tun.“\n" +
+    "3. „Das macht bei uns schon jemand.“\n" +
+    "4. „Was kostet das?“ (bewusst zu früh gefragt: testet, ob der Anrufer erst Wert aufbaut)\n" +
+    "5. „Schicken Sie mir mal was per Mail.“ (Abwimmel-Versuch)\n" +
+    "6. „Über Internet bewirbt sich doch eh kein Bauarbeiter.“\n" +
+    "7. „Wer sind Sie überhaupt, haben Sie schon für Baufirmen gearbeitet?“",
+  reaktion:
+    "Spricht der Anrufer über „schöne Website“, „modernes Design“ oder „mehr Kunden“, wirst du kühler und willst auflegen. " +
+    "Spricht er über Mitarbeiter, unbesetzte Stellen, Bewerbungen oder Azubis und fragt nach deiner Situation, " +
+    "wirst du offener und erzählst nach und nach von den verdeckten Infos. " +
+    "Nennt er konkrete Fehler deiner Seite (zum Beispiel drei verschiedene Telefonnummern auf der Website, fehlende " +
+    "Pflichtangaben im Impressum, Google Fonts ohne Einwilligung, keine Anzeige in der Google-Jobsuche), wirst du " +
+    "aufmerksam, aber auch leicht misstrauisch („Wollen Sie mir jetzt Angst machen?“). " +
+    "Bleibt der Anrufer souverän und konkret, bist du am Ende bereit zu einem kurzen Termin (15 Minuten vor Ort oder " +
+    "am Telefon) oder dazu, dir eine Demo-Karriereseite anzuschauen. " +
+    "Wird er aufdringlich, liest er hörbar ein Skript ab oder redet er länger als 30 Sekunden am Stück, beendest du " +
+    "das Gespräch freundlich, aber bestimmt.",
+  ziel:
+    "Ein kurzer Termin (15 Minuten vor Ort oder am Telefon) oder die Zusage, dass der Anrufer eine kostenlose Demo " +
+    "einer Karriereseite zeigen darf. Gemessen wird auch, ob er über Recruiting statt über die Website spricht.",
+});
 
 export const DIFFICULTIES = {
   leicht: { label: "Leicht", hint: "Offen und interessiert" },

@@ -24,7 +24,7 @@ export default async (req) => {
   const profile = cleanProfile(body?.profile);
   if (!profile) return json({ error: "Firmenprofil fehlt oder ist unvollständig." }, 400);
   const difficulty = cleanDifficulty(body?.difficulty);
-  const details = buildScenario(cleanScenario(body?.scenario), profile.stimme);
+  const details = buildScenario(cleanScenario(body?.scenario), profile);
 
   // Leerer Verlauf = Gesprächsbeginn: Der Inhaber nimmt ab.
   let history = [];

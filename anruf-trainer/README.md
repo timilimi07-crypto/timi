@@ -6,7 +6,8 @@ mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipp
 
 **Was die App kann:**
 
-- **Firmen auswählen:** fünf fertige Profile und beliebig viele eigene.
+- **Firmen auswählen:** sechs fertige Profile und beliebig viele eigene. Das Profil **Paul Althans** ist ein
+  ausführliches Drehbuch mit verdeckten Infos, die der Geschäftsführer nur auf gute Fragen verrät.
 - **Schwierigkeit wählen:** leicht, mittel oder schwer.
 - **Situation wählen:** Inhaber geht selbst ran, Vorzimmer (Ehefrau, Büro, Azubi), schlechter Zeitpunkt,
   Anrufbeantworter oder zweiter Anruf nach dem Entwurf. Bei **Zufall** weißt du vorher nicht, was passiert.
@@ -201,6 +202,9 @@ Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Pas
   Ausschalten, wenn du den Inhaber schlecht verstehst.
 - Mit **Eigene Firma anlegen** übst du einen echten Anruf, bevor du ihn machst. Beschreib das Problem der Website
   und den Charakter des Inhabers möglichst genau.
+  Unter **Ausführliches Szenario** kannst du ein ganzes Drehbuch hinterlegen: Begrüßung, Fakten, verdeckte Infos,
+  Einwände, wie er reagiert und ein eigenes Ziel. Die Auswertung zeigt dann Teilnoten (Einstieg, Bedarfsanalyse,
+  Einwandbehandlung, Nutzen, Abschluss), deine größten Fehler mit Zitat und welche verdeckten Infos du herausbekommen hast.
 - Verlauf und eigene Profile liegen nur in **diesem** Browser auf **diesem** Gerät.
   Ein anderes Familienmitglied auf einem anderen Laptop hat seinen eigenen Verlauf.
 
@@ -231,7 +235,7 @@ Gib im Training also keine echten Kundendaten ein, die dort nicht hingehören.
 
 | Was du ändern willst | Datei |
 | --- | --- |
-| Die fünf Startprofile | `public/js/profiles.js` |
+| Die Startprofile (auch das ausführliche Althans-Szenario) | `public/js/profiles.js` |
 | Wie sich der Inhaber verhält, die Schwierigkeitsstufen, wie streng die Auswertung ist | `netlify/lib/prompts.mjs` |
 | Situationen, Launen, Hauptbedenken, wer im Vorzimmer sitzt | `netlify/lib/scenarios.mjs` |
 | Wie oft welche Situation bei „Zufall“ kommt | `public/js/profiles.js` (`RANDOM_WEIGHTS`) |
@@ -274,7 +278,7 @@ anruf-trainer/
 │   ├── style.css           Das Aussehen
 │   └── js/
 │       ├── app.js          Ablauf der App
-│       ├── profiles.js     Die fünf Startprofile
+│       ├── profiles.js     Die Startprofile
 │       ├── speech.js       Mikrofon, Stimme, Telefonklang, Freizeichen
 │       ├── api.js          Verbindung zum Server
 │       ├── storage.js      Speichern im Browser (Verlauf, eigene Profile)

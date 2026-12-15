@@ -31,7 +31,7 @@ export default async (req) => {
     return json({ error: "Du hast in diesem Gespräch noch nichts gesagt." }, 400);
   }
   const outcome = typeof body?.outcome === "string" ? body.outcome : null;
-  const details = buildScenario(cleanScenario(body?.scenario), profile.stimme);
+  const details = buildScenario(cleanScenario(body?.scenario), profile);
 
   let stream;
   try {

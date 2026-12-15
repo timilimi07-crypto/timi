@@ -13,8 +13,9 @@ export const LIMITS = {
   maxMessages: 60, // so viele Gesprächsbeiträge pro Anruf (beide Seiten zusammen)
   maxMessageChars: 1500, // so lang darf ein einzelner Beitrag sein
   maxFieldChars: 600, // so lang darf ein Feld im Firmenprofil sein
+  maxExtraChars: 1200, // so lang dürfen die erweiterten Felder sein (Fakten, verdeckte Infos …)
   chatMaxTokens: 300, // Länge einer Antwort des Inhabers (kurz wie am Telefon)
-  feedbackMaxTokens: 2500, // Länge der Auswertung
+  feedbackMaxTokens: 4000, // Länge der Auswertung
   ttsMaxChars: 600, // so viel Text darf eine Antwort für die echte Stimme haben
 };
 
@@ -81,6 +82,13 @@ export function cleanProfile(p) {
     problem: clip(p.problem, max),
     charakter: clip(p.charakter, max),
     stimme: p.stimme === "w" ? "w" : "m",
+    // Erweiterte Felder (optional), für ausführliche Szenarien.
+    begruessung: clip(p.begruessung, 200),
+    fakten: clip(p.fakten, LIMITS.maxExtraChars),
+    verdeckt: clip(p.verdeckt, LIMITS.maxExtraChars),
+    einwaende: clip(p.einwaende, LIMITS.maxExtraChars),
+    reaktion: clip(p.reaktion, LIMITS.maxExtraChars),
+    ziel: clip(p.ziel, max),
   };
   if (!profile.name || !profile.problem || !profile.charakter) return null;
   return profile;

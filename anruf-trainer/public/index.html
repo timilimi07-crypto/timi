@@ -159,6 +159,34 @@
             <option value="w">weiblich</option>
           </select>
         </div>
+        <details class="profile-extra" id="profile-extra">
+          <summary>Ausführliches Szenario (optional)</summary>
+          <p class="small muted">Für ein Drehbuch wie bei Paul Althans: Was hier steht, hält die KI genau ein. Verdeckte Infos verrät sie nur auf gute Fragen, und die Auswertung zeigt, welche du herausbekommen hast.</p>
+          <div class="field">
+            <label for="pf-begruessung">So meldet er/sie sich am Telefon</label>
+            <input id="pf-begruessung" name="begruessung" maxlength="200" placeholder="z. B. Krüger, guten Tag?" />
+          </div>
+          <div class="field">
+            <label for="pf-fakten">Fakten zur Firma <span class="hint">Leistungen, Einsatzgebiet, was auf der Website steht</span></label>
+            <textarea id="pf-fakten" name="fakten" maxlength="1200"></textarea>
+          </div>
+          <div class="field">
+            <label for="pf-verdeckt">Verdeckte Infos <span class="hint">Nur auf gute, offene Fragen. Eine pro Zeile.</span></label>
+            <textarea id="pf-verdeckt" name="verdeckt" maxlength="1200" placeholder="z. B. Zwei Stellen sind seit einem halben Jahr unbesetzt."></textarea>
+          </div>
+          <div class="field">
+            <label for="pf-einwaende">Einwände <span class="hint">Eine pro Zeile</span></label>
+            <textarea id="pf-einwaende" name="einwaende" maxlength="1200" placeholder="z. B. „Wir brauchen keine neue Website.“"></textarea>
+          </div>
+          <div class="field">
+            <label for="pf-reaktion">So reagiert er/sie <span class="hint">Wann offener, wann kühler, wann wird aufgelegt?</span></label>
+            <textarea id="pf-reaktion" name="reaktion" maxlength="1200"></textarea>
+          </div>
+          <div class="field">
+            <label for="pf-ziel">Ziel des Anrufs <span class="hint">Leer = Termin oder kostenloser Entwurf</span></label>
+            <input id="pf-ziel" name="ziel" maxlength="600" placeholder="z. B. Termin oder Demo einer Karriereseite zeigen" />
+          </div>
+        </details>
         <div class="dialog-actions">
           <button class="btn btn-ghost" type="button" id="profile-cancel">Abbrechen</button>
           <button class="btn btn-primary" type="submit">Speichern</button>
