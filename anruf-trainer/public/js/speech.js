@@ -300,3 +300,35 @@ export async function beep() {
   osc.stop(t + 0.6);
   await new Promise((r) => setTimeout(r, 700));
 }
+
+// Türglöckchen beim Betreten eines Ladens („Bimm-bamm“).
+export async function doorbell() {
+  try {
+    await getAudioContext();
+  } catch {
+    return;
+  }
+  const t0 = audioCtx.currentTime;
+  [
+    [1318, 0],
+    [1046, 0.28],
+  ].forEach(([freq, delay]) => {
+    for (const [mult, vol] of [
+      [1, 0.09],
+      [2.76, 0.03],
+    ]) {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freq * mult;
+      osc.connect(gain).connect(audioCtx.destination);
+      const t = t0 + delay;
+      gain.gain.setValueAtTime(0, t);
+      gain.gain.linearRampToValueAtTime(vol, t + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 1.4);
+      osc.start(t);
+      osc.stop(t + 1.5);
+    }
+  });
+  await new Promise((r) => setTimeout(r, 1400));
+}

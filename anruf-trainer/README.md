@@ -1,8 +1,14 @@
 # Anruf-Trainer
 
-Mit dieser kleinen Web-App übst du Kaltakquise-Anrufe, bevor du echte Firmen anrufst.
+Mit dieser kleinen Web-App übst du Kaltakquise, bevor du echte Firmen anrufst oder besuchst.
 Eine KI (Claude) spielt den Inhaber einer Firma. Du sprichst ins Mikrofon, die KI antwortet
-mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipps.
+mit Stimme. Danach bekommst du eine Auswertung mit Note und Tipps.
+
+Es gibt zwei Arten zu üben (oben auf der Startseite umschalten):
+
+- **📞 Telefon:** Kaltakquise-Anrufe bei Firmen.
+- **🚪 Vor Ort im Laden:** Du gehst mit deinem Tablet in einen Laden in Rostock. Die KI denkt sich jedes Mal
+  einen neuen Laden und eine neue Person aus und verrät erst in der Auswertung, wie die Person wirklich war.
 
 **Was die App kann:**
 
@@ -18,6 +24,8 @@ mit Stimme, wie am Telefon. Danach bekommst du eine Auswertung mit Note und Tipp
 - **Auswertung:** Note von 1 bis 10, was gut lief, Einwände mit besseren Antworten und Beispielsätzen,
   und ob du das Ziel erreicht hast.
 - **Verlauf:** Alle Übungsgespräche mit Note werden in deinem Browser gespeichert, mit Fortschritts-Diagramm.
+- **Vor Ort im Laden:** echte Szenen mit Körpersprache in Klammern, Störungen durch Kunden, Telefon und Lieferungen,
+  verdeckter Typ (freundlich, gestresst oder skeptisch). Mit **STOPP** beendest du das Gespräch.
 - **Spickzettel:** Gesprächsleitfaden und Antworten auf die häufigsten Einwände, auch zum Ausdrucken.
 
 ---
@@ -195,6 +203,23 @@ Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Pas
 - **Unterbrechen:** Redest du zu lange am Stück (leicht etwa 90, mittel 65, schwer 45 Wörter), fällt dir der Inhaber
   ins Wort. Das passiert nur beim Sprechen, nicht beim Tippen.
 
+**Vor Ort im Laden:**
+1. Oben auf der Startseite auf **🚪 Vor Ort im Laden** umschalten und **Laden betreten** klicken.
+2. Das Türglöckchen bimmelt, und du siehst die Szene: welcher Laden, wer hinter der Theke steht, was gerade los ist.
+   Das Ladenschild siehst du, den Namen der Person und wie sie drauf ist nicht.
+3. **Du fängst an.** Sprich wie im echten Laden. Handlungen schreibst du in Klammern, z. B. *(zeigt das Tablet)*,
+   oder du nimmst die Knöpfe unter dem Chat: **Tablet zeigen**, **Warten**, **Karte geben**. Was im Textfeld steht,
+   wird mit der Handlung zusammen abgeschickt.
+4. Die Person antwortet kurz und gesprochen. Was sie tut, steht in Klammern und wird nicht vorgelesen.
+   Es kommen echte Störungen: Kunden, Telefon, Lieferung. Wer drängelt oder zu lange redet, fliegt raus.
+5. **Ende:** Die Person kann dich rausschicken, einen Termin ausmachen, deine Nummer nehmen, dich nächste Woche
+   wiederkommen lassen oder einen Entwurf sehen wollen. Du beendest selbst mit **STOPP** (sagen, tippen oder Knopf).
+6. **Auswertung:** Note und Ergebnis, was gut war (mit deinen Sätzen), deine größten Fehler mit besserem Satz,
+   ein besserer Einstieg für die ersten 10 Sekunden, der Einwand, der dich am meisten ins Schwimmen gebracht hat,
+   und **So war die Person wirklich**: Name, Alter, seit wann es den Laden gibt, Laune, Online-Auftritt …
+   mit dem, was du davon hättest herausfinden können.
+7. **Gleichen Laden nochmal** übt dieselbe Person noch einmal, **Neuer Laden** denkt sich einen neuen aus.
+
 **Tipps:**
 - Unter dem Mikrofon steht die **Stimme** auf „echt (ElevenLabs)“. Dort kannst du auch eine Browser-Stimme
   wählen, falls dein ElevenLabs-Guthaben aufgebraucht ist.
@@ -238,6 +263,7 @@ Gib im Training also keine echten Kundendaten ein, die dort nicht hingehören.
 | Die Startprofile (auch das ausführliche Althans-Szenario) | `public/js/profiles.js` |
 | Wie sich der Inhaber verhält, die Schwierigkeitsstufen, wie streng die Auswertung ist | `netlify/lib/prompts.mjs` |
 | Situationen, Launen, Hauptbedenken, wer im Vorzimmer sitzt | `netlify/lib/scenarios.mjs` |
+| Vor Ort: welche Läden, Stadtteile, Typen, wie sich die Person verhält | `netlify/lib/vorort.mjs` |
 | Wie oft welche Situation bei „Zufall“ kommt | `public/js/profiles.js` (`RANDOM_WEIGHTS`) |
 | Ab wie vielen Wörtern du unterbrochen wirst | `public/js/app.js` (oben, `CUT_WORDS`) |
 | Modell, Antwortlänge, Grenzen gegen Missbrauch | `netlify/lib/shared.mjs` (oben, `MODEL` und `LIMITS`) |
@@ -292,6 +318,7 @@ anruf-trainer/
 │   └── lib/
 │       ├── prompts.mjs     Die Anweisungen an die KI
 │       ├── scenarios.mjs   Situationen und Zufall (Laune, Vorzimmer …)
+│       ├── vorort.mjs      Modus „Vor Ort im Laden“ (Laden und Person ausdenken)
 │       └── shared.mjs      Passwortprüfung, Grenzen, Fehlermeldungen
 ├── dev-server.mjs          Nur zum lokalen Testen (npm run dev)
 ├── netlify.toml            Einstellungen für Netlify

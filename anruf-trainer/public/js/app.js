@@ -7,14 +7,17 @@ import {
   CUT_OFF,
   HANDOVER,
   OUTCOME_TEXT,
+  VISIT_TYPES,
   bubblesHtml,
   esc,
   firstSpeaker,
   formatTime,
   initials,
+  isVisit,
   renderFeedback,
   scoreClass,
   situationName,
+  spokenText,
   toBubbles,
 } from "./ui.js";
 import { addHistoryEntry, clearHistory, deleteCustomProfile, deleteHistoryEntry, loadCustomProfiles, loadHistory, saveCustomProfile } from "./storage.js";
@@ -24,6 +27,7 @@ import {
   canListen,
   canSpeak,
   countWords,
+  doorbell,
   germanVoices,
   onVoicesReady,
   pickVoice,
@@ -40,6 +44,8 @@ const VOICEMAIL_SILENCE_MS = 4000;
 
 // ---------- Zustand ----------
 const state = {
+  mode: localStorage.getItem("anruf-trainer.mode") === "vorort" ? "vorort" : "telefon", // Telefon oder Vor Ort
+  persona: null, // Vor Ort: die ausgedachte Person (bleibt bis zur Auswertung verdeckt)
   difficulty: localStorage.getItem("anruf-trainer.difficulty") || "mittel",
   situation: localStorage.getItem("anruf-trainer.situation") || "zufall",
   profile: null,
@@ -143,6 +149,12 @@ $("#logout-btn").addEventListener("click", () => {
 
 // ---------- Startseite ----------
 function renderHome() {
+  document.querySelectorAll("[data-mode]").forEach((b) => {
+    b.classList.toggle("selected", b.dataset.mode === state.mode);
+    b.setAttribute("aria-selected", String(b.dataset.mode === state.mode));
+  });
+  $("#home-telefon").hidden = state.mode !== "telefon";
+  $("#home-vorort").hidden = state.mode !== "vorort";
   $("#difficulty").innerHTML = Object.entries(DIFFICULTIES)
     .map(
       ([key, d]) => `
@@ -192,6 +204,16 @@ function renderHome() {
       <div><div class="plus">+</div><strong>Eigene Firma anlegen</strong><div class="small">Name, Branche, Ort, Website-Problem, Charakter</div></div>
     </button>`;
 }
+
+$("#mode-switch").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-mode]");
+  if (!button) return;
+  state.mode = button.dataset.mode;
+  localStorage.setItem("anruf-trainer.mode", state.mode);
+  renderHome();
+});
+
+$("#visit-start").addEventListener("click", () => startVisit());
 
 $("#difficulty").addEventListener("click", (event) => {
   const button = event.target.closest("[data-level]");
@@ -286,7 +308,9 @@ function setStatus(text) {
 
 function renderChat({ typing = false, note = "" } = {}) {
   const log = $("#chat-log");
-  let html = `<div class="bubble system">📞 Du rufst bei ${esc(state.profile.name)} an …</div>`;
+  let html = isVisit(state.scenario)
+    ? `<div class="bubble system">🚪 Du gehst mit deinem Tablet in einen Laden in Rostock …</div>`
+    : `<div class="bubble system">📞 Du rufst bei ${esc(state.profile.name)} an …</div>`;
   html += bubblesHtml(toBubbles(state.messages, state.scenario, state.cast));
   if (state.recording) html += `<div class="bubble system">🔴 Piep. Die Aufnahme läuft.</div>`;
   if (state.interim) html += `<div class="bubble me interim"><span class="who">Du (spricht …)</span>${esc(state.interim)}</div>`;
@@ -318,7 +342,7 @@ const listener = new Listener({
     state.interim = text;
     if (state.profile) renderChat();
     // Zu lange am Stück geredet: Der Inhaber fällt dir ins Wort.
-    if (!state.recording && !state.cutPending && listener.active && countWords(text) > CUT_WORDS[state.difficulty]) {
+    if (!state.recording && !state.cutPending && listener.active && countWords(text) > CUT_WORDS[currentDifficulty()]) {
       state.cutPending = true;
       listener.stop();
     }
@@ -358,7 +382,11 @@ function updateMic() {
     return;
   }
   const who =
-    state.speaker.key !== "inhaber" ? state.speaker.label : state.speaker.label === "Inhaberin" ? "Die Inhaberin" : "Der Inhaber";
+    state.speaker.key !== "inhaber" || isVisit(state.scenario)
+      ? state.speaker.label
+      : state.speaker.label === "Inhaberin"
+        ? "Die Inhaberin"
+        : "Der Inhaber";
   if (state.ended) {
     btn.disabled = true;
     hint.textContent = "Gespräch beendet.";
@@ -374,7 +402,12 @@ function updateMic() {
       state.speaker.key === "band" ? "Die Ansage läuft …" : `${who} spricht. Klick, um zu unterbrechen.`;
   } else if (state.busy) {
     btn.disabled = true;
-    hint.textContent = state.messages.length === 0 ? "Es klingelt …" : `${who} überlegt …`;
+    hint.textContent =
+      state.messages.length === 0
+        ? isVisit(state.scenario)
+          ? "Du gehst rein …"
+          : "Es klingelt …"
+        : `${who} überlegt …`;
   } else if (state.recording) {
     btn.disabled = false;
     hint.textContent = micError || "Klick aufs Mikrofon und sprich deine Nachricht aufs Band.";
@@ -480,7 +513,7 @@ async function speakReal(pending, callId) {
     const audio = await pending.promise;
     if (callId !== state.callId || !state.speaking) return true;
     realVoiceAvailable = true;
-    await playAudio(audio, { phone: settings.phone });
+    await playAudio(audio, { phone: settings.phone && !isVisit(state.scenario) });
     return true;
   } catch (error) {
     if (error?.name === "AbortError" || callId !== state.callId || !state.speaking) return true;
@@ -520,6 +553,7 @@ function updateCallStatus() {
   if (state.ended) return;
   if (state.recording) return setStatus("Aufnahme läuft");
   const { key, label } = state.speaker;
+  if (isVisit(state.scenario)) return setStatus("Im Laden");
   setStatus(key === "vorzimmer" ? `Am Telefon: ${label}` : key === "band" ? "Anrufbeantworter" : `Im Gespräch mit ${label === "Inhaberin" ? "der Inhaberin" : "dem Inhaber"}`);
 }
 
@@ -615,6 +649,8 @@ function startCall(profile, { typ = "", vorgeschichte = "" } = {}) {
     cutPending: false,
   });
   micError = "";
+  state.persona = null;
+  setCallMode(false);
   $("#call-avatar").textContent = initials(profile.name);
   $("#call-name").textContent = profile.name;
   $("#call-meta").textContent = [profile.ort, profile.ansprechpartner].filter(Boolean).join(" · ");
@@ -623,7 +659,6 @@ function startCall(profile, { typ = "", vorgeschichte = "" } = {}) {
   badge.textContent = DIFFICULTIES[state.difficulty].label;
   $("#call-situation").textContent = state.surprise ? "Situation: Überraschung" : situationName(scenario);
   $("#outcome-slot").innerHTML = "";
-  $("#hangup-btn").textContent = "Auflegen & auswerten";
   location.hash = "#/anruf";
   show("call");
 
@@ -640,6 +675,89 @@ function startCall(profile, { typ = "", vorgeschichte = "" } = {}) {
   const rings = chosen === "anrufbeantworter" ? 5 : 1 + Math.floor(Math.random() * 3);
   const ringing = ring(rings, () => callId !== state.callId);
   requestReply({ waitFor: ringing });
+}
+
+// Schwierigkeit fürs Unterbrechen und den Verlauf (Vor Ort: hängt am verdeckten Typ).
+function currentDifficulty() {
+  if (!isVisit(state.scenario)) return state.difficulty;
+  return VISIT_TYPES[state.persona?.typ]?.difficulty || "mittel";
+}
+
+// Passt die Gesprächsansicht an den Modus an.
+function setCallMode(visit) {
+  $("#quick-actions").hidden = !visit;
+  $("#phone-sound-toggle").hidden = visit;
+  $("#voice-on-label").textContent = visit ? "Person spricht laut" : "Inhaber spricht laut";
+  $("#chat-tip").textContent = visit
+    ? "Handlungen in Klammern, z. B. (zeigt das Tablet). Mit STOPP beenden."
+    : "Tipp: erst vorstellen, dann ein konkretes Problem nennen.";
+  $("#hangup-btn").textContent = visit ? "STOPP & auswerten" : "Auflegen & auswerten";
+}
+
+// Vor Ort im Laden. persona/seed: gleichen Laden nochmal (sonst denkt sich die KI einen neuen aus).
+function startVisit(persona = null, seed = null) {
+  stopCall();
+  const callId = ++state.callId;
+  const scenario = { typ: "vorort", seed: seed ?? Math.floor(Math.random() * 2 ** 31), vorgeschichte: "" };
+  Object.assign(state, {
+    mode: "vorort",
+    persona,
+    profile: { id: "vorort", name: persona?.laden || "Ein Laden in Rostock", stimme: persona?.geschlecht || "m" },
+    scenario,
+    surprise: false,
+    cast: null,
+    backstage: [],
+    speaker: { key: "inhaber", label: "Person" },
+    messages: [],
+    outcome: null,
+    ended: false,
+    busy: false,
+    interim: "",
+    recording: false,
+    hangupAfter: false,
+    cutPending: false,
+  });
+  micError = "";
+  setCallMode(true);
+  showVisitHeader();
+  $("#outcome-slot").innerHTML = "";
+  location.hash = "#/anruf";
+  show("call");
+
+  state.startedAt = Date.now();
+  $("#call-timer").textContent = "00:00";
+  state.timer = setInterval(() => {
+    $("#call-timer").textContent = formatTime((Date.now() - state.startedAt) / 1000);
+  }, 500);
+
+  setStatus("Du gehst rein …");
+  renderChat();
+  // Türglöckchen, während die KI sich den Laden ausdenkt.
+  const entering = doorbell();
+  requestReply({ waitFor: entering });
+  return callId;
+}
+
+// Was man beim Reingehen sieht: das Ladenschild, aber nicht, wer da steht.
+function showVisitHeader() {
+  const p = state.persona;
+  $("#call-avatar").textContent = "?";
+  $("#call-name").textContent = p?.laden || "Ein Laden in Rostock";
+  $("#call-meta").textContent = p ? `${p.geschaeft} · Rostock-${p.stadtteil}` : "";
+  const badge = $("#call-difficulty");
+  badge.className = "badge";
+  badge.textContent = "Vor Ort";
+  $("#call-situation").textContent = "Typ: verdeckt";
+}
+
+// Daten der Person vom Server übernehmen.
+function takePersona(persona, cast) {
+  state.persona = persona;
+  const label = persona.geschlecht === "w" ? "Sie" : "Er";
+  state.cast = { inhaber: { label, voice: cast?.inhaber?.voice || persona.geschlecht } };
+  state.speaker = { key: "inhaber", label };
+  Object.assign(state.profile, { name: persona.laden, stimme: persona.geschlecht });
+  showVisitHeader();
 }
 
 function stopTimer() {
@@ -660,17 +778,28 @@ async function requestReply({ waitFor = null } = {}) {
   updateInputs();
   renderChat({ typing: !waitFor });
   try {
-    const data = await apiJson("/api/chat", {
-      profile: profileForApi(state.profile),
-      difficulty: state.difficulty,
-      scenario: state.scenario,
-      messages: state.messages,
-    });
+    const visit = isVisit(state.scenario);
+    const data = await apiJson(
+      "/api/chat",
+      visit
+        ? { modus: "vorort", scenario: { seed: state.scenario.seed }, persona: state.persona, messages: state.messages }
+        : {
+            profile: profileForApi(state.profile),
+            difficulty: state.difficulty,
+            scenario: state.scenario,
+            messages: state.messages,
+          },
+    );
     if (callId !== state.callId) return;
-    if (data.cast) state.cast = data.cast;
-    if (data.backstage) state.backstage = data.backstage;
-    if (state.messages.length === 0) state.speaker = firstSpeaker(state.scenario, state.cast);
-    const parts = replyParts(data.reply);
+    if (visit) {
+      if (data.persona) takePersona(data.persona, data.cast);
+    } else {
+      if (data.cast) state.cast = data.cast;
+      if (data.backstage) state.backstage = data.backstage;
+      if (state.messages.length === 0) state.speaker = firstSpeaker(state.scenario, state.cast);
+    }
+    // Vor Ort: Die Szene am Anfang wird nicht vorgelesen, Handlungen in Klammern auch nicht.
+    const parts = visit ? (state.messages.length === 0 ? [] : replyParts(spokenText(data.reply))) : replyParts(data.reply);
     // Echte Stimme schon laden, während es noch klingelt.
     const pendings = useRealVoice() ? parts.map((part) => startSpeechFetch(part.text, part.voice)) : [];
     if (waitFor) await waitFor;
@@ -705,7 +834,13 @@ $("#chat-log").addEventListener("click", (event) => {
 // cut: Du wurdest unterbrochen, weil du zu lange am Stück geredet hast.
 function sendUserText(text, { cut = false } = {}) {
   const content = text.trim();
-  if (!content || state.busy || state.ended) return;
+  if (!content || state.ended) return;
+  // Vor Ort: „STOPP“ beendet das Rollenspiel und startet die Auswertung.
+  if (isVisit(state.scenario) && /^\W*stopp?\W*$/i.test(content)) {
+    finishAndEvaluate();
+    return;
+  }
+  if (state.busy) return;
   if (listener.active) listener.abort();
   interruptSpeech();
   state.interim = "";
@@ -758,6 +893,23 @@ $("#outcome-slot").addEventListener("click", (event) => {
   }
 });
 
+// Gespräch von dir aus beenden und auswerten (Auflegen bzw. STOPP).
+function finishAndEvaluate() {
+  if (!state.messages.some((m) => m.role === "user")) {
+    listener.abort();
+    alert(
+      isVisit(state.scenario)
+        ? "Sag erst etwas im Laden, bevor du STOPP sagst. Sonst gibt es nichts auszuwerten."
+        : "Sag erst etwas, bevor du auflegst. Sonst gibt es nichts auszuwerten.",
+    );
+    return;
+  }
+  state.ended = true;
+  state.callId++;
+  stopCall();
+  showFeedback();
+}
+
 $("#hangup-btn").addEventListener("click", () => {
   // Während der Aufnahme: erst das Gesagte abschicken, dann auswerten.
   if (state.recording && listener.active) {
@@ -765,14 +917,19 @@ $("#hangup-btn").addEventListener("click", () => {
     listener.stop();
     return;
   }
-  if (!state.messages.some((m) => m.role === "user")) {
-    alert("Sag erst etwas, bevor du auflegst. Sonst gibt es nichts auszuwerten.");
-    return;
-  }
-  state.ended = true;
-  state.callId++;
-  stopCall();
-  showFeedback();
+  finishAndEvaluate();
+});
+
+// Vor Ort: Handlungen per Knopf (zusammen mit dem, was im Eingabefeld steht).
+$("#quick-actions").addEventListener("click", (event) => {
+  const act = event.target.closest("[data-act]")?.dataset.act;
+  if (!act || state.ended) return;
+  if (act === "STOPP") return finishAndEvaluate();
+  if (state.busy) return;
+  const input = $("#chat-input");
+  const said = [input.value.trim(), state.interim.trim()].filter(Boolean).join(" ");
+  input.value = "";
+  sendUserText(said ? `${said} ${act}` : act);
 });
 
 $("#cancel-btn").addEventListener("click", () => {
@@ -786,9 +943,12 @@ $("#cancel-btn").addEventListener("click", () => {
 // ---------- Auswertung ----------
 async function showFeedback() {
   const root = $("#feedback-root");
+  const visit = isVisit(state.scenario);
   const call = {
+    mode: visit ? "vorort" : "telefon",
+    persona: state.persona,
     profile: state.profile,
-    difficulty: state.difficulty,
+    difficulty: currentDifficulty(),
     scenario: state.scenario,
     surprise: state.surprise,
     cast: state.cast,
@@ -807,13 +967,21 @@ async function showFeedback() {
 
   try {
     const feedback = await streamFeedback(
-      {
-        profile: profileForApi(call.profile),
-        difficulty: call.difficulty,
-        scenario: call.scenario,
-        messages: call.messages,
-        outcome: call.outcome,
-      },
+      visit
+        ? {
+            modus: "vorort",
+            scenario: { seed: call.scenario.seed },
+            persona: call.persona,
+            messages: call.messages,
+            outcome: call.outcome,
+          }
+        : {
+            profile: profileForApi(call.profile),
+            difficulty: call.difficulty,
+            scenario: call.scenario,
+            messages: call.messages,
+            outcome: call.outcome,
+          },
       (chars) => {
         const el = $("#fb-progress");
         if (el) el.textContent = `Schreibt … (${chars} Zeichen)`;
@@ -832,7 +1000,8 @@ async function showFeedback() {
         <a class="btn" href="#/">Zur Startseite</a>
       </div>`;
     root._retry = () => {
-      Object.assign(state, call);
+      const { mode, ...rest } = call;
+      Object.assign(state, rest, { difficulty: visit ? state.difficulty : call.difficulty });
       showFeedback();
     };
   }
@@ -842,7 +1011,12 @@ $("#feedback-root").addEventListener("click", (event) => {
   const action = event.target.closest("[data-action]")?.dataset.action;
   const root = $("#feedback-root");
   if (action === "feedback-retry") root._retry?.();
-  if ((action === "retry" || action === "followup") && root._entry) {
+  if (action === "new-visit") startVisit();
+  if (action === "retry" && root._entry && isVisit(root._entry.scenario)) {
+    // Gleicher Laden, gleiche Person, neues Gespräch.
+    const entry = root._entry;
+    startVisit(entry.persona, entry.scenario.seed);
+  } else if ((action === "retry" || action === "followup") && root._entry) {
     // Aktuelle Fassung des Profils nehmen, falls es inzwischen bearbeitet wurde.
     const entry = root._entry;
     const profile = allProfiles().find((p) => p.id === entry.profile.id) || entry.profile;

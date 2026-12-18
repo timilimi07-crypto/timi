@@ -108,6 +108,7 @@ So bewertest du:
 - „gut_gelaufen“: die bis zu drei besten Momente, jeweils mit kurzem Zitat aus dem Gespräch.
 - „fehler“: die bis zu drei größten Fehler, jeweils mit wörtlichem Zitat, was daran schlecht war und eine konkrete bessere Formulierung. Einwände, die schon unter „einwaende“ stehen, nicht doppelt aufführen.
 - „verdeckte_infos“: Nur wenn das Profil verdeckte Infos enthält. Für jede einzelne: herausgefunden ja oder nein, und wie (welche Frage hat sie geöffnet) bzw. mit welcher Frage man sie bekommen hätte. Sonst eine leere Liste.
+- „schwerster_einwand“: der Einwand, der den Anrufer am meisten ins Schwimmen gebracht hat (zögern, rechtfertigen, zu viel reden, aufgeben), woran man das gemerkt hat und ein wörtlicher Antwortsatz für nächstes Mal. Kam kein Einwand, alle drei Felder leer lassen.
 - Halte dich kurz: jeder Punkt ein bis zwei Sätze.
 - Steht im Protokoll „(unterbrochen)“, hat der Anrufer zu lange am Stück geredet und wurde abgewürgt. Sprich das an und zeig, wie es kürzer geht.
 - Unter „Hinter den Kulissen“ steht, in welcher Stimmung der Inhaber war und was sein Hauptbedenken war. Der Anrufer wusste das nicht. Bewerte, ob er das Bedenken herausgehört und gut darauf reagiert hat.
@@ -136,6 +137,9 @@ export const FEEDBACK_SCHEMA = {
         "Angebot angefragt",
         "Rückruf vereinbart",
         "Nachricht hinterlassen",
+        "Nummer bekommen",
+        "Wiederkommen",
+        "Rausgeschickt",
         "Abgewimmelt",
         "Aufgelegt",
         "Offen",
@@ -197,6 +201,17 @@ export const FEEDBACK_SCHEMA = {
         additionalProperties: false,
       },
     },
+    schwerster_einwand: {
+      type: "object",
+      description: "Der Einwand, der den Anrufer am meisten ins Schwimmen gebracht hat. Gab es keinen: alle Felder leer.",
+      properties: {
+        einwand: { type: "string" },
+        warum: { type: "string", description: "Woran man gemerkt hat, dass er ins Schwimmen kam" },
+        antwort: { type: "string", description: "So beantwortet er ihn nächstes Mal, als wörtlicher Satz" },
+      },
+      required: ["einwand", "warum", "antwort"],
+      additionalProperties: false,
+    },
     verbesserungen: {
       type: "array",
       items: { type: "string" },
@@ -217,6 +232,7 @@ export const FEEDBACK_SCHEMA = {
     "gut_gelaufen",
     "fehler",
     "verdeckte_infos",
+    "schwerster_einwand",
     "einwaende",
     "verbesserungen",
     "tipp_naechstes_mal",

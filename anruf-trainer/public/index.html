@@ -50,17 +50,42 @@
 
       <!-- Startseite -->
       <section data-view="home" hidden>
-        <div class="page-head">
-          <div>
-            <h1>Wen rufst du an?</h1>
-            <p class="muted">Wähle Schwierigkeit, Situation und eine Firma. Die KI spielt den Inhaber.</p>
+        <div class="mode-switch" id="mode-switch" role="tablist" aria-label="Trainingsart">
+          <button type="button" role="tab" data-mode="telefon">📞 Telefon</button>
+          <button type="button" role="tab" data-mode="vorort">🚪 Vor Ort im Laden</button>
+        </div>
+        <div id="home-telefon">
+          <div class="page-head">
+            <div>
+              <h1>Wen rufst du an?</h1>
+              <p class="muted">Wähle Schwierigkeit, Situation und eine Firma. Die KI spielt den Inhaber.</p>
+            </div>
+          </div>
+          <div class="difficulty" id="difficulty"></div>
+          <div class="section-title"><h2>Situation</h2></div>
+          <div class="difficulty situation" id="situation"></div>
+          <div class="section-title"><h2>Firmen</h2></div>
+          <div class="profile-grid" id="profile-grid"></div>
+        </div>
+        <div id="home-vorort" hidden>
+          <div class="page-head">
+            <div>
+              <h1>Rein in den Laden</h1>
+              <p class="muted">Du gehst mit deinem Tablet in einen Laden in Rostock. Welcher es ist und wer drin steht, siehst du erst an der Tür.</p>
+            </div>
+          </div>
+          <div class="card visit-card">
+            <div class="visit-door" aria-hidden="true">🚪</div>
+            <ul class="visit-rules">
+              <li>Die KI denkt sich einen echten Laden aus: Bäckerei, Friseur, Café, Fahrradladen, Handwerksbetrieb … und die Person dahinter.</li>
+              <li>Wie die Person drauf ist (freundlich, gestresst oder skeptisch), erfährst du erst in der Auswertung.</li>
+              <li>Es kommen echte Störungen dazwischen: Kunden, Telefon, Lieferungen.</li>
+              <li>Handlungen schreibst du in Klammern, z. B. <em>(zeigt das Tablet)</em>, oder nimmst die Knöpfe unter dem Chat.</li>
+              <li>Sag oder tipp <strong>STOPP</strong>, wenn du fertig bist. Dann kommt die Auswertung.</li>
+            </ul>
+            <button class="btn btn-primary btn-lg" type="button" id="visit-start">Laden betreten</button>
           </div>
         </div>
-        <div class="difficulty" id="difficulty"></div>
-        <div class="section-title"><h2>Situation</h2></div>
-        <div class="difficulty situation" id="situation"></div>
-        <div class="section-title"><h2>Firmen</h2></div>
-        <div class="profile-grid" id="profile-grid"></div>
       </section>
 
       <!-- Verlauf -->
@@ -89,8 +114,8 @@
             </button>
             <div class="mic-hint" id="mic-hint"></div>
             <label class="toggle"><input type="checkbox" id="auto-listen" checked /> Automatisch zuhören</label>
-            <label class="toggle"><input type="checkbox" id="voice-on" checked /> Inhaber spricht laut</label>
-            <label class="toggle"><input type="checkbox" id="phone-sound" checked /> Telefonklang</label>
+            <label class="toggle"><input type="checkbox" id="voice-on" checked /> <span id="voice-on-label">Inhaber spricht laut</span></label>
+            <label class="toggle" id="phone-sound-toggle"><input type="checkbox" id="phone-sound" checked /> Telefonklang</label>
             <select class="voice-select" id="voice-select" aria-label="Stimme des Inhabers"></select>
             <div class="voice-note small muted" id="voice-note" hidden></div>
             <div class="controls">
@@ -102,10 +127,16 @@
           <div class="card chat-card">
             <div class="chat-head">
               <strong>Gesprächsverlauf</strong>
-              <span class="small muted">Tipp: erst vorstellen, dann ein konkretes Problem nennen.</span>
+              <span class="small muted" id="chat-tip">Tipp: erst vorstellen, dann ein konkretes Problem nennen.</span>
             </div>
             <div class="chat-log" id="chat-log" aria-live="polite"></div>
             <div id="outcome-slot"></div>
+            <div class="quick-actions" id="quick-actions" hidden>
+              <button class="btn small" type="button" data-act="(zeigt die Beispiel-Website auf dem Tablet)">📱 Tablet zeigen</button>
+              <button class="btn small" type="button" data-act="(wartet geduldig und schaut sich im Laden um)">⏳ Warten</button>
+              <button class="btn small" type="button" data-act="(gibt eine Visitenkarte)">🃏 Karte geben</button>
+              <button class="btn small" type="button" data-act="STOPP">⏹ STOPP</button>
+            </div>
             <form class="chat-input" id="chat-form">
               <input id="chat-input" type="text" autocomplete="off" placeholder="Was sagst du?" maxlength="1500" />
               <button class="btn btn-primary" id="send-btn" type="submit">Senden</button>

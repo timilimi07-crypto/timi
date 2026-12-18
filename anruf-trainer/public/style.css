@@ -453,3 +453,46 @@ dialog form { padding: 1.5rem; }
   .two-col { grid-template-columns: 1fr; }
   .topbar-inner { gap: 1rem; }
 }
+
+/* ---------- Vor Ort im Laden ---------- */
+.mode-switch {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  margin-bottom: 1.25rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.mode-switch button {
+  font: inherit;
+  font-weight: 600;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 0.55rem 1.1rem;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.mode-switch button:hover { color: var(--ink); }
+.mode-switch button.selected { background: var(--accent); color: #fff; }
+.visit-card { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1.5rem; align-items: start; max-width: 760px; }
+.visit-door { font-size: 3.5rem; line-height: 1; grid-row: span 2; }
+.visit-rules { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.4rem; }
+.visit-card .btn { justify-self: start; margin-top: 0.75rem; }
+.bubble.scene {
+  align-self: stretch;
+  max-width: none;
+  background: #fbf6ea;
+  border: 1px dashed #e0cfa4;
+  color: #5b4a22;
+  font-size: 0.95rem;
+}
+.bubble em.action { color: var(--muted); font-style: italic; }
+.bubble.scene em.action { color: inherit; }
+.quick-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.6rem 1rem 0; }
+@media (max-width: 640px) {
+  .visit-card { grid-template-columns: 1fr; }
+  .visit-door { grid-row: auto; }
+}
+.bubble.me em.action { color: rgba(255, 255, 255, 0.85); }

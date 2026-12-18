@@ -40,7 +40,31 @@ export const OUTCOME_TEXT = {
   rueckruf: { text: "Rückruf vereinbart.", kind: "good" },
   nachricht: { text: "Nachricht hinterlassen.", kind: "neutral" },
   aufgelegt: { text: "Es wurde aufgelegt.", kind: "bad" },
+  // Vor Ort im Laden
+  raus: { text: "Du wurdest rausgeschickt.", kind: "bad" },
+  nummer: { text: "Du hast die Nummer bzw. eine Möglichkeit, dich zu melden!", kind: "good" },
+  wiederkommen: { text: "Du sollst nochmal wiederkommen!", kind: "good" },
 };
+
+// ---------- Vor Ort im Laden ----------
+export const VISIT_TYPES = {
+  freundlich: { label: "freundlich-neugierig", difficulty: "leicht" },
+  skeptisch: { label: "skeptisch-misstrauisch", difficulty: "mittel" },
+  gestresst: { label: "gestresst-abweisend", difficulty: "schwer" },
+};
+export const isVisit = (scenario) => scenario?.typ === "vorort";
+
+// Was laut gesprochen wird: alles außerhalb der Klammern.
+export function spokenText(text) {
+  return String(text)
+    .replace(/\([^)]*\)/g, " ")
+    .replace(/[()]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Hebt Handlungen in Klammern hervor (Text muss schon escaped sein).
+const withActions = (html) => html.replace(/\([^)]*\)/g, (m) => `<em class="action">${m}</em>`);
 
 // Markierungen im Gesprächsverlauf (siehe netlify/lib/prompts.mjs).
 export const HANDOVER = "[UEBERGABE]";
@@ -57,7 +81,12 @@ export function firstSpeaker(scenario, cast) {
 export function toBubbles(messages, scenario, cast) {
   const bubbles = [];
   let speaker = firstSpeaker(scenario, cast);
-  for (const m of messages) {
+  for (const [index, m] of messages.entries()) {
+    // Vor Ort: Die erste „Antwort“ ist die Beschreibung der Szene.
+    if (index === 0 && m.role === "assistant" && isVisit(scenario)) {
+      bubbles.push({ cls: "scene", text: m.content });
+      continue;
+    }
     if (m.role === "user") {
       const cut = m.content.includes(CUT_OFF);
       bubbles.push({ cls: "me", who: "Du", text: m.content.replace(CUT_OFF, "").trim(), cut });
@@ -77,9 +106,9 @@ export function toBubbles(messages, scenario, cast) {
 export function bubblesHtml(bubbles) {
   return bubbles
     .map((b) =>
-      b.cls === "system"
-        ? `<div class="bubble system">${esc(b.text)}</div>`
-        : `<div class="bubble ${b.cls}"><span class="who">${esc(b.who)}</span>${esc(b.text)}${
+      b.cls === "system" || b.cls === "scene"
+        ? `<div class="bubble ${b.cls}">${b.cls === "scene" ? withActions(esc(b.text)) : esc(b.text)}</div>`
+        : `<div class="bubble ${b.cls}"><span class="who">${esc(b.who)}</span>${withActions(esc(b.text))}${
             b.cut ? ` …<span class="cut-tag">unterbrochen</span>` : ""
           }</div>`,
     )
@@ -92,6 +121,7 @@ const SITUATION_NAME = {
   zeitpunkt: "Schlechter Zeitpunkt",
   anrufbeantworter: "Anrufbeantworter",
   nachfass: "Zweiter Anruf",
+  vorort: "Vor Ort im Laden",
 };
 export const situationName = (scenario) => SITUATION_NAME[scenario?.typ] || SITUATION_NAME.direkt;
 
@@ -99,7 +129,8 @@ export const situationName = (scenario) => SITUATION_NAME[scenario?.typ] || SITU
 export const FOLLOW_UP = ["entwurf", "angebot", "rueckruf", "nachricht"];
 
 // Baut die Auswertung als HTML.
-export function renderFeedback(fb, { profile, difficulty, messages, date, scenario, cast, backstage, outcome }) {
+export function renderFeedback(fb, { profile, difficulty, messages, date, scenario, cast, backstage, outcome, persona }) {
+  const visit = isVisit(scenario);
   const note = Math.max(1, Math.min(10, Number(fb.note) || 1));
   const list = (items) =>
     items?.length ? `<ul>${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : `<p class="muted">–</p>`;
@@ -121,7 +152,7 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
 
   const transcript = bubblesHtml(toBubbles(messages, scenario, cast));
   const PARTS = [
-    ["einstieg", "Einstieg (erste 15 Sek.)"],
+    ["einstieg", visit ? "Einstieg (erste 10 Sek.)" : "Einstieg (erste 15 Sek.)"],
     ["bedarfsanalyse", "Bedarfsanalyse / Fragen"],
     ["einwandbehandlung", "Einwandbehandlung"],
     ["nutzen", "Nutzen statt Produkt"],
@@ -155,7 +186,7 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
     : "";
   const hidden = fb.verdeckte_infos?.length
     ? `<div class="feedback-section">
-          <h3>Verdeckte Infos: ${fb.verdeckte_infos.filter((v) => v.herausgefunden).length} von ${fb.verdeckte_infos.length} herausgefunden</h3>
+          <h3>${visit ? "Über die Person herausgefunden" : "Verdeckte Infos"}: ${fb.verdeckte_infos.filter((v) => v.herausgefunden).length} von ${fb.verdeckte_infos.length} herausgefunden</h3>
           <ul class="hidden-infos">${fb.verdeckte_infos
             .map(
               (v) =>
@@ -172,18 +203,54 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
         </div>`
     : "";
 
+  const toughest = fb.schwerster_einwand?.einwand
+    ? `<div class="feedback-section">
+          <h3>Der Einwand, der dich am meisten ins Schwimmen gebracht hat</h3>
+          <div class="objection">
+            <div class="quote">„${esc(fb.schwerster_einwand.einwand)}“</div>
+            <dl>
+              <dt>Woran man's gemerkt hat</dt><dd>${esc(fb.schwerster_einwand.warum)}</dd>
+              <dt>Nächstes Mal</dt><dd><div class="say">„${esc(fb.schwerster_einwand.antwort)}“</div></dd>
+            </dl>
+          </div>
+        </div>`
+    : "";
+  const type = VISIT_TYPES[persona?.typ];
+  const who = visit && persona
+    ? `<div class="feedback-section backstage">
+          <h3>So war die Person wirklich</h3>
+          <p class="small muted">Das hatte sich die KI ausgedacht. Du wusstest es beim Reingehen nicht.</p>
+          <ul>
+            <li><strong>${esc(persona.name)}</strong>, ${esc(persona.alter)} Jahre, ${esc(persona.rolle)} von „${esc(persona.laden)}“ (${esc(persona.geschaeft)}, Rostock-${esc(persona.stadtteil)})</li>
+            <li>Typ: <strong>${esc(type?.label || persona.typ)}</strong></li>
+            <li>Den Laden gibt es ${esc(persona.seit)}.</li>
+            <li>Laune heute: ${esc(persona.laune)}</li>
+            <li>Charakter: ${esc(persona.charakter)}</li>
+            <li>Online-Auftritt: ${esc(persona.website)}</li>
+            <li>Mitarbeiter: ${esc(persona.mitarbeiter)}</li>
+            <li>Kunden: ${esc(persona.kunden)}</li>
+            <li>Was die Person wirklich beschäftigt: ${esc(persona.sorgen)}</li>
+          </ul>
+        </div>`
+    : "";
+  const buttons = visit
+    ? `<button class="btn" data-action="retry" type="button">Gleichen Laden nochmal</button>
+        <button class="btn btn-primary" data-action="new-visit" type="button">Neuer Laden</button>`
+    : `${FOLLOW_UP.includes(outcome) ? `<button class="btn" data-action="followup" type="button">Zweiten Anruf üben</button>` : ""}
+        <button class="btn" data-action="retry" type="button">Nochmal anrufen</button>
+        <a class="btn btn-primary" href="#/">Andere Firma</a>`;
+  const level = visit && type ? type.label : difficulty;
+
   return `
     <div class="page-head">
       <div>
         <h1>Auswertung</h1>
-        <p class="muted">${esc(profile.name)} · <span class="badge ${esc(difficulty)}">${esc(difficulty)}</span> · ${esc(situationName(scenario))}${
+        <p class="muted">${esc(profile.name)} · <span class="badge ${esc(difficulty)}">${esc(level)}</span> · ${esc(situationName(scenario))}${
           date ? ` · ${esc(new Date(date).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }))}` : ""
         }</p>
       </div>
       <div class="no-print" style="display:flex; gap:.5rem">
-        ${FOLLOW_UP.includes(outcome) ? `<button class="btn" data-action="followup" type="button">Zweiten Anruf üben</button>` : ""}
-        <button class="btn" data-action="retry" type="button">Nochmal anrufen</button>
-        <a class="btn btn-primary" href="#/">Andere Firma</a>
+        ${buttons}
       </div>
     </div>
     <div class="feedback-layout">
@@ -209,14 +276,22 @@ export function renderFeedback(fb, { profile, difficulty, messages, date, scenar
           <h3>Einwände und bessere Antworten</h3>
           ${objections}
         </div>
+        ${toughest}
         ${hidden}
         <div class="feedback-section">
-          <h3>Für den nächsten Anruf</h3>
+          <h3>${visit ? "Fürs nächste Mal" : "Für den nächsten Anruf"}</h3>
           ${list(fb.verbesserungen)}
         </div>
         ${behind}
+        ${who}
         <div class="feedback-section">
-          <h3>${scenario?.typ === "anrufbeantworter" ? "So könnte deine Nachricht klingen" : "Starker Einstieg für diese Firma"}</h3>
+          <h3>${
+            scenario?.typ === "anrufbeantworter"
+              ? "So könnte deine Nachricht klingen"
+              : visit
+                ? "Besserer Einstieg: deine ersten 10 Sekunden"
+                : "Starker Einstieg für diese Firma"
+          }</h3>
           <div class="say">„${esc(fb.tipp_naechstes_mal)}“</div>
         </div>
         <details class="transcript">
