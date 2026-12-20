@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holzschnitzerei – Krippen &amp; Figuren, von Hand geschnitzt</title>
+<meta name="description" content="Handgeschnitzte Krippen, Krippenfiguren und Weihnachtsfiguren aus Holz. Auf dem Weihnachtsmarkt und auf Anfrage.">
+<style>
+:root{
+  --night:#1a1410; --wood:#3b2618; --wood2:#5a3a24; --cream:#f8f1e4; --paper:#fffaf1; --ink:#2a1d14; --ink2:#6b5a4b;
+  --gold:#e6b35a; --gold2:#f7d58f; --red:#9e2f2a; --green:#2f4a35; --line:#e7dac3;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --r:18px; --gut:clamp(16px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.6vw,52px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gut)}
+section{padding:clamp(70px,10vw,120px) 0}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
+.lead{color:var(--ink2);font-size:clamp(17px,1.6vw,20px);max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--night);box-shadow:0 10px 30px -10px rgba(230,179,90,.7)}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-dark{background:var(--wood);color:#fff}
+.todo{display:inline-block;background:#fff3cd;color:#7a5a00;border:1px dashed #d9b44a;border-radius:6px;font-size:12px;font-weight:700;padding:1px 7px;vertical-align:middle}
+
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+header.solid{background:rgba(26,20,16,.92);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;color:#fff}
+.logo{font-family:var(--serif);font-size:22px;text-decoration:none;font-weight:600}
+.logo small{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.7;margin-top:4px}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media (max-width:860px){.nav ul{display:none}}
+@media (max-width:520px){.nav .btn{display:none}}
+
+/* HERO: Schwibbogen-Lichter gehen beim Scrollen an */
+.hero{height:170vh;padding:0;position:relative;background:var(--night)}
+.stick{position:sticky;top:0;height:100svh;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 62%,rgba(230,179,90,var(--g,.08)),transparent 70%);transition:background .4s}
+#snow{position:absolute;inset:0;width:100%;height:100%}
+.arch{position:absolute;left:50%;top:clamp(90px,15vh,150px);transform:translateX(-50%);width:min(760px,94vw)}
+.arch .flame{opacity:0;transform-origin:50% 100%;transform:scale(.3);transition:opacity .5s,transform .5s}
+.arch .flame.on{opacity:1;transform:scale(1);animation:flick 1.8s ease-in-out infinite alternate}
+.arch .halo{opacity:0;transition:opacity .6s}
+.arch .halo.on{opacity:1}
+@keyframes flick{to{transform:scale(1.08,.94)}}
+.hero-text{position:relative;padding-bottom:clamp(40px,7vh,80px)}
+.hero h1{font-size:clamp(40px,7vw,84px);max-width:820px}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{max-width:540px;margin:16px 0 26px;font-size:clamp(17px,1.7vw,20px);opacity:.88}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.count{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold2);margin-bottom:14px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* Platzhalter-Foto */
+.ph{position:relative;overflow:hidden;border-radius:var(--r);background:var(--c,linear-gradient(150deg,#7a5234,#3b2618))}
+.ph svg{position:absolute;inset:0;margin:auto;width:58%;height:70%}
+.ph .tag{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.5);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
+
+/* Sortiment */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.cat{background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--r) + 4px);overflow:hidden;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.cat:hover{transform:translateY(-6px);box-shadow:0 26px 40px -26px rgba(42,29,20,.45)}
+.cat .ph{aspect-ratio:4/5;border-radius:0}
+.cat .ph svg{transition:transform .6s}
+.cat:hover .ph svg{transform:scale(1.06) rotate(-2deg)}
+.cat div.b{padding:18px}
+.cat h3{font-size:23px}
+.cat p{font-size:15px;color:var(--ink2);margin-top:4px}
+@media (max-width:960px){.cats{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.cats{grid-template-columns:1fr}.cat .ph{aspect-ratio:16/11}}
+
+/* Handwerk-Schritte */
+.craft{background:var(--wood);color:#fff}
+.craft .lead{color:rgba(255,255,255,.75)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:s}
+.step{border-top:2px solid rgba(255,255,255,.18);padding-top:20px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);color:var(--gold2);font-size:15px;letter-spacing:.1em}
+.step .bar{position:absolute;top:-2px;left:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.7,0,.2,1);transition-delay:var(--d,0s)}
+.step.in .bar{transform:scaleX(1)}
+.step h3{font-size:24px;margin:8px 0 6px}
+.step p{color:rgba(255,255,255,.75);font-size:15px}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* Galerie */
+.gal{overflow:hidden;margin-top:40px}
+.gal-track{display:flex;gap:16px;width:max-content;animation:slide 40s linear infinite}
+.gal-track .ph{width:clamp(220px,28vw,320px);aspect-ratio:3/4;flex:none}
+.gal:hover .gal-track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* Besuch */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px 26px}
+.card h3{font-size:25px;margin-bottom:10px}
+.card p{color:var(--ink2)}
+.card .row{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:8px 0;font-size:15px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;margin-bottom:14px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media (max-width:860px){.visit{grid-template-columns:1fr}}
+
+/* Anfrage */
+.req{background:var(--night);color:#fff}
+.req-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px)}
+.req .lead{color:rgba(255,255,255,.75)}
+form{background:var(--paper);color:var(--ink);border-radius:calc(var(--r) + 6px);padding:clamp(22px,3vw,32px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%;min-height:48px;color:var(--ink)}
+.ok{display:none;background:#e9f2e6;color:#2f4a35;border-radius:12px;padding:14px;font-weight:600}
+@media (max-width:860px){.req-grid{grid-template-columns:1fr}}
+
+footer{background:#120d0a;color:rgba(255,255,255,.65);padding:44px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer a{text-decoration:none}
+.demo{background:#fff3cd;color:#5c4400;text-align:center;font-size:13px;padding:8px var(--gut)}
+@media (max-width:640px){footer{padding-bottom:96px}}
+.mcta{display:none}
+@media (max-width:640px){.mcta{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(140%);transition:transform .4s}.mcta.show{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hd"><div class="wrap nav">
+  <a href="#top" class="logo">Holzschnitzerei <span class="todo">Name</span><small>Krippen &amp; Figuren</small></a>
+  <ul><li><a href="#sortiment">Sortiment</a></li><li><a href="#handwerk">Handwerk</a></li><li><a href="#besuch">Besuchen</a></li></ul>
+  <a href="#anfrage" class="btn btn-gold">Anfragen</a>
+</div></header>
+
+<section class="hero" id="top">
+  <div class="stick">
+    <div class="glow" id="glow"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <svg class="arch" viewBox="0 0 760 330" aria-hidden="true">
+      <defs><radialGradient id="h"><stop offset="0" stop-color="#f7d58f" stop-opacity=".55"/><stop offset="1" stop-color="#f7d58f" stop-opacity="0"/></radialGradient></defs>
+      <path d="M40 320 Q40 40 380 40 Q720 40 720 320" fill="none" stroke="#6b4428" stroke-width="22" stroke-linecap="round"/>
+      <path d="M40 320 Q40 40 380 40 Q720 40 720 320" fill="none" stroke="#8a5a36" stroke-width="6" stroke-linecap="round" transform="translate(0 -6)"/>
+      <rect x="10" y="312" width="740" height="18" rx="6" fill="#6b4428"/>
+      <!-- Szene: Krippe mit Stern -->
+      <g fill="#7a5234">
+        <path d="M290 312 L380 230 L470 312Z"/><rect x="305" y="268" width="150" height="44"/>
+        <circle cx="352" cy="292" r="9"/><path d="M343 312 q9 -26 18 0z"/>
+        <circle cx="408" cy="290" r="9"/><path d="M398 312 q10 -30 20 0z"/>
+        <rect x="370" y="300" width="20" height="10" rx="3"/>
+        <path d="M200 312 v-34 q8 -10 16 0 v34z"/><circle cx="208" cy="270" r="7"/>
+        <path d="M540 312 v-34 q8 -10 16 0 v34z"/><circle cx="548" cy="270" r="7"/>
+        <path d="M120 312 q20 -40 40 0z"/><path d="M600 312 q20 -40 40 0z"/>
+      </g>
+      <path d="M380 150 l6 16 17 1 -13 10 5 17 -15 -10 -15 10 5 -17 -13 -10 17 -1z" fill="#f7d58f" class="flame star"/>
+      <g id="candles"></g>
+    </svg>
+    <div class="wrap hero-text">
+      <p class="count" id="count">Scrollen, um die Lichter anzuzünden ↓</p>
+      <h1>Von Hand geschnitzt.<br><em>Mit Liebe zum Detail.</em></h1>
+      <p>Krippen, Krippenfiguren und Weihnachtsfiguren aus Holz – jedes Stück ein Unikat aus unserer Werkstatt.</p>
+      <div class="btns"><a href="#sortiment" class="btn btn-gold">Unsere Figuren</a><a href="#besuch" class="btn btn-ghost">Besuchen Sie uns</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="sortiment">
+  <div class="wrap">
+    <p class="eyebrow rv">Sortiment</p>
+    <h2 class="rv">Was in unserer Werkstatt entsteht.</h2>
+    <p class="lead rv">Vom einzelnen Engel bis zur kompletten Krippe. <span class="todo">Sortiment &amp; Fotos vom Inhaber</span></p>
+    <div class="cats">
+      <a class="cat rv" href="#anfrage"><div class="ph" style="--c:linear-gradient(150deg,#7a5234,#3b2618)"><svg viewBox="0 0 100 100"><path d="M10 90 L50 40 L90 90Z" fill="#f8f1e4" opacity=".9"/><rect x="22" y="66" width="56" height="24" fill="#f8f1e4" opacity=".75"/><path d="M50 18 l3 8 8 1 -6 5 2 8 -7 -5 -7 5 2 -8 -6 -5 8 -1z" fill="#f7d58f"/></svg><span class="tag">Foto: Krippe</span></div><div class="b"><h3>Krippen</h3><p>Ställe und komplette Krippen, handgefertigt.</p></div></a>
+      <a class="cat rv" style="--d:.08s" href="#anfrage"><div class="ph" style="--c:linear-gradient(150deg,#8a6040,#4a2f1e)"><svg viewBox="0 0 100 100" fill="#f8f1e4" opacity=".9"><circle cx="35" cy="30" r="9"/><path d="M22 90 q0 -50 13 -50 q13 0 13 50z"/><circle cx="66" cy="34" r="8"/><path d="M55 90 q0 -44 11 -44 q11 0 11 44z"/></svg><span class="tag">Foto: Krippenfiguren</span></div><div class="b"><h3>Krippenfiguren</h3><p>Maria, Josef, Hirten, Könige – auch einzeln.</p></div></a>
+      <a class="cat rv" style="--d:.16s" href="#anfrage"><div class="ph" style="--c:linear-gradient(150deg,#6d3a2c,#3a1c16)"><svg viewBox="0 0 100 100" fill="#f8f1e4" opacity=".9"><circle cx="50" cy="26" r="9"/><path d="M36 90 q0 -52 14 -52 q14 0 14 52z"/><path d="M36 46 q-26 -6 -22 22 q12 -12 22 -8z"/><path d="M64 46 q26 -6 22 22 q-12 -12 -22 -8z"/></svg><span class="tag">Foto: Engel</span></div><div class="b"><h3>Weihnachtsfiguren</h3><p>Engel, Bergmann, Nussknacker &amp; mehr. <span class="todo">prüfen</span></p></div></a>
+      <a class="cat rv" style="--d:.24s" href="#anfrage"><div class="ph" style="--c:linear-gradient(150deg,#3f5a43,#1f3124)"><svg viewBox="0 0 100 100" fill="none" stroke="#f8f1e4" stroke-width="5" stroke-linecap="round"><path d="M25 80 L70 35"/><path d="M66 30 l10 -6 4 4 -6 10z" fill="#f8f1e4"/><path d="M20 30 q15 10 30 0"/></svg><span class="tag">Foto: Sonderanfertigung</span></div><div class="b"><h3>Auf Wunsch</h3><p>Ihre Idee, von uns geschnitzt. Einfach anfragen.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="craft" id="handwerk">
+  <div class="wrap">
+    <p class="eyebrow rv" style="color:var(--gold2)">Handwerk</p>
+    <h2 class="rv">So entsteht eine Figur.</h2>
+    <p class="lead rv">Keine Massenware: Jedes Stück geht durch unsere Hände. <span class="todo">Ablauf vom Inhaber bestätigen</span></p>
+    <div class="steps">
+      <div class="step rv"><span class="bar"></span><h3>Holz auswählen</h3><p>Das passende Stück Holz für jede Figur.</p></div>
+      <div class="step rv" style="--d:.15s"><span class="bar"></span><h3>Schnitzen</h3><p>Mit Messer und Beitel, Schnitt für Schnitt.</p></div>
+      <div class="step rv" style="--d:.3s"><span class="bar"></span><h3>Bemalen</h3><p>Von Hand bemalt oder naturbelassen.</p></div>
+      <div class="step rv" style="--d:.45s"><span class="bar"></span><h3>Zu Ihnen</h3><p>Am Stand mitnehmen oder auf Anfrage.</p></div>
+    </div>
+  </div>
+  <div class="gal" aria-label="Galerie">
+    <div class="gal-track" id="gal"></div>
+  </div>
+</section>
+
+<section id="besuch">
+  <div class="wrap">
+    <p class="eyebrow rv">Besuchen Sie uns</p>
+    <h2 class="rv">Die Figuren in echt sehen.</h2>
+    <div class="visit">
+      <div class="card rv"><span class="badge"><i></i>Jetzt in Berlin</span><h3>Auf dem Weihnachtsmarkt</h3><p>Sie finden unseren Stand auf dem <span class="todo">Name des Weihnachtsmarkts</span>.</p><div style="margin-top:14px"><div class="row"><span>Zeitraum</span><b>…</b></div><div class="row"><span>Öffnungszeiten</span><b>…</b></div><div class="row"><span>Standnummer</span><b>…</b></div></div></div>
+      <div class="card rv" style="--d:.1s"><h3>Unsere Werkstatt</h3><p>Außerhalb der Saison erreichen Sie uns in der Werkstatt. <span class="todo">Adresse, Telefon, Zeiten</span></p><div style="margin-top:14px"><div class="row"><span>Adresse</span><b>…</b></div><div class="row"><span>Telefon</span><b>…</b></div><div class="row"><span>Besuch</span><b>nach Absprache</b></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="req" id="anfrage">
+  <div class="wrap req-grid">
+    <div>
+      <p class="eyebrow rv" style="color:var(--gold2)">Anfrage</p>
+      <h2 class="rv">Ihre Wunschfigur.</h2>
+      <p class="lead rv" style="margin-top:14px">Eine Figur nachbestellen, die Krippe ergänzen oder etwas ganz Eigenes schnitzen lassen? Schreiben Sie uns.</p>
+    </div>
+    <form class="rv" id="f">
+      <label>Worum geht es?<select><option>Krippe</option><option>Krippenfigur ergänzen</option><option>Weihnachtsfigur</option><option>Sonderanfertigung</option></select></label>
+      <label>Name<input required autocomplete="name"></label>
+      <label>E-Mail<input type="email" required autocomplete="email"></label>
+      <label>Nachricht<textarea rows="3" placeholder="z. B. Größe, Figur, Wunschtermin …"></textarea></label>
+      <button class="btn btn-gold" type="submit">Anfrage senden</button>
+      <div class="ok" id="ok">Demo: In der fertigen Seite geht die Anfrage jetzt per E-Mail an die Werkstatt.</div>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Holzschnitzerei <span class="todo">Name</span></span><nav style="display:flex;gap:18px"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav></div></footer>
+<div class="demo">Demo-Entwurf – Name, Fotos und Angaben sind Platzhalter.</div>
+<div class="mcta" id="mcta"><a class="btn btn-dark" href="#besuch">Besuchen</a><a class="btn btn-gold" href="#anfrage">Anfragen</a></div>
+
+<script>
+(function(){
+  // Kerzen auf dem Bogen
+  var g=document.getElementById('candles'),N=9,flames=[],halos=[];
+  for(var i=0;i<N;i++){
+    var t=.06+.88*i/(N-1),q=t<.5?t*2:(t-.5)*2,P=t<.5?[[40,320],[40,40],[380,40]]:[[380,40],[720,40],[720,320]];
+    var x=(1-q)*(1-q)*P[0][0]+2*(1-q)*q*P[1][0]+q*q*P[2][0],y=(1-q)*(1-q)*P[0][1]+2*(1-q)*q*P[1][1]+q*q*P[2][1]-8; // Punkt auf dem Bogen
+    var ns='http://www.w3.org/2000/svg';
+    var c=document.createElementNS(ns,'g');
+    c.innerHTML='<circle class="halo" cx="'+x+'" cy="'+(y-44)+'" r="34" fill="url(#h)"/>'+
+      '<rect x="'+(x-5)+'" y="'+(y-32)+'" width="10" height="28" rx="2" fill="#f4ead6"/>'+
+      '<path class="flame" d="M'+x+' '+(y-52)+' q7 10 0 18 q-7 -8 0 -18z" fill="#f7c35f"/>';
+    g.appendChild(c);flames.push(c.querySelector('.flame'));halos.push(c.querySelector('.halo'));
+  }
+  var star=document.querySelector('.star'),hero=document.getElementById('top'),cnt=document.getElementById('count'),glow=document.getElementById('glow');
+  var order=[4,3,5,2,6,1,7,0,8];
+  function lights(){
+    var r=hero.getBoundingClientRect(),tot=hero.offsetHeight-innerHeight,p=Math.min(Math.max(-r.top/tot,0),1);
+    var n=Math.round(p*1.15*N);n=Math.min(n,N);
+    order.forEach(function(k,j){flames[k].classList.toggle('on',j<n);halos[k].classList.toggle('on',j<n)});
+    star.classList.toggle('on',n>=N);
+    glow.style.setProperty('--g',(.08+.32*n/N).toFixed(2));
+    cnt.textContent=n>=N?'Frohe Weihnachten ✦':(n?n+' von '+N+' Lichtern brennen':'Scrollen, um die Lichter anzuzünden ↓');
+  }
+
+  // Schnee
+  var cv=document.getElementById('snow'),ctx=cv.getContext('2d'),fl=[],W,H;
+  function size(){var d=Math.min(devicePixelRatio||1,1.5);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+    fl=[];var m=Math.round(W*H/9000);for(var i=0;i<m;i++)fl.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.6,s:Math.random()*.6+.3,w:Math.random()*6})}
+  function snow(t){
+    if(hero.getBoundingClientRect().bottom>0){
+      ctx.clearRect(0,0,W,H);ctx.fillStyle='rgba(255,255,255,.75)';
+      fl.forEach(function(f){f.y+=f.s;f.x+=Math.sin(t/1500+f.w)*.3;if(f.y>H){f.y=-4;f.x=Math.random()*W}ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,7);ctx.fill()});
+    }
+    requestAnimationFrame(snow);
+  }
+  size();addEventListener('resize',size);requestAnimationFrame(snow);
+
+  // Galerie-Platzhalter
+  var labels=['Krippe','Engel','Hirte','Könige','Werkstatt','Detail','Stand','Bemalen'],cols=['#7a5234,#3b2618','#6d3a2c,#3a1c16','#3f5a43,#1f3124','#8a6040,#4a2f1e'],h='';
+  for(var k=0;k<16;k++)h+='<div class="ph" style="--c:linear-gradient(150deg,'+cols[k%4]+')"><span class="tag">Foto: '+labels[k%8]+'</span></div>';
+  document.getElementById('gal').innerHTML=h;
+
+  // Einblenden
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+
+  var hd=document.getElementById('hd'),mc=document.getElementById('mcta');
+  function onS(){hd.classList.toggle('solid',scrollY>40);mc.classList.toggle('show',scrollY>innerHeight*1.2);lights()}
+  addEventListener('scroll',onS,{passive:true});onS();
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
+})();
+</script>
+</body>
+</html>
