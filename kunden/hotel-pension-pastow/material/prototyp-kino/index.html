@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hotel-Pension Pastow – Ein Tag in Pastow (Prototyp KINO)</title>
+<meta name="description" content="Hotel-Pension Pastow: ruhige Garni-Pension im Dorf Pastow (Broderstorf) bei Rostock. Frühstück, Garten und Terrasse, kostenloser Parkplatz, rund 14 km Luftlinie bis Warnemünde.">
+<meta name="theme-color" content="#0F1A2C">
+<!--
+  PROTOTYP „KINO“ – Design-Wettbewerb, Stand 20.12.2026
+  Farben und Schriften sind ein VORSCHLAG (kein Logo/keine Hausfarben bekannt).
+  Alle Bilder sind selbst gezeichnete SVG-Illustrationen bzw. markierte Foto-Platzhalter.
+  Keine externen Server: Schriften liegen lokal in ./fonts (DSGVO), kein CDN.
+-->
+<style>
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-full-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken";src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+
+:root{
+  /* Vorschlag – aus Ort/Region abgeleitet, vom Inhaber zu bestätigen */
+  --kalk:#F3EDE2;      /* Leinen / gekalkte Wand */
+  --kalk-2:#E8DFCF;
+  --nacht:#0F1A2C;     /* Mecklenburger Nachthimmel */
+  --nacht-2:#18263D;
+  --ostsee:#2E5A7A;    /* Ostsee bei Wind */
+  --backstein:#A5462D; /* Norddeutsche Backsteingotik */
+  --raps:#E2B740;      /* Rapsfeld im Mai */
+  --kiefer:#3F5B45;    /* Feld- und Kieferngrün */
+  --apricot:#F0A070;   /* Abendlicht */
+  --ink:#16181D;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Hanken",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --ease:cubic-bezier(.65,0,.35,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{font-family:var(--sans);background:var(--nacht);color:var(--kalk);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.display{font-family:var(--serif);font-weight:380;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.02em;line-height:.95}
+.display em{font-style:italic;font-weight:300}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.ph{display:inline-block;font-family:var(--mono);font-size:.7em;letter-spacing:.04em;background:rgba(226,183,64,.16);border:1px dashed rgba(226,183,64,.7);color:var(--raps);padding:.05em .45em;border-radius:4px;vertical-align:.1em;text-transform:none}
+.light .ph{color:#7a5a00;background:rgba(226,183,64,.2);border-color:#b08a1c}
+
+.btn{--bg:var(--raps);--fg:var(--ink);display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:.8em 1.35em;border-radius:999px;background:var(--bg);color:var(--fg);text-decoration:none;font-weight:650;letter-spacing:.01em;border:0;cursor:pointer;transition:transform .35s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{--bg:transparent;--fg:var(--kalk);box-shadow:inset 0 0 0 1.5px rgba(243,237,226,.55)}
+.btn svg{width:18px;height:18px}
+
+/* ================= DER FILM (Signature: Kamerafahrt durch einen Tag) ================= */
+.film{position:relative;background:#000}
+.js .film{height:760vh}
+@media (max-width:700px){.js .film{height:600vh}}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000;contain:layout paint}
+.world{position:absolute;inset:0}
+.sky{position:absolute;inset:0;will-change:opacity}
+.sky-0{background:linear-gradient(#1d2547 0%,#5b4a78 38%,#e0907a 70%,#f4c79a 100%)}
+.sky-1{background:linear-gradient(#6f9cc8 0%,#a9c7df 50%,#f2dcb8 100%)}
+.sky-2{background:linear-gradient(#3f7fbf 0%,#86b6de 55%,#d9e9f2 100%)}
+.sky-3{background:linear-gradient(#4f86b8 0%,#9cc2dc 50%,#f3e2c0 100%)}
+.sky-4{background:linear-gradient(#2a3a6b 0%,#a5587a 40%,#f08a5a 68%,#f8c77a 100%)}
+.sky-5{background:linear-gradient(#050a18 0%,#0d1834 55%,#1d2a4a 100%)}
+.stars{position:absolute;inset:0 0 35% 0;opacity:0;will-change:opacity}
+.sun,.moon{position:absolute;left:0;top:0;width:13vh;height:13vh;margin:-6.5vh 0 0 -6.5vh;border-radius:50%;will-change:transform}
+.sun{background:radial-gradient(circle,#fff6d8 0 38%,#ffd98a 50%,rgba(255,200,110,.0) 70%);}
+.moon{width:7vh;height:7vh;margin:-3.5vh 0 0 -3.5vh;background:radial-gradient(circle at 35% 35%,#fffbe9,#d9d6c4 70%);box-shadow:0 0 40px 10px rgba(255,250,220,.18);opacity:0}
+.layer{position:absolute;left:0;bottom:0;will-change:transform;transform-origin:0 100%}
+.clouds{top:6%;height:40%;bottom:auto}
+.tint{position:absolute;inset:0;pointer-events:none;opacity:0;will-change:opacity}
+.tint-dawn{background:linear-gradient(rgba(60,50,120,.15),rgba(120,60,110,.38))}
+.tint-dusk{background:linear-gradient(rgba(120,40,80,.05),rgba(200,80,40,.32))}
+.tint-night{background:linear-gradient(rgba(5,10,30,.55),rgba(5,12,35,.72))}
+.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .9s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,transparent 55%,rgba(0,0,0,.45))}
+
+/* kleine Szenen-Animationen in der Illustration */
+.steam path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;opacity:0;animation:steam 3.6s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:1.2s}.steam path:nth-child(3){animation-delay:2.4s}
+@keyframes steam{0%{opacity:0;transform:translateY(20px) scaleX(.9)}30%{opacity:.75}100%{opacity:0;transform:translateY(-70px) scaleX(1.15)}}
+.mist{animation:mist 14s ease-in-out infinite alternate}
+.mist.b{animation-duration:19s;animation-direction:alternate-reverse}
+@keyframes mist{from{transform:translateX(-40px)}to{transform:translateX(60px)}}
+.waves{animation:waves 6s ease-in-out infinite alternate}
+@keyframes waves{from{transform:translateX(-25px)}to{transform:translateX(25px)}}
+.boat{animation:boat 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes boat{from{transform:rotate(-2deg) translateY(0)}to{transform:rotate(2deg) translateY(4px)}}
+.beam{transform-box:view-box;animation:beam 5s linear infinite}
+
+/* Breitwand-Balken (Letterbox) */
+.bar{position:absolute;left:0;right:0;height:50%;background:#050507;will-change:transform;z-index:5}
+.bar.top{top:0;transform-origin:50% 0}
+.bar.bot{bottom:0;transform-origin:50% 100%}
+
+/* Vorspann (Hero) */
+.vorspann{position:absolute;inset:0;z-index:7;display:grid;grid-template-rows:1fr auto 1fr;pointer-events:none}
+.vs-top{align-self:end;padding:0 6vw 2.2vh;pointer-events:auto}
+.vs-bot{grid-row:3;align-self:start;padding:2.4vh 6vw 0;display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;pointer-events:auto}
+.vs-mid{grid-row:2;height:34vh}
+.greet{color:var(--raps)}
+.vs-top h1{font-size:clamp(2.6rem,8.4vw,8.2rem);margin:.18em 0 .12em}
+.vs-top p.lead{max-width:44ch;color:rgba(243,237,226,.82);font-size:clamp(.95rem,1.25vw,1.15rem)}
+.rating{display:inline-flex;align-items:center;gap:.6em;font-size:.85rem;color:rgba(243,237,226,.85);padding:.55em .9em;border-radius:999px;background:rgba(255,255,255,.06)}
+.rating b{font-family:var(--serif);font-size:1.25rem;color:var(--kalk);font-weight:500}
+.cue{position:absolute;left:50%;bottom:3.2vh;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(243,237,226,.6)}
+.cue i{width:1px;height:36px;background:linear-gradient(var(--raps),transparent);animation:cue 1.8s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* HUD im Letterbox-Balken */
+.hud{position:absolute;left:0;right:0;z-index:8;display:flex;justify-content:space-between;align-items:center;padding:0 3.2vw;color:rgba(243,237,226,.78);opacity:0;pointer-events:none}
+.hud.t{top:0;height:6vh}
+.hud.b{bottom:0;height:6vh;pointer-events:auto}
+.hud .rec{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e2483a;margin-right:.7em;animation:rec 1.4s steps(2) infinite}
+@keyframes rec{50%{opacity:.2}}
+.clock{font-variant-numeric:tabular-nums}
+.strip{display:flex;gap:6px;align-items:center}
+.strip button{background:none;border:0;cursor:pointer;padding:10px 2px;display:flex;flex-direction:column;align-items:center;gap:4px;color:rgba(243,237,226,.45)}
+.strip button i{display:block;width:34px;height:14px;border-radius:2px;border:1px solid currentColor;transition:background .4s,border-color .4s}
+.strip button.on{color:var(--raps)}
+.strip button.on i{background:var(--raps)}
+.strip button span{font-family:var(--mono);font-size:.58rem;letter-spacing:.1em}
+.skip{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(243,237,226,.7);text-decoration:none;padding:12px 4px}
+.illu{position:absolute;z-index:6;right:3.2vw;top:7.5vh;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;color:rgba(255,255,255,.75);background:rgba(0,0,0,.28);padding:.35em .7em;border-radius:3px;opacity:0;text-transform:uppercase}
+
+/* Untertitel / Szenentexte – echtes HTML */
+.caps{list-style:none}
+.js .caps{position:absolute;left:0;bottom:8.5vh;z-index:6;width:min(560px,90vw);margin-left:5vw;height:0}
+.js .cap{position:absolute;left:0;bottom:0;opacity:0;will-change:opacity,transform}
+.cap{padding:1.3rem 1.4rem 1.2rem;border-radius:14px;background:linear-gradient(rgba(10,14,26,.62),rgba(10,14,26,.78));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.08)}
+.cap .mono{color:var(--raps);display:block;margin-bottom:.5rem}
+.cap h2{font-size:clamp(1.9rem,3.6vw,3.3rem);margin-bottom:.4rem}
+.cap p{color:rgba(243,237,226,.86);font-size:.98rem;max-width:44ch}
+
+/* Abblende (Outro) */
+.abblende{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.4rem;opacity:0;pointer-events:none;padding:0 6vw}
+.abblende h2{font-size:clamp(2.4rem,7vw,6.5rem)}
+.abblende p{color:rgba(243,237,226,.7)}
+
+@media (max-width:700px){
+  .vs-mid{height:28vh}
+  .vs-top{padding:0 6vw 1.6vh}
+  .vs-top h1{font-size:clamp(2.4rem,12.5vw,3.4rem)}
+  .vs-top p.lead{font-size:.9rem}
+  .vs-bot{gap:10px}
+  .vs-bot .btn{min-height:46px;padding:.7em 1.1em;font-size:.92rem}
+  .rating{font-size:.74rem}
+  .hud.t,.hud.b{height:5vh}
+  .hud.t{font-size:.6rem;letter-spacing:.06em;white-space:nowrap}
+  .hud .vp{display:none}
+  .strip button i{width:22px;height:10px}
+  .strip button span{display:none}
+  .skip{display:none}
+  .js .caps{left:0;bottom:6.5vh;width:auto;margin:0 4vw;right:0}
+  .cap{padding:1rem 1.1rem}
+  .cap h2{font-size:1.75rem}
+  .cap p{font-size:.9rem}
+  .cue{display:none}
+  .illu{top:6vh}
+}
+
+/* ================= Nach dem Film ================= */
+section.sec{position:relative;padding:clamp(80px,13vw,170px) 6vw}
+.kicker{color:var(--raps);display:block;margin-bottom:1.2rem}
+.light{background:var(--kalk);color:var(--ink)}
+.light .kicker{color:var(--backstein)}
+.h2{font-size:clamp(2.6rem,7.5vw,7rem)}
+.reveal-line{display:block;overflow:hidden}
+.reveal-line>span{display:block}
+.js .reveal-line>span{transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.js .in .reveal-line>span{transform:none}
+.js .in .reveal-line:nth-child(2)>span{transition-delay:.12s}
+.js .fade{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .in .fade,.js .fade.in{opacity:1;transform:none}
+
+/* Besetzung – Zimmer als Filmkader */
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(40px,6vw,80px)}
+.frame{position:relative;background:#0a0d14;padding:26px 26px 22px;border-radius:6px}
+.frame::before,.frame::after{content:"";position:absolute;left:8px;right:8px;height:10px;background:radial-gradient(circle at 50% 50%,#2a3348 0 3.2px,transparent 3.6px) 0 0/22px 10px repeat-x}
+.frame::before{top:8px}.frame::after{bottom:8px}
+.shot{position:relative;aspect-ratio:3/2;border-radius:3px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.shot.a{background:radial-gradient(ellipse at 70% 20%,rgba(255,230,180,.55),transparent 55%),linear-gradient(135deg,#d9c7a6,#a98d66 60%,#6f5a42)}
+.shot.b{background:radial-gradient(ellipse at 25% 25%,rgba(255,240,200,.5),transparent 55%),linear-gradient(135deg,#c7d0c0,#8fa08a 55%,#4f6150)}
+.shot .tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,13,20,.72);color:var(--kalk);padding:.6em .9em;border-radius:3px;line-height:1.5}
+.shot .tag b{display:block;color:var(--raps);font-weight:400}
+.frame h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3vw,2.6rem);margin:1.1rem 0 .3rem;letter-spacing:-.01em}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:.6rem 0 .9rem}
+.facts span{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;padding:.4em .7em;border-radius:999px;border:1px solid rgba(243,237,226,.25)}
+.frame p{color:rgba(243,237,226,.72);font-size:.95rem}
+.src{font-size:.78rem;color:rgba(243,237,226,.5);margin-top:1.6rem}
+.light .src{color:rgba(22,24,29,.55)}
+
+/* Kritiken */
+.crit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:end}
+.score{white-space:nowrap;font-size:clamp(8rem,26vw,22rem);line-height:.8;color:var(--backstein);font-variant-numeric:tabular-nums}
+.score small{font-size:.18em;color:var(--ink);letter-spacing:0;font-family:var(--sans);font-weight:500}
+.praise{list-style:none;border-top:1px solid rgba(22,24,29,.2)}
+.praise li{font-family:var(--serif);font-size:clamp(1.5rem,2.8vw,2.4rem);padding:.5em 0;border-bottom:1px solid rgba(22,24,29,.2);display:flex;justify-content:space-between;gap:1em;align-items:baseline}
+.praise li span{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(22,24,29,.5)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:clamp(50px,7vw,90px)}
+.quote{border:1.5px dashed rgba(165,70,45,.45);border-radius:12px;padding:1.4rem;color:rgba(22,24,29,.62);font-family:var(--serif);font-style:italic;font-size:1.15rem}
+@media (max-width:800px){.crit{grid-template-columns:1fr}}
+
+/* Abspann – Credits mit Fokus in der Mitte */
+.credits{max-width:880px;margin:clamp(40px,6vw,70px) auto 0;list-style:none}
+.credits li{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;padding:.55em 0;transition:opacity .25s linear}
+.credits dt,.credits .role{text-align:right;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,237,226,.6);padding-top:.5em}
+.credits .who{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,2.1rem);line-height:1.15}
+.center{text-align:center}
+.center .h2{margin:0 auto}
+
+/* Drehort – Lage + Check-in-Uhr */
+.drehort{background:var(--backstein);color:var(--kalk)}
+.drehort .kicker{color:#ffd9a6}
+.loc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);margin-top:clamp(40px,5vw,70px);align-items:start}
+.addr{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.2;font-style:normal}
+.dist{list-style:none;margin:1.6rem 0;border-top:1px solid rgba(243,237,226,.3)}
+.dist li{display:flex;justify-content:space-between;gap:1em;padding:.7em 0;border-bottom:1px solid rgba(243,237,226,.3)}
+.dist b{font-family:var(--mono);font-weight:400;white-space:nowrap}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4rem}
+.clockcard{background:rgba(0,0,0,.18);border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.clockcard svg{width:clamp(130px,16vw,190px);height:auto}
+.status{font-family:var(--serif);font-size:1.45rem;line-height:1.2;margin-bottom:.4rem}
+.status .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#9be08a;margin-right:.45em;vertical-align:.15em;box-shadow:0 0 0 4px rgba(155,224,138,.25)}
+.status.off .dot{background:#f3c27a;box-shadow:0 0 0 4px rgba(243,194,122,.25)}
+.clockcard p{font-size:.9rem;opacity:.85}
+@media (max-width:800px){.loc{grid-template-columns:1fr}.clockcard{grid-template-columns:1fr;justify-items:center;text-align:center}}
+
+/* Anfrage */
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(30px,5vw,60px);max-width:900px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:rgba(243,237,226,.75)}
+.form .wide{grid-column:1/-1}
+.form input,.form select,.form textarea{background:rgba(255,255,255,.05);border:1px solid rgba(243,237,226,.22);border-radius:10px;padding:.85em 1em;min-height:50px;color:var(--kalk)}
+.form select option{color:#000}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--raps);outline-offset:1px}
+.formnote{grid-column:1/-1;font-size:.8rem;color:rgba(243,237,226,.55)}
+@media (max-width:600px){.form{grid-template-columns:1fr}}
+
+/* Footer */
+footer{background:#050507;padding:clamp(70px,10vw,120px) 6vw 120px;overflow:hidden}
+.wordmark{font-size:clamp(5rem,27vw,30rem);line-height:.78;letter-spacing:-.05em;color:var(--kalk);white-space:nowrap}
+.wordmark em{color:var(--raps)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;margin-top:3rem;font-size:.85rem;color:rgba(243,237,226,.6)}
+.foot a{color:rgba(243,237,226,.8)}
+
+/* Handy-Aktionsleiste (Daumen) */
+.dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:none;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:8px;border-radius:18px;background:rgba(15,26,44,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .5s var(--ease)}
+.dock a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:650;font-size:.9rem;background:rgba(255,255,255,.07)}
+.dock a.main{background:var(--raps);color:var(--ink)}
+.dock.show{transform:none}
+@media (max-width:800px){.dock{display:grid}}
+
+/* Ruhige Variante: keine Kamerafahrt, sanfte Überblendungen */
+@media (prefers-reduced-motion:reduce){
+  .grain,.steam,.mist,.waves,.boat,.cue i,.hud .rec{animation:none!important}
+  .steam{display:none}
+  .sky,.tint,.stars,.cap,.layer,.sun,.moon{transition:opacity .8s ease,transform 0s}
+  .js .reveal-line>span,.js .fade{transition:opacity .6s ease;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<main>
+<!-- ============ DER FILM ============ -->
+<section class="film" id="film" aria-label="Ein Tag in Pastow – Kamerafahrt">
+  <div class="stage" id="stage">
+    <div class="world" aria-hidden="true">
+      <div class="sky sky-0"></div><div class="sky sky-1"></div><div class="sky sky-2"></div>
+      <div class="sky sky-3"></div><div class="sky sky-4"></div><div class="sky sky-5"></div>
+      <svg class="stars" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid slice" id="stars"></svg>
+      <div class="sun" id="sun"></div>
+      <div class="moon" id="moon"></div>
+
+      <!-- Wolken (Parallaxe 0,2) -->
+      <svg class="layer clouds" id="clouds" viewBox="0 0 3000 400" preserveAspectRatio="none">
+        <g fill="#fff" opacity=".75">
+          <g><ellipse cx="220" cy="120" rx="140" ry="34"/><ellipse cx="290" cy="98" rx="80" ry="40"/><ellipse cx="180" cy="104" rx="60" ry="30"/></g>
+          <g><ellipse cx="900" cy="200" rx="190" ry="30"/><ellipse cx="960" cy="176" rx="90" ry="40"/></g>
+          <g><ellipse cx="1500" cy="90" rx="120" ry="26"/><ellipse cx="1560" cy="72" rx="60" ry="30"/></g>
+          <g><ellipse cx="2100" cy="230" rx="220" ry="34"/><ellipse cx="2050" cy="205" rx="100" ry="42"/><ellipse cx="2170" cy="210" rx="70" ry="32"/></g>
+          <g><ellipse cx="2700" cy="120" rx="160" ry="28"/><ellipse cx="2740" cy="100" rx="70" ry="32"/></g>
+        </g>
+      </svg>
+
+      <!-- MITTLERE EBENE: der Tag als Panorama, 7 Szenen à 1000 Einheiten -->
+      <svg class="layer" id="mid" viewBox="0 0 7000 1000" preserveAspectRatio="xMinYMax meet">
+        <defs>
+          <g id="house">
+            <rect x="20" y="90" width="230" height="190" fill="#EDE4D3"/>
+            <polygon points="0,96 135,0 270,96" fill="#8E3B2A"/>
+            <rect x="0" y="92" width="270" height="8" fill="#6f2d20"/>
+            <rect x="105" y="28" width="60" height="44" fill="#EDE4D3"/>
+            <rect x="120" y="36" width="30" height="30" fill="#3a4152"/>
+            <g fill="#3a4152">
+              <rect x="45" y="120" width="34" height="44"/><rect x="118" y="120" width="34" height="44"/><rect x="191" y="120" width="34" height="44"/>
+              <rect x="45" y="200" width="34" height="44"/><rect x="191" y="200" width="34" height="44"/>
+            </g>
+            <rect x="118" y="196" width="36" height="84" fill="#6b4a33"/>
+          </g>
+          <g id="tree"><rect x="-8" y="0" width="16" height="120" fill="#4a3a2c"/><circle cx="0" cy="-20" r="70" fill="#3F5B45"/><circle cx="-45" cy="10" r="48" fill="#46664c"/><circle cx="45" cy="6" r="52" fill="#3a5540"/></g>
+          <g id="poplar"><rect x="-5" y="0" width="10" height="60" fill="#4a3a2c"/><ellipse cx="0" cy="-90" rx="32" ry="120" fill="#3a5540"/></g>
+          <g id="korb"><path d="M-70 0 h140 l-16 48 h-108z" fill="#9a6a3a"/><path d="M-62 12 h124M-58 26 h116M-52 38 h104" stroke="#7a4f28" stroke-width="3"/></g>
+          <g id="strandkorb"><path d="M0 0 q0 -70 60 -70 q60 0 60 70z" fill="#F3EDE2"/><rect x="0" y="0" width="120" height="70" fill="#F3EDE2"/><g fill="#2E5A7A"><rect x="0" y="0" width="120" height="10"/><rect x="0" y="22" width="120" height="10"/><rect x="0" y="44" width="120" height="10"/></g><path d="M12 0 q0 -50 48 -52 q48 2 48 52z" fill="#2b2f3a" opacity=".55"/><rect x="0" y="70" width="120" height="14" fill="#c9b79a"/></g>
+        </defs>
+
+        <!-- Hügel im Hintergrund (Land) -->
+        <path d="M0 700 C300 610 600 660 900 630 S1500 600 1800 640 S2500 610 2900 650 S3600 630 4000 660 L4000 700 L0 700Z" fill="#8FA88A"/>
+        <path d="M6100 700 C6300 640 6600 660 7000 630 L7000 700Z" fill="#8FA88A"/>
+        <!-- Meer -->
+        <rect x="3950" y="640" width="2300" height="360" fill="#3D6F8F"/>
+        <rect x="3950" y="640" width="2300" height="10" fill="#5d8fae"/>
+        <g class="waves" stroke="#9cc3d8" stroke-width="4" stroke-linecap="round" opacity=".7">
+          <path d="M4700 760 h80M4900 820 h120M5100 740 h70M5300 880 h140M5520 790 h90M5760 850 h110M5960 760 h80M4600 900 h100M5850 930 h120"/>
+        </g>
+        <!-- Land 1: Pastow, Frühstück, Garten, Weg nach Rostock -->
+        <path d="M0 690 C500 680 1000 700 1500 688 S2600 700 3200 690 S3900 700 4120 700 L4120 1000 L0 1000Z" fill="#5F7F52"/>
+        <!-- Felder mit Furchen -->
+        <g stroke="#4f6d44" stroke-width="5" opacity=".8"><path d="M0 760 C300 740 600 770 950 750M0 820 C350 800 650 835 950 812M0 890 C300 870 650 905 950 880M0 960 C300 945 650 975 950 950"/></g>
+        <path d="M0 720 C200 712 420 724 640 716 L640 740 C420 748 200 736 0 744Z" fill="#E2B740" opacity=".85"/>
+
+        <!-- SZENE 1: Morgen in Pastow -->
+        <use href="#poplar" x="180" y="640"/><use href="#poplar" x="240" y="650"/>
+        <use href="#tree" x="790" y="590"/>
+        <use href="#house" x="390" y="420"/>
+        <g class="mist" fill="#fff" opacity=".38"><ellipse cx="300" cy="700" rx="420" ry="26"/><ellipse cx="900" cy="730" rx="380" ry="20"/></g>
+        <g class="mist b" fill="#fff" opacity=".28"><ellipse cx="600" cy="760" rx="520" ry="24"/></g>
+        <g stroke="#2b2f3a" stroke-width="3" fill="none"><path d="M560 300 q10 -10 20 0 q10 -10 20 0"/><path d="M620 270 q8 -8 16 0 q8 -8 16 0"/></g>
+
+        <!-- SZENE 2: Frühstück (Nahaufnahme im Garten) -->
+        <path d="M1000 700 L1000 560 Q1060 520 1120 560 Q1180 520 1240 560 Q1300 520 1360 560 Q1420 520 1480 560 Q1540 520 1600 560 Q1660 520 1720 560 Q1780 520 1840 560 Q1900 520 1960 560 L2000 560 L2000 700Z" fill="#4C6B4A"/>
+        <g>
+          <rect x="1210" y="760" width="18" height="240" fill="#7a5a3a"/><rect x="1772" y="760" width="18" height="240" fill="#7a5a3a"/>
+          <rect x="1150" y="700" width="700" height="26" fill="#B89466"/>
+          <path d="M1140 690 H1860 V790 Q1835 805 1810 790 Q1785 805 1760 790 Q1735 805 1710 790 Q1685 805 1660 790 Q1635 805 1610 790 Q1585 805 1560 790 Q1535 805 1510 790 Q1485 805 1460 790 Q1435 805 1410 790 Q1385 805 1360 790 Q1335 805 1310 790 Q1285 805 1260 790 Q1235 805 1210 790 Q1185 805 1160 790 Q1150 798 1140 790Z" fill="#F6F1E7"/>
+          <g stroke="#9ab3c8" stroke-width="3" opacity=".7"><path d="M1140 715 H1860M1140 745 H1860M1140 775 H1860"/><path d="M1200 690 V795M1280 690 V795M1360 690 V795M1440 690 V795M1520 690 V795M1600 690 V795M1680 690 V795M1760 690 V795M1840 690 V795"/></g>
+          <!-- Kanne -->
+          <path d="M1225 690 L1238 560 Q1262 540 1286 560 L1299 690Z" fill="#F3EDE2" stroke="#d7cdbb" stroke-width="3"/><path d="M1299 600 q36 10 22 60" fill="none" stroke="#F3EDE2" stroke-width="12"/><path d="M1232 610 q-30 -20 -40 -42" fill="none" stroke="#F3EDE2" stroke-width="10" stroke-linecap="round"/><ellipse cx="1262" cy="552" rx="18" ry="7" fill="#A5462D"/>
+          <!-- Brötchenkorb -->
+          <use href="#korb" x="1395" y="642"/>
+          <g fill="#D79A4E"><ellipse cx="1360" cy="636" rx="34" ry="22"/><ellipse cx="1405" cy="626" rx="36" ry="24"/><ellipse cx="1448" cy="638" rx="32" ry="21"/></g>
+          <g stroke="#a8682a" stroke-width="3" fill="none"><path d="M1395 614 q12 6 22 0M1352 628 q10 5 18 0M1440 630 q10 5 18 0"/></g>
+          <!-- Tasse mit Dampf -->
+          <ellipse cx="1560" cy="690" rx="70" ry="12" fill="#e8e1d4"/>
+          <path d="M1515 618 H1605 L1597 680 Q1560 694 1523 680Z" fill="#F3EDE2" stroke="#d7cdbb" stroke-width="3"/>
+          <path d="M1605 632 q34 4 18 34 q-8 12 -22 8" fill="none" stroke="#F3EDE2" stroke-width="10"/>
+          <ellipse cx="1560" cy="620" rx="45" ry="8" fill="#5a3a22"/>
+          <g class="steam"><path d="M1545 600 q-18 -30 0 -60 q18 -30 0 -60"/><path d="M1565 600 q18 -30 0 -60 q-18 -30 0 -60"/><path d="M1585 604 q-14 -26 0 -52 q14 -26 0 -52"/></g>
+          <!-- Marmelade + Ei -->
+          <rect x="1662" y="628" width="56" height="62" rx="8" fill="#B0303A" opacity=".9"/><rect x="1658" y="616" width="64" height="16" fill="#E2B740"/><rect x="1672" y="646" width="36" height="22" fill="#F6F1E7" opacity=".85"/>
+          <path d="M1760 690 l8 -26 h34 l8 26z" fill="#E2B740"/><ellipse cx="1785" cy="638" rx="22" ry="30" fill="#FBF6EC"/>
+        </g>
+
+        <!-- SZENE 3: Garten & Terrasse -->
+        <use href="#tree" x="2200" y="560"/>
+        <g fill="#c0392b"><circle cx="2170" cy="560" r="8"/><circle cx="2230" cy="590" r="8"/><circle cx="2190" cy="610" r="7"/><circle cx="2250" cy="540" r="7"/></g>
+        <rect x="2330" y="700" width="560" height="34" fill="#9a7650"/>
+        <g stroke="#7d5f40" stroke-width="3"><path d="M2400 700v34M2470 700v34M2540 700v34M2610 700v34M2680 700v34M2750 700v34M2820 700v34"/></g>
+        <rect x="2596" y="470" width="8" height="230" fill="#5a4a3a"/>
+        <path d="M2440 500 Q2600 400 2760 500Z" fill="#A5462D"/><path d="M2440 500 Q2480 488 2520 500 Q2560 488 2600 500 Q2640 488 2680 500 Q2720 488 2760 500" fill="none" stroke="#8a3a25" stroke-width="5"/>
+        <g><path d="M2420 700 l40 -70 l70 0 l-30 70" fill="none" stroke="#6b5040" stroke-width="7"/><path d="M2462 632 l-34 66 h18 l36 -66z" fill="#E2B740"/><path d="M2440 670 h22" stroke="#F3EDE2" stroke-width="8"/></g>
+        <g><path d="M2660 700 l40 -70 l70 0 l-30 70" fill="none" stroke="#6b5040" stroke-width="7"/><path d="M2702 632 l-34 66 h18 l36 -66z" fill="#E2B740"/><path d="M2680 670 h22" stroke="#F3EDE2" stroke-width="8"/></g>
+        <g fill="#E2B740"><circle cx="2120" cy="700" r="9"/><circle cx="2150" cy="694" r="8"/><circle cx="2960" cy="702" r="9"/></g>
+        <!-- Parkplatz -->
+        <rect x="2958" y="560" width="8" height="140" fill="#777"/><rect x="2934" y="520" width="56" height="56" rx="6" fill="#2a5aa8"/><text x="2962" y="562" font-family="Hanken,Arial" font-weight="800" font-size="42" fill="#fff" text-anchor="middle">P</text>
+        <path d="M3010 700 v-38 q4 -20 30 -24 l30 -26 h90 l34 26 q30 4 30 24 v38z" fill="#2E5A7A"/><circle cx="3050" cy="702" r="17" fill="#222"/><circle cx="3180" cy="702" r="17" fill="#222"/><path d="M3080 638 l22 -20 h50 l24 20z" fill="#bcd3e0"/>
+
+        <!-- SZENE 4: Rostock (Backstein-Silhouette, frei gezeichnet) -->
+        <g fill="#A5462D">
+          <path d="M3300 700 V560 h20 v-20 h20 v-20 h20 v20 h20 v20 h20 V700z"/>
+          <path d="M3410 700 V590 h16 v-16 h16 v-16 h16 v16 h16 v16 h16 V700z" fill="#C0623E"/>
+          <rect x="3600" y="520" width="200" height="180" fill="#8E3A26"/>
+          <polygon points="3600,520 3700,450 3800,520" fill="#7a3020"/>
+          <rect x="3500" y="380" width="100" height="320" fill="#9a3f28"/>
+          <polygon points="3500,380 3550,250 3600,380" fill="#5f8f80"/>
+          <path d="M3820 700 V585 h18 v-18 h18 v-18 h18 v18 h18 v18 h18 V700z" fill="#B5532F"/>
+        </g>
+        <g fill="#2b2f3a" opacity=".85"><rect x="3528" y="420" width="14" height="40" rx="7"/><rect x="3558" y="420" width="14" height="40" rx="7"/><rect x="3640" y="560" width="16" height="50" rx="8"/><rect x="3690" y="560" width="16" height="50" rx="8"/><rect x="3740" y="560" width="16" height="50" rx="8"/></g>
+        <g stroke="#3b4250" stroke-width="7" fill="none"><path d="M3950 700 V420 M3950 430 H3870 M3950 430 H4040 M3870 430 v60 M3950 470 L4020 430"/></g>
+        <rect x="3250" y="702" width="760" height="26" fill="#4d7c9b" opacity=".85"/>
+
+        <!-- SZENE 5: Warnemünde – Strand, Leuchtturm, Strandkörbe -->
+        <path d="M4000 700 C4150 660 4300 700 4450 680 S4700 700 4800 720 L4900 1000 L3980 1000Z" fill="#E6D3A3"/>
+        <path d="M3980 760 C4100 720 4220 760 4340 735 L4340 1000 L3980 1000Z" fill="#d9c28c"/>
+        <g stroke="#7f8f4f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M4060 740 l-8 -34M4070 740 l6 -38M4080 742 l14 -30M4230 735 l-6 -32M4240 735 l8 -36M4700 712 l-8 -30M4712 712 l8 -34"/></g>
+        <g>
+          <path d="M4500 690 L4512 420 H4568 L4580 690Z" fill="#F4F1EA"/>
+          <rect x="4500" y="410" width="80" height="14" fill="#3b4250"/>
+          <rect x="4516" y="370" width="48" height="40" fill="#2b2f3a"/><rect x="4524" y="378" width="32" height="24" fill="#ffe6a3" id="lamp"/>
+          <path d="M4512 370 Q4540 340 4568 370Z" fill="#2b2f3a"/>
+          <g fill="#c8c2b4"><rect x="4530" y="470" width="20" height="26" rx="10"/><rect x="4530" y="560" width="20" height="26" rx="10"/></g>
+          <rect x="4490" y="690" width="100" height="16" fill="#c9b79a"/>
+        </g>
+        <use href="#strandkorb" x="4180" y="700"/><use href="#strandkorb" x="4640" y="712"/><use href="#strandkorb" x="4780" y="726"/>
+
+        <!-- SZENE 6: Ostsee-Abend -->
+        <g class="boat"><path d="M5600 760 h140 l-20 26 h-100z" fill="#2b2f3a"/><path d="M5668 756 V600 L5730 750z" fill="#F3EDE2"/><path d="M5662 756 V630 L5616 750z" fill="#e8dccb"/></g>
+        <path d="M5120 720 h220" stroke="#2b2f3a" stroke-width="10"/><rect x="5330" y="640" width="16" height="80" fill="#A5462D"/><rect x="5326" y="628" width="24" height="14" fill="#2b2f3a"/>
+        <g stroke="#2b2f3a" stroke-width="4" fill="none" stroke-linecap="round"><path d="M5250 420 q14 -14 28 0 q14 -14 28 0"/><path d="M5420 380 q10 -10 20 0 q10 -10 20 0"/></g>
+
+        <!-- SZENE 7: Zurück in Pastow, Nacht -->
+        <path d="M6150 1000 L6150 700 C6400 690 6700 705 7000 692 L7000 1000Z" fill="#5F7F52"/>
+        <path d="M6150 700 C6170 720 6160 760 6180 1000 L6150 1000Z" fill="#E6D3A3"/>
+        <use href="#tree" x="6330" y="590"/><use href="#poplar" x="6880" y="640"/><use href="#poplar" x="6930" y="650"/>
+        <use href="#house" x="6460" y="420"/>
+        <g stroke="#6b5040" stroke-width="6"><path d="M6250 700 v-60M6330 700 v-60M6410 700 v-60M6800 700 v-60M6870 700 v-60M6240 660 H6420M6790 660 H6950"/></g>
+      </svg>
+
+      <!-- Vordergrund (Parallaxe 1,5) -->
+      <svg class="layer" id="near" viewBox="0 0 7000 1000" preserveAspectRatio="xMinYMax meet">
+        <g fill="#2C4232">
+          <path d="M0 1000 V930 Q120 900 260 925 T560 920 T900 935 T1200 925 V1000Z"/>
+          <path d="M1900 1000 V935 Q2100 905 2300 930 T2700 925 T3100 935 T3500 928 T3900 940 V1000Z"/>
+          <path d="M6200 1000 V935 Q6400 905 6600 930 T7000 925 V1000Z"/>
+        </g>
+        <g stroke="#2C4232" stroke-width="7" stroke-linecap="round" fill="none">
+          <path d="M80 930 q-10 -60 -30 -90M95 930 q6 -70 22 -100M110 930 q20 -50 46 -70M700 930 q-8 -50 -28 -80M716 930 q10 -60 30 -84M2050 935 q-10 -55 -30 -80M2066 935 q8 -60 24 -90M3300 935 q-6 -50 -24 -76M3316 935 q10 -55 30 -80M6400 935 q-10 -60 -30 -90M6416 935 q8 -60 24 -90"/>
+        </g>
+        <g fill="#E2B740"><circle cx="50" cy="840" r="12"/><circle cx="117" cy="830" r="10"/><circle cx="156" cy="860" r="11"/><circle cx="2090" cy="845" r="11"/><circle cx="3346" cy="855" r="11"/><circle cx="6440" cy="845" r="11"/></g>
+        <g fill="#c8b37f"><path d="M4050 1000 Q4200 930 4400 950 T4800 1000Z"/></g>
+        <g stroke="#8c9a5c" stroke-width="6" stroke-linecap="round" fill="none"><path d="M4200 960 l-14 -70M4214 960 l10 -76M4228 962 l26 -60M4600 975 l-12 -60M4614 975 l14 -64"/></g>
+      </svg>
+
+      <div class="tint tint-dawn" id="tDawn"></div>
+      <div class="tint tint-dusk" id="tDusk"></div>
+      <div class="tint tint-night" id="tNight"></div>
+      <!-- Lichter-Ebene (liegt über den Farbfiltern, damit Fenster nachts leuchten) -->
+      <svg class="layer" id="lights" viewBox="0 0 7000 1000" preserveAspectRatio="xMinYMax meet">
+        <defs><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="14"/></filter></defs>
+        <g id="dawnLights" fill="#FFD27A">
+          <rect x="435" y="620" width="34" height="44" filter="url(#glow)"/><rect x="435" y="620" width="34" height="44"/>
+        </g>
+        <g id="nightLights" fill="#FFC65A">
+          <g filter="url(#glow)"><rect x="6505" y="540" width="34" height="44"/><rect x="6578" y="540" width="34" height="44"/><rect x="6505" y="620" width="34" height="44"/><rect x="6651" y="620" width="34" height="44"/><rect x="6580" y="456" width="30" height="30"/></g>
+          <rect x="6505" y="540" width="34" height="44"/><rect x="6578" y="540" width="34" height="44"/><rect x="6505" y="620" width="34" height="44"/><rect x="6651" y="620" width="34" height="44"/><rect x="6580" y="456" width="30" height="30"/>
+          <circle cx="6560" cy="640" r="7"/><circle cx="6560" cy="640" r="22" filter="url(#glow)" opacity=".8"/>
+        </g>
+        <g id="duskLights">
+          <g fill="#ffb36b" opacity=".85"><rect x="5440" y="660" width="120" height="6" rx="3"/><rect x="5420" y="690" width="160" height="6" rx="3"/><rect x="5450" y="725" width="100" height="6" rx="3"/><rect x="5410" y="765" width="180" height="7" rx="3"/><rect x="5455" y="810" width="90" height="7" rx="3"/><rect x="5430" y="860" width="140" height="8" rx="4"/></g>
+          <rect x="4524" y="378" width="32" height="24" fill="#ffe6a3"/><circle cx="4540" cy="390" r="40" fill="#ffe6a3" filter="url(#glow)" opacity=".7"/>
+        </g>
+      </svg>
+
+      <div class="vignette"></div>
+      <div class="grain"></div>
+    </div>
+
+    <p class="illu" id="illu">Illustration · Fotos vom Haus folgen</p>
+
+    <!-- Untertitel: echte Texte der 7 Szenen -->
+    <ol class="caps" id="caps">
+      <li class="cap"><span class="mono">Szene 1 · 06:30 · Pastow</span><h2 class="display">Morgens in <em>Pastow.</em></h2><p>Ein Dorf in der Gemeinde Broderstorf, ruhig zwischen Feldern gelegen. Hier beginnt der Tag leise.</p></li>
+      <li class="cap"><span class="mono">Szene 2 · 08:00 · Frühstück</span><h2 class="display">Erst mal <em>frühstücken.</em></h2><p>Das Frühstück gehört zu dem, was Gäste am häufigsten loben. <span class="ph">[FEHLT: Frühstückszeiten, Buffet ja/nein]</span></p></li>
+      <li class="cap"><span class="mono">Szene 3 · 11:00 · Garten</span><h2 class="display">Garten, Terrasse, <em>Ruhe.</em></h2><p>Draußen sitzen, den Kaffee nachholen. Das Auto steht derweil auf dem kostenlosen Privatparkplatz.</p></li>
+      <li class="cap"><span class="mono">Szene 4 · 13:00 · Rostock</span><h2 class="display">Mittags in die <em>Hansestadt.</em></h2><p>Bis zum Rostocker Rathaus sind es 7,7 km, bis zum Hauptbahnhof 8,6 km.</p></li>
+      <li class="cap"><span class="mono">Szene 5 · 16:00 · Warnemünde</span><h2 class="display">Nachmittags ans <em>Meer.</em></h2><p>Warnemünde und der Strand von Markgrafenheide liegen rund 13 bis 14 km Luftlinie entfernt.</p></li>
+      <li class="cap"><span class="mono">Szene 6 · 20:30 · Ostsee</span><h2 class="display">Die Sonne geht in der <em>Ostsee</em> unter.</h2><p>Dann zurück aufs Land, wo es abends still wird.</p></li>
+      <li class="cap"><span class="mono">Szene 7 · 22:30 · Pastow</span><h2 class="display">Gute Nacht, <em>Pastow.</em></h2><p>15 Zimmer und ein Familienzimmer. Check-in 14 bis 18 Uhr, Check-out bis 11 Uhr.</p></li>
+    </ol>
+
+    <div class="bar top" id="barT"></div>
+    <div class="bar bot" id="barB"></div>
+
+    <div class="hud t mono" id="hudT"><span><i class="rec"></i><span id="hudScene">Szene 1 · Morgen</span></span><span class="clock"><span id="hudTime">06:30</span> · <span id="hudKm">0,0 km</span><span class="vp"> von Pastow</span></span></div>
+    <div class="hud b" id="hudB"><nav class="strip" id="strip" aria-label="Szenen"></nav><a class="skip" href="#zimmer">Film überspringen ↓</a></div>
+
+    <!-- VORSPANN = Hero -->
+    <header class="vorspann" id="vorspann">
+      <div class="vs-top">
+        <span class="mono greet" id="greet">Willkommen in Pastow</span>
+        <h1 class="display">Hotel-Pension <em>Pastow</em></h1>
+        <p class="lead">Ruhige Garni-Pension im Dorf Pastow bei Rostock. Frühstück im Haus, Rostock vor der Tür, die Ostsee eine kurze Fahrt entfernt.</p>
+      </div>
+      <div class="vs-mid"></div>
+      <div class="vs-bot">
+        <a class="btn" href="#anfrage">Zimmer anfragen</a>
+        <a class="btn ghost" href="tel:+493820414310" data-pruefen="Telefonnummer nur aus Fremdportal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</a>
+        <span class="rating"><b>8,9</b>/10 · 436 Bewertungen auf Booking.com · Stand 20.12.2026</span>
+      </div>
+      <div class="cue mono"><span>Film ab</span><i></i></div>
+    </header>
+
+    <div class="abblende" id="abblende">
+      <span class="mono" style="color:var(--raps)">Ende von Tag 1</span>
+      <h2 class="display">Die Fortsetzung<br>drehen <em>Sie.</em></h2>
+      <a class="btn" href="#anfrage" style="pointer-events:auto">Zimmer anfragen</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BESETZUNG: ZIMMER ============ -->
+<section class="sec" id="zimmer">
+  <span class="mono kicker">Die Besetzung</span>
+  <h2 class="display h2"><span class="reveal-line"><span>Zwei Rollen,</span></span><span class="reveal-line"><span><em>ein Haus.</em></span></span></h2>
+  <div class="cast">
+    <article class="frame fade">
+      <div class="shot a"><span class="tag"><b>Foto folgt</b>Doppelzimmer</span></div>
+      <h3>Doppelzimmer</h3>
+      <div class="facts"><span>15 m²</span><span>bis 2 Personen</span><span>Dusche/WC</span><span>Flachbild-TV</span><span>Schreibtisch</span></div>
+      <p>Schalldämmung, Föhn, Pflegeprodukte, Wasserflasche. Obere Etagen nur über die Treppe. <span class="ph">[FEHLT: Preis ab … €]</span></p>
+    </article>
+    <article class="frame fade">
+      <div class="shot b"><span class="tag"><b>Foto folgt</b>Familienzimmer</span></div>
+      <h3>Familienzimmer</h3>
+      <div class="facts"><span>60 m²</span><span>bis 4 Personen</span><span>Küchenzeile</span><span>Schlafsofa</span><span>Essbereich</span></div>
+      <p>Kühlschrank, Herdplatte, Toaster, Kaffeemaschine, Wasserkocher. <span class="ph">[FEHLT: Preis ab … €, Personenzahl bestätigen]</span></p>
+    </article>
+  </div>
+  <p class="src">Angaben laut Booking.com (Stand 20.12.2026), vom Haus zu bestätigen. Insgesamt 15 Zimmer und ein Familienapartment laut Portal-Eintrag.</p>
+</section>
+
+<!-- ============ KRITIKEN ============ -->
+<section class="sec light" id="kritiken">
+  <span class="mono kicker">Die Kritiken</span>
+  <div class="crit">
+    <div>
+      <div class="display score" aria-label="8,9 von 10"><span id="score">8,9</span><small> / 10</small></div>
+      <p class="src">436 Bewertungen auf Booking.com · Stand 20.12.2026</p>
+    </div>
+    <ul class="praise fade">
+      <li>Freundliches Personal <span>oft gelobt</span></li>
+      <li>Sauberkeit <span>oft gelobt</span></li>
+      <li>Das Frühstück <span>oft gelobt</span></li>
+      <li>Ruhige Lage <span>oft gelobt</span></li>
+    </ul>
+  </div>
+  <div class="quotes">
+    <blockquote class="quote fade"><span class="ph">[FEHLT: echtes Gastzitat, wörtlich, mit Freigabe]</span></blockquote>
+    <blockquote class="quote fade"><span class="ph">[FEHLT: echtes Gastzitat, wörtlich, mit Freigabe]</span></blockquote>
+    <blockquote class="quote fade"><span class="ph">[FEHLT: echtes Gastzitat, wörtlich, mit Freigabe]</span></blockquote>
+  </div>
+  <p class="src">„Oft gelobt“ = Zusammenfassung wiederkehrender Themen aus Booking.com und hotel.de, keine wörtlichen Zitate.</p>
+</section>
+
+<!-- ============ ABSPANN: GUT ZU WISSEN ============ -->
+<section class="sec center" id="abspann">
+  <span class="mono kicker">Im Abspann</span>
+  <h2 class="display h2"><span class="reveal-line"><span>Gut zu <em>wissen.</em></span></span></h2>
+  <ul class="credits" id="credits">
+    <li><span class="role">Check-in</span><span class="who">14 bis 18 Uhr</span></li>
+    <li><span class="role">Spätere Ankunft</span><span class="who">bitte vorher Bescheid geben</span></li>
+    <li><span class="role">Check-out</span><span class="who">bis 11 Uhr</span></li>
+    <li><span class="role">Frühstück</span><span class="who"><span class="ph">[FEHLT: Zeiten, Preis]</span></span></li>
+    <li><span class="role">WLAN</span><span class="who">kostenlos</span></li>
+    <li><span class="role">Parkplatz</span><span class="who">privat, kostenlos</span></li>
+    <li><span class="role">Draußen</span><span class="who">Garten und Terrasse</span></li>
+    <li><span class="role">Zimmer</span><span class="who">alle Nichtraucher</span></li>
+    <li><span class="role">Haustiere</span><span class="who">leider nicht erlaubt</span></li>
+    <li><span class="role">Aufzug</span><span class="who">keiner, Zimmer über Treppen</span></li>
+    <li><span class="role">Mindestalter</span><span class="who">18 Jahre</span></li>
+  </ul>
+  <p class="src">Hausregeln laut Booking.com, Stand 20.12.2026.</p>
+</section>
+
+<!-- ============ DREHORT: LAGE ============ -->
+<section class="sec drehort" id="lage">
+  <span class="mono kicker">Der Drehort</span>
+  <h2 class="display h2"><span class="reveal-line"><span>Auf dem Land.</span></span><span class="reveal-line"><span><em>Nah an allem.</em></span></span></h2>
+  <div class="loc">
+    <div class="fade">
+      <address class="addr">Alte Schulstraße 36a<br>18184 Broderstorf, OT Pastow</address>
+      <ul class="dist">
+        <li>Rathaus Rostock <b>7,7 km</b></li>
+        <li>Hauptbahnhof Rostock <b>8,6 km</b></li>
+        <li>Zoo Rostock <b>12 km</b></li>
+        <li>Warnemünde (Luftlinie) <b>ca. 14 km</b></li>
+        <li>Flughafen Rostock-Laage <b>26 km</b></li>
+      </ul>
+      <p class="src" style="color:rgba(243,237,226,.7)">Strecken laut Booking.com, Warnemünde als Luftlinie. Bus 123 ab Rostock Hbf <span class="ph">[PRÜFEN: Fahrplan]</span></p>
+      <div class="cta-row">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte+Schulstra%C3%9Fe+36a%2C+18184+Broderstorf">Route planen</a>
+        <a class="btn ghost" href="tel:+493820414310">038204 14310</a>
+      </div>
+    </div>
+    <div class="clockcard fade">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="92" fill="rgba(0,0,0,.25)"/>
+        <path id="ring" fill="none" stroke="#E2B740" stroke-width="10" stroke-linecap="round"/>
+        <g id="ticks" stroke="rgba(243,237,226,.6)" stroke-width="3"></g>
+        <line id="hh" x1="100" y1="100" x2="100" y2="58" stroke="#F3EDE2" stroke-width="7" stroke-linecap="round"/>
+        <line id="mm" x1="100" y1="100" x2="100" y2="34" stroke="#F3EDE2" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="100" cy="100" r="6" fill="#E2B740"/>
+      </svg>
+      <div>
+        <span class="mono" style="opacity:.75">Check-in heute · 14–18 Uhr</span>
+        <p class="status" id="ciStatus" aria-live="polite"><span class="dot"></span>…</p>
+        <p>Der gelbe Bogen zeigt das Check-in-Fenster. Später anreisen? Bitte vorher Bescheid geben.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANFRAGE ============ -->
+<section class="sec" id="anfrage">
+  <span class="mono kicker">Direkt beim Haus</span>
+  <h2 class="display h2"><span class="reveal-line"><span>Ihr Termin</span></span><span class="reveal-line"><span>in <em>Pastow.</em></span></span></h2>
+  <form class="form fade" onsubmit="event.preventDefault();this.querySelector('.formnote').textContent='Demo: Das Formular wird beim Bau an die E-Mail des Hauses angeschlossen.'">
+    <label>Anreise<input type="date" name="an" required></label>
+    <label>Abreise<input type="date" name="ab" required></label>
+    <label>Personen<select name="p"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+    <label>Zimmer<select name="z"><option>Doppelzimmer</option><option>Familienzimmer</option><option>Noch unsicher</option></select></label>
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>E-Mail<input type="email" name="mail" autocomplete="email" required></label>
+    <label class="wide">Nachricht (optional)<textarea name="msg" placeholder="z. B. späte Anreise, Fragen zum Frühstück"></textarea></label>
+    <div class="wide"><button class="btn" type="submit">Anfrage senden</button></div>
+    <p class="formnote">Unverbindliche Anfrage. Das Haus meldet sich mit Verfügbarkeit und Preis. <span class="ph">[FEHLT: E-Mail-Adresse des Hauses, Datenschutzhinweis]</span></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="display wordmark">Pas<em>tow</em></div>
+  <div class="foot">
+    <span>Hotel-Pension Pastow · Alte Schulstraße 36a · 18184 Broderstorf</span>
+    <span><a href="#">Impressum <span class="ph">[FEHLT]</span></a> · <a href="#">Datenschutz <span class="ph">[FEHLT]</span></a></span>
+    <span>Telefon <span class="ph">[PRÜFEN: 038204 14310]</span></span>
+  </div>
+</footer>
+
+<nav class="dock" id="dock" aria-label="Schnellzugriff">
+  <a href="tel:+493820414310">Anrufen</a>
+  <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte+Schulstra%C3%9Fe+36a%2C+18184+Broderstorf">Route</a>
+  <a class="main" href="#anfrage">Anfragen</a>
+</nav>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+
+/* --- Berliner Uhrzeit (für Gruß + Check-in-Uhr) --- */
+function berlin(){const p=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return{h:g('hour')%24,m:g('minute')}}
+{const {h}=berlin();$('#greet').textContent=(h<5?'Gute Nacht':h<11?'Guten Morgen':h<17?'Guten Tag':h<22?'Guten Abend':'Gute Nacht')+' aus Pastow · bei Rostock';}
+
+/* --- Szenen-Daten --- */
+const SC=[{n:'Morgen',t:6.5,km:0},{n:'Frühstück',t:8,km:0},{n:'Garten',t:11,km:0},{n:'Rostock',t:13,km:6},{n:'Warnemünde',t:16,km:14},{n:'Ostsee',t:20.5,km:14},{n:'Gute Nacht',t:22.5,km:0}];
+const N=SC.length-1;
+const strip=$('#strip');
+SC.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<i></i><span>'+String(i+1).padStart(2,'0')+'</span>';b.setAttribute('aria-label','Szene '+(i+1)+': '+s.n);b.onclick=()=>goScene(i);strip.appendChild(b)});
+const stripBtns=[...strip.children];
+
+/* Sterne */
+{let h='';for(let i=0;i<120;i++){const x=Math.random()*1000,y=Math.random()*400,r=Math.random()*1.4+.3;h+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="#fff" opacity="${(.4+Math.random()*.6).toFixed(2)}"/>`}$('#stars').innerHTML=h}
+
+const film=$('#film'),stage=$('#stage'),mid=$('#mid'),near=$('#near'),lights=$('#lights'),clouds=$('#clouds');
+const skies=$$('.sky'),caps=$$('.cap'),sun=$('#sun'),moon=$('#moon'),stars=$('#stars');
+const barT=$('#barT'),barB=$('#barB'),vs=$('#vorspann'),hudT=$('#hudT'),hudB=$('#hudB'),abb=$('#abblende'),illu=$('#illu');
+const tD=$('#tDawn'),tK=$('#tDusk'),tN=$('#tNight'),dawnL=$('#dawnLights'),nightL=$('#nightLights'),duskL=$('#duskLights');
+let W,H,s,MW,mobile,pinLen,filmTop;
+function measure(){
+  W=innerWidth;H=stage.clientHeight;s=H/1000;MW=7000*s;mobile=W<=700;
+  mid.style.width=lights.style.width=MW+'px';mid.style.height=lights.style.height=H+'px';
+  near.style.width=MW*1.5+'px';near.style.height=H*1.5+'px';
+  clouds.style.width=(W+MW*.25)+'px';
+  pinLen=film.offsetHeight-H;filmTop=film.getBoundingClientRect().top+scrollY;
+}
+measure();addEventListener('resize',()=>{measure();tick(true)});
+
+/* Phasen: Vorspann 0–.07 · Film .07–.93 · Abblende .93–1 */
+const P0=.07,P1=.93;
+function camPos(f){ // f 0..1 im Film → Szenenposition mit „Halten“ und „Fahren“
+  const x=f*N;let i=Math.min(Math.floor(x),N-1);const t=x-i;
+  if(RM) return Math.round(x);
+  const u=clamp((t-.32)/.68);return i+ease(u);
+}
+function goScene(i){const f=i/N;const p=P0+(f)*(P1-P0)+ (i? .32/N*(P1-P0):0);scrollTo({top:filmTop+p*pinLen+2,behavior:RM?'auto':'smooth'})}
+
+let cur=0,target=0,last=-1;
+function readScroll(){target=clamp((scrollY-filmTop)/pinLen,0,1)}
+const skyPos=[0,1,2.4,4,5,6];
+function hat(x,c,w){return clamp(1-Math.abs(x-c)/w)}
+function fmtTime(h){const hh=Math.floor(h),mm=Math.round((h-hh)*60/5)*5;return String(hh+(mm===60?1:0)).padStart(2,'0')+':'+String(mm%60).padStart(2,'0')}
+function tick(force){
+  readScroll();
+  cur=RM?target:cur+(target-cur)*(mobile?.16:.1);
+  if(!force&&Math.abs(cur-last)<.00005)return;last=cur;
+  const p=cur;
+  const intro=clamp(p/P0),outro=clamp((p-P1)/(1-P1));
+  const f=clamp((p-P0)/(P1-P0));
+  const pos=camPos(f);
+
+  // Kamera
+  const c=500+1000*pos;const T=clamp(c*s-W/2,0,MW-W);
+  mid.style.transform=lights.style.transform=`translate3d(${-T}px,0,0)`;
+  near.style.transform=`translate3d(${-1.5*T-.25*W}px,0,0)`;
+  clouds.style.transform=`translate3d(${-.25*T}px,0,0)`;
+
+  // Himmel (Überblendung), Sonne, Mond, Sterne
+  for(let j=1;j<skies.length;j++)skies[j].style.opacity=clamp((pos-skyPos[j-1])/(skyPos[j]-skyPos[j-1]));
+  const sp=clamp(pos/5.25);const sx=lerp(.16,.5,sp)*W;const sy=H*(.70-Math.sin(Math.PI*clamp(pos/5.6))*.55);
+  sun.style.transform=`translate3d(${sx}px,${sy}px,0)`;
+  sun.style.opacity=pos>5.5?0:1;
+  const night=clamp((pos-5.2)/.8);
+  moon.style.transform=`translate3d(${W*.78}px,${H*lerp(.45,.2,night)}px,0)`;moon.style.opacity=night;
+  stars.style.opacity=Math.max(night,hat(pos,0,.9)*.5);
+  tD.style.opacity=hat(pos,0,1);tK.style.opacity=hat(pos,5,1);tN.style.opacity=night;
+  dawnL.style.opacity=hat(pos,0,1);nightL.style.opacity=night;duskL.style.opacity=hat(pos,5,.9);
+
+  // Untertitel
+  caps.forEach((el,i)=>{const d=pos-i;const o=clamp(1-Math.abs(d)/.42);const vis=o*(1-clamp(outro*3))*clamp((intro-.6)/.4);el.style.opacity=vis;el.style.transform=`translate3d(0,${d*-30}px,0)`;el.style.visibility=vis>0.01?'visible':'hidden'});
+
+  // Breitwand-Balken: Schlitz → Letterbox → zu
+  const slit=mobile?.36:.33, lb=mobile?.05:.06;
+  let cover=lerp(slit,lb,ease(intro));cover=lerp(cover,.5,ease(outro));
+  const k=cover/.5;barT.style.transform=`scaleY(${k})`;barB.style.transform=`scaleY(${k})`;
+  vs.style.opacity=1-clamp(intro*1.6);vs.style.transform=`translate3d(0,${-intro*40}px,0)`;vs.style.visibility=intro>.9?'hidden':'visible';
+  const hudO=clamp((intro-.7)/.3)*(1-clamp(outro*2));hudT.style.opacity=hudB.style.opacity=illu.style.opacity=hudO;
+  hudB.style.visibility=hudO>.02?'visible':'hidden';
+  abb.style.opacity=clamp((outro-.55)/.4);abb.style.visibility=outro>.5?'visible':'hidden';
+
+  // HUD-Werte
+  const i0=Math.min(Math.floor(pos),N-1),t0=pos-i0;
+  const tm=lerp(SC[i0].t,SC[i0+1].t,t0),km=lerp(SC[i0].km,SC[i0+1].km,t0);
+  const ai=Math.round(pos);
+  $('#hudScene').textContent='Szene '+(ai+1)+' · '+SC[ai].n;
+  $('#hudTime').textContent=fmtTime(tm);
+  $('#hudKm').textContent=km.toFixed(1).replace('.',',')+' km';
+  stripBtns.forEach((b,i)=>b.classList.toggle('on',i===ai));
+}
+function loop(){tick(false);requestAnimationFrame(loop)}
+tick(true);requestAnimationFrame(loop);
+
+/* --- Einblenden nach dem Film --- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18});
+$$('.sec, .fade').forEach(el=>io.observe(el));
+
+/* --- Abspann: Fokus in der Bildmitte --- */
+const cr=$$('#credits li');
+function credits(){const m=innerHeight/2;cr.forEach(li=>{const r=li.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-m)/(innerHeight*.55);li.style.opacity=(1-clamp(d)*.78).toFixed(3)})}
+addEventListener('scroll',credits,{passive:true});credits();
+
+/* --- 8,9 zählt hoch --- */
+const sc=$('#score');let done=false;
+new IntersectionObserver(es=>{if(es[0].isIntersecting&&!done){done=true;if(RM)return;const t0=performance.now();(function a(t){const k=clamp((t-t0)/1400);sc.textContent=(8.9*ease(k)).toFixed(1).replace('.',',');if(k<1)requestAnimationFrame(a)})(t0)}},{threshold:.4}).observe(sc);
+
+/* --- Check-in-Uhr (14–18 Uhr) --- */
+{const tk=$('#ticks');let h='';for(let i=0;i<12;i++){const a=i/12*Math.PI*2;const r1=i%3?78:72;h+=`<line x1="${100+Math.sin(a)*r1}" y1="${100-Math.cos(a)*r1}" x2="${100+Math.sin(a)*84}" y2="${100-Math.cos(a)*84}"/>`}tk.innerHTML=h;
+const arc=(h1,h2,r)=>{const a1=(h1%12)/12*Math.PI*2,a2=(h2%12)/12*Math.PI*2;const p=a=>[100+Math.sin(a)*r,100-Math.cos(a)*r];const[x1,y1]=p(a1),[x2,y2]=p(a2);return`M${x1} ${y1} A${r} ${r} 0 0 1 ${x2} ${y2}`};
+$('#ring').setAttribute('d',arc(14,18,92));
+function upd(){const{h,m}=berlin();const now=h*60+m;
+  $('#hh').setAttribute('transform',`rotate(${((h%12)+m/60)*30} 100 100)`);$('#mm').setAttribute('transform',`rotate(${m*6} 100 100)`);
+  const st=$('#ciStatus');const dur=x=>{const H=Math.floor(x/60),M=x%60;return(H?H+' Std. ':'')+M+' Min.'};
+  if(now<14*60){st.className='status off';st.innerHTML='<span class="dot"></span>Check-in ab 14 Uhr · in '+dur(14*60-now)}
+  else if(now<18*60){st.className='status';st.innerHTML='<span class="dot"></span>Check-in läuft · noch '+dur(18*60-now)}
+  else{st.className='status off';st.innerHTML='<span class="dot"></span>Check-in für heute vorbei · morgen ab 14 Uhr'}}
+upd();setInterval(upd,30000);}
+
+/* --- Handy-Leiste erst nach dem Film --- */
+const dock=$('#dock');addEventListener('scroll',()=>{dock.classList.toggle('show',scrollY>filmTop+pinLen+H*.3)},{passive:true});
+})();
+</script>
+</body>
+</html>

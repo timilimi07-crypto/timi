@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel-Pension Pastow bei Rostock – Prototyp „Spielerisch“</title>
+<meta name="description" content="Hotel-Pension Pastow: ruhige Pension im Dorf Pastow bei Rostock, Frühstücksbuffet, Garten und Terrasse, Familienzimmer. Prototyp der Agentur.">
+<meta name="robots" content="noindex">
+<style>
+/* ===== Schriften lokal (DSGVO) ===== */
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-italic.woff2) format("woff2");font-weight:300 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+
+/* ===== Tokens – VORSCHLAG der Agentur, nicht vom Haus bestätigt ===== */
+:root{
+  --leinen:#F6EFE0;   /* Tischdecke, Frühstücksweiß */
+  --papier:#FBF7EE;
+  --tinte:#1E1B18;    /* Linien, Text */
+  --backstein:#B3412A;/* Rostocker Backsteingotik – Hauptakzent */
+  --backstein-d:#8E2F1C;
+  --raps:#EDC23B;     /* Rapsfelder Mecklenburg */
+  --ostsee:#1D4D63;   /* Ostsee bei Wind */
+  --ostsee-h:#7FB2C4;
+  --wiese:#5F7F33;    /* Garten */
+  --kruste:#C98A45;   /* Brötchen */
+  --hero-bg:var(--leinen);--hero-ink:var(--tinte);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --soft:cubic-bezier(.22,1,.36,1);
+  --r:22px;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Figtree",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--leinen);color:var(--tinte);font-family:var(--sans);font-size:17px;line-height:1.55;overflow-x:hidden}
+img,svg,canvas{display:block;max-width:100%}
+main>section{overflow-x:clip}
+.an-grid>*,.lage-grid>*,.fr-grid>*{min-width:0}
+form.anfrage label{min-width:0}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:.95;margin:0;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;letter-spacing:-.02em}
+em{font-style:italic;font-weight:400}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.fehlt{display:inline-block;font:600 .78em/1.3 ui-monospace,Menlo,monospace;background:repeating-linear-gradient(-45deg,#fff3 0 6px,#0000 6px 12px),#FFE8A3;color:#5a4300;border:1.5px dashed #a57d00;border-radius:6px;padding:.1em .45em;letter-spacing:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.75em 1.3em;border-radius:999px;border:2px solid var(--tinte);background:var(--backstein);color:#fff;font-weight:700;text-decoration:none;font-size:1rem;box-shadow:0 4px 0 var(--tinte);transition:transform .25s var(--spring),box-shadow .25s var(--spring);cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 7px 0 var(--tinte)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--tinte)}
+.btn.hell{background:var(--papier);color:var(--tinte)}
+.kicker{font:700 .8rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;display:inline-flex;gap:.6em;align-items:center}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor}
+.gingham{background-color:var(--papier);background-image:
+  linear-gradient(90deg,rgba(179,65,42,.16) 50%,transparent 50%),
+  linear-gradient(rgba(179,65,42,.16) 50%,transparent 50%);background-size:36px 36px}
+
+/* ===== Header ===== */
+.top{position:fixed;inset:12px 12px auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 18px;border:2px solid var(--tinte);border-radius:999px;background:color-mix(in srgb,var(--papier) 88%,transparent);backdrop-filter:blur(8px)}
+.marke{font-family:var(--serif);font-weight:800;font-size:1.05rem;text-decoration:none;line-height:1;font-variation-settings:"SOFT" 100,"WONK" 1}
+.marke small{display:block;font:600 .62rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.65;margin-top:3px}
+.top nav{display:flex;gap:4px}
+.top nav a{padding:.55em .9em;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem}
+.top nav a:hover{background:var(--raps)}
+.top .btn{min-height:42px;padding:.5em 1.1em;box-shadow:0 3px 0 var(--tinte)}
+@media (max-width:860px){.top nav{display:none}}
+
+/* ===== HERO: Frühstückstisch ===== */
+.hero{position:relative;min-height:100svh;background:var(--hero-bg);color:var(--hero-ink);overflow:hidden;isolation:isolate;transition:background .8s}
+.hero::after{/* Tischkante */content:"";position:absolute;left:0;right:0;bottom:0;height:64px;z-index:-1;border-top:2px solid var(--tinte);background-color:var(--papier);background-image:linear-gradient(90deg,rgba(179,65,42,.5) 50%,transparent 50%),linear-gradient(rgba(179,65,42,.5) 50%,transparent 50%);background-size:28px 28px}
+.hero-in{position:relative;z-index:2;padding:118px 0 120px;pointer-events:none}
+.hero-in a,.hero-in button{pointer-events:auto}
+.hero h1{font-size:clamp(3.4rem,11.5vw,10.5rem);max-width:12ch}
+.hero h1 .w{display:inline-block}
+.hero h1 em{color:var(--backstein)}
+.hero .unter{max-width:34ch;font-size:clamp(1.05rem,1.6vw,1.3rem);margin:14px 0 26px}
+.hero-in{padding-top:150px!important}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sticker{position:absolute;z-index:3;right:clamp(16px,5vw,80px);top:clamp(96px,16vh,150px);width:150px;height:150px;border-radius:50%;background:var(--raps);border:2px solid var(--tinte);display:grid;place-items:center;text-align:center;transform:rotate(9deg);font-weight:700;font-size:.78rem;line-height:1.15;box-shadow:0 5px 0 var(--tinte);color:var(--tinte);animation:wackel 6s ease-in-out infinite}
+.sticker b{display:block;font:800 2.6rem/1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1}
+@keyframes wackel{0%,100%{transform:rotate(9deg)}50%{transform:rotate(3deg) translateY(-4px)}}
+.hinweis{position:absolute;z-index:3;left:50%;bottom:78px;transform:translateX(-50%);font:600 .85rem/1 var(--sans);background:var(--tinte);color:var(--papier);padding:.7em 1.1em;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.hinweis.weg{opacity:0}
+#tisch{position:absolute;inset:0;z-index:4;pointer-events:none}
+.hero.t-abend{--hero-bg:#F3D9BF}
+.hero.t-nacht{--hero-bg:#152F3E;--hero-ink:var(--papier)}
+.hero.t-nacht h1 em{color:var(--raps)}
+@media (max-width:700px){
+  .hero-in{padding:104px 0 140px;padding-top:150px!important}
+  .top .marke small{display:none}
+  .sticker{width:104px;height:104px;font-size:.62rem;top:auto;bottom:150px;right:14px}
+  .sticker b{font-size:1.8rem}
+}
+
+/* ===== Reveal ===== */
+.js .rv{opacity:0;transform:translateY(40px) rotate(1.5deg);transition:opacity .7s var(--soft),transform .9s var(--spring)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ===== Intro ===== */
+.intro{padding:clamp(80px,14vw,170px) 0}
+.intro p.gross{font:400 clamp(1.8rem,4.4vw,3.6rem)/1.12 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;margin:18px 0 0;max-width:22ch}
+.intro p.gross b{font-weight:800;background:linear-gradient(transparent 62%,var(--raps) 62%)}
+.fakten{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.fakten span{border:2px solid var(--tinte);border-radius:999px;padding:.45em 1em;font-weight:600;background:var(--papier)}
+
+/* ===== Schlüsselbrett / Zimmer ===== */
+.zimmer{background:var(--backstein);color:var(--papier);padding:clamp(70px,10vw,130px) 0;position:relative;overflow:hidden}
+.zimmer h2{font-size:clamp(2.6rem,7vw,6rem);max-width:14ch}
+.brett{position:relative;margin:48px auto 0;max-width:620px;height:300px;border:2px solid var(--tinte);border-radius:18px;background:
+  repeating-linear-gradient(90deg,#00000010 0 2px,transparent 2px 46px),linear-gradient(#A8743F,#8A5A2E);box-shadow:0 8px 0 var(--tinte);display:flex;justify-content:space-evenly;padding-top:34px}
+.brett::before{content:"Schlüssel ziehen";position:absolute;left:50%;top:-14px;transform:translateX(-50%);background:var(--raps);color:var(--tinte);border:2px solid var(--tinte);border-radius:999px;padding:.2em .9em;font:700 .78rem/1.4 var(--sans)}
+.key{position:relative;width:120px;transform-origin:60px 14px;cursor:pointer;background:none;border:0;padding:0;color:inherit;touch-action:manipulation}
+.key:focus-visible{outline:3px solid var(--raps);outline-offset:6px;border-radius:12px}
+.key svg{width:120px;height:250px;overflow:visible}
+.key[aria-selected="true"]{--fob:#EDC23B}
+.zimmer-panels{margin-top:56px}
+.panel{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center;background:var(--papier);color:var(--tinte);border:2px solid var(--tinte);border-radius:var(--r);padding:clamp(18px,3vw,32px);box-shadow:0 8px 0 var(--tinte)}
+.panel[hidden]{display:none}
+.panel.plopp{animation:plopp .6s var(--spring)}
+@keyframes plopp{from{transform:translateY(30px) scale(.96);opacity:0}}
+.panel h3{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:12px}
+.panel ul{padding:0;margin:14px 0 22px;list-style:none;display:grid;gap:6px}
+.panel li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--backstein);margin-right:10px;transform:translateY(-1px)}
+.foto-folgt{aspect-ratio:4/3;border:2px dashed var(--tinte);border-radius:16px;display:grid;place-items:center;text-align:center;font:700 .95rem/1.3 var(--sans);background:repeating-linear-gradient(-45deg,#0000000a 0 10px,transparent 10px 20px),#EFE6D3;color:#5b5247;padding:16px}
+.foto-folgt span{display:block;font:500 .78rem/1.3 ui-monospace,monospace;margin-top:6px}
+@media (max-width:760px){.panel{grid-template-columns:1fr}.brett{height:270px}.key{width:110px}}
+
+/* ===== Frühstück ===== */
+.fruehstueck{padding:clamp(80px,11vw,150px) 0;position:relative}
+.fr-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.fruehstueck h2{font-size:clamp(2.6rem,7vw,6rem)}
+.eibuehne{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin-inline:auto;border-radius:50%;border:2px solid var(--tinte)}
+.eibuehne button{all:unset;cursor:pointer;position:absolute;inset:0;border-radius:50%}
+.eibuehne button:focus-visible{outline:3px solid var(--backstein);outline-offset:6px}
+.eibuehne svg{position:absolute;inset:8% 14%;width:72%;height:84%;overflow:visible}
+#kappe{transform-box:fill-box;transform-origin:50% 100%;transition:transform .2s}
+.eibuehne:not(.auf):hover #kappe{transform:rotate(-6deg)}
+.eibuehne.auf #kappe{animation:koepfen 1.1s var(--soft) forwards}
+@keyframes koepfen{
+  0%{transform:none}
+  35%{transform:translate(-30px,-150px) rotate(-160deg)}
+  70%{transform:translate(150px,170px) rotate(-200deg)}
+  82%{transform:translate(150px,150px) rotate(-190deg)}
+  100%{transform:translate(150px,170px) rotate(-196deg)}
+}
+.eitext{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);background:var(--tinte);color:var(--papier);border-radius:999px;padding:.55em 1.1em;font-weight:700;font-size:.85rem;white-space:nowrap}
+.lobwand{position:relative;height:200px;margin-top:30px}
+.lob{position:absolute;padding:.55em 1.1em;border:2px solid var(--tinte);border-radius:12px;font:800 1.25rem/1 var(--serif);box-shadow:0 4px 0 var(--tinte);cursor:grab;touch-action:none;user-select:none;transition:box-shadow .2s}
+.lob:active{cursor:grabbing;box-shadow:0 9px 0 var(--tinte)}
+.lob:nth-child(1){left:0;top:20px;background:var(--raps);rotate:-6deg}
+.lob:nth-child(2){left:38%;top:70px;background:var(--papier);rotate:4deg}
+.lob:nth-child(3){left:8%;top:128px;background:var(--ostsee-h);rotate:-2deg}
+.quelle{font-size:.82rem;opacity:.75}
+@media (max-width:760px){.eibuehne{max-width:300px}.fr-grid{grid-template-columns:1fr}.lobwand{height:190px}}
+
+/* ===== Karte ===== */
+.lage{background:var(--ostsee);color:var(--papier);padding:clamp(70px,10vw,130px) 0;overflow:hidden;transition:background 1s}
+.lage.am-meer{background:#163E51}
+.lage h2{font-size:clamp(2.6rem,7vw,6rem);max-width:13ch}
+.lage-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,4vw,60px);align-items:center;margin-top:36px}
+.karte{width:100%;height:auto;touch-action:pan-y;user-select:none;overflow:hidden}
+.karte .welle{animation:none}
+.lage.am-meer .welle{animation:wellen 2.4s linear infinite}
+@keyframes wellen{to{transform:translateX(-40px)}}
+#token{cursor:grab}
+#token:active{cursor:grabbing}
+.ziele{display:grid;gap:12px}
+.ziel{border:2px solid var(--papier);border-radius:16px;padding:14px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;opacity:.45;transition:opacity .4s,transform .5s var(--spring),background .4s}
+.ziel b{font:800 1.4rem/1 var(--serif)}
+.ziel.da{opacity:1;transform:translateX(-6px);background:#ffffff14}
+.springen{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.springen .btn{background:var(--papier);color:var(--tinte);min-height:44px;font-size:.92rem}
+@media (max-width:860px){.lage-grid{grid-template-columns:1fr}}
+
+/* ===== Bewertung / Stempel ===== */
+.bewertung{padding:clamp(80px,11vw,150px) 0}
+.stempelpapier{position:relative;border:2px solid var(--tinte);border-radius:var(--r);background:var(--papier);padding:clamp(28px,6vw,70px);overflow:hidden;cursor:crosshair;box-shadow:0 8px 0 var(--tinte);min-height:360px}
+.note{font:800 clamp(7rem,24vw,19rem)/.8 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;color:var(--backstein);letter-spacing:-.05em}
+.abdruck{position:absolute;width:120px;height:120px;margin:-60px 0 0 -60px;border:4px double var(--backstein);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--backstein);font:800 1.5rem/1 var(--serif);pointer-events:none;mix-blend-mode:multiply;opacity:.85;animation:stempel .35s var(--spring)}
+.abdruck small{display:block;font:700 .55rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+@keyframes stempel{from{transform:scale(1.8) rotate(var(--rot));opacity:0}to{transform:scale(1) rotate(var(--rot))}}
+.stimmen{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.stimme{border:2px dashed var(--tinte);border-radius:16px;padding:18px;background:#fff6}
+@media (max-width:760px){.stimmen{grid-template-columns:1fr}}
+
+/* ===== Anreise ===== */
+.anreise{background:var(--wiese);color:var(--papier);padding:clamp(70px,10vw,130px) 0}
+.anreise h2{font-size:clamp(2.6rem,7vw,6rem)}
+.an-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.karte-box{background:var(--papier);color:var(--tinte);border:2px solid var(--tinte);border-radius:var(--r);padding:clamp(20px,3vw,32px);box-shadow:0 8px 0 var(--tinte)}
+.uhr-zeile{display:flex;gap:20px;align-items:center}
+.uhr{width:132px;height:132px;flex:none}
+.status{font:800 1.5rem/1.1 var(--serif)}
+.status-dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--wiese);margin-right:8px;animation:puls 1.6s infinite}
+.status.zu .status-dot{background:var(--backstein)}
+@keyframes puls{50%{transform:scale(1.5);opacity:.5}}
+.regeln{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.regeln li{border:2px solid var(--tinte);border-radius:999px;padding:.3em .8em;font-weight:600;font-size:.9rem}
+.regeln li.nein{background:#F4D7CF}
+.regeln li.ja{background:#DDE8C6}
+form.anfrage{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+form.anfrage label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
+form.anfrage input,form.anfrage select{font:inherit;width:100%;min-width:0;min-height:46px;border:2px solid var(--tinte);border-radius:12px;padding:0 12px;background:#fff}
+form.anfrage .voll{grid-column:1/-1}
+@media (max-width:760px){.an-grid{grid-template-columns:1fr}}
+
+/* ===== Footer ===== */
+footer{background:var(--tinte);color:var(--papier);padding:70px 0 120px;overflow:hidden}
+.wortmarke{font:800 clamp(5rem,25vw,22rem)/.8 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;letter-spacing:-.05em;display:flex;justify-content:center;user-select:none;margin:20px 0 40px}
+.wortmarke span{display:inline-block;transition:transform .5s var(--spring),color .3s;cursor:default}
+.wortmarke span.hupf{transform:translateY(-18%) rotate(-8deg);color:var(--raps)}
+.fuss{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:.9rem;opacity:.85}
+
+/* ===== Daumenleiste Handy ===== */
+.daumen{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:none;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:6px;border:2px solid var(--tinte);border-radius:20px;background:var(--papier);box-shadow:0 5px 0 var(--tinte)}
+.daumen a{display:grid;place-items:center;min-height:48px;border-radius:14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.daumen a:last-child{background:var(--backstein);color:#fff}
+@media (max-width:760px){.daumen{display:grid}}
+
+/* ===== Cursor (nur Maus) ===== */
+.cursor{position:fixed;left:0;top:0;z-index:100;pointer-events:none;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--backstein);transition:width .25s var(--spring),height .25s var(--spring),margin .25s var(--spring),background .2s;display:none;color:#fff;font:700 .7rem/1 var(--sans);place-items:center;text-transform:uppercase;letter-spacing:.06em}
+.cursor.gross{width:74px;height:74px;margin:-37px 0 0 -37px;background:var(--tinte)}
+@media (hover:hover) and (pointer:fine){.cursor{display:grid;opacity:0}.cursor.an{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="top">
+  <a class="marke" href="#start">Hotel-Pension Pastow<small>bei Rostock · Wortmarke Vorschlag</small></a>
+  <nav aria-label="Hauptmenü">
+    <a href="#zimmer">Zimmer</a><a href="#fruehstueck">Frühstück</a><a href="#lage">Lage</a><a href="#anreise">Anreise</a>
+  </nav>
+  <a class="btn" href="#anfrage">Anfragen</a>
+</header>
+
+<main>
+<!-- ===== HERO: Frühstückstisch zum Anfassen ===== -->
+<section class="hero" id="start" aria-labelledby="h1">
+  <canvas id="tisch" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <h1 id="h1"><span class="w" data-gruss>Guten</span> <span class="w"><em data-gruss2>Morgen</em></span> <span class="w">in</span> <span class="w">Pastow.</span></h1>
+    <p class="kicker" id="kicker" style="margin-top:22px">Hotel-Pension · Pastow bei Rostock</p>
+    <p class="unter">Ruhig im Dorf, schnell in Rostock und an der Ostsee. 15 Zimmer, ein Familienapartment, Garten mit Terrasse – und ein Frühstücksbuffet, das Gäste immer wieder loben.</p>
+    <div class="ctas">
+      <a class="btn" href="#anfrage">Zimmer anfragen</a>
+      <a class="btn hell" href="tel:+493820414310">Anrufen</a>
+    </div>
+  </div>
+  <div class="sticker" aria-label="Booking.com Bewertung 8,9 von 10 aus 436 Bewertungen, Stand 20.12.2026"><div><b>8,9</b>436 Bewertungen<br>Booking.com<br><span style="font-weight:500">Stand 20.12.2026</span></div></div>
+  <p class="hinweis" id="hinweis" aria-hidden="true">Anfassen erlaubt – Brötchen werfen</p>
+</section>
+
+<!-- ===== Intro ===== -->
+<section class="intro wrap" aria-labelledby="h-intro">
+  <p class="kicker rv">Willkommen</p>
+  <h2 id="h-intro" class="sr">Über die Pension</h2>
+  <p class="gross rv">Ein Dorf vor den Toren Rostocks. <b>Ruhe</b> zum Ausschlafen, <b>Frühstück</b> zum Bleiben – und in einer Viertelstunde sind Sie in der Stadt.</p>
+  <div class="fakten rv" aria-label="Ausstattung">
+    <span>Kostenloser Parkplatz</span><span>WLAN kostenlos</span><span>Garten &amp; Terrasse</span><span>Bar</span><span>Familienzimmer 60 m²</span><span>Nichtraucherzimmer</span>
+  </div>
+  <p class="quelle rv" style="margin-top:14px">„Viertelstunde“: Bus 123 ab Rostock Hbf ca. 15 Min. <span class="fehlt">PRÜFEN: Fahrplan</span></p>
+</section>
+
+<!-- ===== Zimmer: Schlüsselbrett ===== -->
+<section class="zimmer" id="zimmer" aria-labelledby="h-zimmer">
+  <div class="wrap">
+    <p class="kicker rv">Zimmer</p>
+    <h2 id="h-zimmer" class="rv">Welchen Schlüssel <em>nehmen</em> Sie?</h2>
+    <div class="brett rv" role="tablist" aria-label="Zimmer wählen">
+      <button class="key" role="tab" id="tab-dz" aria-controls="p-dz" aria-selected="true" data-key>
+        <svg viewBox="0 0 120 250" aria-hidden="true"><use href="#schluessel"/><text x="60" y="176" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="34" fill="#1E1B18">DZ</text><text x="60" y="200" text-anchor="middle" font-family="Figtree" font-weight="700" font-size="13" fill="#1E1B18">15 m²</text></svg>
+        <span class="sr">Doppelzimmer</span>
+      </button>
+      <button class="key" role="tab" id="tab-fam" aria-controls="p-fam" aria-selected="false" data-key>
+        <svg viewBox="0 0 120 250" aria-hidden="true"><use href="#schluessel"/><text x="60" y="176" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="30" fill="#1E1B18">FAM</text><text x="60" y="200" text-anchor="middle" font-family="Figtree" font-weight="700" font-size="13" fill="#1E1B18">60 m²</text></svg>
+        <span class="sr">Familienzimmer</span>
+      </button>
+    </div>
+
+    <div class="zimmer-panels">
+      <article class="panel" role="tabpanel" id="p-dz" aria-labelledby="tab-dz">
+        <div class="foto-folgt">Foto folgt: Doppelzimmer<span>[FEHLT: Originalfoto vom Haus]</span></div>
+        <div>
+          <h3>Doppelzimmer</h3>
+          <p>15 m², für bis zu 2 Personen.</p>
+          <ul>
+            <li>Dusche/WC, Föhn, Pflegeprodukte</li>
+            <li>Flachbild-TV, Schreibtisch</li>
+            <li>Schallgedämmt, Teppichboden</li>
+            <li>Obere Etagen nur über die Treppe</li>
+          </ul>
+          <p>Preis: <span class="fehlt">FEHLT: Preisliste vom Inhaber</span></p>
+          <a class="btn" href="#anfrage" data-zimmer="Doppelzimmer">Doppelzimmer anfragen</a>
+        </div>
+      </article>
+      <article class="panel" role="tabpanel" id="p-fam" aria-labelledby="tab-fam" hidden>
+        <div class="foto-folgt">Foto folgt: Familienzimmer<span>[FEHLT: Originalfoto vom Haus]</span></div>
+        <div>
+          <h3>Familien&shy;zimmer</h3>
+          <p>60 m², für bis zu 4 Personen. <span class="fehlt">PRÜFEN: 4 Erw. oder mehr?</span></p>
+          <ul>
+            <li>Küchenzeile: Kühlschrank, Herdplatte, Toaster, Kaffeemaschine, Wasserkocher</li>
+            <li>Essbereich, Sofa/Schlafsofa</li>
+            <li>Dusche/WC, Flachbild-TV</li>
+          </ul>
+          <p>Preis: <span class="fehlt">FEHLT: Preisliste vom Inhaber</span></p>
+          <a class="btn" href="#anfrage" data-zimmer="Familienzimmer">Familienzimmer anfragen</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Frühstück: Ei köpfen ===== -->
+<section class="fruehstueck gingham" id="fruehstueck" aria-labelledby="h-fr">
+  <div class="wrap fr-grid">
+    <div class="eibuehne rv" id="ei" style="background:var(--raps)">
+      <svg viewBox="0 0 300 380" aria-hidden="true">
+        <!-- Eierbecher -->
+        <path d="M70 250 Q150 300 230 250 L215 300 Q205 318 175 322 L175 340 Q230 345 235 362 L65 362 Q70 345 125 340 L125 322 Q95 318 85 300 Z" fill="#B3412A" stroke="#1E1B18" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Ei unten -->
+        <path d="M78 170 Q78 270 150 272 Q222 270 222 170 L222 160 L78 160 Z" fill="#FBF6EA" stroke="#1E1B18" stroke-width="4"/>
+        <ellipse cx="150" cy="163" rx="70" ry="12" fill="#FFF" stroke="#1E1B18" stroke-width="3"/>
+        <ellipse cx="150" cy="165" rx="34" ry="7" fill="#F2A81D"/>
+        <!-- Kappe -->
+        <g id="kappe"><path d="M78 162 Q76 40 150 34 Q224 40 222 162 Q190 150 172 166 Q150 150 128 166 Q108 150 78 162 Z" fill="#FBF6EA" stroke="#1E1B18" stroke-width="4" stroke-linejoin="round"/><path d="M110 70 Q120 54 138 50" fill="none" stroke="#1E1B18" stroke-width="3" stroke-linecap="round" opacity=".35"/></g>
+      </svg>
+      <button aria-label="Ei köpfen" id="ei-btn"></button>
+      <span class="eitext" id="eitext">Tippen: Ei köpfen</span>
+    </div>
+    <div>
+      <p class="kicker rv">Frühstück</p>
+      <h2 id="h-fr" class="rv">Der Morgen <em>beginnt</em> am Buffet.</h2>
+      <p class="rv" style="max-width:40ch;margin-top:20px">Ein Restaurant gibt es nicht – dafür ein Frühstücksbuffet, das in Gästebewertungen immer wieder hervorgehoben wird. Frühstück kann zum Zimmer dazugebucht werden.</p>
+      <p class="rv">Zeiten: <span class="fehlt">FEHLT: Frühstückszeiten</span> · Preis p. P.: <span class="fehlt">FEHLT</span></p>
+      <p class="kicker rv" style="margin-top:28px">Das loben Gäste – ziehen Sie ruhig</p>
+      <div class="lobwand rv" id="lobwand">
+        <span class="lob">Frühstück</span><span class="lob">Freundlichkeit</span><span class="lob">Sauberkeit</span>
+      </div>
+      <p class="quelle">Zusammenfassung wiederkehrender Punkte aus Booking.com und hotel.de, keine Einzelzitate.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Lage: Brötchen an den Strand ziehen ===== -->
+<section class="lage" id="lage" aria-labelledby="h-lage">
+  <div class="wrap">
+    <p class="kicker rv">Lage</p>
+    <h2 id="h-lage" class="rv">Vom Frühstück an den <em>Strand.</em></h2>
+    <div class="lage-grid">
+      <svg class="karte rv" id="karte" viewBox="0 0 600 520" role="img" aria-label="Schematische Karte: Pastow, Rostock, Warnemünde und Markgrafenheide an der Ostsee">
+        <defs>
+          <pattern id="wpat" width="40" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 Q10 0 20 7 T40 7" fill="none" stroke="#7FB2C4" stroke-width="2.5"/></pattern>
+          <symbol id="schluessel" viewBox="0 0 120 250">
+            <circle cx="60" cy="14" r="9" fill="#2a2a2a"/>
+            <circle cx="60" cy="40" r="17" fill="none" stroke="#C9A53A" stroke-width="6"/>
+            <path class="fob" d="M60 58 C96 58 104 92 100 130 C96 175 86 222 60 226 C34 222 24 175 20 130 C16 92 24 58 60 58 Z" fill="var(--fob,#FBF7EE)" stroke="#1E1B18" stroke-width="4"/>
+            <circle cx="60" cy="80" r="7" fill="#8A5A2E" stroke="#1E1B18" stroke-width="3"/>
+          </symbol>
+        </defs>
+        <!-- Meer -->
+        <path d="M0 0 H600 V95 Q540 120 470 92 Q400 70 330 88 Q250 108 190 92 Q130 76 70 104 Q30 120 0 110 Z" fill="#2A6580"/>
+        <g class="welle"><rect x="-40" y="20" width="700" height="56" fill="url(#wpat)" opacity=".7"/></g>
+        <text x="300" y="44" text-anchor="middle" fill="#FBF7EE" font-family="Fraunces" font-style="italic" font-size="26">Ostsee</text>
+        <!-- Warnow -->
+        <path d="M168 96 Q180 150 200 200 Q215 240 190 290 Q170 330 120 360" fill="none" stroke="#7FB2C4" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+        <!-- Land-Gekritzel -->
+        <g fill="none" stroke="#FBF7EE" stroke-width="2" opacity=".18"><path d="M380 200 q20-10 40 0 t40 0"/><path d="M470 300 q20-10 40 0 t40 0"/><path d="M60 420 q20-10 40 0 t40 0"/><path d="M300 470 q20-10 40 0 t40 0"/></g>
+        <!-- Route -->
+        <path id="route-bg" d="M430 390 C380 370 280 330 215 275 C165 232 150 170 150 104" fill="none" stroke="#FBF7EE" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".55"/>
+        <path id="route" d="M430 390 C380 370 280 330 215 275 C165 232 150 170 150 104" fill="none" stroke="#EDC23B" stroke-width="6" stroke-linecap="round"/>
+        <!-- Orte -->
+        <g font-family="Figtree" font-weight="700" fill="#FBF7EE" font-size="17">
+          <circle cx="150" cy="104" r="8" fill="#EDC23B" stroke="#1E1B18" stroke-width="3"/><text x="40" y="132">Warnemünde</text>
+          <circle cx="330" cy="92" r="7" fill="#FBF7EE" stroke="#1E1B18" stroke-width="3"/><text x="340" y="122">Markgrafenheide</text>
+          <circle cx="215" cy="275" r="10" fill="#FBF7EE" stroke="#1E1B18" stroke-width="3"/><text x="232" y="268">Rostock</text>
+          <circle cx="430" cy="390" r="12" fill="#B3412A" stroke="#1E1B18" stroke-width="3"/><text x="380" y="428" font-family="Fraunces" font-size="24" font-weight="800">Pastow</text>
+        </g>
+        <!-- Token: Brötchen -->
+        <g id="token" transform="translate(430 390)">
+          <circle r="42" fill="transparent"/>
+          <g id="token-in"><ellipse rx="26" ry="17" fill="#C98A45" stroke="#1E1B18" stroke-width="3"/><path d="M-12 -4 Q0 -12 12 -4" fill="none" stroke="#F3D9A8" stroke-width="3" stroke-linecap="round"/></g>
+        </g>
+        <text id="ziehen" x="470" y="372" fill="#EDC23B" font-family="Figtree" font-weight="800" font-size="16">← ziehen</text>
+      </svg>
+      <div>
+        <p class="rv" style="max-width:38ch">Ziehen Sie das Brötchen nach Norden. Alle Entfernungen sind <b>Luftlinie</b> ab der Pension, gerundet – die Strecke mit dem Auto ist länger.</p>
+        <div class="ziele" aria-live="polite">
+          <div class="ziel" data-ab=".45"><span>Rostock, Neuer Markt</span><b>ca. 6 km</b></div>
+          <div class="ziel" data-ab=".97"><span>Strand Markgrafenheide</span><b>ca. 13 km</b></div>
+          <div class="ziel" data-ab=".97"><span>Warnemünde, Leuchtturm</span><b>ca. 14 km</b></div>
+        </div>
+        <div class="springen">
+          <button class="btn" data-geh="0">Pastow</button><button class="btn" data-geh=".45">Rostock</button><button class="btn" data-geh="1">Ostsee</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Bewertung: Stempel ===== -->
+<section class="bewertung wrap" aria-labelledby="h-bew">
+  <p class="kicker rv">Was Gäste sagen</p>
+  <h2 id="h-bew" class="sr">Bewertung</h2>
+  <div class="stempelpapier rv" id="papier">
+    <div class="note"><span id="zaehler">8,9</span></div>
+    <p style="font:700 1.2rem/1.3 var(--sans);margin:.6em 0 0">von 10 Punkten · 436 Bewertungen auf Booking.com</p>
+    <p class="quelle">Stand: 20.12.2026. Klicken oder tippen Sie aufs Papier – jeder Gast ein Stempel.</p>
+  </div>
+  <div class="stimmen">
+    <div class="stimme"><span class="fehlt">FEHLT: echte Gästestimme 1 (wörtlich, Vorname + Initial, Datum) – Freigabe Inhaber</span></div>
+    <div class="stimme"><span class="fehlt">FEHLT: echte Gästestimme 2</span></div>
+    <div class="stimme"><span class="fehlt">FEHLT: echte Gästestimme 3</span></div>
+  </div>
+</section>
+
+<!-- ===== Anreise ===== -->
+<section class="anreise" id="anreise" aria-labelledby="h-an">
+  <div class="wrap">
+    <p class="kicker rv">Anreise</p>
+    <h2 id="h-an" class="rv">Ankommen &amp; <em>auspacken.</em></h2>
+    <div class="an-grid">
+      <div class="karte-box rv">
+        <div class="uhr-zeile">
+          <svg class="uhr" viewBox="0 0 132 132" aria-hidden="true" id="uhr">
+            <circle cx="66" cy="66" r="58" fill="#FBF7EE" stroke="#1E1B18" stroke-width="3"/>
+            <path id="ring" fill="none" stroke="#5F7F33" stroke-width="12" stroke-linecap="round"/>
+            <g id="striche"></g>
+            <line id="zeiger" x1="66" y1="66" x2="66" y2="22" stroke="#B3412A" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="66" cy="66" r="5" fill="#1E1B18"/>
+          </svg>
+          <div>
+            <p class="status" id="status"><span class="status-dot"></span><span id="status-t">Anreise 14–18 Uhr</span></p>
+            <p id="status-sub" style="margin:.3em 0 0">Check-in 14:00–18:00 · Check-out bis 11:00</p>
+          </div>
+        </div>
+        <ul class="regeln" aria-label="Gut zu wissen">
+          <li class="ja">Parkplatz kostenlos</li><li class="ja">WLAN kostenlos</li><li class="nein">Keine Haustiere</li><li class="nein">Kein Aufzug</li><li class="nein">Nicht barrierefrei</li><li class="nein">Keine Klimaanlage</li>
+        </ul>
+        <p style="margin-top:18px"><b>Hotel-Pension Pastow</b><br>Alte Schulstraße 36a<br>18184 Broderstorf, OT Pastow</p>
+        <p><a href="tel:+493820414310"><b>038204 14310</b></a> <span class="fehlt">PRÜFEN: Nummer nur von Fremdportal</span><br>E-Mail: <span class="fehlt">FEHLT</span></p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte+Schulstra%C3%9Fe+36a,+18184+Broderstorf" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn hell" href="tel:+493820414310">Anrufen</a>
+        </div>
+      </div>
+      <div class="karte-box rv" id="anfrage">
+        <h3 style="font-size:2rem">Direkt anfragen</h3>
+        <p style="margin:.4em 0 0">Ohne Umweg über ein Portal. <span class="fehlt">FEHLT: Vorteil bei Direktbuchung?</span></p>
+        <form class="anfrage" onsubmit="event.preventDefault();this.querySelector('[type=submit]').textContent='Prototyp – noch kein Versand';">
+          <label>Anreise<input type="date" name="an"></label>
+          <label>Abreise<input type="date" name="ab"></label>
+          <label>Zimmer<select name="zimmer" id="zimmerwahl"><option>Doppelzimmer</option><option>Familienzimmer</option></select></label>
+          <label>Personen<select name="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label class="voll">Frühstück<select name="fr"><option>mit Frühstück</option><option>ohne Frühstück</option></select></label>
+          <label class="voll">Ihre E-Mail<input type="email" name="mail" autocomplete="email"></label>
+          <button class="btn voll" type="submit" style="justify-content:center">Anfrage senden</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="wortmarke" id="wortmarke" aria-label="Pastow">Pastow</div>
+    <div class="fuss">
+      <span>Hotel-Pension Pastow · Alte Schulstraße 36a · 18184 Broderstorf</span>
+      <span><a href="#">Impressum</a> <span class="fehlt">FEHLT</span> · <a href="#">Datenschutz</a> <span class="fehlt">FEHLT</span></span>
+      <span>Farben, Schrift &amp; Wortmarke: Vorschlag der Agentur, noch nicht vom Haus bestätigt.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="daumen" aria-label="Schnellzugriff">
+  <a href="tel:+493820414310">Anrufen</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte+Schulstra%C3%9Fe+36a,+18184+Broderstorf" target="_blank" rel="noopener">Route</a>
+  <a href="#anfrage">Anfragen</a>
+</nav>
+<div class="cursor" id="cursor"></div>
+
+<script src="vendor/matter.min.js"></script>
+<script>
+(() => {
+const RUHIG = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MAUS = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const HANDY = innerWidth < 700;
+const q = (s, r=document) => r.querySelector(s), qa = (s, r=document) => [...r.querySelectorAll(s)];
+
+/* ---------- Uhrzeit Europe/Berlin ---------- */
+function berlin(){
+  const p = new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',hour:'numeric',minute:'numeric',day:'numeric',month:'numeric',hour12:false}).formatToParts(new Date());
+  const g = t => +p.find(x=>x.type===t).value;
+  return {h:g('hour')%24, m:g('minute'), d:g('day'), mo:g('month')};
+}
+const url = new URLSearchParams(location.search);
+
+/* ---------- Tageszeit-Gruß ---------- */
+(function(){
+  const hero = q('.hero'); let h = berlin().h;
+  const t = url.get('t'); if (t==='abend') h=19; if (t==='nacht') h=23; if (t==='morgen') h=8;
+  let a='Guten', b='Morgen', cls='';
+  if (h>=11 && h<17) b='Tag';
+  else if (h>=17 && h<22){ b='Abend'; cls='t-abend'; }
+  else if (h>=22 || h<5){ a='Gute'; b='Nacht'; cls='t-nacht'; }
+  q('[data-gruss]').textContent=a; q('[data-gruss2]').textContent=b;
+  if (cls) hero.classList.add(cls);
+})();
+
+/* ---------- Reveal ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.15});
+qa('.rv').forEach((el,i) => { el.style.transitionDelay = (i%4)*70+'ms'; io.observe(el); });
+
+/* ================================================================
+   SIGNATURE: Der Frühstückstisch zum Anfassen (Matter.js)
+   ================================================================ */
+(function(){
+  const hero = q('.hero'), cv = q('#tisch'), ctx = cv.getContext('2d');
+  const {Engine, Bodies, Body, Composite, Query, Vertices} = Matter;
+  const engine = Engine.create(); engine.gravity.y = 1.1;
+  const world = engine.world;
+  const S = HANDY ? .72 : 1;
+  const DPR = Math.min(devicePixelRatio||1, HANDY ? 1.5 : 2);
+  let W=0, H=0, statics=[], items=[];
+  const INK='#1E1B18';
+
+  /* --- Zeichnungen (alle selbst gezeichnet) --- */
+  function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r);}
+  function line(){ctx.lineWidth=2.5;ctx.strokeStyle=INK;ctx.stroke();}
+  const ART = {
+    broetchen:{make:(x,y)=>Bodies.rectangle(x,y,78*S,46*S,{chamfer:{radius:22*S}}), draw:()=>{
+      rr(-39*S,-23*S,78*S,46*S,22*S); const g=ctx.createLinearGradient(0,-23*S,0,23*S); g.addColorStop(0,'#E2A45C'); g.addColorStop(1,'#B5722F'); ctx.fillStyle=g; ctx.fill(); line();
+      ctx.beginPath(); ctx.moveTo(-22*S,-4*S); ctx.quadraticCurveTo(0,-16*S,22*S,-4*S); ctx.strokeStyle='#F6DDAE'; ctx.lineWidth=4*S; ctx.lineCap='round'; ctx.stroke(); }},
+    ei:{make:(x,y)=>{const v=[];for(let i=0;i<20;i++){const a=i/20*Math.PI*2;const ry=Math.sin(a)<0?33:27;v.push({x:Math.cos(a)*24*S,y:Math.sin(a)*ry*S});}return Bodies.fromVertices(x,y,[v]);},
+      draw:(b)=>{const v=b.vertices,c=b.position;ctx.save();ctx.rotate(-b.angle);ctx.beginPath();v.forEach((p,i)=>{const X=p.x-c.x,Y=p.y-c.y;i?ctx.lineTo(X,Y):ctx.moveTo(X,Y);});ctx.closePath();ctx.restore();ctx.fillStyle='#FBF6EA';ctx.fill();line();
+      ctx.beginPath();ctx.arc(-9*S,-12*S,4*S,0,7);ctx.fillStyle='#fff';ctx.fill();}},
+    apfel:{make:(x,y)=>Bodies.circle(x,y,27*S,{restitution:.35}), draw:()=>{
+      ctx.beginPath();ctx.arc(0,0,27*S,0,7);ctx.fillStyle='#C8402B';ctx.fill();line();
+      ctx.beginPath();ctx.arc(-9*S,-9*S,6*S,0,7);ctx.fillStyle='#E87A60';ctx.fill();
+      ctx.beginPath();ctx.moveTo(0,-24*S);ctx.lineTo(3*S,-36*S);ctx.lineWidth=3;ctx.strokeStyle=INK;ctx.stroke();
+      ctx.beginPath();ctx.ellipse(11*S,-31*S,9*S,4.5*S,-.5,0,7);ctx.fillStyle='#5F7F33';ctx.fill();line();}},
+    tasse:{make:(x,y)=>Bodies.rectangle(x,y,58*S,54*S,{chamfer:{radius:8*S}}), draw:()=>{
+      ctx.beginPath();ctx.arc(31*S,2*S,12*S,-1.3,1.3);ctx.lineWidth=7*S;ctx.strokeStyle=INK;ctx.stroke();ctx.lineWidth=3.5*S;ctx.strokeStyle='#FBF7EE';ctx.stroke();
+      rr(-29*S,-27*S,58*S,54*S,[4*S,4*S,16*S,16*S]);ctx.fillStyle='#FBF7EE';ctx.fill();line();
+      ctx.fillStyle='#B3412A';ctx.fillRect(-27*S,-4*S,54*S,10*S);
+      ctx.beginPath();ctx.ellipse(0,-23*S,24*S,5*S,0,0,7);ctx.fillStyle='#5A3519';ctx.fill();}},
+    glas:{make:(x,y)=>Bodies.rectangle(x,y,50*S,62*S,{chamfer:{radius:7*S}}), draw:()=>{
+      rr(-25*S,-20*S,50*S,51*S,8*S);ctx.fillStyle='#A82634';ctx.fill();line();
+      rr(-16*S,-6*S,32*S,20*S,3*S);ctx.fillStyle='#EDC23B';ctx.fill();line();
+      rr(-27*S,-31*S,54*S,15*S,4*S);ctx.save();ctx.clip();for(let i=-27;i<27;i+=9){for(let j=0;j<2;j++){ctx.fillStyle=((i/9+j)%2)?'#FBF7EE':'#B3412A';ctx.fillRect(i*S,(-31+j*7.5)*S,9*S,7.5*S);}}ctx.restore();rr(-27*S,-31*S,54*S,15*S,4*S);line();}},
+    butter:{make:(x,y)=>Bodies.rectangle(x,y,64*S,30*S,{chamfer:{radius:4*S}}), draw:()=>{
+      rr(-32*S,-15*S,64*S,30*S,4*S);ctx.fillStyle='#F6E08E';ctx.fill();line();
+      ctx.beginPath();ctx.moveTo(-6*S,-15*S);ctx.lineTo(32*S,-15*S);ctx.lineTo(32*S,15*S);ctx.lineTo(4*S,15*S);ctx.closePath();ctx.fillStyle='#D6B54A';ctx.fill();line();}},
+    kaese:{make:(x,y)=>Bodies.fromVertices(x,y,[[{x:-42*S,y:18*S},{x:42*S,y:18*S},{x:42*S,y:-20*S}]]),
+      draw:(b)=>{const v=b.vertices,c=b.position;ctx.save();ctx.rotate(-b.angle);ctx.beginPath();v.forEach((p,i)=>{const X=p.x-c.x,Y=p.y-c.y;i?ctx.lineTo(X,Y):ctx.moveTo(X,Y);});ctx.closePath();ctx.fillStyle='#F2C94C';ctx.fill();line();
+      [[16,4,4],[26,-4,3],[4,9,3]].forEach(([x,y,r])=>{ctx.beginPath();ctx.arc((v[0].x-c.x)*0+x*S,y*S,r*S,0,7);ctx.fillStyle='#D9A82C';ctx.fill();});ctx.restore();}},
+    croissant:{make:(x,y)=>Bodies.rectangle(x,y,86*S,40*S,{chamfer:{radius:18*S}}), draw:()=>{
+      const seg=[[-34,6,11],[-19,-2,15],[0,-6,18],[19,-2,15],[34,6,11]];
+      seg.forEach(([x,y,r],i)=>{ctx.beginPath();ctx.ellipse(x*S,y*S,r*S*.85,r*S,0,0,7);ctx.fillStyle=i%2?'#D58D3E':'#E3A55A';ctx.fill();line();});}},
+    orange:{make:(x,y)=>Bodies.circle(x,y,25*S,{restitution:.4}), draw:()=>{
+      ctx.beginPath();ctx.arc(0,0,25*S,0,7);ctx.fillStyle='#E8892B';ctx.fill();line();
+      ctx.fillStyle='#C66E1C';for(let i=0;i<7;i++){ctx.beginPath();ctx.arc(Math.cos(i*2)*13*S,Math.sin(i*2.4)*13*S,1.6*S,0,7);ctx.fill();}
+      ctx.beginPath();ctx.arc(0,-23*S,3*S,0,7);ctx.fillStyle='#5F7F33';ctx.fill();}},
+    erdbeere:{make:(x,y)=>Bodies.circle(x,y,18*S,{restitution:.3}), draw:()=>{
+      ctx.beginPath();ctx.moveTo(0,20*S);ctx.bezierCurveTo(-26*S,0,-18*S,-16*S,0,-14*S);ctx.bezierCurveTo(18*S,-16*S,26*S,0,0,20*S);ctx.fillStyle='#D2363A';ctx.fill();line();
+      ctx.fillStyle='#F6DDAE';[[-6,-2],[6,-2],[0,6],[-9,6],[9,6],[0,-7]].forEach(([x,y])=>{ctx.fillRect(x*S,y*S,2,3);});
+      ctx.beginPath();ctx.ellipse(0,-15*S,11*S,4*S,0,0,7);ctx.fillStyle='#5F7F33';ctx.fill();}},
+  };
+  const SORTEN = Object.keys(ART);
+
+  function addItem(type, x, y){
+    const b = ART[type].make(x,y);
+    Body.set(b,{friction:.5, frictionAir:.012, restitution:b.restitution||.2});
+    b.plugin = {type}; Body.setAngle(b,(Math.random()-.5)*1.2); Body.setAngularVelocity(b,(Math.random()-.5)*.15);
+    Composite.add(world,b); items.push(b);
+    if (items.length > (HANDY?18:30)){ const alt=items.shift(); Composite.remove(world,alt); }
+    return b;
+  }
+
+  /* --- Hindernisse aus echtem HTML: Wörter der Überschrift, Buttons, Boden --- */
+  function baueStatics(){
+    statics.forEach(s=>Composite.remove(world,s)); statics=[];
+    const hr = hero.getBoundingClientRect();
+    const st = (x,y,w,h,ch) => { const b=Bodies.rectangle(x,y,w,h,{isStatic:true,chamfer:ch?{radius:ch}:undefined,friction:.6}); statics.push(b); };
+    st(W/2, H-64+50, W*3, 100);           // Tischplatte
+    st(-50, H/2-400, 100, H*3); st(W+50, H/2-400, 100, H*3); // Wände
+    qa('.hero h1 .w, .hero .ctas .btn').forEach(el=>{
+      const r = el.getBoundingClientRect();
+      const top = el.classList.contains('w') ? r.top + r.height*.22 : r.top; // Wort-Oberkante ~ x-Höhe
+      const h = (r.bottom - top) * (el.classList.contains('w') ? .7 : 1);
+      st(r.left - hr.left + r.width/2, top - hr.top + h/2, r.width*.96, h, 8);
+    });
+    Composite.add(world, statics);
+  }
+
+  function resize(){
+    const r = hero.getBoundingClientRect(); W=r.width; H=r.height;
+    cv.width = W*DPR; cv.height = H*DPR; cv.style.width=W+'px'; cv.style.height=H+'px';
+    baueStatics();
+    items.forEach(b=>{ if (b.position.x>W-20) Body.setPosition(b,{x:W-60,y:b.position.y}); });
+  }
+
+  function zeichne(){
+    ctx.setTransform(DPR,0,0,DPR,0,0); ctx.clearRect(0,0,W,H);
+    for (const b of items){
+      ctx.save(); ctx.translate(b.position.x,b.position.y); ctx.rotate(b.angle);
+      // Schatten
+      ART[b.plugin.type].draw(b); ctx.restore();
+    }
+  }
+
+  /* --- Erste Ladung: das Frühstück fällt auf den Tisch --- */
+  const anzahl = HANDY ? 10 : 16;
+  function erstbefuellung(sofort){
+    for (let i=0;i<anzahl;i++){
+      const typ = SORTEN[i % SORTEN.length];
+      const x = 60 + Math.random()*(W-120);
+      if (sofort) addItem(typ, x, -80 - i*70);
+      else setTimeout(()=>addItem(typ, x, -60), 300 + i*140);
+    }
+  }
+
+  resize();
+  if (RUHIG){
+    // Ruhige Variante: Alles liegt schon still auf dem Tisch, keine Bewegung
+    erstbefuellung(true); for (let i=0;i<600;i++) Engine.update(engine,1000/60); zeichne();
+    q('#hinweis').classList.add('weg');
+    addEventListener('resize',()=>{resize();zeichne();});
+    return;
+  }
+
+  /* --- Loop, pausiert außerhalb des Bildes --- */
+  let sichtbar = true, last = performance.now(), raf;
+  new IntersectionObserver(([e])=>{ sichtbar = e.isIntersecting; if (sichtbar){ last=performance.now(); raf=requestAnimationFrame(tick);} }).observe(hero);
+  function tick(t){
+    if (!sichtbar) return;
+    const dt = Math.min(t-last, 32); last = t;
+    if (drag){ // gezogenes Teil folgt dem Finger, schiebt andere weg
+      const b=drag.b; const nx=drag.px-drag.ox, ny=drag.py-drag.oy;
+      Body.setVelocity(b,{x:(nx-b.position.x)*.35,y:(ny-b.position.y)*.35});
+      Body.setAngularVelocity(b,b.angularVelocity*.9);
+    }
+    Engine.update(engine, dt);
+    zeichne(); raf = requestAnimationFrame(tick);
+  }
+  erstbefuellung(false);
+  raf = requestAnimationFrame(tick);
+
+  /* --- Anfassen: Maus & Finger --- */
+  let drag = null, down = null;
+  const pos = e => { const r=hero.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; };
+  const treffer = p => Query.point(items, p)[0];
+  hero.addEventListener('pointerdown', e=>{
+    const p = pos(e), b = treffer(p);
+    down = {x:p.x,y:p.y,t:performance.now(),ziel:e.target};
+    if (!b) return;
+    e.preventDefault();
+    drag = {b, ox:p.x-b.position.x, oy:p.y-b.position.y, px:p.x, py:p.y, hist:[]};
+    hero.setPointerCapture(e.pointerId);
+    q('#hinweis').classList.add('weg');
+    cursor.set(true,'werfen');
+  });
+  hero.addEventListener('touchstart', e=>{ // Finger auf einem Teil: nicht scrollen
+    const t=e.touches[0], r=hero.getBoundingClientRect();
+    if (treffer({x:t.clientX-r.left,y:t.clientY-r.top})) e.preventDefault();
+  }, {passive:false});
+  hero.addEventListener('pointermove', e=>{
+    const p = pos(e);
+    if (drag){ drag.px=p.x; drag.py=p.y; }
+    else if (MAUS) cursor.set(!!treffer(p),'greifen');
+  });
+  const los = e=>{
+    if (drag){
+      const b=drag.b; const v=b.velocity;
+      Body.setVelocity(b,{x:Math.max(-40,Math.min(40,v.x*1.4)),y:Math.max(-40,Math.min(40,v.y*1.4))});
+      Body.setAngularVelocity(b,(Math.random()-.5)*.3);
+      drag=null; cursor.set(false);
+    } else if (down && e.type==='pointerup'){
+      const p=pos(e); const kurz = performance.now()-down.t<300 && Math.hypot(p.x-down.x,p.y-down.y)<10;
+      if (kurz && !down.ziel.closest('a,button')){ // Tippen ins Leere = Nachschlag
+        addItem(SORTEN[Math.floor(Math.random()*SORTEN.length)], p.x, -50);
+        q('#hinweis').textContent='Nachschlag! Am Buffet gibt es noch mehr.';
+      }
+    }
+    down=null;
+  };
+  hero.addEventListener('pointerup', los); hero.addEventListener('pointercancel', los);
+
+  /* --- Scrollen rüttelt am Tisch --- */
+  let lastY = scrollY, rT=0;
+  addEventListener('scroll',()=>{
+    const d = scrollY-lastY; lastY=scrollY; const now=performance.now();
+    if (sichtbar && Math.abs(d)>40 && now-rT>250){ rT=now;
+      items.forEach(b=>Body.applyForce(b,b.position,{x:(Math.random()-.5)*.02*b.mass,y:-.035*b.mass*Math.min(Math.abs(d)/80,1.5)}));
+    }
+  },{passive:true});
+
+  let rz; addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(resize,150);});
+  document.fonts && document.fonts.ready.then(resize);
+})();
+
+/* ---------- Cursor ---------- */
+var cursor = {set(){}};
+(function(){
+  if (!MAUS || RUHIG) return;
+  const c = q('#cursor'); let x=0,y=0,cx=0,cy=0;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;c.classList.add('an');});
+  (function f(){cx+=(x-cx)*.25;cy+=(y-cy)*.25;c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(f);})();
+  cursor.set=(an,txt='')=>{c.classList.toggle('gross',an);c.textContent=an?txt:'';};
+  qa('.key,.eibuehne button,#token,.lob').forEach(el=>{
+    el.addEventListener('pointerenter',()=>cursor.set(true, el.matches('.key')?'nehmen':el.id==='token'?'ziehen':el.matches('.lob')?'ziehen':'köpfen'));
+    el.addEventListener('pointerleave',()=>cursor.set(false));
+  });
+})();
+
+/* ================================================================
+   Schlüsselbrett: Pendel-Physik
+   ================================================================ */
+(function(){
+  const keys = qa('[data-key]');
+  const st = keys.map(()=>({a:0,v:0}));
+  let laeuft=false;
+  function lauf(){
+    laeuft=true;
+    let aktiv=false;
+    st.forEach((s,i)=>{
+      s.v += (-0.035*s.a - 0.045*s.v); s.a = Math.max(-32,Math.min(32,s.a+s.v));
+      if (Math.abs(s.a)>.02||Math.abs(s.v)>.02) aktiv=true;
+      keys[i].style.transform=`rotate(${s.a}deg)`;
+    });
+    if (aktiv) requestAnimationFrame(lauf); else laeuft=false;
+  }
+  const stoss=(i,v)=>{ if (RUHIG) return; st[i].v+=v; if(!laeuft) lauf(); };
+  keys.forEach((k,i)=>{
+    let lx=null;
+    k.addEventListener('pointermove',e=>{ if(lx!==null) stoss(i,Math.max(-3,Math.min(3,(e.clientX-lx)*.25))); lx=e.clientX; });
+    k.addEventListener('pointerleave',()=>lx=null);
+    k.addEventListener('click',()=>{
+      keys.forEach(o=>o.setAttribute('aria-selected',o===k));
+      qa('.panel').forEach(p=>{ const an = p.id===k.getAttribute('aria-controls'); p.hidden=!an; if(an){p.classList.remove('plopp');void p.offsetWidth;p.classList.add('plopp');} });
+      stoss(i, 5);
+    });
+  });
+  // beim ersten Sichtbarwerden einmal anschubsen
+  new IntersectionObserver(([e],o)=>{ if(e.isIntersecting){ stoss(0,6); setTimeout(()=>stoss(1,-6),180); o.disconnect(); } },{threshold:.5}).observe(q('.brett'));
+  // Anfrage-Buttons setzen das Zimmer im Formular
+  qa('[data-zimmer]').forEach(a=>a.addEventListener('click',()=>{ q('#zimmerwahl').value=a.dataset.zimmer; }));
+})();
+
+/* ---------- Ei köpfen ---------- */
+(function(){
+  const b=q('#ei'), t=q('#eitext');
+  q('#ei-btn').addEventListener('click',()=>{
+    const auf=b.classList.toggle('auf');
+    t.textContent = auf ? 'Perfekt. Noch eins? Tippen.' : 'Tippen: Ei köpfen';
+  });
+})();
+
+/* ---------- Lob-Sticker ziehen ---------- */
+(function(){
+  qa('.lob').forEach(el=>{
+    let sx,sy,ox=0,oy=0,an=false;
+    el.addEventListener('pointerdown',e=>{an=true;sx=e.clientX-ox;sy=e.clientY-oy;el.setPointerCapture(e.pointerId);el.style.zIndex=5;});
+    el.addEventListener('pointermove',e=>{ if(!an) return; ox=e.clientX-sx; oy=e.clientY-sy;
+      const w=q('#lobwand').getBoundingClientRect(), r=el.getBoundingClientRect();
+      el.style.transform=`translate(${ox}px,${oy}px) rotate(${Math.max(-12,Math.min(12,(e.movementX||0)*2))}deg)`; });
+    const end=()=>{ if(!an) return; an=false; el.style.transition='transform .5s var(--spring)'; el.style.transform=`translate(${ox}px,${oy}px)`; setTimeout(()=>el.style.transition='',500); };
+    el.addEventListener('pointerup',end); el.addEventListener('pointercancel',end);
+  });
+})();
+
+/* ================================================================
+   Karte: Brötchen von Pastow an die Ostsee ziehen
+   ================================================================ */
+(function(){
+  const svg=q('#karte'), route=q('#route'), token=q('#token'), lage=q('#lage');
+  const L=route.getTotalLength(); route.style.strokeDasharray=L; route.style.strokeDashoffset=L;
+  const N=240, pts=[...Array(N+1)].map((_,i)=>route.getPointAtLength(L*i/N));
+  const ziele=qa('.ziel');
+  let prog=0, ziel=0;
+  function setze(p){
+    prog=Math.max(0,Math.min(1,p));
+    const pt=route.getPointAtLength(L*prog);
+    token.setAttribute('transform',`translate(${pt.x} ${pt.y})`);
+    route.style.strokeDashoffset = L*(1-prog);
+    ziele.forEach(z=>z.classList.toggle('da', prog>=+z.dataset.ab));
+    lage.classList.toggle('am-meer', prog>.96);
+    q('#ziehen').style.opacity = prog>.02 ? 0 : 1;
+  }
+  setze(RUHIG?1:0);
+  function svgPunkt(e){ const p=svg.createSVGPoint(); p.x=e.clientX; p.y=e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); }
+  let ziehe=false;
+  token.addEventListener('pointerdown',e=>{ziehe=true;token.setPointerCapture(e.pointerId);e.preventDefault();});
+  token.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});
+  token.addEventListener('pointermove',e=>{ if(!ziehe) return;
+    const p=svgPunkt(e); let best=0,bd=1e9;
+    pts.forEach((q,i)=>{const d=(q.x-p.x)**2+(q.y-p.y)**2; if(d<bd){bd=d;best=i;}});
+    // Wackeln beim Ziehen
+    q('#token-in').setAttribute('transform',`rotate(${Math.sin(performance.now()/60)*12})`);
+    setze(best/N);
+  });
+  const ende=()=>{ziehe=false;q('#token-in').setAttribute('transform','');};
+  token.addEventListener('pointerup',ende); token.addEventListener('pointercancel',ende);
+  function fahre(z){ if(RUHIG){setze(z);return;} const s=prog,t0=performance.now(),d=900;
+    (function f(t){const k=Math.min(1,(t-t0)/d);const e=1-Math.pow(1-k,3);setze(s+(z-s)*e);if(k<1)requestAnimationFrame(f);})(t0); }
+  qa('[data-geh]').forEach(b=>b.addEventListener('click',()=>fahre(+b.dataset.geh)));
+  // Einladung: einmal kurz anrollen und zurück
+  if(!RUHIG) new IntersectionObserver(([e],o)=>{ if(e.isIntersecting){ o.disconnect(); fahre(.14); setTimeout(()=>{ if(prog<.2) fahre(0); },1100);} },{threshold:.6}).observe(svg);
+})();
+
+/* ---------- Bewertung: Zähler + Stempel ---------- */
+(function(){
+  const z=q('#zaehler'), papier=q('#papier');
+  if(!RUHIG) new IntersectionObserver(([e],o)=>{ if(!e.isIntersecting) return; o.disconnect();
+    const t0=performance.now(); (function f(t){const k=Math.min(1,(t-t0)/1400);const v=(8.9*(1-Math.pow(1-k,4)));z.textContent=v.toFixed(1).replace('.',',');if(k<1)requestAnimationFrame(f);})(t0);
+    setTimeout(()=>stempel(papier.clientWidth*.78, papier.clientHeight*.35),1500);
+  },{threshold:.5}).observe(papier);
+  let n=0;
+  function stempel(x,y){
+    const s=document.createElement('div'); s.className='abdruck'; s.setAttribute('aria-hidden','true');
+    s.style.left=x+'px'; s.style.top=y+'px'; s.style.setProperty('--rot',(Math.random()*40-20)+'deg'); s.style.transform=`rotate(${s.style.getPropertyValue('--rot')})`;
+    s.innerHTML='<div><small>Booking.com</small>8,9<small>436 Gäste</small></div>';
+    papier.appendChild(s); if(++n>14) papier.querySelector('.abdruck').remove();
+  }
+  papier.addEventListener('click',e=>{const r=papier.getBoundingClientRect();stempel(e.clientX-r.left,e.clientY-r.top);});
+})();
+
+/* ---------- Anreise: 24-h-Ring + Live-Status ---------- */
+(function(){
+  const cx=66,cy=66,R=46;
+  const pkt=(h)=>{const a=(h/24)*Math.PI*2-Math.PI/2;return [cx+Math.cos(a)*R, cy+Math.sin(a)*R];};
+  const [x1,y1]=pkt(14),[x2,y2]=pkt(18);
+  q('#ring').setAttribute('d',`M${x1} ${y1} A${R} ${R} 0 0 1 ${x2} ${y2}`);
+  let s=''; for(let h=0;h<24;h+=3){const a=h/24*Math.PI*2-Math.PI/2; s+=`<line x1="${cx+Math.cos(a)*54}" y1="${cy+Math.sin(a)*54}" x2="${cx+Math.cos(a)*58}" y2="${cy+Math.sin(a)*58}" stroke="#1E1B18" stroke-width="2"/>`; if(h%6===0) s+=`<text x="${cx+Math.cos(a)*30}" y="${cy+Math.sin(a)*30+4}" font-size="10" text-anchor="middle" font-family="Figtree" font-weight="700">${h}</text>`;}
+  q('#striche').innerHTML=s;
+  const dauer=r=>(r>=60?Math.floor(r/60)+' Std. ':'')+(r%60)+' Min.';
+  function upd(){
+    const {h,m,d,mo}=berlin(); const jetzt=h+m/60;
+    q('#zeiger').setAttribute('transform',`rotate(${jetzt/24*360} 66 66)`);
+    const st=q('#status'), t=q('#status-t'), sub=q('#status-sub');
+    // Betriebsferien 23.12.–10.01. laut Suchausschnitt – PRÜFEN beim Inhaber
+    const ferien=(mo===12&&d>=23)||(mo===1&&d<=10);
+    st.classList.remove('zu');
+    if(ferien){ t.textContent='Betriebsferien'; st.classList.add('zu'); sub.innerHTML='Wieder für Sie da ab 11. Januar <span class="fehlt">PRÜFEN</span>'; }
+    else if(jetzt<14){ const r=14*60-(h*60+m); t.textContent=`Anreise heute ab 14 Uhr`; sub.textContent=`noch ${dauer(r)} · Check-out bis 11:00`; }
+    else if(jetzt<18){ const r=18*60-(h*60+m); t.textContent='Jetzt Anreise möglich'; sub.textContent=`noch ${dauer(r)} bis 18 Uhr · Ankunftszeit bitte vorher mitteilen`; }
+    else { t.textContent='Anreise morgen ab 14 Uhr'; st.classList.add('zu'); sub.textContent='Check-in 14:00–18:00 · Ankunftszeit bitte vorher mitteilen'; }
+  }
+  upd(); setInterval(upd,30000);
+})();
+
+/* ---------- Wortmarke: Buchstaben hüpfen ---------- */
+(function(){
+  const w=q('#wortmarke'); w.innerHTML=[...w.textContent].map(c=>`<span aria-hidden="true">${c}</span>`).join('');
+  qa('span',w).forEach(s=>{
+    const hupf=()=>{ if(RUHIG) return; s.classList.add('hupf'); setTimeout(()=>s.classList.remove('hupf'),450); };
+    s.addEventListener('pointerenter',hupf); s.addEventListener('pointerdown',hupf);
+  });
+})();
+})();
+</script>
+</body>
+</html>
