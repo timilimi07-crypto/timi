@@ -12,8 +12,8 @@
     ]
   },
   "angebotsnummer": "2026-001",
-  "datum": "20.12.2026",
-  "gueltigBis": "19.01.2027",
+  "datum": "12.01.2027",
+  "gueltigBis": "12.02.2027",
   "design": "analyse/analyse.json",
   "designAnpassung": {
     "akzentfarbe": "#1D2320",
