@@ -14,3 +14,4 @@
 - 2026-12-20: Nachtest bestanden; Fix-Runde 2 (Handy-Menü N1/N2). Angebot-PDF fertig (07-angebot.md). Vertrieb läuft.
 - 2026-12-20: 08-vertrieb.md fertig (Entwürfe, Erstkontakt empfohlen ab 12.01.2027). Projektstand Demo abgeschlossen.
 - 2026-12-20: Angebot auf 12.01.2027 / gültig bis 12.02.2027 neu erzeugt. Netlify-Token abgelehnt → Tim lädt pastow-demo-netlify.zip per Netlify Drop hoch.
+- 2026-12-20: Hero umgebaut (Gegensatz in einem Bild), Angebot-Vorschaubild + Zip neu.

@@ -325,3 +325,6 @@ Dateinamen: siehe 04-seo, Abschnitt 8.
 - **SEO:** „familiengeführte“ in sr-only-H2 und JSON-LD-description durch „privat geführte“ ersetzt bzw. vorgeschlagen, bis bestätigt – bitte im JSON-LD gleichziehen. Hauptbegriff steht in H1, Haus-Text und Title/Meta.
 - **Rechtstexte:** Einwilligungs-Checkbox und Bewertungs-Herkunftshinweis (§ 5b UWG) prüfen.
 - **Vertrieb:** Gut im Gespräch abfragbar: Antwortzeit auf Anfragen und ob es einen Direktbuchungsvorteil gibt – beides würde den Formularblock deutlich stärker machen.
+
+## Nachtrag Chef 2026-12-20: Hero geändert
+Tim hat den Lärm-Hero verworfen. Neuer Hero (gebaut): „Rostock in 6 km Luftlinie. / *Ruhe ab der Haustür.*“, Buttons „Zimmer anfragen“ / „Die Zimmer“. Die alten Hero-Sätze oben gelten nicht mehr.

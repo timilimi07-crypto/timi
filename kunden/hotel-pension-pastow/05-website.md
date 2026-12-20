@@ -161,3 +161,58 @@ Auf der Seite sichtbar als Rapston-Etikett „FEHLT“ oder „PRÜFEN“:
 - Menü offen: Daumenleiste weg, `main` inert, Seite gesperrt. Tab-Folge nur Panel → Browser → Menü-Knopf, nie Seiteninhalt.
 - Tipp auf leere Fläche: Menü zu, Fokus auf dem Menü-Knopf, Seite wieder bedienbar.
 - Screenshots: `website/screenshots/fix2-menue-se.png`, `website/screenshots/fix2-menue-iphone13.png`
+
+## Hero-Umbau (2026-12-20, Tims Wahl: „Gegensatz in einem Bild“)
+
+### Was sich geändert hat
+- [x] **Lärm-Inszenierung komplett entfernt.** Es gibt keine Lärmwörter mehr, keine Sätze „Die Stadt ist laut / Sechs Kilometer … / Still.“, keinen km-Zähler, keinen Scroll-Hinweis und keinen 270-vh-Sticky-Scroll. Der Hero ist ein normaler Abschnitt (`min-height:100svh`) und steht sofort fertig da.
+- [x] **Überschrift:** „Rostock in 6 km Luftlinie.“ / *„Ruhe ab der Haustür.“* (zweite Zeile kursiv, Tinte-2). Sie steht als großes `p.hero-title`. Die **H1 bleibt wie in 04-seo** („Hotel-Pension Pastow“ + „Ruhige Pension mit Frühstück · bei Rostock“) und ist jetzt die Kurzzeile unter der Linie. So gibt es weiter genau eine H1, und „Luftlinie“ steht direkt an der Zahl.
+- [x] **Eine Horizontlinie über die volle Breite** (Canvas `#wave` im Band `.hz`):
+  - Links zittert sie (Stadt), dazu zwei blasse Nebenstränge. Bis etwa 42 % der Breite (Handy: 56 %) klingt die Unruhe weich aus. Danach ist es eine glatte Linie mit der rapsgelben Sonne.
+  - Beschriftungen: links „Rostock“, unter der Sonne „Pastow“ (Kleinschrift, aria-hidden; die Überschrift sagt es schon für Screenreader).
+  - Beim Laden zieht sich die Linie einmal in etwa 1,7 s von links nach rechts. Sobald sie bei der Sonne ankommt, geht die Sonne auf, der Schein blendet ein und die Beschriftungen erscheinen.
+  - Lebendig, aber ruhig: Scrollen (bis etwa ½ Bildschirmhöhe) oder Maus über der Linie beruhigt das linke Stück auf etwa 14 % Rest-Zittern. Auch die Zeit läuft dabei langsamer.
+  - Die Überschrift rutscht beim Laden nur 0,2 em nach oben, ohne Ausblenden und ohne Maske. Der Text ist also sofort lesbar (gut für LCP).
+- [x] **Unter der Linie:**
+  - Kurzzeile (H1).
+  - Note „**8,9** von 10 auf Booking.com · 436 Bewertungen · Stand 20.12.2026“ als Link zu `#bewertungen`. Das sind dieselben Zahlen und dieselbe Quelle wie in Abschnitt 02.
+  - Buttons „Zimmer anfragen“ → `#anfrage` und „Die Zimmer“ → `#zimmer`. Der Text „Die Zimmer“ folgt jetzt 04-seo; vorher stand dort „Die Zimmer ansehen“. Ab 380 px Breite und schmaler stehen die Buttons nebeneinander und ohne Punkt, damit sie über der Daumenleiste Platz haben.
+- [x] **Pause-Knopf** (`#calm`, aria-pressed, Name „Bewegung anhalten“) sitzt jetzt links oben im Linienband, direkt über dem unruhigen Stück. Er hält die Linie als stehendes Bild an; der Gegensatz bleibt sichtbar. Bei offenem Menü ist er ausgeblendet. Bei `prefers-reduced-motion` erscheint er nicht, weil sich dort ohnehin nichts bewegt.
+- [x] **Reduzierte Bewegung / Pause:** Es gibt ein stehendes Bild (Zitterlinie eingefroren, Sonne aufgegangen, Beschriftungen da) und keine Animation.
+- [x] **Ohne JavaScript:** Es gibt eine CSS-Linie mit Sonne und Beschriftungen.
+- [x] **Akku:**
+  - Die Schleife läuft nur, solange das Linienband sichtbar ist.
+  - 8 s nach der letzten Eingabe bleibt das Bild stehen.
+  - Am Handy werden 30 fps und höchstens DPR 1,25 gezeichnet.
+- [x] **Navigation:** Sie wird schon beim ersten Scrollen (> 24 px) hinterlegt, weil der Hero nicht mehr 2,7 Bildschirme lang ist.
+- [x] **Niedrige Fenster** (Handy quer, ≤ 500 px Höhe): Der Hero läuft normal im Fluss mit kleinerer Überschrift. Navigation und Daumenleiste verhalten sich wie bisher (nicht fixiert).
+- [x] **Entfernt:**
+  - HTML/CSS/JS für Lärmwörter, Satz-Masken, km-Zähler, Scroll-Hinweis, Sticky-Bühne und die `--hz`-Logik.
+  - Das Easter-Egg „Hören Sie das? Genau.“: Ohne Lärm-Teil ergibt es keinen Sinn mehr.
+  - Die Handy-Sonderpositionen der Lärmwörter und die alten Hero-Regeln für niedrige Fenster.
+- [x] **Footer-Echo** (Horizont + Sonne, Riesen-„Pastow“) bleibt unverändert.
+
+### Prüfung (Playwright/Chromium, file://)
+- Viewports: 1440 × 900, 1280 × 720, 390 × 844, 375 × 664, 320 × 568 und 844 × 390 quer, außerdem 1440 und 390 mit reduzierter Bewegung.
+- **Keine Konsolenfehler, keine Überbreite.**
+- **Keine Überlappung** zwischen Überschrift, Navigation, Pause-Knopf, Zitterbereich der Linie, Beschriftungen, Sonne, H1, Note, Buttons und Daumenleiste.
+- Die Buttons sind auf allen Hochformat-Größen im ersten Bild sichtbar. Bei 844 × 390 quer liegen sie knapp unter der Kante; dort ist die Daumenleiste nicht fixiert, sie sind also erreichbar.
+- Canvas steht nach 10 s ohne Eingabe (Schleife aus).
+- Pause-Knopf: `calm` an, `aria-pressed=true`, Label „Bewegung fortsetzen“ (Handy „Weiter“), das Bild steht.
+- Tab-Folge im Hero: Pause → Note-Link → „Zimmer anfragen“ → „Die Zimmer“.
+- Screenshots in `website/screenshots/`:
+
+| Ansicht | Dateien |
+|---|---|
+| Desktop | `hero2-1440.png`, `hero2-1440-hover.png` (beruhigt), `hero2-1440-gescrollt.png`, `hero2-1440-pause.png`, `hero2-1440-reduced.png`, `hero2-1280x720.png` |
+| Handy | `hero2-390.png`, `hero2-390-gescrollt.png`, `hero2-390-pause.png`, `hero2-390-reduced.png`, `hero2-375x664.png`, `hero2-320x568.png`, `hero2-320x568-pause.png` |
+| Quer | `hero2-844x390-quer.png` |
+
+### Abweichungen / Hinweise
+- **Neue Hero-Überschrift:** Sie kommt aus Tims Vorgabe über den Chef, nicht aus 04-texte. Die Sätze aus 04-texte, Abschnitt HERO (`.ph-a/.ph-b/.ph-c`, Zähler-Kicker), sind damit nicht mehr auf der Seite.
+  - **Texter:** bitte 04-texte nachziehen.
+  - **SEO:** Der Hinweis „Still. bleibt Deko“ in 04-seo ist hinfällig. Die H1 ist unverändert.
+- **03-design.md** beschreibt noch die alte Signature „Die Linie wird still“. Ich habe die Datei wie vereinbart nicht angefasst. Der Designer sollte die neue Signature „Gegensatz in einem Bild“ nachtragen.
+- **Ältere Screenshots** mit dem alten Hero (`fix-*`, `fix2-*` und die ersten Screenshots) liegen noch im Ordner und zeigen den Stand vor dem Umbau.
+- **Fix-Runde 2** erwähnt „Hören Sie das?“ bei offenem Menü. Das Element gibt es nicht mehr.
+- **Safari/iOS:** nicht getestet, hier steht nur Chromium zur Verfügung. Die Canvas-Linie nutzt nur Standard-2D-Zeichnen.

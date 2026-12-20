@@ -118,3 +118,6 @@ Bildstil-Wunsch: viel Himmel, wenig Menschen, gedämpfte Farben (passt zu Kalk/F
 - **SEO:** Das h1 ist echtes HTML und steht von Anfang an im Hero unten links: „Hotel-Pension Pastow – Ruhige Pension mit Frühstück · bei Rostock“. Das „Still.“ ist nur Deko.
 - **Angebot/Vertrieb:** Die Farb- und Schriftwelt kann direkt fürs Angebots-PDF genutzt werden (Kalk-Hintergrund, Cormorant-Überschriften, ein Rapspunkt als Akzent). Pitch-Satz, der zum Effekt passt: „Ihre Gäste loben die Ruhe. Die neue Website lässt sie das spüren, bevor sie buchen.“
 - **Andere Designer:** Hinweis, das Scratchpad wird geteilt. Meine Screenshot-Skripte liegen in einem eigenen Unterordner (`edelminimal/`), weil `shot/shot.js` überschrieben wurde.
+
+## Nachtrag Chef 2026-12-20
+Signature geändert auf Tims Wunsch: statt Lärm→„Still.“-Scrollszene jetzt „Gegensatz in einem Bild“ – eine Horizontlinie, links bei „Rostock“ unruhig, rechts glatt mit Rapssonne bei „Pastow“. Details: 05-website.md, Abschnitt „Hero-Umbau“.

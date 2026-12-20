@@ -106,47 +106,27 @@ if (location.protocol.indexOf('http') === 0) { var pl = document.createElement('
 </nav>
 
 <main id="top">
-<!-- ================= HERO · Signature „Die Linie wird still“ ================= -->
+<!-- ================= HERO · Signature „Gegensatz in einem Bild“ ================= -->
 <section class="hero" id="hero" aria-label="Willkommen in der Hotel-Pension Pastow">
-  <div class="hero-stage">
+  <p class="hero-title"><span class="hl">Rostock in 6&nbsp;km Luftlinie.</span> <span class="hl"><em>Ruhe ab der Haustür.</em></span></p>
+
+  <div class="hz" id="hz">
     <canvas id="wave" aria-hidden="true"></canvas>
-    <div class="noise" id="noise" aria-hidden="true">
-      <span style="left:8%;top:17%">Stau</span>
-      <span style="left:61%;top:13%">Termine</span>
-      <span style="left:34%;top:24%">Baustelle</span>
-      <span style="left:80%;top:27%">Hupen</span>
-      <span style="left:14%;top:33%">Eilig</span>
-      <span style="left:49%;top:36%">Durchsage</span>
-      <span style="left:72%;top:42%">Parkplatz suchen</span>
-      <span style="left:25%;top:47%">Mitteilungen</span>
-      <span style="left:5%;top:52%">Sirene</span>
-      <span style="left:56%;top:54%">Laut</span>
-      <span style="left:86%;top:57%">Lieferverkehr</span>
-      <span style="left:40%;top:15%">Pling</span>
-    </div>
-
-    <div class="phrases">
-      <p class="sr">Die Stadt ist laut. Sechs Kilometer Luftlinie weiter: Stille.</p>
-      <p class="phrase ph-a" aria-hidden="true"><span class="l"><span>Die Stadt</span></span><span class="l"><span>ist <em>laut.</em></span></span></p>
-      <p class="phrase ph-b" aria-hidden="true"><span class="l"><span>Sechs Kilometer</span></span><span class="l"><span><span class="ll">Luftlinie</span> <em>weiter …</em></span></span></p>
-      <p class="phrase ph-c" aria-hidden="true"><span class="l"><span>Stil<em>l</em>.</span></span></p>
-    </div>
-    <div class="halo" id="halo" aria-hidden="true"></div>
-    <div class="sunmask" aria-hidden="true"><div class="sun" id="sun"></div></div>
-
+    <div class="hz-halo" aria-hidden="true"></div>
+    <div class="hz-sun" aria-hidden="true"><i></i></div>
+    <span class="hz-lab hz-l" aria-hidden="true">Rostock</span>
+    <span class="hz-lab hz-r" aria-hidden="true">Pastow</span>
     <button class="calm-btn" id="calm" type="button" aria-pressed="false" aria-label="Bewegung anhalten"><i aria-hidden="true"></i><span id="calmLbl">Bewegung anhalten</span></button>
-    <div class="hint" id="hint" aria-hidden="true">Scrollen – und leiser werden<i></i></div>
+  </div>
+
+  <div class="hero-foot">
+    <div class="hero-id">
+      <h1>Hotel-Pension Pastow <span>Ruhige Pension mit Frühstück · bei Rostock</span></h1>
+      <p class="hero-note"><a href="#bewertungen"><b>8,9</b> von 10 auf Booking.com <span class="hn-sub">· 436 Bewertungen · Stand 20.12.2026</span></a></p>
+    </div>
     <div class="hero-cta" id="heroCta">
       <a class="btn btn--solid" href="#anfrage"><span class="dot" aria-hidden="true"></span>Zimmer anfragen</a>
-      <a class="btn btn--ghost" href="#zimmer">Die Zimmer ansehen</a>
-    </div>
-
-    <div class="hero-foot">
-      <h1>Hotel-Pension Pastow <span>Ruhige Pension mit Frühstück · bei Rostock</span></h1>
-      <div class="meter" aria-hidden="true">
-        <div class="kicker">Rostock-Zentrum<span class="lf"><span class="sep"> · </span><em>Luftlinie</em></span></div>
-        <div class="num"><span id="km">0,0</span><small>km</small></div>
-      </div>
+      <a class="btn btn--ghost" href="#zimmer">Die Zimmer</a>
     </div>
   </div>
 </section>
@@ -363,7 +343,6 @@ if (location.protocol.indexOf('http') === 0) { var pl = document.createElement('
   <a class="go" href="#anfrage">Anfragen</a>
 </nav>
 <div class="cur" id="cur" aria-hidden="true"></div>
-<div class="hush" id="hush" aria-hidden="true">Hören Sie das? Genau.</div>
 
 <script src="js/main.js" defer></script>
 </body>
