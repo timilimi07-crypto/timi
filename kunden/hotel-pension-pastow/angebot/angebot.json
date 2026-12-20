@@ -1,0 +1,133 @@
+{
+  "absender": {
+    "name": "Tim",
+    "untertitel": "Webdesign für Betriebe in der Region Rostock",
+    "email": "timmartens07@outlook.de"
+  },
+  "empfaenger": {
+    "firma": "Hotel-Pension Pastow",
+    "adresse": [
+      "Alte Schulstraße 36a",
+      "18184 Broderstorf, OT Pastow"
+    ]
+  },
+  "angebotsnummer": "2026-001",
+  "datum": "20.12.2026",
+  "gueltigBis": "19.01.2027",
+  "design": "analyse/analyse.json",
+  "designAnpassung": {
+    "akzentfarbe": "#1D2320",
+    "zweitfarbe": "#D6AF2A",
+    "dunkel": "#1D2320",
+    "bandfarbe": "#1D2320",
+    "schriftUeberschrift": "Cormorant, \"Cormorant Garamond\", Georgia, serif",
+    "schriftText": "Manrope, system-ui, \"Segoe UI\", sans-serif",
+    "fontFaceCss": "@font-face{font-family:\"Cormorant\";src:url(\"../website/fonts/cormorant-garamond-latin-300-normal.woff2\") format(\"woff2\");font-weight:300;font-style:normal}\n@font-face{font-family:\"Cormorant\";src:url(\"../website/fonts/cormorant-garamond-latin-300-italic.woff2\") format(\"woff2\");font-weight:300;font-style:italic}\n@font-face{font-family:\"Cormorant\";src:url(\"../website/fonts/cormorant-garamond-latin-400-normal.woff2\") format(\"woff2\");font-weight:400;font-style:normal}\n@font-face{font-family:\"Cormorant\";src:url(\"../website/fonts/cormorant-garamond-latin-400-italic.woff2\") format(\"woff2\");font-weight:400;font-style:italic}\n@font-face{font-family:\"Cormorant\";src:url(\"../website/fonts/cormorant-garamond-latin-500-normal.woff2\") format(\"woff2\");font-weight:500;font-style:normal}\n@font-face{font-family:\"Manrope\";src:url(\"../website/fonts/manrope-latin-400-normal.woff2\") format(\"woff2\");font-weight:400}\n@font-face{font-family:\"Manrope\";src:url(\"../website/fonts/manrope-latin-500-normal.woff2\") format(\"woff2\");font-weight:500}\n@font-face{font-family:\"Manrope\";src:url(\"../website/fonts/manrope-latin-600-normal.woff2\") format(\"woff2\");font-weight:600}\n\nbody{color:#1D2320}\nh1,h2,.paket h3,.preis,.band-rechts .gross{font-weight:500}\nh1{font-size:21pt;letter-spacing:-.005em}\nh2{font-size:14.5pt;margin:11px 0 4px}\n.annahme{margin-top:18px}\n.schluss{margin-top:8px}\n.preis{font-size:21pt;color:#1D2320}\n.band{border-radius:3px;border-bottom:3px solid #D6AF2A;padding:14px 20px}\n.band-rechts .gross{color:#F2EEE6;font-size:24pt}\n.badge{color:#1D2320;letter-spacing:.08em;text-transform:uppercase;font-size:6.8pt}\n.demo,.paket.empfohlen{background:#F2EEE6}\n.paket{border-color:#DAD4C8}\nol.ablauf li::before{color:#1D2320}\n.kopfzeile,.meta td:first-child,ol.ablauf span,table.opt td span{color:#625D54}\n.vorschau{border-color:#DAD4C8}\n.vorschau img{height:66mm;object-position:center 35%}\n",
+    "logo": {
+      "typ": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 64\" role=\"img\" aria-label=\"Hotel-Pension Pastow\">\n<text x=\"1\" y=\"13\" font-family=\"Manrope\" font-weight=\"500\" font-size=\"8.2\" letter-spacing=\"2.6\" fill=\"#F2EEE6\" fill-opacity=\".75\">HOTEL-PENSION</text>\n<text x=\"0\" y=\"49\" font-family=\"Cormorant\" font-weight=\"500\" font-size=\"40\" fill=\"#F2EEE6\">Pastow</text>\n<path d=\"M146 57a7 7 0 0 1 14 0z\" fill=\"#D6AF2A\"/>\n<rect x=\"0\" y=\"56.6\" width=\"164\" height=\"1.3\" fill=\"#F2EEE6\"/>\n</svg>"
+    }
+  },
+  "kleinunternehmer": true,
+  "betreff": "Angebot: Ihre eigene Website für die Hotel-Pension Pastow",
+  "anrede": "Moin,",
+  "einleitung": [
+    "ich bin Tim und baue Websites für Betriebe in der Region Rostock. Ihre Gäste geben Ihnen auf Booking.com 8,9 von 10 – online findet man Sie aber bisher nur über Portale und eine Portal-Unterseite, nicht unter einer eigenen Adresse.",
+    "Deshalb habe ich Ihnen unverbindlich eine Vorschau gebaut (Link in meiner E-Mail). Fotoflächen und markierte Angaben wie Preise sind Platzhalter für Ihre echten Fotos und Daten. Farben und Schriftzug sind ein Vorschlag – haben Sie ein Logo, nehmen wir Ihres."
+  ],
+  "vorschauBild": "../website/screenshots/desktop-03-hero-still.png",
+  "nutzenTitel": "Was Ihnen die eigene Website bringt",
+  "nutzen": [
+    "Eigene Adresse unter Ihrem Namen statt Portal-Unterseite – wer nach Ihnen oder „Pension bei Rostock“ sucht, landet direkt bei Ihnen.",
+    "Direktanfragen ohne Portal-Provision: Anfrageformular mit Reisedaten und Zimmerwunsch, am Handy „Anrufen“ und „Anfragen“ immer im Daumenbereich.",
+    "Ihre 8,9 groß sichtbar – die beste Booking-Note unter den Häusern, die ich im Umkreis verglichen habe.",
+    "Weniger Rückfragen: Zimmer, Familienzimmer (60 m²), Check-in-Zeiten und Entfernungen nach Rostock und an die Ostsee auf einen Blick."
+  ],
+  "pakete": [
+    {
+      "name": "Start",
+      "preis": 990,
+      "beschreibung": "Ihre eigene, saubere Website – ohne die großen Effekte.",
+      "leistungen": [
+        "Onepager: Haus, Zimmer, Frühstück, Lage, Anfrage",
+        "Ruhiger Einstieg statt Scroll-Animation",
+        "Booking-Note 8,9 mit Quelle",
+        "Anfrageformular, Anrufen-Knopf",
+        "Für Handy optimiert",
+        "Impressum/Datenschutz eingebaut",
+        "Online unter eigener Domain"
+      ]
+    },
+    {
+      "name": "Komplett",
+      "preis": 1590,
+      "empfohlen": true,
+      "beschreibung": "Genau die Vorschau-Seite, fertig mit Ihren Fotos und Angaben.",
+      "leistungen": [
+        "Alles aus Start, plus:",
+        "Startseite „Die Linie wird still“",
+        "Große 8,9 mit meistgelobten Punkten",
+        "Familienzimmer direkt anfragbar",
+        "Lage-Skala, Check-in live",
+        "Handy-Leiste: Anrufen, Route, Anfragen",
+        "Schnell, ohne Cookies/Tracking",
+        "SEO für „Pension bei Rostock“"
+      ]
+    },
+    {
+      "name": "Premium",
+      "preis": 2390,
+      "beschreibung": "Komplett plus Fotos, Google-Profil und Betreuung.",
+      "leistungen": [
+        "Alles aus Komplett, plus:",
+        "Fotos vor Ort: Haus, Zimmer, Frühstück, Garten",
+        "Google-Profil eingerichtet und mit der Seite verknüpft",
+        "Englische Version",
+        "3 Monate Betreuung inklusive"
+      ]
+    }
+  ],
+  "optionen": [
+    {
+      "name": "Fotos vor Ort",
+      "preis": 290,
+      "beschreibung": "Halber Tag in Pastow: Haus, Zimmer, Frühstück, Garten – bearbeitet."
+    },
+    {
+      "name": "Google-Unternehmensprofil",
+      "preis": 149,
+      "beschreibung": "Einrichten bzw. auffrischen und mit der Website verknüpfen."
+    },
+    {
+      "name": "Betreuung",
+      "preis": "49 € / Monat",
+      "beschreibung": "Änderungen (z. B. Preise), Updates, Hosting; monatlich kündbar. Domain ca. 1–2 €/Monat."
+    }
+  ],
+  "ablauf": [
+    {
+      "schritt": "Auftrag, Fotos & Angaben",
+      "dauer": "Woche 1"
+    },
+    {
+      "schritt": "Echte Inhalte einbauen",
+      "dauer": "Woche 2"
+    },
+    {
+      "schritt": "Ihre Korrekturen",
+      "dauer": "2 Runden inklusive"
+    },
+    {
+      "schritt": "Online unter eigener Domain",
+      "dauer": "Woche 3"
+    }
+  ],
+  "konditionen": [
+    "50 % Anzahlung bei Auftrag, 50 % bei Veröffentlichung.",
+    "Zwei Korrekturrunden inklusive, weitere nach Aufwand (40 €/Std.).",
+    "Texte für Impressum und Datenschutz, Preise und Fotos liefern Sie (Fotos im Premium-Paket inklusive).",
+    "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
+  ],
+  "schluss": "Fragen oder lieber gemeinsam draufschauen? Schreiben Sie mir gern – ich komme auch nach Pastow.",
+  "gruss": "Viele Grüße\nTim"
+}

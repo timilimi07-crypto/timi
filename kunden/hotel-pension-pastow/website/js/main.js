@@ -352,15 +352,21 @@ const CONFIG = {
      Handy-Menü
      ================================================================ */
   const menuBtn = $('#menuBtn'), menuLbl = $('#menuLbl'), panel = $('#mpanel');
+  // Solange das Menü offen ist: Rest der Seite inert (Fokus bleibt im Menü), Seite scrollt nicht, Daumenleiste aus
+  const outside = () => [$('main'), $('footer'), $('#mbar'), $('.skip'), $('.mark', nav), ...$$('.nav li:not(.only-m)')].filter(Boolean);
   function menu(open, focusBack) {
     panel.classList.toggle('open', open);
     nav.classList.toggle('menu-open', open);
+    root.classList.toggle('menu-on', open);
+    outside().forEach(el => { el.inert = open; });
     menuBtn.setAttribute('aria-expanded', open);
     menuLbl.textContent = open ? 'Schließen' : 'Menü';
     if (open) $('a', panel).focus(); else if (focusBack) menuBtn.focus();
   }
   menuBtn.addEventListener('click', () => menu(!panel.classList.contains('open')));
   $$('a', panel).forEach(a => a.addEventListener('click', () => menu(false)));
+  // Tipp auf eine leere Fläche des Menüs schließt es
+  panel.addEventListener('click', e => { if (!e.target.closest('a, button')) menu(false, true); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) menu(false, true); });
   addEventListener('resize', () => { if (innerWidth > 820 && panel.classList.contains('open')) menu(false); });
 

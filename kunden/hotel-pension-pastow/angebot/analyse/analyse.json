@@ -1,0 +1,138 @@
+{
+  "url": "http://localhost:8765/",
+  "analysiertAm": "2026-12-20",
+  "seitenGefunden": 5,
+  "seiten": [
+    {
+      "url": "http://localhost:8765/",
+      "title": "Hotel-Pension Pastow – Pension mit Frühstück bei Rostock",
+      "words": 814,
+      "sections": 8,
+      "images": 0,
+      "forms": 1,
+      "hoehePx": 13264
+    },
+    {
+      "url": "http://localhost:8765",
+      "title": "Hotel-Pension Pastow – Pension mit Frühstück bei Rostock",
+      "words": 814,
+      "sections": 8,
+      "images": 0,
+      "forms": 1,
+      "hoehePx": 13264
+    },
+    {
+      "url": "http://localhost:8765/datenschutz.html",
+      "title": "Datenschutz – Hotel-Pension Pastow",
+      "words": 110,
+      "sections": 2,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 1284
+    },
+    {
+      "url": "http://localhost:8765/impressum.html",
+      "title": "Impressum – Hotel-Pension Pastow",
+      "words": 99,
+      "sections": 5,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 1293
+    },
+    {
+      "url": "http://localhost:8765/index.html",
+      "title": "Hotel-Pension Pastow – Pension mit Frühstück bei Rostock",
+      "words": 814,
+      "sections": 8,
+      "images": 0,
+      "forms": 1,
+      "hoehePx": 13264
+    }
+  ],
+  "gesamt": {
+    "woerter": 2651,
+    "bilder": 0,
+    "formulare": 3,
+    "abschnitteStartseite": 8,
+    "startseiteHoehePx": 13264
+  },
+  "features": {
+    "threejs": false,
+    "gsap": false,
+    "lenisOderSmoothScroll": false,
+    "scrollAnimationen": true,
+    "stickyScroll": true,
+    "slider": false,
+    "karte": true,
+    "oeffnungszeitenLive": false,
+    "telLinks": 5,
+    "mailLinks": 0,
+    "shop": false,
+    "buchung": true,
+    "speisekarte": false,
+    "karriere": false,
+    "bewertungen": true,
+    "cookieBanner": false,
+    "mehrsprachig": false,
+    "impressum": true,
+    "datenschutz": true,
+    "eigeneSchriften": true,
+    "googleFontsExtern": false
+  },
+  "design": {
+    "farbenHaeufig": [
+      "#1d2320",
+      "#f2eee6",
+      "#625d54",
+      "#efefef",
+      "#a9a69a",
+      "#000000",
+      "#3a423d",
+      "#20271f"
+    ],
+    "vorschlag": {
+      "akzentfarbe": "#1d2320",
+      "zweitfarbe": null,
+      "dunkel": "#1d2320",
+      "hell": "#f2eee6"
+    },
+    "schriftUeberschrift": "Cormorant, \"Cormorant Garamond\", Georgia, serif",
+    "schriftText": "Manrope, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "logo": null,
+    "fontFaceCss": "@font-face { font-family: Cormorant; src: url(\"http://localhost:8765/fonts/cormorant-garamond-latin-300-normal.woff2\") format(\"woff2\"); font-weight: 300; font-style: normal; font-display: swap; }\n@font-face { font-family: Cormorant; src: url(\"http://localhost:8765/fonts/cormorant-garamond-latin-300-italic.woff2\") format(\"woff2\"); font-weight: 300; font-style: italic; font-display: swap; }\n@font-face { font-family: Cormorant; src: url(\"http://localhost:8765/fonts/cormorant-garamond-latin-400-normal.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }\n@font-face { font-family: Cormorant; src: url(\"http://localhost:8765/fonts/cormorant-garamond-latin-400-italic.woff2\") format(\"woff2\"); font-weight: 400; font-style: italic; font-display: swap; }\n@font-face { font-family: Cormorant; src: url(\"http://localhost:8765/fonts/cormorant-garamond-latin-500-normal.woff2\") format(\"woff2\"); font-weight: 500; font-style: normal; font-display: swap; }\n@font-face { font-family: Manrope; src: url(\"http://localhost:8765/fonts/manrope-latin-400-normal.woff2\") format(\"woff2\"); font-weight: 400; font-display: swap; }\n@font-face { font-family: Manrope; src: url(\"http://localhost:8765/fonts/manrope-latin-500-normal.woff2\") format(\"woff2\"); font-weight: 500; font-display: swap; }\n@font-face { font-family: Manrope; src: url(\"http://localhost:8765/fonts/manrope-latin-600-normal.woff2\") format(\"woff2\"); font-weight: 600; font-display: swap; }",
+    "googleFonts": []
+  },
+  "handy": {
+    "scrollWidth": 390,
+    "viewport": 390,
+    "hoehe": 12214,
+    "ueberbreite": false
+  },
+  "startseite": {
+    "title": "Hotel-Pension Pastow – Pension mit Frühstück bei Rostock",
+    "headings": [
+      "HOTEL-PENSION PASTOW\nRUHIGE PENSION MIT FRÜHSTÜCK · BEI ROSTOCK",
+      "Das Haus: privat geführte Pension in Pastow bei Rostock",
+      "Gästebewertung: 8,9 von 10 auf Booking.com",
+      "ZIMMER IN PASTOW BEI ROSTOCK\nZimmer, in denen\nman ausschläft.",
+      "Doppelzimmer",
+      "Familien­zimmer\nfür bis zu 4 Personen, 60 m²",
+      "FRÜHSTÜCK IN DER PENSION\nDer Tag fängt\nlangsam an.",
+      "Danach: Garten,\nTerrasse, Zeit.",
+      "GARTEN & TERRASSE\nHier hört man\nden Morgen.",
+      "LAGE: PASTOW BEI ROSTOCK\nStill. Aber nie\nweit weg.",
+      "ADRESSE",
+      "MIT DEM AUTO",
+      "MIT DEM BUS",
+      "ZIMMER DIREKT ANFRAGEN\nKommen Sie\nzur Ruhe.",
+      "Zimmeranfrage",
+      "Vielen Dank für Ihre Anfrage!"
+    ],
+    "text": "ZUM INHALT SPRINGEN HOTEL-PENSION Pastow ZIMMER FRÜHSTÜCK LAGE ANFRAGEN STAU TERMINE BAUSTELLE HUPEN EILIG DURCHSAGE PARKPLATZ SUCHEN MITTEILUNGEN SIRENE LAUT LIEFERVERKEHR PLING Die Stadt ist laut. Sechs Kilometer Luftlinie weiter: Stille. Die Stadt ist laut. BEWEGUNG ANHALTEN SCROLLEN – UND LEISER WERDEN ZIMMER ANFRAGEN DIE ZIMMER ANSEHEN HOTEL-PENSION PASTOW RUHIGE PENSION MIT FRÜHSTÜCK · BEI ROSTOCK ROSTOCK-ZENTRUM · LUFTLINIE 0,0km 01 — DAS HAUS PASTOW · GEMEINDE BRODERSTORF Das Haus: privat geführte Pension in Pastow bei Rostock Eine kleine, privat geführte Pension mit Frühstück bei Rostock. Fünfzehn Zimmer und ein Familienapartment in Pastow. Ein Garten mit Terrasse. Ein Frühstück, das unsere Gäste immer wieder loben. Und abends: nichts als Stille. PRÜFEN „Fünfzehn Zimmer und ein Familienapartment“ – Zimmeranzahl vom Gastgeber bestätigen PRÜFEN familiengeführt? Bis dahin „privat geführt“ 02 — WAS GÄSTE SAGEN BOOKING.COM · STAND 20.12.2026 8,9 Gästebewertung: 8,9 von 10 auf Booking.com von 10 Punkten auf Booking.com, vergeben in 436 Bewertungen (Stand 20.12.2026). Am häufigsten loben unsere Gäste: Das Frühstück HÄUFIG GENANNT Die Freundlichkeit HÄUFIG GENANNT Die Sauberkeit HÄUFIG GENANNT Die Ruhe HÄUFIG GENANNT Die schnelle Anbindung an Rostock HÄUFIG GENANNT Die Note stammt von Booking.com. Die Lobpunkte sind unsere Zusammenfassung der Gästebewertungen, keine wörtlichen Zitate. PRÜFEN Satz zur Prüfung durch Booking, z. B. „Bei Booking.com können nur Gäste bewerten, die dort gebucht und übernachtet haben.“ – vor Livegang gegenprüfen BEWERTUNGEN AUF BOOKING.COM ANSEHEN FEHLT Booking-Link ohne Partnerkennung 03 — ZIMMER 15 ZIMMER + FAMILIENAPARTMENT PRÜFEN ZIMMER IN PASTOW BEI ROSTOCK Zimmer, in denen man ausschläft. Zwei Zimmerarten, alle Nichtraucherzimmer mit eigenem Bad. Die oberen Etagen erreichen Sie über die Treppe, einen Aufzug gibt es nicht. I Doppelzimmer GRÖSSE 15 m² GÄSTE bis 2 Personen BAD Dusche, WC, Föhn, Pflegeprodukte DAZU Flachbild-TV, Schreibtisch, Schalldämmung, WLAN PREIS FEHLT Preis pro Nacht vom Gastgeber FRÜHSTÜCK DAZUBUCHEN → Doppelzimmer FOTO FOLGT II Familien­zimmer für bis zu 4 Personen, 60 m² GRÖSSE 60 m² GÄSTE bis 4 Personen KÜCHE Küchenzeile mit Kühlschrank, Herdplatte, Toaster, Kaffeemaschine, Wasserkocher DAZU Schlafsofa, Essbereich, Dusche/WC, Flachbild-TV PREIS FEHLT Preis pro Nacht vom Gastgeber Viel Platz für Familien bei Rostock – mit eigener Küchenzeile für das Abendbrot. FAMILIENZIMMER ANFRAGEN → PRÜFEN Familienzimmer = Familienapartment? Belegung Familienzimmer FOTO FOLGT 04 — DER MORGEN GARNI · ZIMMER MIT FRÜHSTÜCK, OHNE RESTAURANT Frühstück FOTO FOLGT FRÜHSTÜCK IN DER PENSION Der Tag fängt langsam an. Das Frühstück ist das, was unsere Gäste in ihren Bewertungen am häufigsten hervorheben. Sie können Ihr Zimmer mit oder ohne Frühstück buchen. PRÜFEN Frühstücksbuffet? FEHLT Frühstückszeiten FEHLT Preis pro Person Danach: Garten, Terrasse, Zeit. Kostenfreies WLAN im ganzen Haus, ein kostenfreier Parkplatz am Haus und eine Bar für den Abend. Die Zimmer werden täglich gereinigt. PRÜFEN WLAN „im ganzen Haus“ 05 — GARTEN PASTOW · MECKLENBURG Garten & Terrasse FOTO FOLGT GARTEN & TERRASSE Hier hört man den Morgen. Ländlich und ruhig in Mecklenburg. Und trotzdem schnell in Rostock, in Warnemünde oder am Strand von Markgrafenheide. 06 — LAGE ENTFERNUNGEN CA., LUFTLINIE LAGE: PASTOW BEI ROSTOCK Still. Aber nie weit weg. Pastow gehört zur Gemeinde Broderstorf und liegt östlich von Rostock. Von hier aus sind Sie schnell in der Hansestadt und machen Ausflüge an die Ostsee. 0 PASTOW · DIE PENSION ca.6 km ROSTOCK-ZENTRUM ca.13 km STRAND MARKGRAFENHEIDE ca.14 km WARNEMÜNDE ca.18 km GRAAL-MÜRITZ Alle Angaben gerundet und in Luftlinie. Über die Straße ist der Weg länger. FEHLT Fahrzeiten mit dem Auto, z. B. „ca. X Minuten bis Rostock-Zentrum“ ADRESSE Hotel-Pension Pastow Alte Schulstraße 36a 18184 Broderstorf, OT Pastow MIT DEM AUTO Kostenfreier Privatparkplatz am Haus. ROUTE PLANEN ↗ (ÖFFNET GOOGLE",
+    "iframes": [],
+    "scripts": [
+      "http://localhost:8765/js/main.js"
+    ]
+  },
+  "fehlerseiten": []
+}

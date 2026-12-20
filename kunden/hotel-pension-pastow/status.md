@@ -11,3 +11,4 @@
 - 2026-12-20: Website gebaut (website/, 05-website.md). Tester + Speed + Rechts-Check laufen.
 - 2026-12-20: 06-speed-barrierefreiheit.md fertig (Lighthouse Handy 98/Desktop 100, axe 0 Verstöße; Fixes: Live-Status aria-live, Pause-Knopf, Hero-Canvas Handy, Kontrast „Das Haus“). Kein Code geändert.
 - 2026-12-20: 06-test/06-speed/06-recht fertig; Fix-Runde 1 umgesetzt. Nachtest + Angebot gestartet.
+- 2026-12-20: Nachtest bestanden; Fix-Runde 2 (Handy-Menü N1/N2). Angebot-PDF fertig (07-angebot.md). Vertrieb läuft.

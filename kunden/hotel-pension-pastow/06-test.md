@@ -112,3 +112,65 @@ Grundlage: 00-briefing, 01-recherche, 03-design, 04-texte, 05-website · geteste
 - **Chef:** Wenn die Demo auf dem Handy des Inhabers gezeigt wird und das ein kleineres iPhone ist, fällt S1 als Erstes auf. Ich empfehle, das vorher beheben zu lassen.
 - Zu 05-website, „Prüfung … keine Überbreite“: Das stimmt für die Startseite, für `datenschutz.html` am Handy aber nicht (S2).
 - Hinweis zur Testumgebung: Auf Port 8765 lief noch ein `http-server` aus meinem ersten, abgebrochenen Testlauf. Er lieferte nachweislich dieselben Dateien aus (byte-gleich geprüft) und ist jetzt beendet.
+
+---
+
+## Nachtest Fix-Runde 1 (2026-12-20)
+
+**Ergebnis: bestanden, mit 2 neuen kleinen Fehlern im Handy-Menü.** Alle Punkte S1 bis S6 und K1 bis K6 sind behoben. Es gibt keine Regressionen: 0 Konsolenfehler/-warnungen, 0 fehlgeschlagene oder externe Requests, keine Überbreite. Für eine Demo beim Inhaber reicht das. N1 sollte trotzdem vor dem Livegang behoben werden.
+
+Getestet mit Playwright/Chromium über einen eigenen HTTP-Server (Port 8791, danach beendet), auf iPhone 13 (390 × 664), iPhone SE (320 × 568), iPhone 13 quer (750 × 342), Pixel 7, Tablet 768 und Desktop 1440. Jedes Gerät lief normal und mit reduzierter Bewegung. Breiten 320, 360, 375, 412, 768, 1024 und 1440 jeweils für Startseite, Impressum und Datenschutz. Screenshots: `website/screenshots/nachtest-*.png`.
+
+### Abgehakt (aus dem ersten Test)
+| Punkt | Ergebnis | Nachweis |
+|---|---|---|
+| **S1** Hero-Ende auf kleinen iPhones | ✅ behoben. Keine Überlappung der Hero-Buttons mit Titel, Zähler, Daumenleiste oder Pause-Knopf auf allen 6 Geräten, normal und mit reduzierter Bewegung (gemessen) | `nachtest-iphone13-hero-100.png`, `nachtest-se-hero-100.png`, `nachtest-iphone13-ruhig-hero-100.png`, `nachtest-se-ruhig-hero-100.png` |
+| **S2** Datenschutz zu breit | ✅ behoben. Überbreite 0 bei 320–1440 px | `nachtest-iphone13-datenschutz.png` |
+| **S3** Handy quer | ✅ behoben. Ruhiges Endbild, „Still.“ auf der Linie, Buttons nebeneinander, nichts verdeckt | `nachtest-quer-hero-0.png` |
+| **S4** Handy-Menü | ✅ vorhanden (Details und 2 neue Fehler siehe unten). Der tote „Anrufen“-Eintrag ist weg. Kopf: „Menü · Anfragen“, auf dem SE nur „Menü“ (Anfragen steht in der Daumenleiste) | `nachtest-iphone13-menue-offen.png`, `nachtest-se-menue-offen.png` |
+| **S5** Tippflächen ≥ 44 px | ✅ behoben. Am Handy kein Bedienelement unter 44 px Höhe. Nur noch der Desktop-Menüpunkt „Lage“ ist 37 px breit (bei 44 px Höhe), das ist unkritisch | – |
+| **S6** Datenschutz-Link im Formular | ✅ öffnet in neuem Tab (`_blank`, `noopener`, Hinweis für Screenreader), das Formular behält die Eingaben | – |
+| **K1** „05“ fehlte | ✅ 01–07 lückenlos | `nachtest-iphone13-k1-garten.png` |
+| **K2** „0 Min.“ | ✅ 08:00 „in 6 Std.“, 14:00 „noch 4 Std.“, 16:45 „noch 1 Std. 15 Min.“, 18:30 „wieder morgen ab 14 Uhr“ | – |
+| **K3** Lärmwörter am Handy | ✅ kein Wort am Rand abgeschnitten, keins im Satzband, keins unter dem Pause-Knopf (gemessen). Der erste Satz steht frei | `nachtest-iphone13-hero-0.png` |
+| **K4** Booking-Text wie Link | ✅ grau, ohne Pfeil und ohne Linie, das FEHLT-Etikett bleibt | `nachtest-iphone13-k4-booking.png` |
+| **K5** Gäste nicht markiert | ✅ Bei Doppelzimmer mit 4 Gästen sind „Zimmer“ und „Gäste“ `aria-invalid` | `nachtest-iphone13-formular-k5-gaeste.png` |
+| **K6** Weitere Anfrage | ✅ „Weitere Anfrage stellen“ leert das Formular, zeigt keine alten Fehler mehr, setzt den Fokus auf „Anreise“. Ein erneutes leeres Absenden zeigt wieder 4 Fehler | `nachtest-iphone13-danke.png`, `nachtest-iphone13-weitere-anfrage.png` |
+| K7 („1 2 3 4 5 6“) | bewusst gelassen, einverstanden | – |
+| K8 (Kontrast Scroll-Wörter) | kein Handlungsbedarf, Ausgangsdeckkraft jetzt .5 | – |
+
+### Neue Teile geprüft
+- **Handy-Menü:** Knopf 78 × 44 px. Er öffnet das Panel (`aria-expanded=true`, die Beschriftung wechselt auf „Schließen“), Links 61 px hoch. Ein Tipp auf „Lage“ schließt das Menü und springt zum Abschnitt (76 px unter der Oberkante). Escape schließt und gibt den Fokus an den Knopf zurück. Beim Öffnen per Tastatur liegt der Fokus auf „03 Zimmer“. Beim Runterscrollen weicht der Kopf aus, beim Hochscrollen kommt er zurück. Ab 1024 px gibt es das normale Menü ohne Knopf.
+- **Pause-Knopf:** am Handy „Pause“/„Weiter“, am Desktop „Bewegung anhalten“/„Bewegung fortsetzen“. Der Screenreader-Name ist immer „Bewegung anhalten“, `aria-pressed` wechselt. 93 × 44 bzw. 198 × 44 px. Angehalten: Hero springt auf 1 Bildschirm ins Endbild, keine laufenden Animationen, Canvas steht, kein „Hören Sie das?“ nach 7 s. Ein zweiter Klick stellt alles wieder her. Mit reduzierter Bewegung ist der Knopf ausgeblendet. In der Tastaturreihenfolge kommt er direkt nach „Anfragen“. Screenshots `nachtest-iphone13-pause-an.png`, `nachtest-desktop-pause-an.png`, `…-pause-aus.png`.
+- **Canvas-Ruhe:** Nach 10 s ohne Eingabe bleibt das Bild stehen, nach einer Mausbewegung läuft es wieder (Handy und Desktop).
+- **Formular ohne Checkbox:** keine Checkbox mehr. Der Hinweistext „Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten. Mehr dazu in der Datenschutzerklärung.“ steht da, der Link ist 45 px hoch. Leeres Absenden zeigt 4 Fehler (Anreise, Abreise, Name, Kontakt) plus Sammelmeldung, Fokus auf „Anreise“. Danke-Meldung bekommt den Fokus. Screenshot `nachtest-iphone13-formular-fehler.png`.
+- Neue Dateien `fonts/OFL.txt` und `_headers` werden ausgeliefert (200). `aria-live` am Status ist entfernt.
+
+### Regressionen
+| Prüfung | Ergebnis |
+|---|---|
+| Konsole / Requests | 0 Fehler, 0 Warnungen, 0 fehlgeschlagen, 0 extern (alle Läufe) |
+| Überbreite | 0 auf allen Geräten an jeder Scrollposition; Startseite, Impressum und Datenschutz bei 320–1440 px |
+| Hero-Ablauf | auf allen hochkant-Geräten und Desktop unverändert: Satz 1 → „Sechs Kilometer Luftlinie weiter …“ (Zähler 6,0) → „Still.“ → Buttons. Mit reduzierter Bewegung und quer: sofort Endbild, 6,0 |
+| Anker / Links | keine toten Anker, alle Dateien 200, `tel:` und Maps-Link unverändert |
+| Flüssigkeit | Pixel 7 mit 4-fach gedrosselter CPU: Median 16,7 ms, 95 % ≤ 33 ms, keine Frames über 50 ms (vorher 95 % ≤ 16,8 ms; leicht schlechter, aber ohne spürbare Ruckler) |
+
+### Neue Fehler
+
+**N1 – stört: Im Handy-Menü liegt „Route planen“ unter der Daumenleiste, ein Tipp darauf ruft an**
+- Gerät: iPhone SE (320 × 568), allgemein Handys mit wenig Höhe.
+- Schritte: „Menü“ öffnen und unten auf „Route planen“ tippen.
+- Beobachtung: Das Panel (`z-index` 49) liegt unter der Daumenleiste (`z-index` 55). Die Mitte von „Route planen“ (y 491–539) liegt im Bereich der Daumenleiste (ab y 500). Der Tipp trifft deshalb „**Anrufen**“ der Daumenleiste. Das Panel lässt sich zwar scrollen (649 px Inhalt bei 568 px Höhe), das sieht man aber nicht.
+- Screenshot: `website/screenshots/nachtest-se-menue-offen.png`
+- Vorschlag: Daumenleiste ausblenden, solange das Menü offen ist (z. B. `html.menu-open .mbar{display:none}`), oder dem Panel `padding-bottom` in Höhe der Daumenleiste (ca. 90 px) geben.
+
+**N2 – kosmetisch: Menü hält Fokus und Scrollen nicht fest**
+- Gerät: Handy, Tastatur bzw. Bildschirmleser. Scrollen betrifft alle.
+- Schritte: Menü öffnen, mehrmals Tab drücken bzw. auf dem Panel wischen.
+- Beobachtung: Nach „Route planen“ springt der Fokus auf Elemente hinter dem Panel (Pause, Zimmer anfragen …), das Menü bleibt offen. Die Seite dahinter scrollt mit, und ein Tipp auf eine leere Stelle im Panel schließt es nicht.
+- Screenshot: `website/screenshots/nachtest-iphone13-menue-scroll.png`
+- Vorschlag: Solange das Menü offen ist, `inert` auf `main`, `footer` und `.mbar` setzen (oder den Fokus im Panel halten) und `overflow:hidden` auf `body`. Optional: Tipp auf eine leere Fläche schließt.
+
+### Weiter offen (unverändert aus dem ersten Test)
+- Kein echtes Safari/iPhone getestet (Adressleiste, Datumsfelder, `tel:`/Maps). Bitte einmal am echten Gerät durchtippen.
+- mailto-Modus erst testbar, wenn `CONFIG.anfrageMail` gesetzt ist.

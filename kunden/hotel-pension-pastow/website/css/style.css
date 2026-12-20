@@ -454,7 +454,7 @@ footer{padding:clamp(80px,10vw,140px) 0 40px;overflow:hidden}
   .menu-btn i::before{top:0}.menu-btn i::after{bottom:0}
   .menu-btn[aria-expanded="true"] i::before{transform:translateY(4px) rotate(45deg)}
   .menu-btn[aria-expanded="true"] i::after{transform:translateY(-4px) rotate(-45deg)}
-  .mpanel{display:block;position:fixed;left:0;right:0;top:0;z-index:49;background:var(--kalk);padding:96px 18px 110px;max-height:100vh;max-height:100dvh;overflow:auto;box-shadow:0 20px 40px -30px rgba(29,35,32,.5);opacity:0;transform:translateY(-12px);pointer-events:none;visibility:hidden;transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s .5s}
+  .mpanel{display:block;position:fixed;left:0;right:0;top:0;bottom:0;z-index:49;background:var(--kalk);padding:96px 18px max(40px,env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;box-shadow:0 20px 40px -30px rgba(29,35,32,.5);opacity:0;transform:translateY(-12px);pointer-events:none;visibility:hidden;transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s .5s}
   .mpanel.open{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s}
   .mpanel ul{list-style:none;border-top:1px solid var(--nebel)}
   .mpanel li{border-bottom:1px solid var(--nebel)}
@@ -462,6 +462,8 @@ footer{padding:clamp(80px,10vw,140px) 0 40px;overflow:hidden}
   .mpanel ul a small{font:500 10.5px/1 var(--sans);letter-spacing:.2em;color:var(--feldstein-t);width:22px}
   .mpanel .mp-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
   .nav.menu-open{background:var(--kalk);transform:none}
+  .menu-on body{overflow:hidden}
+  .menu-on .mbar,.menu-on .hush,.menu-on .calm-btn{display:none}
   .calm-btn{top:84px;right:12px}
   /* Lärmwörter am Handy: nicht über den Sätzen, nicht über den Rand */
   .noise span:nth-child(1){left:6%!important;top:13%!important}

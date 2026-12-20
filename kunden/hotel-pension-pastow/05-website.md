@@ -143,3 +143,21 @@ Auf der Seite sichtbar als Rapston-Etikett „FEHLT“ oder „PRÜFEN“:
   - `fix-iphone13-375x664-menue-offen.png`, `fix-iphone13-375x664-pause-an.png`, `fix-desktop-1440-pause-an.png`
   - `fix-se-320x568-hero-0.png` (Lärmwörter am Handy), `fix-*-garten.png` (05), `fix-*-formular-fehler.png`, `fix-se-320x568-datenschutz.png`
 - Hinweis: Die älteren Screenshots ohne `fix-` zeigen noch den Stand vor der Fix-Runde (u. a. mit Checkbox).
+
+---
+
+## Fix-Runde 2 (2026-12-20, nach „Nachtest Fix-Runde 1“ in 06-test)
+
+### Erledigt
+- [x] **N1 – „Route planen“ unter der Daumenleiste (iPhone SE):** Solange das Menü offen ist, ist die Daumenleiste ausgeblendet (`.menu-on .mbar{display:none}`, ebenso der Pause-Knopf und „Hören Sie das?“). Das Panel geht jetzt über die volle Bildschirmhöhe (`top:0; bottom:0`, eigenes Scrollen, `overscroll-behavior:contain`). Gemessen auf 320 × 568: Ein Tipp auf die Mitte von „Route planen“ trifft „Route planen“, nicht mehr „Anrufen“.
+- [x] **N2 – Menü hält den Fokus:**
+  - Solange das Menü offen ist, sind `main`, `footer`, Daumenleiste, Skip-Link, Wortmarke und der Kopf-Button „Anfragen“ `inert`. Tab läuft nur durch das Panel und den Knopf „Schließen“.
+  - `body{overflow:hidden}`, die Seite dahinter scrollt nicht mit.
+  - Ein Tipp auf eine leere Fläche des Panels schließt das Menü und gibt den Fokus an den Menü-Knopf zurück. Escape und ein Tipp auf einen Link schließen es weiterhin.
+  - Beim Schließen wird alles zurückgesetzt (inert aus, Daumenleiste und Scrollen wieder da).
+
+### Prüfung (Playwright/Chromium, 320 × 568 und 375 × 664, Touch)
+- Keine Konsolenfehler oder -warnungen, keine Überbreite.
+- Menü offen: Daumenleiste weg, `main` inert, Seite gesperrt. Tab-Folge nur Panel → Browser → Menü-Knopf, nie Seiteninhalt.
+- Tipp auf leere Fläche: Menü zu, Fokus auf dem Menü-Knopf, Seite wieder bedienbar.
+- Screenshots: `website/screenshots/fix2-menue-se.png`, `website/screenshots/fix2-menue-iphone13.png`
