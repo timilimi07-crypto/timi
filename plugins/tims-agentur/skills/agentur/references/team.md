@@ -16,7 +16,7 @@
 | **Marke & Design** | | | |
 | `branding-designer` | Logo-Ideen, Farbwelt, Mini-Styleguide, wenn der Kunde keine richtige Marke hat | 01, 02 | 03-branding.md (+ Logo-Entwürfe) |
 | `bild-bearbeiter` | Fotos/Logos zuschneiden, verkleinern, WebP, Hintergrund weg, einheitlicher Look | 01, 02, 03 | bilder/ + 03-bilder.md |
-| `designer` | Gestaltung der Seite: Farben, Schriften, Aufbau, Wow-Effekt, Abschnitte | 01, 02, 03-branding | 03-design.md |
+| `designer` | Weltklasse-Designer: erfindet je Kunde ein neues, zum Thema passendes Design mit eigenem Signature-Effekt + Prototyp; läuft im Design-Wettbewerb mehrfach parallel | 01, 02, 03-branding, andere kunden/*/03-design*.md | 03-design(-<richtung>).md + material/prototyp-*/ |
 | `texter` | Alle Texte der Seite im Ton des Kunden | 01, 02, 03-design, 04-seo | 04-texte.md |
 | **Bauen** | | | |
 | `webentwickler` | Baut die Website mit Effekten nach Design und Texten | 03-design, 04-texte, 04-seo, bilder/ | website/ + 05-website.md |
@@ -59,7 +59,7 @@ Gleichzeitig laufen können: recherche + social-media-analyst · texter + seo-sp
 **A. Neue Website (Demo zum Pitchen)** – der Standard:
 1. recherche + social-media-analyst
 2. branding-designer (nur wenn keine brauchbare Marke) und/oder bild-bearbeiter (wenn Fotos aufbereitet werden müssen)
-3. designer
+3. **Design-Wettbewerb:** 3× designer parallel mit verschiedenen Richtungen (siehe SKILL.md), Tim wählt
 4. seo-spezialist → texter (oder parallel)
 5. webentwickler (+ recruiting-spezialist, wenn der Betrieb Leute sucht; + chatbot-bauer nur auf Wunsch)
 6. tester + speed-barrierefreiheit + rechts-checker → Fehler zurück an webentwickler → tester kurz nachprüfen

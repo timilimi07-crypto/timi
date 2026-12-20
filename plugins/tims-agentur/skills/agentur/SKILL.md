@@ -26,7 +26,7 @@ Lies `references/team.md` (Rollen, wer auf wem aufbaut, fertige Abläufe für ty
 ```
 Plan für Bäckerei Schulz (neue Website + Angebot):
 1. Recherche + Social Media (parallel) – Fakten, Bewertungen, Instagram
-2. Designer – Farben/Schriften aus Logo und Laden
+2. Design-Wettbewerb – 3 Designer, 3 Richtungen, du wählst
 3. Texter + SEO (parallel) – Texte und Suchbegriffe
 4. Webentwickler – baut die Seite
 5. Tester + Speed + Rechts-Checker (parallel) – prüfen
@@ -49,6 +49,22 @@ Starte jeden Mitarbeiter mit dem Agent-Tool (`subagent_type` = sein Name aus `re
 - was Tim speziell gesagt hat, falls es für diese Rolle wichtig ist.
 
 Mitarbeiter, die nicht voneinander abhängen, startest du **gleichzeitig** (mehrere Agent-Aufrufe in einer Nachricht). Wer auf Ergebnisse anderer aufbaut, startet erst, wenn die da sind.
+
+### Design-Wettbewerb (bei jeder neuen Website oder jedem neuen Shop)
+
+Tim will bei jedem Kunden die kreativsten, spektakulärsten Seiten, mit Effekten, die es so noch nicht gab und die zum Thema passen. Ein einzelner Designer landet leicht bei der ersten guten Idee. Deshalb lässt du mehrere Designer gleichzeitig gegeneinander antreten:
+
+1. Starte **3 `designer` parallel** (Tim kann mehr verlangen, z. B. „schick 10 Designer los“; mehr als 10 nur auf ausdrückliche Ansage, weil jeder Kontingent kostet). Jeder bekommt eine **eigene Richtung**, damit nicht dreimal das Gleiche kommt, z. B.:
+   - *Kino*: großes Storytelling beim Scrollen, Sticky-Szenen, filmische Übergänge
+   - *Spielerisch*: Interaktion, Physik, Cursor, Dinge zum Anfassen
+   - *Edel-minimal*: mutige Typografie, Masken-Reveals, wenig, aber perfekt
+   - weitere bei mehr Designern: *3D/WebGL*, *Handgemacht/Illustration*, *Retro/Lokalkolorit*, *Experimentell*
+   Jeder schreibt `03-design-<richtung>.md` und baut einen Prototyp mit Screenshots.
+2. Du schaust dir alle Screenshots an und bewertest jede Variante: Wow-Faktor, passt es zum Kunden und zu seiner Branche, ist es neu (nicht wie frühere Kunden), läuft es auf dem Handy, ist es baubar.
+3. Zeig Tim die **Top 2–3 mit je einem Screenshot und einem Satz**. Kombinieren ist erlaubt („Hero von Kino, Bewegungssprache von Spielerisch“). Hat Tim gesagt „komplett automatisch“, wählst du selbst und sagst, warum.
+4. Die gewählte Variante wird zu `03-design.md`, und dann geht's normal weiter (Texter, Webentwickler …).
+
+Bei kleinen Änderungen an bestehenden Seiten reicht ein Designer.
 
 ### 5. Prüfen und weitergeben
 
