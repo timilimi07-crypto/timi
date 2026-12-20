@@ -1,7 +1,7 @@
 // Hauptlogik der App: Anmeldung, Firmenauswahl, Gespräch, Auswertung.
 
 import { DEFAULT_PROFILES, DIFFICULTIES, RANDOM_WEIGHTS, SITUATIONS } from "./profiles.js";
-import { ApiError, apiJson, clearPassword, fetchSpeech, getPassword, setPassword, streamFeedback } from "./api.js";
+import { ApiError, apiJson, clearPassword, fetchSpeech, getPassword, setPassword, streamFeedback, transcribe } from "./api.js";
 import {
   $,
   CUT_OFF,
@@ -23,12 +23,16 @@ import {
 import { addHistoryEntry, clearHistory, deleteCustomProfile, deleteHistoryEntry, loadCustomProfiles, loadHistory, saveCustomProfile } from "./storage.js";
 import {
   Listener,
+  Recorder,
   beep,
   canListen,
+  canRecord,
   canSpeak,
   countWords,
   doorbell,
   germanVoices,
+  isApple,
+  isTouchDevice,
   onVoicesReady,
   pickVoice,
   playAudio,
@@ -39,6 +43,8 @@ import {
 
 // Nach so vielen Wörtern am Stück fällt dir der Inhaber ins Wort.
 const CUT_WORDS = { leicht: 90, mittel: 65, schwer: 45 };
+// So schnell spricht man ungefähr (Wörter pro Sekunde). Für das Unterbrechen bei der Aufnahme am Tablet.
+const WORDS_PER_SECOND = 2.3;
 // Auf dem Anrufbeantworter darf man länger nachdenken, bevor die Aufnahme endet.
 const VOICEMAIL_SILENCE_MS = 4000;
 
@@ -57,6 +63,7 @@ const state = {
   recording: false, // Anrufbeantworter nimmt auf
   hangupAfter: false, // nach der Nachricht direkt auswerten
   cutPending: false, // du wirst gerade unterbrochen
+  pendingAct: "", // Vor Ort: Handlung, die nach der laufenden Aufnahme mitgeschickt wird
   messages: [], // { role: "assistant" | "user", content }
   outcome: null,
   ended: false,
@@ -73,6 +80,8 @@ const settings = {
   voiceOn: localStorage.getItem("anruf-trainer.voiceOn") !== "0",
   voiceName: localStorage.getItem("anruf-trainer.voiceName") || "", // leer = echte Stimme
   phone: localStorage.getItem("anruf-trainer.phone") !== "0", // Telefonklang
+  // Spracherkennung: "auto" (Tablet: ElevenLabs, Computer: Chrome), "browser" oder "server"
+  stt: localStorage.getItem("anruf-trainer.stt") || "auto",
 };
 
 const allProfiles = () => [...DEFAULT_PROFILES, ...loadCustomProfiles().map((p) => ({ ...p, custom: true }))];
@@ -329,7 +338,11 @@ function updateInputs() {
 
 // ----- Spracheingabe -----
 const MIC_ERRORS = {
-  "not-allowed": "Mikrofon ist blockiert. Klick oben in der Adresszeile auf das Schloss und erlaube das Mikrofon.",
+  "not-allowed": isApple
+    ? "Mikrofon ist blockiert. In Safari oben links auf „aA“ tippen, dann Website-Einstellungen > Mikrofon > Erlauben. Danach die Seite neu laden."
+    : isTouchDevice
+      ? "Mikrofon ist blockiert. Erlaube das Mikrofon für diese Seite in den Browser-Einstellungen und lade die Seite neu."
+      : "Mikrofon ist blockiert. Klick oben in der Adresszeile auf das Schloss und erlaube das Mikrofon.",
   "service-not-allowed": "Mikrofon ist blockiert. Erlaube den Zugriff in den Browser-Einstellungen.",
   "audio-capture": "Kein Mikrofon gefunden. Ist eins angeschlossen?",
   "no-speech": "Nichts gehört. Klick aufs Mikrofon und sprich.",
@@ -337,7 +350,20 @@ const MIC_ERRORS = {
 };
 let micError = "";
 
-const listener = new Listener({
+// Server-Spracherkennung geht nicht (kein Key, kein Guthaben …): dann die des Browsers nehmen.
+let sttBroken = false;
+
+// Tablet/Handy: Aufnahme + ElevenLabs. Computer mit Chrome: Chrome erkennt selbst.
+function useServerStt() {
+  if (!canRecord) return false;
+  if (!canListen) return true;
+  if (sttBroken) return false;
+  if (settings.stt === "server") return true;
+  if (settings.stt === "browser") return false;
+  return isTouchDevice;
+}
+
+const handlers = {
   onInterim: (text) => {
     state.interim = text;
     if (state.profile) renderChat();
@@ -351,7 +377,10 @@ const listener = new Listener({
     state.interim = "";
     const cut = state.cutPending;
     state.cutPending = false;
-    sendUserText(text, { cut });
+    // Vor Ort: Knopf (z. B. „Tablet zeigen“) während der Aufnahme gedrückt.
+    const act = state.pendingAct;
+    state.pendingAct = "";
+    sendUserText([text, act].filter(Boolean).join(" "), { cut });
   },
   onState: (active) => {
     if (active) state.cutPending = false;
@@ -366,19 +395,70 @@ const listener = new Listener({
     }
   },
   onError: (error) => {
-    micError = MIC_ERRORS[error] || `Spracherkennung: ${error}`;
+    if (typeof error === "string") {
+      micError = MIC_ERRORS[error] || `Spracherkennung: ${error}`;
+    } else {
+      micError = error?.message || "Spracherkennung fehlgeschlagen.";
+      // Dauerhaftes Problem mit ElevenLabs: auf die Erkennung des Browsers umschalten, falls es eine gibt.
+      if (["not_configured", "key", "quota", "blocked"].includes(error?.code)) {
+        if (canListen) {
+          sttBroken = true;
+          micError += " Ich nehme jetzt die Spracherkennung des Browsers.";
+        } else {
+          micError += " Bis dahin bitte tippen.";
+        }
+      }
+    }
     updateMic();
   },
+};
+
+const browserListener = new Listener(handlers);
+const recorder = new Recorder({
+  ...handlers,
+  transcribe,
+  onChange: () => updateMic(),
+  // Zu lange am Stück geredet: Der Inhaber fällt dir ins Wort.
+  onLong: () => {
+    if (state.recording || state.cutPending) return;
+    state.cutPending = true;
+    recorder.stop();
+  },
 });
+
+// Ein gemeinsamer Zugang zu beiden Arten der Spracherkennung.
+const listener = {
+  get active() {
+    return browserListener.active || recorder.active;
+  },
+  get transcribing() {
+    return recorder.transcribing;
+  },
+  get server() {
+    return recorder.active;
+  },
+  start(options) {
+    if (useServerStt()) recorder.start(options);
+    else browserListener.start(options);
+  },
+  stop() {
+    browserListener.stop();
+    recorder.stop();
+  },
+  abort() {
+    browserListener.abort();
+    recorder.abort();
+  },
+};
 
 function updateMic() {
   const btn = $("#mic-btn");
   const hint = $("#mic-hint");
   btn.classList.toggle("listening", listener.active);
   $("#call-avatar").classList.toggle("speaking", state.speaking);
-  if (!canListen) {
+  if (!canListen && !canRecord) {
     btn.disabled = true;
-    hint.textContent = "Spracheingabe gibt es nur in Google Chrome. Du kannst unten tippen.";
+    hint.textContent = "Spracheingabe geht in diesem Browser nicht. Du kannst unten tippen.";
     return;
   }
   const who =
@@ -390,12 +470,17 @@ function updateMic() {
   if (state.ended) {
     btn.disabled = true;
     hint.textContent = "Gespräch beendet.";
+  } else if (listener.transcribing) {
+    btn.disabled = true;
+    hint.textContent = "Einen Moment, ich verstehe dich gleich …";
   } else if (listener.active && state.recording) {
     btn.disabled = false;
     hint.textContent = "Aufnahme läuft … Sprich deine Nachricht. Klick aufs Mikrofon, wenn du fertig bist.";
   } else if (listener.active) {
     btn.disabled = false;
-    hint.textContent = "Ich höre zu … Wenn du eine kurze Pause machst, wird abgeschickt.";
+    hint.textContent = listener.server
+      ? "Ich höre zu … Wenn du kurz still bist, wird abgeschickt. Oder tipp aufs Mikrofon."
+      : "Ich höre zu … Wenn du eine kurze Pause machst, wird abgeschickt.";
   } else if (state.speaking) {
     btn.disabled = false;
     hint.textContent =
@@ -466,6 +551,19 @@ $("#voice-select").addEventListener("change", (event) => {
     voiceNote = "";
     updateVoiceNote();
   }
+});
+// Auf kleinen Bildschirmen (Tablet hochkant) die Einstellungen zuklappen, damit der Chat Platz hat.
+if (matchMedia("(max-width: 860px)").matches) $("#call-settings").open = false;
+$("#stt-select").value = settings.stt;
+$("#stt-select").hidden = !(canListen && canRecord); // nur wenn es wirklich eine Wahl gibt
+$("#stt-select").addEventListener("change", (event) => {
+  settings.stt = event.target.value;
+  localStorage.setItem("anruf-trainer.stt", settings.stt);
+  sttBroken = false;
+  listener.abort();
+  if (useServerStt()) prepareMic();
+  else recorder.release();
+  updateMic();
 });
 $("#auto-listen").checked = settings.autoListen;
 $("#auto-listen").addEventListener("change", (event) => {
@@ -559,7 +657,17 @@ function updateCallStatus() {
 
 // Zuhören starten (auf dem Anrufbeantworter mit längerer Pause).
 function listen() {
-  listener.start(state.recording ? { silenceMs: VOICEMAIL_SILENCE_MS } : {});
+  if (state.recording) return listener.start({ silenceMs: VOICEMAIL_SILENCE_MS });
+  listener.start({ maxSpeechMs: (CUT_WORDS[currentDifficulty()] / WORDS_PER_SECOND) * 1000 });
+}
+
+// Am Tablet: Mikrofon schon beim Klick auf „Anrufen“ freigeben lassen (Safari will das so).
+function prepareMic() {
+  if (!useServerStt()) return;
+  recorder.prepare().catch((error) => {
+    micError = MIC_ERRORS[error?.name === "NotAllowedError" ? "not-allowed" : "audio-capture"];
+    updateMic();
+  });
 }
 
 // Die Gegenseite spricht ihre Antwort. Danach (falls eingeschaltet) wieder zuhören.
@@ -674,6 +782,7 @@ function startCall(profile, { typ = "", vorgeschichte = "" } = {}) {
   // Beim Anrufbeantworter klingelt es länger, sonst mal kürzer, mal länger.
   const rings = chosen === "anrufbeantworter" ? 5 : 1 + Math.floor(Math.random() * 3);
   const ringing = ring(rings, () => callId !== state.callId);
+  prepareMic();
   requestReply({ waitFor: ringing });
 }
 
@@ -734,6 +843,7 @@ function startVisit(persona = null, seed = null) {
   renderChat();
   // Türglöckchen, während die KI sich den Laden ausdenkt.
   const entering = doorbell();
+  prepareMic();
   requestReply({ waitFor: entering });
   return callId;
 }
@@ -768,6 +878,7 @@ function stopTimer() {
 function stopCall() {
   stopTimer();
   listener.abort();
+  recorder.release();
   interruptSpeech();
   state.interim = "";
 }
@@ -925,8 +1036,15 @@ $("#quick-actions").addEventListener("click", (event) => {
   const act = event.target.closest("[data-act]")?.dataset.act;
   if (!act || state.ended) return;
   if (act === "STOPP") return finishAndEvaluate();
-  if (state.busy) return;
+  if (state.busy || listener.transcribing) return;
   const input = $("#chat-input");
+  // Tablet: Du sprichst gerade. Erst den Satz erkennen lassen, dann die Handlung dazu.
+  if (listener.server) {
+    state.pendingAct = [input.value.trim(), act].filter(Boolean).join(" ");
+    input.value = "";
+    listener.stop();
+    return;
+  }
   const said = [input.value.trim(), state.interim.trim()].filter(Boolean).join(" ");
   input.value = "";
   sendUserText(said ? `${said} ${act}` : act);

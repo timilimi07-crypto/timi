@@ -47,7 +47,7 @@ Es gibt zwei Arten zu üben (oben auf der Startseite umschalten):
 
 ## 1. Was du brauchst
 
-- **Google Chrome** (oder Microsoft Edge). Die Spracherkennung funktioniert nur in diesen Browsern zuverlässig.
+- Am Computer **Google Chrome** (oder Microsoft Edge). Auf dem **iPad** geht Safari, die Spracherkennung läuft dort über ElevenLabs (siehe 2b).
 - **Ein Mikrofon**, am besten ein Headset. Dann hört das Mikrofon die Stimme des Inhabers nicht mit.
 - **Ein Konto bei der Claude Console** (für den API-Key, siehe Schritt 2).
 - **Ein GitHub-Konto** (dort liegt der Code) und **ein kostenloses Netlify-Konto** (dort läuft die App).
@@ -76,13 +76,21 @@ Mit ElevenLabs klingt er wie ein echter Mensch.
 
 1. Öffne **https://elevenlabs.io** und lege ein Konto an. Der Gratis-Tarif reicht zum Ausprobieren.
 2. Klicke unten links auf dein Profil, dann **API Keys** (oder **Developers → API Keys**), dann **Create API Key**.
-   Wenn du Berechtigungen auswählen kannst: **Text to Speech** muss erlaubt sein.
+   Wenn du Berechtigungen auswählen kannst: **Text to Speech** und **Speech to Text** müssen erlaubt sein
+   (Speech to Text braucht die App für die Spracherkennung auf dem iPad, siehe unten).
+   Einen schon angelegten Key kannst du dort nachträglich bearbeiten.
 3. Kopiere den Key und speichere ihn sicher, genau wie den Claude-Key.
 
 **Wie lange reicht das?** Der Gratis-Tarif hat ungefähr 10.000 Zeichen im Monat. Ein Übungsanruf braucht
 etwa 1.000 bis 1.500 Zeichen, also reicht das für ungefähr 6 bis 10 Anrufe. Danach spricht die App automatisch
 wieder mit der Browser-Stimme, bis das Guthaben im nächsten Monat wieder da ist. Für mehr Anrufe gibt es den kleinsten
 bezahlten Tarif (etwa 5 Dollar im Monat).
+
+**Spracherkennung auf dem iPad und anderen Tablets:** Die eingebaute Spracherkennung von Safari ist unzuverlässig.
+Deshalb nimmt die App auf dem Tablet deinen Satz auf, und ElevenLabs („Scribe“) macht daraus Text. Das braucht
+denselben Key, verbraucht aber zusätzlich etwas ElevenLabs-Guthaben (nach Länge der Aufnahme). Am Computer mit
+Chrome erkennt weiter Chrome selbst, kostenlos. Im Gespräch kannst du unter **Einstellungen → Erkennung** auch fest
+„Browser“ oder „ElevenLabs“ wählen. Modell ändern (optional): `ELEVENLABS_STT_MODEL` (Standard `scribe_v2`).
 
 **Andere Stimmen wählen (optional):** Die App nutzt zwei Standard-Stimmen von ElevenLabs (eine männliche, eine weibliche).
 Du kannst in ElevenLabs unter **Voices** eine andere Stimme suchen, zum Beispiel mit dem Filter **Sprache: Deutsch**.
@@ -175,6 +183,11 @@ zum Beispiel `mein-anruf-trainer`. Dann heißt die Adresse `https://mein-anruf-t
 Die Adresse funktioniert auch für deine Familie: Gib ihnen einfach Link und Passwort.
 
 ## 5. So benutzt du die App
+
+> **Auf dem iPad:** Öffne die Netlify-Adresse in **Safari**. Beim ersten Anruf fragt Safari nach dem Mikrofon:
+> **Erlauben** tippen.
+> Sprich wie am Computer. Wenn du kurz still bist, wird dein Satz abgeschickt, danach dauert es etwa eine Sekunde,
+> bis er erkannt ist. Die Einstellungen (Stimme, Telefonklang …) sind hochkant unter **Einstellungen** zugeklappt.
 
 1. **Anmelden** mit dem Passwort. Der Browser merkt es sich, bis du auf **Abmelden** klickst.
 2. **Schwierigkeit und Situation wählen** und bei einer Firma auf **Anrufen** klicken.
@@ -281,7 +294,10 @@ Nach einer Änderung: lokal mit `npm run dev` testen, dann zu GitHub hochladen. 
 | „Kein APP_PASSWORD / kein ANTHROPIC_API_KEY eingetragen“ | Variablen in Netlify eintragen (4.2) und **neu deployen**. Lokal: Datei `.env` prüfen. |
 | „Der Claude-API-Key ist ungültig“ | Key in der Claude Console prüfen, gegebenenfalls einen neuen anlegen und in Netlify ersetzen. |
 | „Claude API Fehler“ | Kurz warten und nochmal versuchen. Wenn es bleibt: Guthaben in der Claude Console prüfen. |
-| Mikrofon-Knopf ist grau | Spracherkennung gibt es nur in Chrome und Edge. In anderen Browsern kannst du tippen. |
+| Mikrofon-Knopf ist grau | Dieser Browser kann weder selbst erkennen noch aufnehmen. Nimm Chrome (Computer) oder Safari (iPad), oder tippe. |
+| iPad: „Mikrofon ist blockiert“ | In Safari oben links auf **aA** tippen → **Website-Einstellungen** → **Mikrofon: Erlauben**. Seite neu laden. |
+| iPad: „Dein ElevenLabs-Key darf keine Spracherkennung“ | Bei ElevenLabs unter **API Keys** deinen Key bearbeiten und **Speech to Text** erlauben. |
+| iPad: Die App hört nicht auf zuzuhören | Es ist zu laut im Raum. Tipp aufs Mikrofon, dann wird sofort abgeschickt. |
 | „Mikrofon ist blockiert“ | In Chrome links neben der Adresse auf das Symbol klicken und **Mikrofon: Zulassen** wählen. Seite neu laden. |
 | „Die Spracherkennung braucht Internet“ | Chrome schickt die Sprache zur Erkennung an Google. Ohne Internet klappt nur Tippen. |
 | Der Inhaber spricht nicht | Haken bei **Inhaber spricht laut** prüfen, Lautstärke prüfen, eine andere Stimme wählen. |
@@ -314,7 +330,8 @@ anruf-trainer/
 │   │   ├── login.mjs       Prüft das Passwort
 │   │   ├── chat.mjs        Holt die nächste Antwort des Inhabers von Claude
 │   │   ├── feedback.mjs    Holt die Auswertung von Claude
-│   │   └── tts.mjs         Holt die echte Stimme von ElevenLabs
+│   │   ├── tts.mjs         Holt die echte Stimme von ElevenLabs
+│   │   └── stt.mjs         Spracherkennung fürs Tablet (ElevenLabs)
 │   └── lib/
 │       ├── prompts.mjs     Die Anweisungen an die KI
 │       ├── scenarios.mjs   Situationen und Zufall (Laune, Vorzimmer …)

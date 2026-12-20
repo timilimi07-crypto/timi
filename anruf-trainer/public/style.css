@@ -496,3 +496,48 @@ dialog form { padding: 1.5rem; }
   .visit-door { grid-row: auto; }
 }
 .bubble.me em.action { color: rgba(255, 255, 255, 0.85); }
+
+/* ---------- Tablet ---------- */
+.call-settings { margin-top: 0.75rem; }
+.call-settings > summary { cursor: pointer; font-size: 0.85rem; color: var(--muted); font-weight: 600; margin-bottom: 0.4rem; }
+.call-settings .toggle { margin: 0.35rem 0; }
+/* Touch-Geräte: größere Klickflächen, und Safari zoomt nicht bei Eingabefeldern unter 16px. */
+@media (pointer: coarse) {
+  input, select, textarea, .voice-select { font-size: 16px; }
+  .btn { min-height: 44px; }
+  .toggle { min-height: 36px; }
+  .toggle input { width: 20px; height: 20px; }
+}
+/* Tablet hochkant und kleine Bildschirme: kompakte Leiste oben, Chat darunter, alles auf einem Bildschirm. */
+@media (max-width: 860px) {
+  main { padding-top: 1rem; }
+  .call-layout { gap: 0.75rem; }
+  .call-panel {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 0.25rem 1rem;
+    align-items: center;
+    text-align: left;
+    padding: 0.9rem 1rem;
+  }
+  .call-panel .avatar { width: 56px; height: 56px; font-size: 1.2rem; margin: 0; grid-column: 1; grid-row: 1; }
+  .call-info { grid-column: 2; grid-row: 1; min-width: 0; }
+  .call-info h2 { margin: 0; font-size: 1.05rem; }
+  .call-info > div[style] { margin: 0.25rem 0 !important; }
+  .call-status { margin: 0; min-height: 0; }
+  .call-timer { font-size: 1.1rem; margin: 0; }
+  .call-panel .mic-btn { grid-column: 3; grid-row: 1; width: 80px; height: 80px; margin: 0; }
+  .mic-hint { grid-column: 1 / -1; text-align: center; min-height: 0; margin-top: 0.35rem; }
+  .call-settings, .call-panel .voice-note { grid-column: 1 / -1; }
+  .call-settings { margin-top: 0.25rem; }
+  .call-settings[open] { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+  .call-settings[open] > summary { grid-column: 1 / -1; }
+  .call-settings .toggle { justify-content: flex-start; }
+  .call-settings .voice-select { margin-top: 0.4rem; }
+  .call-panel .controls { grid-column: 1 / -1; flex-direction: row; margin-top: 0.5rem; }
+  .call-panel .controls .btn { flex: 1; }
+  .call-panel .controls .btn-lg { padding: 0.6rem 1rem; font-size: 1rem; }
+  .chat-card { min-height: 0; }
+  .chat-log { max-height: none; height: max(260px, calc(100dvh - 21rem)); }
+  .chat-head .small { display: none; }
+}

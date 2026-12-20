@@ -332,3 +332,176 @@ export async function doorbell() {
   });
   await new Promise((r) => setTimeout(r, 1400));
 }
+
+// ---------- Aufnahme für Tablet und Handy ----------
+// Auf dem iPad ist die eingebaute Spracherkennung unzuverlässig. Deshalb nimmt der
+// Recorder deinen Satz auf, merkt an der Lautstärke, wann du fertig bist, und lässt
+// ihn auf dem Server (ElevenLabs) in Text umwandeln.
+
+export const canRecord = Boolean(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+// Tablet oder Handy? (Das iPad meldet sich wie ein Mac, hat aber einen Touchscreen.)
+export const isTouchDevice =
+  /iPad|iPhone|iPod|Android/i.test(navigator.userAgent) ||
+  (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+export const isApple = /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+
+const RECORDER_SILENCE_MS = 1500;
+const NO_SPEECH_MS = 9000; // so lange warten, bis jemand überhaupt etwas sagt
+const MAX_RECORDING_MS = 90000;
+const FRAME_MS = 50;
+
+const MIC_ERROR_NAMES = { NotAllowedError: "not-allowed", SecurityError: "not-allowed", NotFoundError: "audio-capture", NotReadableError: "audio-capture" };
+
+export class Recorder {
+  // transcribe(blob, signal) -> Promise<string>
+  // onLong(): du redest schon sehr lange am Stück (zum Unterbrechen)
+  // onChange(): Anzeige aktualisieren (z. B. „wird erkannt …“)
+  constructor({ onFinal, onState, onError, onLong, onChange, transcribe }) {
+    Object.assign(this, { onFinal, onState, onError, onLong, onChange, transcribe });
+    this.stream = null;
+    this.source = null;
+    this.analyser = null;
+    this.active = false;
+    this.transcribing = false;
+    this.run = null; // die laufende Aufnahme
+  }
+
+  // Mikrofon freigeben lassen. Am besten direkt nach einem Klick aufrufen.
+  async prepare() {
+    if (this.stream?.getAudioTracks().some((t) => t.readyState === "live")) return this.stream;
+    this.stream = await navigator.mediaDevices.getUserMedia({
+      audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 },
+    });
+    this.source = null;
+    return this.stream;
+  }
+
+  // Mikrofon wieder abgeben (am Ende des Gesprächs).
+  release() {
+    this.abort();
+    this.stream?.getTracks().forEach((t) => t.stop());
+    this.stream = null;
+    this.source?.disconnect();
+    this.source = null;
+  }
+
+  start({ silenceMs = RECORDER_SILENCE_MS, maxSpeechMs = 0 } = {}) {
+    if (!canRecord || this.active) return;
+    const run = { aborted: false, heard: false, chunks: [], controller: null, timer: null, recorder: null };
+    this.run = run;
+    this.active = true;
+    this.onState?.(true);
+    this.#record(run, silenceMs, maxSpeechMs).catch((error) => {
+      if (this.run !== run) return;
+      this.#end(run);
+      this.onError?.(MIC_ERROR_NAMES[error?.name] || "audio-capture");
+    });
+  }
+
+  async #record(run, silenceMs, maxSpeechMs) {
+    const stream = await this.prepare();
+    if (run.aborted) return this.#end(run);
+    const ctx = await getAudioContext();
+    if (!this.source) {
+      this.source = ctx.createMediaStreamSource(stream);
+      this.analyser = ctx.createAnalyser();
+      this.analyser.fftSize = 1024;
+      this.source.connect(this.analyser);
+    }
+    const type = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find((t) => MediaRecorder.isTypeSupported?.(t));
+    const recorder = new MediaRecorder(stream, type ? { mimeType: type } : {});
+    run.recorder = recorder;
+    recorder.ondataavailable = (event) => event.data?.size && run.chunks.push(event.data);
+    recorder.onstop = () => this.#finish(run, recorder.mimeType || type || "audio/mp4");
+    recorder.start();
+
+    // Lautstärke messen: Wann sprichst du, wann bist du fertig?
+    const samples = new Float32Array(this.analyser.fftSize);
+    const started = performance.now();
+    let floor = 1;
+    let voiced = 0;
+    let firstVoice = 0;
+    let lastVoice = 0;
+    let longFired = false;
+    run.timer = setInterval(() => {
+      const now = performance.now();
+      this.analyser.getFloatTimeDomainData(samples);
+      let sum = 0;
+      for (const s of samples) sum += s * s;
+      const rms = Math.sqrt(sum / samples.length);
+      if (now - started < 400) floor = Math.min(floor, rms); // Grundrauschen
+      const threshold = Math.max(0.012, Math.min(floor, 0.025) * 3);
+      if (rms > threshold) {
+        voiced += FRAME_MS;
+        lastVoice = now;
+        if (!firstVoice) firstVoice = now;
+        if (!run.heard && voiced >= 200) {
+          run.heard = true;
+          this.onChange?.();
+        }
+      }
+      const stop = () => {
+        clearInterval(run.timer);
+        if (recorder.state !== "inactive") recorder.stop();
+      };
+      if (run.heard && now - lastVoice > silenceMs) return stop();
+      if (!run.heard && now - started > NO_SPEECH_MS) return stop();
+      if (now - started > MAX_RECORDING_MS) return stop();
+      if (run.heard && maxSpeechMs && !longFired && now - firstVoice > maxSpeechMs) {
+        longFired = true;
+        this.onLong?.();
+      }
+    }, FRAME_MS);
+  }
+
+  async #finish(run, type) {
+    clearInterval(run.timer);
+    if (run.aborted || this.run !== run) return this.#end(run);
+    let text = "";
+    if (!run.heard && !run.forced) {
+      this.onError?.("no-speech");
+    } else {
+      this.transcribing = true;
+      this.onChange?.();
+      run.controller = new AbortController();
+      try {
+        text = await this.transcribe(new Blob(run.chunks, { type: type.split(";")[0] === "audio/webm" ? "audio/webm" : type }), run.controller.signal);
+      } catch (error) {
+        if (run.aborted || error?.name === "AbortError") return this.#end(run);
+        this.onError?.(error);
+      }
+    }
+    if (run.aborted || this.run !== run) return this.#end(run);
+    this.#end(run);
+    this.onFinal?.(text.trim());
+  }
+
+  #end(run) {
+    clearInterval(run.timer);
+    if (this.run !== run) return;
+    this.run = null;
+    this.transcribing = false;
+    this.active = false;
+    this.onState?.(false);
+  }
+
+  // Aufnahme beenden und das Gesagte abschicken.
+  stop() {
+    const recorder = this.run?.recorder;
+    if (recorder && recorder.state !== "inactive") {
+      this.run.forced = true; // per Klick beendet: auch leises Sprechen abschicken
+      clearInterval(this.run.timer);
+      recorder.stop();
+    }
+  }
+
+  // Aufnahme abbrechen, nichts abschicken.
+  abort() {
+    const run = this.run;
+    if (!run) return;
+    run.aborted = true;
+    run.controller?.abort();
+    if (run.recorder && run.recorder.state !== "inactive") run.recorder.stop();
+    else this.#end(run);
+  }
+}

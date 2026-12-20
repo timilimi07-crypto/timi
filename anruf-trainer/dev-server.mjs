@@ -12,13 +12,14 @@ import { fileURLToPath } from "node:url";
 import chat from "./netlify/functions/chat.mjs";
 import feedback from "./netlify/functions/feedback.mjs";
 import login from "./netlify/functions/login.mjs";
+import stt from "./netlify/functions/stt.mjs";
 import tts from "./netlify/functions/tts.mjs";
 
 const PORT = Number(process.env.PORT) || 8888;
 const here = fileURLToPath(new URL(".", import.meta.url));
 const publicDir = join(here, "public");
 
-const routes = { "/api/chat": chat, "/api/feedback": feedback, "/api/login": login, "/api/tts": tts };
+const routes = { "/api/chat": chat, "/api/feedback": feedback, "/api/login": login, "/api/tts": tts, "/api/stt": stt };
 
 const types = {
   ".html": "text/html; charset=utf-8",

@@ -51,6 +51,28 @@ export async function fetchSpeech(text, gender, signal) {
   return res.arrayBuffer();
 }
 
+// Spracherkennung über den Server (Tablet): schickt die Aufnahme, bekommt Text zurück.
+export async function transcribe(blob, signal) {
+  let res;
+  try {
+    res = await fetch("/api/stt", {
+      method: "POST",
+      headers: { "content-type": blob.type || "audio/mp4", "x-app-password": getPassword() },
+      body: blob,
+      signal,
+    });
+  } catch (error) {
+    if (error?.name === "AbortError") throw error;
+    throw new ApiError("Keine Verbindung zum Server. Bist du online?");
+  }
+  const data = await res.json().catch(() => null);
+  if (!res.ok) {
+    if (res.status === 401) window.dispatchEvent(new Event("auth-failed"));
+    throw new ApiError(data?.error || `Fehler ${res.status}`, res.status, data?.code || "");
+  }
+  return String(data?.text || "");
+}
+
 export async function apiJson(path, body) {
   const res = await post(path, body);
   return res.json();
