@@ -38,3 +38,21 @@
 - [ ] Foto Frühstücksbuffet (wichtigstes Bild), Doppelzimmer, Familienzimmer, Haus außen
 - [ ] Freigabe oder Korrektur des Farb-/Schriftvorschlags (Leinen, Backsteinrot, Rapsgelb, Ostseeblau, Wiesengrün · Fraunces + Figtree) und der Wortmarke
 - [ ] Bestätigung Bus 123 ab Rostock Hbf, ca. 15 Min. („Viertelstunde in die Stadt“)
+
+## Von SEO (04-seo.md), 2026-12-20
+- [ ] Gewünschte eigene Domain (Verfügbarkeit noch nicht geprüft) bzw. ob schon eine existiert
+- [ ] Zugang zum Google-Unternehmensprofil (wer verwaltet es?), damit Website-Link, Kategorie „Pension“, Fotos und Zeiten eingetragen werden können
+- [ ] Fahrzeiten mit dem Auto (Rostock-Zentrum, Warnemünde, Strand Markgrafenheide, Überseehafen/Cruise-Terminal), am besten wie der Gastgeber sie Gästen selbst nennt
+- [ ] Kommen viele Kreuzfahrt- oder Fährgäste bzw. Gäste aus dem Ausland? (entscheidet über eigene Seite / englische Version)
+- [ ] Ein Foto vom Haus außen (für Google-Profil, Vorschaubild beim Teilen und Schema.org)
+- [ ] Booking-Link ohne Partnerkennung (für „Bewertungen ansehen“) und Freigabe, die Booking-Note auf der Website zu zeigen
+
+## Vom Texter (04-texte.md), 2026-12-20
+- [ ] Ist die Pension familiengeführt? (bisher steht „privat geführt“ wie bei Booking)
+- [ ] Gibt es ein Frühstücksbuffet? Uhrzeiten und Preis pro Person
+- [ ] WLAN im ganzen Haus oder nur in Teilen?
+- [ ] Ist „Familienzimmer“ (Booking, 60 m²) dasselbe wie das „Familienapartment“? Für wie viele Personen?
+- [ ] Wie schnell antworten Sie auf Anfragen? (für die Danke-Meldung, nur wenn Sie das zusagen möchten)
+- [ ] Betriebsferien: Zeitraum (gefunden: 23.12.2026–10.01.2027) und ob das auf der Website angezeigt werden soll
+- [ ] Booking-Link zu Ihrer Unterkunft ohne Partnerkennung (für „Bewertungen ansehen“) und Freigabe, die Note 8,9 zu zeigen
+- [ ] Für das Impressum: Name Inhaber/in, Rechtsform, ggf. Handelsregister/USt-IdNr.

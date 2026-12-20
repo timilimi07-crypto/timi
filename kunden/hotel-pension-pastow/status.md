@@ -5,3 +5,7 @@
 - 2026-12-20: 01-recherche.md fertig (Fakten via Booking-Connector; alte Seite/Fotos gesperrt, material/ leer). Design-Wettbewerb mit 3 Designern gestartet (kino, spielerisch, edel-minimal).
 - 2026-12-20: 03-design-edel-minimal.md + Prototyp material/prototyp-edel-minimal/ (Signature „Die Linie wird still“) fertig, Screenshots Desktop/Handy.
 - 2026-12-20: Alle 3 Designs fertig (kino, spielerisch, edel-minimal). Warte auf Tims Wahl.
+- 2026-12-20: Tim wählt Edel-minimal → 03-design.md. SEO gestartet.
+- 2026-12-20: 04-seo.md fertig (Keywords, Title/Meta, H-Struktur, JSON-LD ohne Rating/Sterne/Telefon, OG, Entfernungsklärung).
+- 2026-12-20: 04-texte.md fertig (alle Abschnitte des Prototyps, Formular-/Fehler-/Danke-Texte, Live-Status, Alt-Texte, Impressum-/Datenschutz-Gerüst). Offenes in brauche-vom-kunden.md.
+- 2026-12-20: Website gebaut (website/, 05-website.md). Tester + Speed + Rechts-Check laufen.

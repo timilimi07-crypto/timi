@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Wortmarke als Zeichen (VORSCHLAG): Horizontlinie mit aufgehender Rapssonne -->
+  <rect width="64" height="64" rx="14" fill="#F2EEE6"/>
+  <path d="M18 41a14 14 0 0 1 28 0z" fill="#D6AF2A"/>
+  <rect x="8" y="40.5" width="48" height="2.5" fill="#1D2320"/>
+</svg>

@@ -1,0 +1,9 @@
+Hier kommen die echten Fotos des Gastgebers hin (WebP, max. 1600 px breit, mit Nutzungsrecht).
+Bis dahin zeigt die Seite gestaltete Flächen mit "Foto folgt".
+
+Erwartete Dateinamen (aus 04-seo.md):
+- doppelzimmer-hotel-pension-pastow.webp        (4:3)
+- familienzimmer-kuechenzeile-pastow.webp       (4:3)
+- fruehstueck-pension-pastow.webp               (4:5, Hochformat)
+- garten-terrasse-pension-pastow.webp           (16:9 bis 21:9, mit Horizont)
+- haus-aussen-pension-pastow-broderstorf.webp   (optional, auch fuer og:image)

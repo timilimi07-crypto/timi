@@ -1,0 +1,4 @@
+# [FEHLT: eigene Domain] – "domain-fehlt.example" vor Livegang ersetzen
+User-agent: *
+Allow: /
+Sitemap: https://domain-fehlt.example/sitemap.xml
