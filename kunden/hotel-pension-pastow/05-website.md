@@ -94,3 +94,52 @@ Auf der Seite sichtbar als Rapston-Etikett „FEHLT“ oder „PRÜFEN“:
 - **Fotos:** Die Flächen sind `figure.ph`. Ein echtes Bild kommt als `<img>` in `.ph-in` (object-fit: cover), Alt-Text nach 04-seo Abschnitt 8. Der Vorhang-Effekt bleibt so erhalten.
 - **Angebot/Vertrieb:** `og-hotel-pension-pastow.jpg` und `favicon.svg` lassen sich als Look-Muster für das Angebots-PDF verwenden.
 - **Rechtstexte:** Die Gerüste nennen schon die Punkte, die die Datenschutzerklärung abdecken muss (u. a. lokale Schriften, Maps-Link, keine Cookies).
+
+---
+
+## Fix-Runde 1 (2026-12-20, nach 06-test, 06-speed-barrierefreiheit, 06-recht)
+
+### Erledigt
+**Aus 06-test**
+- [x] **S1 Hero-Ende auf kleinen iPhones** (auch reduzierte Bewegung): Der Horizont liegt jetzt je nach Höhe unterschiedlich hoch (Handy ≤ 760 px: 52 %, ≤ 620 px: 45 %). „Still.“ wird auf dem SE auf höchstens 30vh begrenzt, die Buttons sind dort 44 px hoch. Der Canvas liest die Horizont-Höhe aus dem CSS (`--hz`), so liegen Linie und Schrift immer deckungsgleich. Der Test misst die Überlappung von Buttons mit Titel, Zähler und Daumenleiste: 0 bei 375 × 664, 320 × 568, 390 × 844, quer und 1440.
+- [x] **S2 datenschutz.html zu breit:** Überschrift `Datenschutz&shy;erklärung`, `.legal h1` mit Mindestgröße 40 px und `overflow-wrap`. Keine Überbreite mehr bei 320 px.
+- [x] **S3 Querformat / niedrige Fenster** (`max-height:500px`): Der Hero steht als ruhiges Endbild im normalen Fluss: „Still.“ auf der Linie mit Sonne, die Buttons nebeneinander, darunter Titel und Zähler. Die Navigation scrollt mit, die Daumenleiste steht am Seitenende statt fest. Das löst auch Speed-Punkt 8 (400 % Zoom, 320 × 256).
+- [x] **S4 Handy-Menü:** Knopf „Menü“ im Kopf öffnet ein Panel mit 03 Zimmer · 04 Frühstück · 05 Garten · 06 Lage · 07 Anfragen sowie „Anrufen“ und „Route planen“. Escape schließt es und gibt den Fokus zurück, ein Tipp auf einen Link schließt es auch, `aria-expanded` ist gesetzt. Der tote Eintrag `only-m`/„Anrufen“ ist ersetzt. Bis 360 px fällt im Kopf „Anfragen“ weg, weil die Daumenleiste es hat.
+- [x] **S5 Tippflächen ≥ 44 px:** Formularfelder, Telefon-Links (Klasse `tel`), Textlinks, Footer-Links, Navigationslinks, Skip-Link und der Datenschutz-Link. Der Test findet keine Bedienelemente unter 44 px mehr.
+- [x] **S6** Datenschutz-Link im Formular: `target="_blank" rel="noopener"`, für Screenreader mit „(öffnet in neuem Tab)“.
+- [x] **K1** „05 — Garten · Pastow · Mecklenburg“ ergänzt. **K2** `fmtDur` ohne „0 Min.“ (z. B. „in 6 Std.“). **K3** Lärmwörter am Handy neu gesetzt: nicht im Satzband, nicht am Rand, nicht unter dem Pause-Knopf. **K4** „Bewertungen auf Booking.com ansehen“ sieht nicht mehr wie ein Link aus (graue Schrift, kein Pfeil, keine Linie), daneben steht weiter das FEHLT-Etikett. **K5** Bei Doppelzimmer mit 3–4 Gästen wird „Gäste“ mit markiert (`aria-invalid`). **K6** In der Danke-Meldung gibt es „Weitere Anfrage stellen“ (leert das Formular und setzt den Fokus auf „Anreise“).
+
+**Aus 06-speed-barrierefreiheit**
+- [x] 1 `aria-live` am Live-Status entfernt.
+- [x] 2 **Knopf „Bewegung anhalten“** oben rechts im Hero (am Handy kurz „Pause“/„Weiter“; der Name für Screenreader bleibt „Bewegung anhalten“, dazu `aria-pressed`). Er setzt `.calm` auf `<html>`, dann gelten alle Regeln der ruhigen Variante (Selektoren automatisch aus dem Reduced-Motion-Block gedoppelt). Der Hero springt ins Endbild, Puls und Stillhalte-Hinweis sind aus, ein zweiter Klick setzt die Bewegung fort. **Keine Speicherung** (kein localStorage), damit nichts ohne Not auf dem Gerät abgelegt wird. Bei reduzierter Bewegung ist der Knopf ausgeblendet, weil es dann nichts anzuhalten gibt.
+- [x] 3 **Canvas entlastet:** Nach 8 s ohne Eingabe bleibt das letzte Bild stehen (gemessen: Canvas nach 10 s unverändert, Handy und Desktop). Jede Eingabe startet den Loop wieder. Am Handy wird im Ruhezustand nur mit 30 fps gezeichnet. Die Lärmwörter werden nur jedes 3. Bild neu gewürfelt, die Deckkraft nur bei Änderung geschrieben. DPR am Handy höchstens 1,25.
+- [x] 4 `.words .w` Ausgangsdeckkraft .5 (vom Chef freigegeben). Die Formel ist verkürzt, der Absatz ist spätestens in Bildmitte ganz dunkel.
+- [x] 5 Fokussierte Elemente in noch nicht eingeblendeten Blöcken werden sofort sichtbar (`:focus-within`).
+- [x] 6 `scroll-padding-bottom:90px` am Handy (Fokus nicht unter der Daumenleiste).
+- [x] 7 Fokusrahmen auf dem hellen „Anfragen“ der Daumenleiste in Tinte statt Raps.
+- [x] 8 Niedrige Fenster: siehe S3.
+- [x] 9 **LCP:** Der erste Hero-Satz ist ohne JS-Wartezeit sichtbar (`.js .ph-a` sichtbar, ohne Versatz). Die Hero-Schrift (Cormorant 300) wird per kleinem Inline-Skript **nur auf einem Webserver** vorgeladen, beim Doppelklick (file://) nicht, dort würde der Preload die Schrift blockieren.
+- [x] 10 Platzhalterfarbe #6f695f. `sum.focus` entfernt. `aria-disabled` entfernt. Hero-Sätze 1 und 2 sind `aria-hidden`, dafür steht fest im Hero `<p class="sr">Die Stadt ist laut. Sechs Kilometer Luftlinie weiter: Stille.</p>`.
+- [x] 11 (teilweise) Die ungenutzte Datei Cormorant 500 kursiv und ihr `@font-face` sind gelöscht (optisch keine Änderung). Cormorant 500 und Manrope 500 bleiben, siehe unten.
+- [x] 12 `website/_headers` für Netlify (Cache für fonts/css/js).
+
+**Aus 06-recht**
+- [x] 3 Die Einwilligungs-Checkbox ist durch einen Hinweistext ersetzt: „Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten. Mehr dazu in der Datenschutzerklärung.“ Prüfung und Fehlermeldung in `js/main.js` sind entfernt, das Etikett „Einwilligungstext prüfen“ ist weg. Im Datenschutz-Gerüst ist der Punkt „Anfrageformular“ ergänzt (Vertragsanbahnung, ohne Checkbox).
+- [x] 7 `website/fonts/OFL.txt` mit den Copyright-Zeilen beider Familien aus den Fontsource-Paketen und dem vollständigen OFL-1.1-Text.
+- Die Demo-Etiketten FEHLT/PRÜFEN, der Footer-Satz „Entwurf · …“ und der Demo-Hinweis im Formular bleiben bewusst stehen (Pitch-Demo).
+
+### Nicht erledigt / bewusst gelassen
+- **Speed 11, Rest:** Cormorant 500 trägt die Wortmarke „Pastow“ im Kopf, mit 400 wirkt sie sichtbar dünner. Manrope 500 → 600/400 würde alle Kicker und Etiketten verändern. Beides bleibt, wie beauftragt („nur streichen, wenn optisch nichts fehlt“).
+- **K7** Das Kontaktfeld nimmt „1 2 3 4 5 6“ weiterhin an (harmlos, eine strengere Regel würde echte Schreibweisen von Nummern ablehnen).
+- **Echtes Safari/iPhone** ist weiter ungetestet. In der Sitzung gibt es nur Chromium, die iPhone-Profile sind Chromium mit iPhone-Größe.
+- Für den Livegang bleiben die Punkte aus 06-recht 1, 2, 4, 5, 6, 8–11 offen (Kundendaten und Rechtstexte).
+
+### Prüfung Fix-Runde (Playwright/Chromium, per file:// und per HTTP-Server)
+- Viewports: 375 × 664 (iPhone 13 mit Leisten), 320 × 568 (SE), 390 × 844, 844 × 390 (quer), 1440 × 900, dazu 320 × 256 (400 % Zoom). Je zweimal mit reduzierter Bewegung (375 und 320).
+- Ergebnis: **keine Konsolenfehler oder -warnungen, keine externen oder fehlgeschlagenen Requests, keine Überbreite** (Startseite, Impressum, Datenschutz). **Keine Überlappung** von Hero-Buttons mit Titel, Zähler oder Daumenleiste. Menü springt korrekt (Abschnitt bei 76 px unter der Oberkante). Pause-Knopf schaltet um (`aria-pressed`, Hero 100vh). Canvas steht nach 10 s Ruhe. Keine Checkbox mehr, Datenschutz-Link in neuem Tab. Keine Bedienelemente unter 44 px.
+- Screenshots: `website/screenshots/fix-<gerät>-<stelle>.png`, z. B.:
+  - `fix-iphone13-375x664-hero-ende.png`, `fix-se-320x568-hero-ende.png`, `fix-se-ruhig-hero-ende.png`, `fix-iphone13-ruhig-hero-ende.png`
+  - `fix-quer-844x390-hero-ende.png`, `fix-zoom-320x256-hero-ende.png`
+  - `fix-iphone13-375x664-menue-offen.png`, `fix-iphone13-375x664-pause-an.png`, `fix-desktop-1440-pause-an.png`
+  - `fix-se-320x568-hero-0.png` (Lärmwörter am Handy), `fix-*-garten.png` (05), `fix-*-formular-fehler.png`, `fix-se-320x568-datenschutz.png`
+- Hinweis: Die älteren Screenshots ohne `fix-` zeigen noch den Stand vor der Fix-Runde (u. a. mit Checkbox).

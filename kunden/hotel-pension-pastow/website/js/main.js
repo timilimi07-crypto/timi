@@ -18,7 +18,10 @@ const CONFIG = {
 
 (() => {
   const root = document.documentElement;
-  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const RM_MQ = matchMedia('(prefers-reduced-motion: reduce)');
+  const LOW_MQ = matchMedia('(max-height: 500px)');      // Handy quer, starker Zoom: ruhiges Endbild im Fluss
+  // RM = ruhiges Endbild ohne Weg dorthin (reduzierte Bewegung, „Bewegung anhalten“ oder sehr niedriges Fenster)
+  let RM = RM_MQ.matches || LOW_MQ.matches;
   const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const MOBILE = innerWidth < 821;
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
@@ -38,16 +41,18 @@ const CONFIG = {
   const sun = $('#sun'), halo = $('#halo'), km = $('#km'), cta = $('#heroCta'), hint = $('#hint');
   const N = MOBILE ? 13 : 23;            // Anzahl Linien (Handy weniger)
   const STEP = MOBILE ? 7 : 5;           // Abtastung in px
-  const DPR = Math.min(devicePixelRatio || 1, MOBILE ? 1.5 : 2);
+  const DPR = Math.min(devicePixelRatio || 1, MOBILE ? 1.25 : 2);
   const seeds = [...Array(N)].map(() => ({
     f1: .004 + Math.random() * .01, f2: .018 + Math.random() * .03,
     s1: .6 + Math.random() * 1.4, s2: 1 + Math.random() * 2.5,
     ph: Math.random() * 6.28, amp: .55 + Math.random() * .45
   }));
   let W = 0, H = 0, target = RM ? 1 : 0, prog = RM ? 1 : 0, t = 0, visible = true, idleCalm = 0, idleEase = 0;
-  let running = false, last = performance.now(), lastKm = '';
+  let running = false, last = performance.now(), lastKm = '', hzF = .64, fc = 0, lastInput = performance.now();
+  const nOp = noiseEls.map(() => -1);
 
   function size() {
+    hzF = (parseFloat(getComputedStyle(root).getPropertyValue('--hz')) || 64) / 100;   // Horizont-Höhe kommt aus dem CSS
     const w = cv.clientWidth, h = cv.clientHeight;
     // Handy: Adressleiste ändert die Höhe minimal → nur bei echten Änderungen neu aufbauen
     if (Math.abs(w - W) < 1 && Math.abs(h - H) < 80) return;
@@ -56,7 +61,7 @@ const CONFIG = {
   size();
   let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => { size(); heroFrame(); kick(); }, 120); });
 
-  const hzY = () => H * (MOBILE ? .60 : .64);
+  const hzY = () => H * hzF;
   function draw() {
     const e = easeInOut(map(prog, 0, .86));          // 0 = Lärm, 1 = Stille
     const calm = Math.max(e, idleEase * .35);
@@ -103,18 +108,20 @@ const CONFIG = {
   }
 
   function frame(now) {
-    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    const dt = Math.min(.05, (now - last) / 1000); last = now; fc++;
     prog += (target - prog) * (RM ? 1 : Math.min(1, dt * 5));
     idleEase += (idleCalm - idleEase) * Math.min(1, dt * 1.2);     // Restwellen glätten sich weich
     const e = map(prog, 0, .86);
+    const resting = Math.abs(target - prog) < .001;
     t += dt * (.15 + 1.15 * (1 - easeInOut(e)));                   // die Zeit selbst wird langsamer
-    draw();
+    // Handy im Ruhezustand: nur jedes zweite Bild zeichnen (30 fps) – spart Akku, sieht gleich aus
+    if (!(MOBILE && resting && fc % 2)) draw();
     if (!RM) {
-      const j = (1 - e) * 2.2;
+      const j = (1 - e) * 2.2, jitterNow = fc % 3 === 0 && j > .05;   // Lärmwörter nur jedes 3. Bild neu würfeln
       noiseEls.forEach((n, i) => {
-        const fadeAt = .03 + i * .045, o = 1 - map(prog, fadeAt, fadeAt + .12);
-        n.style.opacity = o.toFixed(3);
-        if (o > 0) n.style.transform = `translate3d(${((Math.random() - .5) * j).toFixed(2)}px,${((Math.random() - .5) * j).toFixed(2)}px,0)`;
+        const fadeAt = .03 + i * .045, o = +(1 - map(prog, fadeAt, fadeAt + .12)).toFixed(3);
+        if (o !== nOp[i]) { n.style.opacity = o; nOp[i] = o; }
+        if (o > 0 && jitterNow) n.style.transform = `translate3d(${((Math.random() - .5) * j).toFixed(2)}px,${((Math.random() - .5) * j).toFixed(2)}px,0)`;
       });
       phrase(pa, -1, 0, .14, .3, prog);
       phrase(pb, .28, .42, .54, .66, prog);
@@ -128,13 +135,42 @@ const CONFIG = {
     const k = (6 * easeInOut(map(prog, .03, .44))).toFixed(1).replace('.', ',');
     if (k !== lastKm) { km.textContent = k; lastKm = k; }
     cta.classList.toggle('on', prog > .88 || RM);
-    // Läuft nur, solange der Hero sichtbar ist und sich noch etwas bewegt
-    const settled = RM && Math.abs(target - prog) < .0005;
+    // Läuft nur, solange der Hero sichtbar ist und sich noch etwas bewegt.
+    // Ruht der Hero 8 s ohne Eingabe, bleibt das letzte Bild stehen (Akku).
+    const settled = resting && (RM || now - lastInput > 8000);
     if (visible && !settled) requestAnimationFrame(frame); else running = false;
   }
   function kick() { if (!running) { running = true; last = performance.now(); requestAnimationFrame(frame); } }
 
   addEventListener('scroll', heroFrame, { passive: true }); heroFrame();
+  ['scroll', 'touchstart', 'wheel', 'keydown', 'mousemove'].forEach(ev => addEventListener(ev, () => { lastInput = performance.now(); kick(); }, { passive: true }));
+
+  /* ---------- Bewegung anhalten (WCAG 2.2.2) und niedrige Fenster ---------- */
+  const calmBtn = $('#calm'), calmLbl = $('#calmLbl');
+  // Sichtbarer Text: am Handy kurz, damit er nicht über den Lärmwörtern liegt. Der Name für Screenreader bleibt „Bewegung anhalten“ (+ aria-pressed).
+  function calmLabel() {
+    const on = root.classList.contains('calm'), small = innerWidth < 821;
+    calmLbl.textContent = small ? (on ? 'Weiter' : 'Pause') : (on ? 'Bewegung fortsetzen' : 'Bewegung anhalten');
+  }
+  calmLabel(); addEventListener('resize', calmLabel);
+  function applyStill(jumpTop) {
+    const was = RM;
+    RM = RM_MQ.matches || LOW_MQ.matches || root.classList.contains('calm');
+    if (RM) { target = prog = 1; }
+    else if (was) { heroFrame(); prog = target; }
+    W = 0; size(); kick();
+    if (jumpTop && scrollY < hero.offsetHeight + innerHeight) scrollTo(0, 0);
+  }
+  calmBtn.addEventListener('click', () => {
+    const on = !root.classList.contains('calm');
+    root.classList.toggle('calm', on);
+    calmBtn.setAttribute('aria-pressed', on);
+    calmLabel();
+    $('#hush').classList.remove('on');
+    applyStill(true);
+  });
+  LOW_MQ.addEventListener('change', () => applyStill(false));
+  RM_MQ.addEventListener('change', () => applyStill(false));
   new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(hero);
   kick();
 
@@ -182,7 +218,7 @@ const CONFIG = {
     ticking = false;
     const vh = innerHeight, y = scrollY;
     const r = words.getBoundingClientRect();
-    const p = RM ? 1 : clamp((vh * .85 - r.top) / (r.height + vh * .35));
+    const p = RM ? 1 : clamp((vh * .85 - r.top) / (r.height * .6 + vh * .25));
     const n = Math.round(p * ws.length);
     if (n !== lastN) { ws.forEach((w, i) => w.classList.toggle('on', i < n)); lastN = n; }
     let best = null, bd = 1e9;
@@ -214,7 +250,7 @@ const CONFIG = {
     const g = k => parts.find(p => p.type === k).value;
     return { iso: `${g('year')}-${g('month')}-${g('day')}`, min: +g('hour') * 60 + +g('minute') };
   }
-  const fmtDur = x => { const h = Math.floor(x / 60), m = x % 60; return (h ? h + ' Std. ' : '') + m + ' Min.'; };
+  const fmtDur = x => { const h = Math.floor(x / 60), m = x % 60; return [h ? h + ' Std.' : '', m ? m + ' Min.' : ''].filter(Boolean).join(' '); };
   const isoPlus = (iso, d) => { const dt = new Date(iso + 'T12:00:00Z'); dt.setUTCDate(dt.getUTCDate() + d); return dt.toISOString().slice(0, 10); };
   const deDate = iso => iso.split('-').reverse().join('.');
   const st = $('#status'), stTxt = $('#stTxt'), stSub = $('#stSub');
@@ -256,8 +292,7 @@ const CONFIG = {
     dz: 'Ein Doppelzimmer ist für höchstens 2 Personen. Für 3 oder 4 Personen passt das Familienzimmer.',
     name: 'Bitte geben Sie Ihren Namen an.',
     kontakt: 'Bitte geben Sie eine E-Mail-Adresse oder Telefonnummer an, damit wir antworten können.',
-    kontaktBad: 'Das sieht noch nicht nach einer E-Mail-Adresse oder Telefonnummer aus. Bitte prüfen Sie die Angabe.',
-    ds: 'Bitte bestätigen Sie, dass wir Ihre Angaben für die Anfrage verwenden dürfen.'
+    kontaktBad: 'Das sieht noch nicht nach einer E-Mail-Adresse oder Telefonnummer aus. Bitte prüfen Sie die Angabe.'
   };
   function setErr(inputId, errId, msg) {
     const input = F(inputId), box = input.closest('.f, .check'), err = F(errId);
@@ -271,11 +306,12 @@ const CONFIG = {
     const res = [];
     res.push(setErr('an', 'err-an', !an ? MSG.an : (an < berlinNow().iso ? MSG.past : '')));
     res.push(setErr('ab', 'err-ab', !ab ? MSG.ab : (an && ab <= an ? MSG.order : '')));
-    res.push(setErr('zi', 'err-zi', F('zi').value === 'Doppelzimmer' && +F('pe').value > 2 ? MSG.dz : ''));
+    const dzBad = F('zi').value === 'Doppelzimmer' && +F('pe').value > 2;
+    res.push(setErr('zi', 'err-zi', dzBad ? MSG.dz : ''));
+    F('pe').setAttribute('aria-invalid', dzBad ? 'true' : 'false'); F('pe').closest('.f').classList.toggle('bad', dzBad);
     res.push(setErr('name', 'err-name', F('name').value.trim() ? '' : MSG.name));
     const mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(k), telOk = /^\+?[\d\s/()-]{6,}$/.test(k) && k.replace(/\D/g, '').length >= 6;
     res.push(setErr('kontakt', 'err-kontakt', !k ? MSG.kontakt : (mailOk || telOk ? '' : MSG.kontaktBad)));
-    res.push(setErr('datenschutz', 'err-ds', F('datenschutz').checked ? '' : MSG.ds));
     return res;
   }
   // Nach dem ersten Absenden: Fehler live nachführen
@@ -289,7 +325,6 @@ const CONFIG = {
     sum.classList.toggle('on', bad > 1);
     if (bad) {
       const first = $('[aria-invalid="true"]', form);
-      if (bad > 1) sum.focus({ preventScroll: true });
       first && first.focus();
       return;
     }
@@ -305,6 +340,29 @@ const CONFIG = {
     form.hidden = true; thanks.hidden = false;
     requestAnimationFrame(() => thanks.focus());
   });
+  // „Weitere Anfrage stellen“: Formular leeren und wieder zeigen
+  $('#again').addEventListener('click', () => {
+    form.reset(); tried = false; sum.classList.remove('on');
+    $$('.bad', form).forEach(b => b.classList.remove('bad'));
+    $$('[aria-invalid]', form).forEach(i => i.setAttribute('aria-invalid', 'false'));
+    thanks.hidden = true; form.hidden = false; F('an').focus();
+  });
+
+  /* ================================================================
+     Handy-Menü
+     ================================================================ */
+  const menuBtn = $('#menuBtn'), menuLbl = $('#menuLbl'), panel = $('#mpanel');
+  function menu(open, focusBack) {
+    panel.classList.toggle('open', open);
+    nav.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuLbl.textContent = open ? 'Schließen' : 'Menü';
+    if (open) $('a', panel).focus(); else if (focusBack) menuBtn.focus();
+  }
+  menuBtn.addEventListener('click', () => menu(!panel.classList.contains('open')));
+  $$('a', panel).forEach(a => a.addEventListener('click', () => menu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) menu(false, true); });
+  addEventListener('resize', () => { if (innerWidth > 820 && panel.classList.contains('open')) menu(false); });
 
   /* ================================================================
      Ruhiger Cursor (nur Maus): träger Ring, über Links ein Rapsschimmer
@@ -331,7 +389,7 @@ const CONFIG = {
   function wake() {
     clearTimeout(idleT); hush.classList.remove('on'); idleCalm = 0;
     idleT = setTimeout(() => {
-      if (!RM && (!shown || Math.random() < .5)) { hush.classList.add('on'); shown = true; }
+      if (!RM && !nav.classList.contains('menu-open') && (!shown || Math.random() < .5)) { hush.classList.add('on'); shown = true; }
       idleCalm = 1; kick();
     }, 6000);
   }

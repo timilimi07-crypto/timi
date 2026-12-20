@@ -9,3 +9,5 @@
 - 2026-12-20: 04-seo.md fertig (Keywords, Title/Meta, H-Struktur, JSON-LD ohne Rating/Sterne/Telefon, OG, Entfernungsklärung).
 - 2026-12-20: 04-texte.md fertig (alle Abschnitte des Prototyps, Formular-/Fehler-/Danke-Texte, Live-Status, Alt-Texte, Impressum-/Datenschutz-Gerüst). Offenes in brauche-vom-kunden.md.
 - 2026-12-20: Website gebaut (website/, 05-website.md). Tester + Speed + Rechts-Check laufen.
+- 2026-12-20: 06-speed-barrierefreiheit.md fertig (Lighthouse Handy 98/Desktop 100, axe 0 Verstöße; Fixes: Live-Status aria-live, Pause-Knopf, Hero-Canvas Handy, Kontrast „Das Haus“). Kein Code geändert.
+- 2026-12-20: 06-test/06-speed/06-recht fertig; Fix-Runde 1 umgesetzt. Nachtest + Angebot gestartet.

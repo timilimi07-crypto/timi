@@ -67,6 +67,10 @@
 <!-- Absichtlich ohne telephone, email, image, logo, numberOfRooms, priceRange, starRating, aggregateRating (siehe 04-seo.md, Abschnitt 7). -->
 
 <link rel="stylesheet" href="css/style.css">
+<script>
+/* Hero-Schrift vorladen – nur auf einem Webserver (beim Doppelklick über file:// würde der Preload die Schrift blockieren) */
+if (location.protocol.indexOf('http') === 0) { var pl = document.createElement('link'); pl.rel = 'preload'; pl.as = 'font'; pl.type = 'font/woff2'; pl.crossOrigin = 'anonymous'; pl.href = 'fonts/cormorant-garamond-latin-300-normal.woff2'; document.head.appendChild(pl); }
+</script>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -82,11 +86,24 @@
       <li class="d"><a href="#zimmer">Zimmer</a></li>
       <li class="d"><a href="#fruehstueck">Frühstück</a></li>
       <li class="d"><a href="#lage">Lage</a></li>
-      <li class="only-m"><a class="btn btn--ghost" href="tel:+493820414310" aria-label="Anrufen: 038204 14310">Anrufen</a></li>
+      <li class="only-m"><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mpanel"><i aria-hidden="true"></i><span id="menuLbl">Menü</span></button></li>
       <li><a class="btn btn--solid" href="#anfrage"><span class="dot" aria-hidden="true"></span>Anfragen</a></li>
     </ul>
   </nav>
 </header>
+<nav class="mpanel" id="mpanel" aria-label="Menü">
+  <ul>
+    <li><a href="#zimmer"><small aria-hidden="true">03</small>Zimmer</a></li>
+    <li><a href="#fruehstueck"><small aria-hidden="true">04</small>Frühstück</a></li>
+    <li><a href="#garten"><small aria-hidden="true">05</small>Garten</a></li>
+    <li><a href="#lage"><small aria-hidden="true">06</small>Lage</a></li>
+    <li><a href="#anfrage"><small aria-hidden="true">07</small>Anfragen</a></li>
+  </ul>
+  <div class="mp-ctas">
+    <a class="btn btn--solid" href="tel:+493820414310" aria-label="Anrufen: 038204 14310"><span class="dot" aria-hidden="true"></span>Anrufen</a>
+    <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte+Schulstra%C3%9Fe+36a,+18184+Broderstorf" target="_blank" rel="noopener">Route planen<span class="sr"> (öffnet Google Maps in neuem Tab)</span></a>
+  </div>
+</nav>
 
 <main id="top">
 <!-- ================= HERO · Signature „Die Linie wird still“ ================= -->
@@ -109,13 +126,15 @@
     </div>
 
     <div class="phrases">
-      <p class="phrase ph-a"><span class="l"><span>Die Stadt</span></span><span class="l"><span>ist <em>laut.</em></span></span></p>
-      <p class="phrase ph-b"><span class="l"><span>Sechs Kilometer</span></span><span class="l"><span><span class="ll">Luftlinie</span> <em>weiter …</em></span></span></p>
+      <p class="sr">Die Stadt ist laut. Sechs Kilometer Luftlinie weiter: Stille.</p>
+      <p class="phrase ph-a" aria-hidden="true"><span class="l"><span>Die Stadt</span></span><span class="l"><span>ist <em>laut.</em></span></span></p>
+      <p class="phrase ph-b" aria-hidden="true"><span class="l"><span>Sechs Kilometer</span></span><span class="l"><span><span class="ll">Luftlinie</span> <em>weiter …</em></span></span></p>
       <p class="phrase ph-c" aria-hidden="true"><span class="l"><span>Stil<em>l</em>.</span></span></p>
     </div>
     <div class="halo" id="halo" aria-hidden="true"></div>
     <div class="sunmask" aria-hidden="true"><div class="sun" id="sun"></div></div>
 
+    <button class="calm-btn" id="calm" type="button" aria-pressed="false" aria-label="Bewegung anhalten"><i aria-hidden="true"></i><span id="calmLbl">Bewegung anhalten</span></button>
     <div class="hint" id="hint" aria-hidden="true">Scrollen – und leiser werden<i></i></div>
     <div class="hero-cta" id="heroCta">
       <a class="btn btn--solid" href="#anfrage"><span class="dot" aria-hidden="true"></span>Zimmer anfragen</a>
@@ -160,7 +179,7 @@
       <div class="origin fade">
         <p class="small">Die Note stammt von Booking.com. Die Lobpunkte sind unsere Zusammenfassung der Gästebewertungen, keine wörtlichen Zitate.</p>
         <span class="fehlt"><b>Prüfen</b> Satz zur Prüfung durch Booking, z. B. „Bei Booking.com können nur Gäste bewerten, die dort gebucht und übernachtet haben.“ – vor Livegang gegenprüfen</span>
-        <p><span class="tl" aria-disabled="true">Bewertungen auf Booking.com ansehen <span class="arr" aria-hidden="true">→</span></span> <span class="fehlt"><b>Fehlt</b> Booking-Link ohne Partnerkennung</span></p>
+        <p><span class="tl is-off">Bewertungen auf Booking.com ansehen</span> <span class="fehlt"><b>Fehlt</b> Booking-Link ohne Partnerkennung</span></p>
       </div>
       <!-- Platz für Gästezitate: [FEHLT: wörtliche Gästestimmen mit Quelle und Freigabe] – bis dahin ausgeblendet. -->
     </div>
@@ -237,6 +256,7 @@
 
 <!-- ================= 05 Garten ================= -->
 <section class="sec wrap garden" id="garten" aria-labelledby="t-garten">
+  <div class="sec-head"><span class="kicker"><b>05</b> — Garten</span><span class="kicker">Pastow · Mecklenburg</span></div>
   <div class="garden-frame"><figure class="ph" aria-hidden="true"><div class="ph-in"></div><figcaption class="ph-label"><b>Garten &amp; Terrasse</b><span class="ph-tag">Foto folgt</span></figcaption></figure></div>
   <div class="garden-cap rv">
     <h2 id="t-garten"><span class="kicker">Garten &amp; Terrasse</span><span class="m"><span>Hier hört man</span></span><span class="m"><span>den <em>Morgen.</em></span></span></h2>
@@ -281,9 +301,9 @@
   <div class="arrive">
     <div class="contact rv">
       <h2 id="t-an"><span class="kicker">Zimmer direkt anfragen</span><span class="m"><span>Kommen Sie</span></span><span class="m"><span><em>zur Ruhe.</em></span></span></h2>
-      <div class="status fade closed" id="status" aria-live="polite"><span class="pulse" aria-hidden="true"></span><div><strong id="stTxt">Check-in täglich 14–18 Uhr</strong><small id="stSub">Bitte Ankunftszeit vorher mitteilen</small></div></div>
+      <div class="status fade closed" id="status"><span class="pulse" aria-hidden="true"></span><div><strong id="stTxt">Check-in täglich 14–18 Uhr</strong><small id="stSub">Bitte Ankunftszeit vorher mitteilen</small></div></div>
       <dl class="fade">
-        <dt>Telefon</dt><dd><a href="tel:+493820414310">038204 14310</a> <span class="fehlt"><b>Prüfen</b> Nummer nur aus Fremdportal</span></dd>
+        <dt>Telefon</dt><dd><a class="tel" href="tel:+493820414310">038204 14310</a> <span class="fehlt"><b>Prüfen</b> Nummer nur aus Fremdportal</span></dd>
         <dt>E-Mail</dt><dd><span class="fehlt"><b>Fehlt</b> E-Mail-Adresse</span></dd>
         <dt>Check-in</dt><dd>14:00 – 18:00 Uhr · bitte Ankunftszeit vorher mitteilen</dd>
         <dt>Check-out</dt><dd>bis 11:00 Uhr</dd>
@@ -302,21 +322,16 @@
         <div class="f"><label for="an">Anreise</label><input type="date" id="an" name="an" required aria-describedby="err-an"><p class="err" id="err-an"></p></div>
         <div class="f"><label for="ab">Abreise</label><input type="date" id="ab" name="ab" required aria-describedby="err-ab"><p class="err" id="err-ab"></p></div>
         <div class="f"><label for="zi">Zimmer</label><select id="zi" name="zi" required aria-describedby="err-zi"><option>Doppelzimmer</option><option>Familienzimmer</option></select><p class="err" id="err-zi"></p></div>
-        <div class="f"><label for="pe">Gäste</label><select id="pe" name="pe" required><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <div class="f"><label for="pe">Gäste</label><select id="pe" name="pe" required aria-describedby="err-zi"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
         <div class="f full"><label for="fr">Frühstück <span class="opt">(optional)</span></label><select id="fr" name="fr"><option>Mit Frühstück</option><option>Ohne Frühstück</option><option selected>Weiß ich noch nicht</option></select></div>
         <div class="f full"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Vor- und Nachname" required aria-describedby="err-name"><p class="err" id="err-name"></p></div>
         <div class="f full"><label for="kontakt">E-Mail oder Telefon</label><input type="text" id="kontakt" name="kontakt" autocomplete="email" placeholder="So erreichen wir Sie" required aria-describedby="err-kontakt"><p class="err" id="err-kontakt"></p></div>
         <div class="f full"><label for="nachricht">Nachricht <span class="opt">(optional)</span></label><textarea id="nachricht" name="nachricht" rows="2" placeholder="z. B. ungefähre Ankunftszeit"></textarea></div>
-        <div class="check" id="f-ds">
-          <input type="checkbox" id="datenschutz" name="datenschutz" required aria-describedby="err-ds">
-          <label for="datenschutz">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
-          <p class="err" id="err-ds"></p>
-        </div>
+        <p class="consent" id="f-ds">Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung<span class="sr"> (öffnet in neuem Tab)</span></a>.</p>
         <button class="btn btn--solid send" type="submit"><span class="dot" aria-hidden="true"></span>Unverbindlich anfragen</button>
         <div class="note-s">
           <p>Ohne Portal, direkt beim Gastgeber. Die Anfrage ist noch keine Buchung – wir melden uns mit einem Angebot.</p>
           <span class="fehlt"><b>Fehlt</b> Vorteil bei Direktbuchung? Nur nennen, wenn es ihn gibt</span>
-          <span class="fehlt"><b>Prüfen</b> Einwilligungstext mit Rechtstexten abstimmen</span>
         </div>
       </form>
 
@@ -324,6 +339,7 @@
         <h3>Vielen Dank für Ihre Anfrage!</h3>
         <p>Wir haben sie erhalten und melden uns bei Ihnen. Bis dahin ist noch nichts gebucht.</p>
         <span class="fehlt"><b>Fehlt</b> Antwortzeit hinter „melden uns bei Ihnen“, z. B. „in der Regel innerhalb eines Tages“ – nur wenn der Gastgeber das zusagt</span>
+        <p class="fehlt-row"><button class="btn btn--ghost again" id="again" type="button">Weitere Anfrage stellen</button></p>
         <a class="tl" href="#top">Zurück zum Seitenanfang <span class="arr" aria-hidden="true">↑</span></a>
         <p class="demo" id="demoNote">Demo-Hinweis: Es wurde nichts gesendet und nichts gespeichert. Das Formular wird an die E-Mail-Adresse des Gastgebers angebunden, sobald sie feststeht.</p>
       </div>
@@ -335,7 +351,7 @@
 <footer class="wrap">
   <div class="giant" id="giant" aria-hidden="true">Pastow<span class="gs"><i></i></span></div>
   <div class="foot-row">
-    <p>Hotel-Pension Pastow · Alte Schulstraße 36a · 18184 Broderstorf (OT Pastow) · Telefon <a href="tel:+493820414310">038204 14310</a> <span class="fehlt"><b>Prüfen</b></span></p>
+    <p>Hotel-Pension Pastow · Alte Schulstraße 36a · 18184 Broderstorf (OT Pastow) · Telefon <a class="tel" href="tel:+493820414310">038204 14310</a> <span class="fehlt"><b>Prüfen</b></span></p>
     <p class="foot-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
   </div>
   <p class="foot-draft">Entwurf · Farben, Schriften und Wortmarke sind ein Vorschlag und noch nicht mit dem Gastgeber abgestimmt.</p>
