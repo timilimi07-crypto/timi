@@ -83,7 +83,7 @@ Stand: 2026-12-20 · von: Rechercheur
 | Land gut Hotel Hermann | Albertsdorf, Bentwisch | 8,4 | 767 | 282 € | Restaurant, Pool, Sauna – höheres Segment |
 | Pension Küstenkind | Bentwisch | – | – | 125 € | neu/kleiner, Gemeinschaftsküche |
 
-**Argument für den Vertrieb:** Die Hotel-Pension Pastow hat mit **8,9 die beste Booking-Note** aller Häuser in diesem Umkreis (ca. 6 km) – besser als Kette und Wellnesshotel (Trihotel 8,4) –, wird aber online nur über Portale und eine Portal-Unterseite gefunden. Die Website-Auftritte der Konkurrenten habe ich nicht geprüft (nicht abrufbar).
+**Argument für den Vertrieb:** Die Hotel-Pension Pastow hat mit **8,9 die beste Booking-Note** aller Häuser in diesem Umkreis (ca. 6 km) – besser als Kette und Wellnesshotel (z. B. Land gut Hotel Hermann 8,4) –, wird aber online nur über Portale und eine Portal-Unterseite gefunden. Die Website-Auftritte der Konkurrenten habe ich nicht geprüft (nicht abrufbar).
 
 ### 7. Was das Unternehmen wirklich braucht (Einschätzung mit Belegen)
 1. **Direktbuchungen statt Provision:** Fast die gesamte Sichtbarkeit läuft über Portale (über 10 Portaleinträge gefunden, keine eigene Domain). Jede Booking-Buchung kostet Provision. → Website mit klaren Zimmern, „Direkt anfragen“-Button, Telefon und Hinweis auf Vorteile bei Direktbuchung (nur wenn der Inhaber so etwas anbietet).
