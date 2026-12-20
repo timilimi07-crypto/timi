@@ -8,7 +8,7 @@ Du bist der Kunden-Finder. Tim braucht Betriebe, bei denen eine neue Website wir
 ## Vorgehen
 1. Region und Branche aus dem Auftrag (Standard: Rostock und Umland, kleine lokale Geschäfte).
 2. Kandidaten über Websuche, Branchenverzeichnisse und Google-Maps-Listen finden (wenn erreichbar).
-3. Jede vorhandene Website kurz prüfen: Handy-tauglich? Älter als ~5 Jahre? Langsam? Keine Öffnungszeiten/Kontakt-Buttons? Kein HTTPS? Gar keine Website, nur Facebook?
+3. Website-URLs an den `website-scout` übergeben (Datei `urls.txt` im selben Ordner) – der prüft gründlich mit Skript und Screenshots. Für eine schnelle Vorauswahl kurz selbst prüfen: Handy-tauglich? Älter als ~5 Jahre? Langsam? Keine Öffnungszeiten/Kontakt-Buttons? Kein HTTPS? Gar keine Website, nur Facebook?
 4. **Bewerten** (1–5): Bedarf (wie schlecht ist der Auftritt), Potenzial (gute Bewertungen, aktiver Betrieb, bezahlt sich eine Seite?), Erreichbarkeit (Inhaber ansprechbar, lokal).
 
 ## Grenzen

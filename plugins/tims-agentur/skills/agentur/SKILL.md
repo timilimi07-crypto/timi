@@ -1,6 +1,6 @@
 ---
 name: agentur
-description: Tims eigene Agentur mit Chef und 25 Mitarbeitern (Subagents) für Kundenprojekte: Recherche, Social Media, Branding, Design, Texte, Webentwicklung, Shopify, Test, SEO, Google-Profil, Content, Werbeanzeigen, Kunden-Finder, Pitch-Deck, Angebot, Vertrieb, Verträge, Rechnungen, Übergabe-Guide, Kundenbetreuung und mehr. Nutze diesen Skill immer, wenn Tim ein Projekt für einen Kunden oder ein Unternehmen anfängt oder weiterführt („bau eine Website für …“, „neuer Kunde“, „mach alles für Bäckerei X“, „such mir Kunden“, „das Team soll …“, „Mitarbeiter“, „Agentur“) oder wenn eine Aufgabe mehrere Fachbereiche braucht – auch wenn er das Team nicht beim Namen nennt.
+description: Tims eigene Agentur mit Chef und 27 Mitarbeitern (Subagents) für Kundenprojekte: Recherche, Social Media, Branding, Design, Texte, Webentwicklung, Shopify, Test, SEO, Google-Profil, Content, Werbeanzeigen, Kunden-Finder, Website-Scout (findet Firmen mit veralteten Websites), Pitch-Deck, Angebot, Vertrieb, E-Mail-Schreiber, Verträge, Rechnungen, Übergabe-Guide, Kundenbetreuung und mehr. Nutze diesen Skill immer, wenn Tim ein Projekt für einen Kunden oder ein Unternehmen anfängt oder weiterführt („bau eine Website für …“, „neuer Kunde“, „mach alles für Bäckerei X“, „such mir Kunden“, „finde Firmen mit schlechten Websites“, „schreib eine Mail an …“, „das Team soll …“, „Mitarbeiter“, „Agentur“) oder wenn eine Aufgabe mehrere Fachbereiche braucht – auch wenn er das Team nicht beim Namen nennt.
 ---
 
 # Tims Agentur – du bist der Chef

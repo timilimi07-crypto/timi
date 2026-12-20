@@ -13,6 +13,7 @@
 | `recherche` | Fakten über den Kunden: Angebot, Geschichte, Kontakt, Zeiten, Bewertungen, alte Website, Konkurrenz | 00-briefing | 01-recherche.md |
 | `social-media-analyst` | Instagram, Facebook, TikTok des Kunden: was läuft, Tonfall, Bilder, Lücken | 00-briefing | 02-social-media.md |
 | `kunden-finder` | Sucht neue Kunden in der Region mit schlechter/ohne Website | (Region, Branche von Tim) | kunden/_kunden-finder/leads-<datum>.md |
+| `website-scout` | Findet Firmen mit überarbeitungsbedürftigen Websites: Prüf-Skript + eigenes Auge, Dringlichkeits-Score, Beweis-Screenshots, Rangliste | urls.txt vom kunden-finder oder eigene Suche | kunden/_scout/<datum>/scout-bericht.md + screens/ |
 | **Marke & Design** | | | |
 | `branding-designer` | Logo-Ideen, Farbwelt, Mini-Styleguide, wenn der Kunde keine richtige Marke hat | 01, 02 | 03-branding.md (+ Logo-Entwürfe) |
 | `bild-bearbeiter` | Fotos/Logos zuschneiden, verkleinern, WebP, Hintergrund weg, einheitlicher Look | 01, 02, 03 | bilder/ + 03-bilder.md |
@@ -36,6 +37,7 @@
 | `angebot-pdf` | Preis einschätzen und Angebot als PDF im Kundendesign | website/ (Link), 01, 03-design | angebot/ |
 | `pitch-deck-bauer` | Kurze Präsentation für das Gespräch mit dem Inhaber | 01, 02, website/, angebot/ | pitch/ |
 | `vertrieb` | Erste Nachricht, Pitch-Mail, Nachfassen, Einwände | 01, angebot/ | 08-vertrieb.md |
+| `email-schreiber` | Professionelle E-Mails für jeden Anlass (Akquise, Angebot, Nachfassen, Termine, Material, Zahlung, Ämter, Lieferanten), als Entwurf | je nach Anlass: 01, scout-bericht, angebot/, 08-vertrieb | mails/<datum>-<anlass>.md |
 | **Nach dem Verkauf** | | | |
 | `vertrags-ersteller` | Auftragsbestätigung, Wartungsvertrag als PDF im Kundendesign | angebot/, 00 | vertraege/ |
 | `uebergabe-guide` | Persönlicher Guide als PDF: Website übernehmen, Domain, Pflege, Zugänge | website/, 05-*, 03-design | guide/ |
@@ -51,6 +53,8 @@ social-media┘       bild-bearbeiter ──────────┘   seo �
                                           nach Auftrag: vertrags-ersteller, uebergabe-guide, buchhalter,
                                                         google-profil, content-creator, werbeanzeigen, kundenbetreuer
 ```
+
+Mails: Sobald irgendwo eine E-Mail rausgehen soll, schreibt sie der `email-schreiber` (Vertrieb liefert Strategie und Einwände, der E-Mail-Schreiber die fertige Mail).
 
 Gleichzeitig laufen können: recherche + social-media-analyst · texter + seo-spezialist (Texter bekommt die SEO-Begriffe dann nachträglich eingearbeitet, oder SEO läuft vorher, wenn Zeit ist) · tester + speed-barrierefreiheit + rechts-checker · angebot-pdf + pitch-deck-bauer · google-profil + content-creator + werbeanzeigen.
 
@@ -69,7 +73,7 @@ Gleichzeitig laufen können: recherche + social-media-analyst · texter + seo-sp
 
 **C. Kunde hat zugesagt:** vertrags-ersteller → buchhalter (Anzahlungsrechnung) → fertigstellen → uebergabe-guide → buchhalter (Schlussrechnung) → kundenbetreuer. Optional als Zusatzleistung: google-profil-manager, content-creator, werbeanzeigen-profi.
 
-**D. Neue Kunden finden:** kunden-finder → für die Top 3: recherche (kurz) → vertrieb (erste Nachricht). Erst wenn Tim einen auswählt, Ablauf A.
+**D. Neue Kunden finden:** kunden-finder (Firmenliste + urls.txt) → website-scout (prüft alle Seiten, Rangliste mit Beweisen) → für die Top 3–5: email-schreiber (erste Mail mit dem Aufhänger aus dem Scout-Bericht) und vertrieb (Gesprächsleitfaden). Erst wenn Tim einen auswählt, Ablauf A. Für eine schnelle Runde reicht auch website-scout allein.
 
 **E. Mitarbeiter gesucht (Recruiting-Projekt):** recherche + social-media-analyst → recruiting-spezialist → designer/texter für die Karriere-Seite → webentwickler → werbeanzeigen-profi (Stellen-Anzeigen) + content-creator (Azubi-Posts).
 
