@@ -56,10 +56,10 @@ section[id]{scroll-margin-top:72px}
 
 /* Hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:0 0 clamp(48px,8vw,96px);overflow:hidden}
-.hero .bg{position:absolute;inset:0;border-radius:0;--c:linear-gradient(180deg,#9cc3cc 0%,#d9e6dc 55%,#b9cf9f 56%,#8fae78 100%)}
-.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,38,.15) 0%,rgba(15,30,38,.25) 40%,rgba(15,30,38,.82) 100%)}
-.hero .bg svg.art{transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.hero.in .bg svg.art{transform:scale(1)}
+.wave-stick .bg{position:absolute;inset:0;border-radius:0;--c:linear-gradient(180deg,#9cc3cc 0%,#d9e6dc 55%,#b9cf9f 56%,#8fae78 100%)}
+.wave-stick .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,38,.15) 0%,rgba(15,30,38,.25) 40%,rgba(15,30,38,.82) 100%)}
+.wave-stick .bg svg.art{transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.wave-stick.in .bg svg.art{transform:scale(1)}
 .hero .wrap{position:relative;width:100%}
 .hero h1{font-size:clamp(40px,7vw,86px);max-width:900px}
 .hero h1 em{font-style:italic;color:var(--honey2)}
@@ -68,7 +68,25 @@ section[id]{scroll-margin-top:72px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .chip{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
 .chip b{color:var(--honey2)}
-.hero>.tag{position:absolute;z-index:2;left:auto;right:var(--gut);bottom:auto;top:90px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
+.htag{position:absolute;z-index:3;left:auto;right:var(--gut);bottom:auto;top:90px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
+
+
+/* Wellen-Bühne */
+.wave{height:250vh;position:relative;background:var(--sea);padding:0}
+@media (max-width:560px){#wsA .chip:nth-child(3){display:none}}
+.wave-stick{position:sticky;top:0;height:100svh;overflow:hidden;color:#fff}
+.wave-stick .bg{position:absolute;inset:0;border-radius:0}
+#sea{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.ws{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;padding-bottom:clamp(56px,9vw,110px);min-height:0;opacity:0;transform:translateY(46px);transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.ws.on{opacity:1;transform:none;pointer-events:auto}
+.ws .wrap{width:100%}
+.ws-c{align-items:center;text-align:center;padding-bottom:0}
+.wh{font-size:clamp(38px,6.4vw,78px)}
+.wp{font-size:clamp(17px,1.8vw,21px);max-width:560px;margin-top:16px;opacity:.9}
+.hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85;transition:opacity .4s}
+.hint span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+.tour-head{padding-top:clamp(40px,6vw,80px)}
 
 /* Text-Reveal */
 .words .w{display:inline-block;opacity:0;transform:translateY(.5em);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -98,7 +116,8 @@ section[id]{scroll-margin-top:72px}
 .tour{padding:0;background:var(--sea);color:#fff}
 .tour-head{padding:clamp(72px,10vw,120px) 0 30px}
 .tour-head .lead{color:rgba(255,255,255,.8)}
-.tour-scroll{height:520vh;position:relative}
+.tour-scroll{height:330vh;position:relative}
+@media (max-width:860px){.tour-scroll{height:290vh}}
 .tour-stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:center;max-width:1180px;margin:0 auto;padding:80px var(--gut) 40px}
 .tour-text{position:relative;min-height:300px}
 .step{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
@@ -237,7 +256,8 @@ footer a{text-decoration:none}
 </header>
 
 <!-- HERO -->
-<section class="hero" id="top">
+<section class="wave" id="top">
+  <div class="wave-stick" id="waveStick">
   <div class="ph bg">
     <svg class="art" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <circle cx="1240" cy="240" r="90" fill="#f8e3b5" opacity=".8"/>
@@ -257,7 +277,9 @@ footer a{text-decoration:none}
       <g fill="#5d7f56"><circle cx="420" cy="600" r="80"/><circle cx="360" cy="630" r="60"/><circle cx="1220" cy="610" r="90"/><circle cx="1300" cy="640" r="60"/></g>
     </svg>
   </div>
-  <span class="tag">Platzhalter – hier kommt ein echtes Foto vom Haus</span>
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <span class="tag htag">Platzhalter – hier kommt ein echtes Foto vom Haus</span>
+  <div class="hero ws on" id="wsA">
   <div class="wrap">
     <h1 class="words" data-words>Ruhig schlafen, <em>gut frühstücken</em> – vor den Toren Rostocks.</h1>
     <p class="rv" style="--d:.5s">Familiäre Hotel-Pension in Pastow mit 15 Zimmern, Familienapartment, Frühstücksbuffet und kostenlosen Parkplätzen.</p>
@@ -271,26 +293,23 @@ footer a{text-decoration:none}
       <span class="chip">Kostenlos parken</span>
     </div>
   </div>
-</section>
-
-<!-- BEWERTUNGEN -->
-<section class="rating">
-  <div class="wrap">
-    <p class="eyebrow rv">Was Gäste sagen</p>
-    <h2 class="rv" style="max-width:700px">Hunderte Gäste. Ein Eindruck: Hier fühlt man sich wohl.</h2>
-    <div class="scores" style="margin-top:36px">
-      <div class="score rv"><div class="n"><span data-count="8.7" data-dec="1">0</span><small>/10</small></div><div class="s">Booking.com</div><div class="c">348 Bewertungen</div></div>
-      <div class="score rv" style="--d:.1s"><div class="n"><span data-count="4.6" data-dec="1">0</span><small>/5</small></div><div class="s">Google</div><div class="c">253 Bewertungen</div></div>
-      <div class="score rv" style="--d:.2s"><div class="n"><span data-count="8.9" data-dec="1">0</span><small>/10</small></div><div class="s">Trip.com</div><div class="c">445 Bewertungen</div></div>
+  </div>
+  <div class="ws" id="wsB">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--honey2)">Ostsee vor der Tür</p>
+      <h2 class="wh">Morgens Frühstück.<br>Mittags Warnemünde.</h2>
+      <p class="wp">Rostocker Innenstadt und Fährterminal in rund 20 Minuten – Strand, Leuchtturm und Hafen gleich dazu.</p>
     </div>
   </div>
-  <div class="marquee" aria-label="Das loben unsere Gäste am häufigsten">
-    <div class="track">
-      <span>Reichhaltiges Frühstück</span><span>Sehr sauber</span><span>Freundliches Team</span><span>Ruhige Lage</span><span>Hausgemachte Marmelade</span><span>Top Preis-Leistung</span>
-      <span>Reichhaltiges Frühstück</span><span>Sehr sauber</span><span>Freundliches Team</span><span>Ruhige Lage</span><span>Hausgemachte Marmelade</span><span>Top Preis-Leistung</span>
+  <div class="ws ws-c" id="wsC">
+    <div class="wrap">
+      <h2 class="wh">Und abends zurück<br>in die Ruhe.</h2>
+      <p class="wp" style="margin:16px auto 26px">Kein Trubel, kein Lärm – nur ein gemütliches Zimmer und morgen früh das Buffet.</p>
+      <a href="#rundgang" class="btn btn-main">Einmal durchs Haus ↓</a>
     </div>
   </div>
-  <p class="note">Das loben Gäste am häufigsten. <span class="todo">Später: echte Zitate aus Google-Bewertungen</span></p>
+  <div class="hint" id="hint">Scrollen <span>↓</span></div>
+  </div>
 </section>
 
 <!-- RUNDGANG -->
@@ -321,6 +340,26 @@ footer a{text-decoration:none}
       </div>
     </div>
   </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section class="rating">
+  <div class="wrap">
+    <p class="eyebrow rv">Was Gäste sagen</p>
+    <h2 class="rv" style="max-width:700px">Hunderte Gäste. Ein Eindruck: Hier fühlt man sich wohl.</h2>
+    <div class="scores" style="margin-top:36px">
+      <div class="score rv"><div class="n"><span data-count="8.7" data-dec="1">0</span><small>/10</small></div><div class="s">Booking.com</div><div class="c">348 Bewertungen</div></div>
+      <div class="score rv" style="--d:.1s"><div class="n"><span data-count="4.6" data-dec="1">0</span><small>/5</small></div><div class="s">Google</div><div class="c">253 Bewertungen</div></div>
+      <div class="score rv" style="--d:.2s"><div class="n"><span data-count="8.9" data-dec="1">0</span><small>/10</small></div><div class="s">Trip.com</div><div class="c">445 Bewertungen</div></div>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Das loben unsere Gäste am häufigsten">
+    <div class="track">
+      <span>Reichhaltiges Frühstück</span><span>Sehr sauber</span><span>Freundliches Team</span><span>Ruhige Lage</span><span>Hausgemachte Marmelade</span><span>Top Preis-Leistung</span>
+      <span>Reichhaltiges Frühstück</span><span>Sehr sauber</span><span>Freundliches Team</span><span>Ruhige Lage</span><span>Hausgemachte Marmelade</span><span>Top Preis-Leistung</span>
+    </div>
+  </div>
+  <p class="note">Das loben Gäste am häufigsten. <span class="todo">Später: echte Zitate aus Google-Bewertungen</span></p>
 </section>
 
 <!-- ZIMMER -->
@@ -517,7 +556,71 @@ footer a{text-decoration:none}
   });
 
   // Hero direkt starten
-  requestAnimationFrame(function(){setTimeout(function(){document.querySelector('.hero').classList.add('in');document.querySelectorAll('.hero .rv').forEach(function(e){e.classList.add('in')})},80)});
+  requestAnimationFrame(function(){setTimeout(function(){document.getElementById('waveStick').classList.add('in');document.querySelectorAll('#wsA .rv').forEach(function(e){e.classList.add('in')})},80)});
+
+
+  // Wellen: Wasser steigt beim Scrollen, jede Stufe bringt etwas Neues
+  (function(){
+    var sec=document.getElementById('top'),cv=document.getElementById('sea'),ctx=cv.getContext('2d'),
+        A=document.getElementById('wsA'),B=document.getElementById('wsB'),C=document.getElementById('wsC'),hint=document.getElementById('hint'),art=document.querySelector('.wave-stick .bg svg.art');
+    var W,H,dpr,lvl=.16,p=0,vis=true,t0=performance.now();
+    function size(){dpr=Math.min(devicePixelRatio||1,1.5);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+    var K=[[0,.16],[.2,.16],[.36,.58],[.58,.58],[.76,1.15],[1,1.15]];
+    function target(p){for(var i=1;i<K.length;i++){if(p<=K[i][0]){var a=K[i-1],b=K[i],q=(p-a[0])/(b[0]-a[0]||1);q=q*q*(3-2*q);return a[1]+(b[1]-a[1])*q}}return K[K.length-1][1]}
+    var layers=[{c:'#8fc1cd',a:13,f:.011,s:.7,o:-30},{c:'#3f7f8f',a:16,f:.007,s:-.9,o:-10},{c:'#1f4f5e',a:11,f:.014,s:1.25,o:8}];
+    function wy(L,x,t,base){return base+L.o+L.a*Math.sin(x*L.f+t*L.s+p*6)+L.a*.45*Math.sin(x*L.f*2.3-t*L.s*1.3)}
+    function clamp(v){return v<0?0:v>1?1:v}
+    function lighthouse(x,y,k,al){
+      ctx.save();ctx.globalAlpha=al;ctx.translate(x,y);ctx.scale(k,k);
+      ctx.fillStyle='#fbf6ec';ctx.beginPath();ctx.moveTo(-16,0);ctx.lineTo(-10,-120);ctx.lineTo(10,-120);ctx.lineTo(16,0);ctx.fill();
+      ctx.fillStyle='#b83a3a';[-30,-70].forEach(function(b){ctx.fillRect(-15+(-b)*.05,b-14,30-(-b)*.1,12)});
+      ctx.fillStyle='#24363d';ctx.fillRect(-15,-128,30,8);ctx.fillRect(-9,-150,18,22);
+      ctx.fillStyle='#ffe7a3';ctx.fillRect(-6,-146,12,14);
+      ctx.beginPath();ctx.moveTo(-12,-150);ctx.lineTo(0,-162);ctx.lineTo(12,-150);ctx.fillStyle='#24363d';ctx.fill();
+      var g=ctx.createLinearGradient(0,-140,260,-140);g.addColorStop(0,'rgba(255,231,163,.55)');g.addColorStop(1,'rgba(255,231,163,0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(6,-140);ctx.lineTo(260,-175+Math.sin(performance.now()/900)*14);ctx.lineTo(260,-105+Math.sin(performance.now()/900)*14);ctx.fill();
+      ctx.restore();
+    }
+    function ferry(x,y,k,al){
+      ctx.save();ctx.globalAlpha=al;ctx.translate(x,y);ctx.scale(k,k);
+      ctx.fillStyle='#fbf6ec';ctx.beginPath();ctx.moveTo(-120,-4);ctx.lineTo(120,-4);ctx.lineTo(100,18);ctx.lineTo(-108,18);ctx.fill();
+      ctx.fillStyle='#1f4f5e';ctx.fillRect(-110,6,215,5);
+      ctx.fillStyle='#fbf6ec';ctx.fillRect(-80,-30,150,26);ctx.fillRect(-50,-48,90,18);
+      ctx.fillStyle='#24363d';for(var i=-70;i<60;i+=18)ctx.fillRect(i,-24,10,7);
+      ctx.fillStyle='#b83a3a';ctx.fillRect(10,-68,16,20);
+      ctx.restore();
+    }
+    function draw(now){
+      if(!vis){requestAnimationFrame(draw);return}
+      var t=(now-t0)/1000;lvl+=(target(p)-lvl)*.07;
+      ctx.clearRect(0,0,W,H);
+      var base=H-lvl*H,k=Math.max(.55,Math.min(1.1,W/1100));
+      for(var li=0;li<layers.length;li++){
+        var L=layers[li];
+        if(li===1){
+          var aB=clamp((p-.24)/.1)*clamp((.74-p)/.1);
+          if(aB>0){
+            var yb=wy(layers[0],W*.8,t,base);lighthouse(W*.8,yb+4,k,aB);
+            var fx=W*(1.15-clamp((p-.26)/.44)*1.35);ferry(fx,wy(layers[0],fx,t,base)-2,k*.8,aB);
+          }
+        }
+        ctx.fillStyle=L.c;ctx.beginPath();ctx.moveTo(0,H);
+        for(var x=0;x<=W+8;x+=8)ctx.lineTo(x,wy(L,x,t,base));
+        ctx.lineTo(W,H);ctx.closePath();ctx.fill();
+        if(li===2){ctx.strokeStyle='rgba(255,255,255,.35)';ctx.lineWidth=2;ctx.beginPath();for(var x2=0;x2<=W+8;x2+=8){var y2=wy(L,x2,t,base);x2?ctx.lineTo(x2,y2):ctx.moveTo(x2,y2)}ctx.stroke()}
+      }
+      requestAnimationFrame(draw);
+    }
+    function onS(){
+      var r=sec.getBoundingClientRect(),tot=sec.offsetHeight-innerHeight;
+      p=Math.min(Math.max(-r.top/tot,0),1);
+      A.classList.toggle('on',p<.26);B.classList.toggle('on',p>=.3&&p<.66);C.classList.toggle('on',p>=.72);
+      hint.style.opacity=p>.05?0:.85;
+      art.style.opacity=1-clamp((p-.18)/.14);
+      vis=r.bottom>0;
+    }
+    size();onS();addEventListener('resize',function(){size();onS()});addEventListener('scroll',onS,{passive:true});requestAnimationFrame(draw);
+  })();
 
   // Einblenden beim Scrollen
   var io=new IntersectionObserver(function(es){
