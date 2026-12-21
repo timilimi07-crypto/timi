@@ -15,3 +15,4 @@
 - 2026-12-20: 08-vertrieb.md fertig (Entwürfe, Erstkontakt empfohlen ab 12.01.2027). Projektstand Demo abgeschlossen.
 - 2026-12-20: Angebot auf 12.01.2027 / gültig bis 12.02.2027 neu erzeugt. Netlify-Token abgelehnt → Tim lädt pastow-demo-netlify.zip per Netlify Drop hoch.
 - 2026-12-20: Hero umgebaut (Gegensatz in einem Bild), Angebot-Vorschaubild + Zip neu.
+- 2026-12-21: Bug bei Tim (Chrome 1905px): Hero-Linie als 'Strichcode' – Canvas wurde vor dem Layout vermessen und gestreckt. Fix: ResizeObserver + fonts.ready in js/main.js. Zip muss neu gebaut werden.

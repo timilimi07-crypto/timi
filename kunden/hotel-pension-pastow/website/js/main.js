@@ -50,6 +50,7 @@ const CONFIG = {
 
   function size() {
     const w = cv.clientWidth, h = cv.clientHeight;
+    if (w < 2 || h < 2) return;          // noch nicht layoutet
     if (Math.abs(w - W) < 1 && Math.abs(h - H) < 1) return;
     W = w; H = h; cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ly = H * (parseFloat(getComputedStyle(hzEl).getPropertyValue('--ly')) || 64) / 100;   // Linienhöhe kommt aus dem CSS
@@ -98,6 +99,9 @@ const CONFIG = {
   function kick() { if (!running && !RM) { running = true; last = performance.now(); requestAnimationFrame(frame); } }
 
   size();
+  // Größe des Canvas kann sich nach dem Laden ändern (Schriften, eingebettete Vorschau, Leisten) – sonst wird die Zeichnung verzerrt
+  if ('ResizeObserver' in window) new ResizeObserver(() => { size(); kick(); }).observe(cv);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { size(); kick(); });
   if (RM) { hzEl.classList.add('on'); draw(); }
   let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => { size(); kick(); }, 120); });
   ['scroll', 'touchstart', 'wheel', 'keydown', 'mousemove'].forEach(ev => addEventListener(ev, () => { lastInput = performance.now(); kick(); }, { passive: true }));
