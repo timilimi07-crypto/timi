@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café Mokka – pflanzlicher Mittagstisch, Kuchen, Events &amp; Catering im Beginenhof Rostock</title>
+<meta name="description" content="Café Mokka im Beginenhof, Südstadt Rostock: wöchentlich wechselnder pflanzlicher Mittagstisch, Kaffee, hausgemachter Kuchen, Crêpes und Waffeln. Kleine Events im Café und Catering außer Haus.">
+<!-- PROTOTYP Variante HANDGEMACHT · Design-Wettbewerb · Farben/Schriften sind ein VORSCHLAG, kein Branding des Cafés -->
+<style>
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-full-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Pen";src:url(fonts/nanum-pen-script-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+
+:root{
+  --papier:#F6EFE2;      /* Notizbuchpapier */
+  --karton:#EFE4D0;      /* Karteikarte, Flächen */
+  --weiss:#FFFCF6;       /* Zettel */
+  --tinte:#33241B;       /* Mokka-Tinte: Text + Linie */
+  --tinte-2:#6B5646;     /* Sekundärtext */
+  --salbei:#7E9A6A;      /* Kräuter */
+  --kuerbis:#E0843A;     /* Möhre, Kürbis */
+  --bete:#A8365A;        /* Rote Bete: Akzent, Links */
+  --senf:#E9B949;        /* Sonne, Markierung */
+  --raster:rgba(51,36,27,.11);
+  --r-hand:255px 18px 225px 18px/18px 225px 18px 255px;
+  --pad:clamp(22px,5vw,64px);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--papier);color:var(--tinte);font-family:"Bricolage",system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:clip;
+  background-image:radial-gradient(var(--raster) 1.1px,transparent 1.3px);background-size:24px 24px;background-position:-6px -6px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .15 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img,svg{display:block}
+.hand{font-family:"Pen",cursive;font-weight:400;letter-spacing:.01em}
+.wrap{position:relative;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.fehlt{background:rgba(168,54,90,.1);color:var(--bete);border-radius:4px;padding:0 .3em;font-family:"Bricolage";font-size:.82em;font-weight:600;letter-spacing:0;white-space:normal}
+
+/* ---------- Die durchgehende Linie ---------- */
+#strich{position:absolute;left:0;top:0;pointer-events:none;z-index:1;overflow:visible}
+#strich path{fill:none;stroke:var(--tinte);stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+#feder{position:absolute;left:0;top:0;z-index:3;width:34px;height:34px;pointer-events:none;opacity:0;transition:opacity .4s;will-change:transform}
+.js-line .ill .ink{opacity:0}          /* mit JS zeichnet die globale Linie die Illustration */
+main,header,footer{position:relative}
+section,.sec{position:relative;z-index:2}
+
+/* Illustrationen + Aquarell */
+.ill-box{position:relative;width:min(380px,100%);aspect-ratio:1;justify-self:center}
+.ill{position:relative;width:100%;height:100%;z-index:1;overflow:visible}
+.ill .ink{fill:none;stroke:var(--tinte);stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.wash{position:absolute;inset:8%;z-index:0;opacity:0;transform:scale(.55) rotate(-8deg);transition:opacity 1.4s ease,transform 1.8s cubic-bezier(.2,.8,.2,1);will-change:transform,opacity}
+.wash i{position:absolute;border-radius:48% 52% 61% 39%/45% 41% 59% 55%;filter:url(#aquarell);mix-blend-mode:multiply;opacity:.55}
+.inked .wash,.no-js .wash,.ruhig .wash{opacity:1;transform:none}
+.ill-note{position:absolute;font-family:"Pen";font-size:26px;line-height:1;color:var(--tinte-2);transform:rotate(-4deg);z-index:2;white-space:nowrap}
+
+/* ---------- Kopf ---------- */
+.top{position:sticky;top:0;z-index:40;background:linear-gradient(var(--papier) 70%,rgba(246,239,226,0))}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:18px}
+.marke{text-decoration:none;display:flex;flex-direction:column;line-height:.9}
+.marke b{font-family:"Fraunces";font-style:italic;font-weight:600;font-size:30px;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 72;letter-spacing:-.01em}
+.marke span{font-family:"Pen";font-size:19px;color:var(--tinte-2);margin-left:2px}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;position:relative}
+.status{display:inline-flex;align-items:center;gap:8px;font-family:"Pen";font-size:22px;line-height:1;white-space:nowrap}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--tinte-2);box-shadow:0 0 0 3px rgba(51,36,27,.12)}
+.status.offen i{background:var(--salbei);box-shadow:0 0 0 3px rgba(126,154,106,.3);animation:puls 2.4s infinite}
+@keyframes puls{50%{box-shadow:0 0 0 7px rgba(126,154,106,0)}}
+
+/* Gekritzelte Unterstreichung bei Hover (Desktop) */
+.krit{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C30 2 60 9 118 4' fill='none' stroke='%23A8365A' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 100%/0% 8px;transition:background-size .45s cubic-bezier(.6,0,.2,1);padding-bottom:4px}
+@media (hover:hover) and (pointer:fine){.krit:hover{background-size:100% 8px}}
+
+/* Buttons: handgezeichneter Rand, "kocht" bei Hover (Boiling Line) */
+.btn{--bg:var(--tinte);--fg:var(--papier);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:2.2px solid var(--tinte);border-radius:var(--r-hand);background:var(--bg);color:var(--fg);text-decoration:none;font-weight:600;font-size:16px;cursor:pointer;font-family:"Bricolage";transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.btn.hell{--bg:var(--weiss);--fg:var(--tinte)}
+.btn svg{width:20px;height:20px;flex:none}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{animation:kochen .5s steps(1) infinite;transform:rotate(-1.2deg) translateY(-2px)}
+}
+@keyframes kochen{0%{border-radius:255px 18px 225px 18px/18px 225px 18px 255px}25%{border-radius:18px 225px 18px 255px/255px 18px 225px 18px}50%{border-radius:225px 18px 255px 15px/15px 255px 15px 225px}75%{border-radius:15px 255px 18px 225px/225px 15px 255px 18px}}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(20px,6vh,70px) 0 clamp(70px,12vh,140px)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+.kicker{font-family:"Pen";font-size:clamp(24px,2.4vw,30px);color:var(--tinte-2);margin:0 0 6px;transform:rotate(-1.5deg);transform-origin:left}
+h1{font-family:"Fraunces";font-weight:400;font-size:clamp(54px,9vw,138px);line-height:.92;letter-spacing:-.035em;margin:0 0 28px;font-variation-settings:"SOFT" 100,"WONK" 0,"opsz" 144}
+h1 em{font-style:italic;font-weight:500;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;color:var(--bete)}
+h1 .zeile{display:block}
+h1 .anker{position:relative;display:inline-block}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin:0 0 30px}
+.lead strong{font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ill-box{width:min(400px,100%)}
+.hero .ill-note{left:-8%;bottom:6%}
+
+h2{font-family:"Fraunces";font-weight:400;font-size:clamp(44px,6.4vw,96px);line-height:.95;letter-spacing:-.03em;margin:0 0 22px;font-variation-settings:"SOFT" 100,"opsz" 144}
+h2 em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144}
+.eyebrow{font-family:"Pen";font-size:26px;color:var(--bete);margin:0 0 4px;display:inline-block;transform:rotate(-2deg)}
+.sec{padding:clamp(90px,14vh,170px) 0 clamp(40px,6vh,70px)}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.zwei.dreh .ill-box{order:-1}
+.woche .zwei{grid-template-columns:1.5fr .7fr}
+p{margin:0 0 1em}
+.text-m{max-width:46ch}
+
+/* Feld */
+.feld .zitat-hand{font-family:"Pen";font-size:clamp(30px,3vw,40px);line-height:1.05;color:var(--tinte);margin:18px 0 0;max-width:22ch}
+
+/* ---------- Wochenkarte ---------- */
+.karte{position:relative;background:var(--weiss);padding:clamp(26px,4vw,54px) clamp(22px,4vw,58px) clamp(30px,4vw,50px);border-radius:3px;
+  box-shadow:0 1px 0 rgba(51,36,27,.08),0 18px 40px -22px rgba(51,36,27,.45);transform:rotate(-.6deg);
+  background-image:linear-gradient(transparent 39px,rgba(126,154,106,.28) 40px);background-size:100% 40px;background-position:0 22px}
+.karte::before,.karte::after{content:"";position:absolute;top:-14px;width:110px;height:30px;background:rgba(233,185,73,.55);mix-blend-mode:multiply;transform:rotate(-4deg)}
+.karte::before{left:12%}.karte::after{right:10%;transform:rotate(5deg);background:rgba(126,154,106,.45)}
+.ring{position:absolute;right:-30px;bottom:-34px;width:150px;height:150px;border-radius:50%;border:9px solid rgba(120,80,45,.1);box-shadow:inset 0 0 0 3px rgba(120,80,45,.06);pointer-events:none;transform:rotate(20deg) scaleX(.94)}
+.karte-kopf{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 20px;margin-bottom:10px}
+.karte-kopf h3{font-family:"Fraunces";font-style:italic;font-weight:500;font-size:clamp(34px,4vw,52px);margin:0;letter-spacing:-.02em;font-variation-settings:"SOFT" 100,"WONK" 1}
+.kw{font-family:"Pen";font-size:28px;color:var(--bete)}
+.posten{list-style:none;margin:0;padding:0}
+.posten li{display:grid;grid-template-columns:4.2em 1fr auto;gap:6px 14px;align-items:baseline;padding:4px 0 10px}
+.posten .tag{font-family:"Pen";font-size:24px;color:var(--salbei);min-width:4.6em}
+.posten .was{font-family:"Pen";font-size:clamp(30px,3.2vw,38px);line-height:1.05}
+.posten .was small{display:block;font-family:"Bricolage";font-size:15px;color:var(--tinte-2);line-height:1.4;margin-top:4px}
+.posten .preis{font-family:"Pen";font-size:28px;white-space:nowrap}
+.posten .preis .fehlt{font-size:13px}
+.js .schreib{clip-path:inset(-10px 100% -10px 0);transition:clip-path 1.1s cubic-bezier(.45,.05,.4,1)}
+.js .geschrieben .schreib{clip-path:inset(-10px -10px -10px 0)}
+.karte-fuss{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;margin-top:14px;font-size:14px;color:var(--tinte-2)}
+.pflege{margin-top:18px;font-size:13px;color:var(--tinte-2);border-left:3px solid var(--senf);padding:4px 0 4px 12px}
+
+/* ---------- Café ---------- */
+.kacheln{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:26px 0 0}
+.kachel{background:var(--karton);border-radius:var(--r-hand);padding:18px 20px 16px;border:2px solid transparent;transition:transform .35s cubic-bezier(.3,1.5,.5,1),border-color .3s}
+.kachel b{display:block;font-family:"Pen";font-size:32px;font-weight:400;line-height:1}
+.kachel span{font-size:14px;color:var(--tinte-2)}
+@media (hover:hover) and (pointer:fine){.kachel:hover{transform:rotate(-1.5deg) translateY(-3px);border-color:var(--tinte)}}
+.polaroid{background:var(--weiss);padding:12px 12px 46px;box-shadow:0 14px 30px -18px rgba(51,36,27,.5);transform:rotate(3deg);max-width:300px;margin:30px 0 0 auto;position:relative}
+.polaroid div{aspect-ratio:4/3;border:2px dashed rgba(51,36,27,.3);display:grid;place-items:center;text-align:center;padding:12px;font-size:13px;color:var(--tinte-2)}
+.polaroid figcaption{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:"Pen";font-size:24px}
+
+/* ---------- Wohnzimmer ---------- */
+.verben{display:flex;flex-wrap:wrap;gap:6px 26px;margin:10px 0 26px;padding:0;list-style:none}
+.verben li{position:relative;font-family:"Fraunces";font-style:italic;font-size:clamp(30px,4vw,54px);font-variation-settings:"SOFT" 100,"WONK" 1;padding:0 8px}
+.verben svg{position:absolute;inset:-14% -10%;width:120%;height:128%;overflow:visible;pointer-events:none}
+.verben svg path{fill:none;stroke:var(--bete);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s cubic-bezier(.6,0,.3,1)}
+.verben.an li:nth-child(1) path{transition-delay:.1s}.verben.an li:nth-child(2) path{transition-delay:.5s}.verben.an li:nth-child(3) path{transition-delay:.9s}.verben.an li:nth-child(4) path{transition-delay:1.3s}
+.verben.an svg path,.ruhig .verben svg path,.no-js .verben svg path{stroke-dashoffset:0}
+.fakten{display:flex;gap:28px;flex-wrap:wrap;margin:8px 0 30px}
+.fakt b{display:block;font-family:"Fraunces";font-size:clamp(44px,5vw,68px);font-weight:400;line-height:1;letter-spacing:-.03em}
+.fakt span{font-family:"Pen";font-size:24px;color:var(--tinte-2)}
+blockquote{margin:0;padding:22px 26px;background:var(--weiss);border-radius:var(--r-hand);transform:rotate(-1deg);box-shadow:0 12px 26px -20px rgba(51,36,27,.5)}
+blockquote p{font-family:"Pen";font-size:clamp(30px,3vw,40px);line-height:1.05;margin:0 0 8px}
+blockquote cite{font-style:normal;font-size:14px;color:var(--tinte-2)}
+
+/* ---------- Events & Catering ---------- */
+.ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);margin-top:20px}
+.ev-karte{position:relative}
+.ev-karte h3{font-family:"Fraunces";font-weight:500;font-style:italic;font-size:clamp(32px,3.4vw,46px);margin:0 0 8px;letter-spacing:-.02em;font-variation-settings:"SOFT" 100,"WONK" 1}
+.ev-karte .ill-box{width:min(250px,70%);margin:0 0 6px}
+.haken{list-style:none;padding:0;margin:12px 0 0}
+.haken li{padding-left:30px;position:relative;margin:0 0 8px}
+.haken li::before{content:"";position:absolute;left:2px;top:.45em;width:16px;height:10px;border-left:2.4px solid var(--salbei);border-bottom:2.4px solid var(--salbei);transform:rotate(-48deg) skewX(-8deg);border-radius:2px}
+
+/* Anfragezettel */
+.zettel{position:relative;margin-top:clamp(50px,8vh,90px);background:var(--weiss);padding:clamp(26px,4vw,52px);border-radius:3px;box-shadow:0 22px 44px -26px rgba(51,36,27,.55);transform:rotate(.4deg);
+  background-image:linear-gradient(90deg,transparent 0,transparent calc(100% - 1px)),linear-gradient(transparent 43px,rgba(168,54,90,.14) 44px);background-size:100% 44px}
+.zettel::before{content:"";position:absolute;left:0;right:0;top:-10px;height:20px;background:radial-gradient(circle at 10px 10px,var(--papier) 6px,transparent 6.5px) 0 0/24px 20px}
+.zettel h3{font-family:"Fraunces";font-weight:400;font-size:clamp(36px,4.6vw,62px);margin:0 0 4px;letter-spacing:-.03em;font-variation-settings:"SOFT" 100,"opsz" 144}
+.zettel h3 em{font-style:italic;color:var(--bete);font-variation-settings:"SOFT" 100,"WONK" 1}
+.demo{display:inline-block;font-size:13px;background:var(--senf);padding:2px 10px;border-radius:var(--r-hand);margin:0 0 22px;font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px}
+.voll{grid-column:1/-1}
+fieldset{border:0;margin:0;padding:0}
+legend,label>span{display:block;font-family:"Pen";font-size:26px;line-height:1;margin-bottom:6px}
+.wahl{display:flex;flex-wrap:wrap;gap:12px}
+.wahl label{position:relative;display:flex;align-items:center;gap:12px;cursor:pointer;padding:10px 18px 10px 12px;border:2px solid var(--tinte);border-radius:var(--r-hand);min-height:50px;font-weight:600;background:var(--weiss)}
+.wahl input{position:absolute;opacity:0;width:1px;height:1px}
+.box{width:24px;height:24px;border:2px solid var(--tinte);border-radius:5px 3px 6px 4px;position:relative;flex:none}
+.box svg{position:absolute;inset:-6px -8px -4px -2px;width:34px;height:34px;overflow:visible}
+.box path{fill:none;stroke:var(--bete);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .35s cubic-bezier(.6,0,.3,1)}
+.wahl input:checked+.box path{stroke-dashoffset:0}
+.wahl input:focus-visible+.box{outline:3px solid var(--senf);outline-offset:3px}
+input[type=text],input[type=email],input[type=tel],input[type=date],input[type=number],textarea{width:100%;font:inherit;font-size:17px;color:var(--tinte);background:transparent;border:0;border-bottom:2px solid var(--tinte);border-radius:0;padding:10px 2px;min-height:48px}
+textarea{min-height:110px;resize:vertical;border:2px solid var(--tinte);border-radius:12px 4px 14px 6px;padding:12px}
+input:focus,textarea:focus{outline:none;border-color:var(--bete);background:rgba(233,185,73,.12)}
+.dsgvo{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--tinte-2)}
+.dsgvo input{width:22px;height:22px;accent-color:var(--bete);flex:none;margin-top:2px}
+.abschicken{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.nur-catering{transition:opacity .3s}
+.nur-catering[hidden]{display:none}
+.danke{display:none;text-align:center;padding:30px 10px}
+.danke.zeigen{display:block;animation:rein .6s cubic-bezier(.3,1.4,.5,1)}
+@keyframes rein{from{opacity:0;transform:scale(.9) rotate(-3deg)}}
+.stempel{display:inline-block;font-family:"Fraunces";font-style:italic;font-weight:700;font-size:44px;color:var(--bete);border:4px solid var(--bete);padding:4px 22px;border-radius:var(--r-hand);transform:rotate(-7deg);margin-bottom:16px;opacity:.9}
+.zettel.weg form{display:none}
+
+/* ---------- Besuch ---------- */
+.besuch-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:start}
+.zeiten{width:100%;border-collapse:collapse;font-size:18px;margin:10px 0 18px}
+.zeiten td{padding:9px 4px;border-bottom:1.5px dashed rgba(51,36,27,.25);position:relative}
+.zeiten td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.zeiten tr.zu td{color:var(--tinte-2)}
+.zeiten tr.heute td:first-child{font-weight:700}
+.kreis{position:absolute;left:-14px;right:-14px;top:-6px;bottom:-6px;width:calc(100% + 28px);height:calc(100% + 12px);pointer-events:none;overflow:visible}
+.kreis path{fill:none;stroke:var(--bete);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s .3s cubic-bezier(.6,0,.3,1)}
+.an .kreis path,.ruhig .kreis path{stroke-dashoffset:0}
+.live{font-family:"Pen";font-size:clamp(32px,3.4vw,42px);line-height:1.05;margin:0 0 6px}
+.kontakt{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px;font-size:18px}
+.kontakt a{font-weight:600}
+.besuch .ctas{margin-top:8px}
+
+/* ---------- Fuß ---------- */
+footer{z-index:2;padding:clamp(60px,10vh,120px) 0 120px;overflow:hidden}
+.riesig{font-family:"Fraunces";font-style:italic;font-weight:500;font-size:clamp(90px,22vw,330px);line-height:.8;letter-spacing:-.05em;margin:0;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;color:var(--tinte)}
+.riesig span{color:var(--bete)}
+.fuss-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
+.fuss-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.fuss-klein{font-size:13px;color:var(--tinte-2);margin-top:24px;max-width:70ch}
+footer .ill-box{width:min(260px,60%);margin-left:auto}
+.bisbald{font-family:"Pen";font-size:clamp(34px,4vw,50px);transform:rotate(-3deg);display:inline-block}
+
+/* Daumenleiste Handy */
+.daumen{display:none}
+
+/* Einblenden */
+.js .auf{opacity:0;transform:translateY(26px) rotate(.6deg);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.js .auf.da{opacity:1;transform:none}
+
+/* ---------- Handy ---------- */
+@media (max-width:860px){
+  body{font-size:16.5px}
+  .nav a:not(.btn){display:none}
+  .nav .btn{display:none}
+  .marke b{font-size:25px;white-space:nowrap}.marke span{font-size:16px;white-space:nowrap}
+  .status{font-size:18px}.top .wrap{padding-top:10px;padding-bottom:12px}
+  .hero{padding-bottom:40px}.hero .ill-box{margin-top:-10px}
+  .hero .wrap,.zwei,.ev-grid,.besuch-grid{grid-template-columns:1fr}
+  .zwei.dreh .ill-box{order:0}
+  .woche .zwei{grid-template-columns:1fr}
+  .ring{right:-4px;width:120px;height:120px}
+  .ill-box{width:min(230px,62vw);justify-self:end;margin-right:6px}
+  .hero .ill-box{width:min(230px,62vw)}
+  .hero .ill-note{left:-34%;bottom:12%;font-size:22px}
+  h1{font-size:clamp(50px,15.5vw,80px)}
+  .kacheln{grid-template-columns:1fr 1fr;gap:10px}
+  .kachel{padding:14px 14px 12px}.kachel b{font-size:27px}
+  .posten li{grid-template-columns:1fr auto}
+  .posten .tag{grid-column:1/-1;margin-bottom:-6px}
+  form{grid-template-columns:1fr}
+  .ev-karte .ill-box{width:min(190px,52vw);margin:0 6px 6px auto}
+  .polaroid{max-width:240px}
+  .daumen{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:45;
+    background:var(--weiss);border:2px solid var(--tinte);border-radius:22px 14px 24px 12px;padding:6px;box-shadow:0 10px 26px -10px rgba(51,36,27,.5)}
+  .daumen a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:52px;text-decoration:none;font-size:13px;font-weight:600;border-radius:14px 8px 16px 8px}
+  .daumen a svg{width:21px;height:21px}
+  .daumen a.haupt{background:var(--tinte);color:var(--papier)}
+  #strich path{stroke-width:2}
+  #feder{width:28px;height:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body class="no-js">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="aquarell" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="7" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="38" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="5"/>
+  </filter>
+</svg>
+
+<!-- Die eine Linie: wird per JS aus allen Illustrationen + Verbindungen gebaut -->
+<svg id="strich" aria-hidden="true"><path id="strich-pfad"/></svg>
+<svg id="feder" viewBox="0 0 40 40" aria-hidden="true"><g transform="rotate(35 20 20)"><path d="M20 38 L13 20 C13 10 16 3 20 1 C24 3 27 10 27 20 Z" fill="#FFFCF6" stroke="#33241B" stroke-width="2" stroke-linejoin="round"/><path d="M20 38 L20 22" stroke="#33241B" stroke-width="1.6"/><circle cx="20" cy="19" r="2.2" fill="#33241B"/><path d="M13.5 13 H26.5" stroke="#A8365A" stroke-width="3"/></g></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marke" href="#start" aria-label="Café Mokka – zum Anfang"><b>Café Mokka</b><span>Bistro · Events · Catering</span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a class="krit" href="#woche">Wochenkarte</a>
+      <a class="krit" href="#cafe">Café</a>
+      <a class="krit" href="#events">Events &amp; Catering</a>
+      <a class="krit" href="#besuch">Besuch</a>
+      <span class="status" data-status><i></i><span>Öffnungszeiten</span></span>
+      <a class="btn" href="tel:+491784080619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Anrufen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="start">
+  <!-- 1 HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Beginenhof · Südstadt Rostock</p>
+        <h1 id="h1"><span class="zeile">Pflanzlich</span><span class="zeile"><em class="anker" data-anker>gekocht.</em></span></h1>
+        <p class="lead">Café Mokka ist Ihr Mittagscafé im Beginenhof: <strong>jede Woche ein neues warmes Gericht</strong>, dazu Kaffee, hausgemachter Kuchen, Crêpes und Waffeln. Kleine Events im Café, Catering außer Haus.</p>
+        <div class="ctas">
+          <a class="btn" href="#woche">Zur Wochenkarte</a>
+          <a class="btn hell" href="#anfrage">Event oder Catering anfragen</a>
+        </div>
+      </div>
+      <div class="ill-box">
+        <div class="wash"><i style="inset:18% 10% 22% 22%;background:var(--salbei)"></i><i style="inset:55% 30% 6% 8%;background:var(--senf);opacity:.4"></i></div>
+        <svg class="ill" data-ill viewBox="0 0 400 420" role="img" aria-label="Gezeichneter Kräuterzweig">
+          <path class="ink" d="M245,35 C250,70 225,100 200,110 C202,140 200,160 199,188 C190,150 150,118 105,120 C120,170 170,185 200,190 C198,220 199,240 201,262 C215,225 255,195 300,200 C280,250 230,262 200,270 C205,310 198,350 200,400 C150,398 110,402 70,404 M200,400 C240,401 290,398 330,402"/>
+        </svg>
+        <span class="ill-note">frische Kräuter ↘</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 VOM FELD -->
+  <section class="sec feld" id="feld" aria-labelledby="h-feld">
+    <div class="wrap zwei dreh">
+      <div class="ill-box">
+        <div class="wash"><i style="inset:22% 30% 12% 18%;background:var(--kuerbis)"></i><i style="inset:4% 30% 62% 26%;background:var(--salbei)"></i></div>
+        <svg class="ill" data-ill viewBox="0 0 400 400" role="img" aria-label="Gezeichnete Möhre mit Grün">
+          <path class="ink" d="M175,30 C165,60 158,90 165,122 C140,100 118,80 100,62 C115,95 135,112 160,124 C178,96 205,72 238,60 C220,90 195,110 168,126 C200,128 222,148 214,178 C195,250 160,318 118,372 C112,300 118,232 124,176 C128,146 142,128 168,126 M150,190 C160,192 170,192 180,188 M140,250 C150,252 160,252 168,248"/>
+        </svg>
+      </div>
+      <div>
+        <p class="eyebrow">vom Feld nebenan</p>
+        <h2 id="h-feld">Gemüse mit <em>Herkunft.</em></h2>
+        <p class="text-m">Gemüse und Kräuter für die Küche kommen von einer Bäuerin aus der Umgebung. Was gerade wächst, landet auf dem Teller, darum ändert sich das Mittagessen jede Woche.</p>
+        <p class="zitat-hand">Pflanzlich, regional und so lecker, dass niemand etwas vermisst.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 WOCHENKARTE -->
+  <section class="sec woche" id="woche" aria-labelledby="h-woche">
+    <div class="wrap zwei">
+      <div>
+        <p class="eyebrow">Mittagstisch · Di bis Fr ab 11:30</p>
+        <h2 id="h-woche">Diese <em>Woche</em> im Topf.</h2>
+        <div class="karte" data-karte>
+          <div class="karte-kopf"><h3>Wochenkarte</h3><span class="kw" data-kw>diese Woche</span></div>
+          <!-- ======= HIER PFLEGEN: jede Woche nur diese Zeilen ändern ======= -->
+          <ul class="posten">
+            <li><span class="tag schreib">warm</span><span class="was schreib">[Gericht der Woche]<small><span class="fehlt">[FEHLT: Gericht dieser Woche + kurze Beschreibung, Allergene]</span></small></span><span class="preis schreib"><span class="fehlt">[FEHLT: Preis]</span></span></li>
+            <li><span class="tag schreib">dazu</span><span class="was schreib">Sandwiches, Salate oder Wraps<small>wechselnd, je nach Woche</small></span><span class="preis schreib"><span class="fehlt">[FEHLT]</span></span></li>
+            <li><span class="tag schreib">süß</span><span class="was schreib">Kuchen, Crêpes &amp; Waffeln<small>hausgemacht</small></span><span class="preis schreib"><span class="fehlt">[FEHLT]</span></span></li>
+          </ul>
+          <!-- ======= ENDE PFLEGEN ======= -->
+          <div class="karte-fuss"><span>Alles pflanzlich zubereitet.</span><a class="krit" href="tel:+491784080619">Tisch reservieren: 0178 4080619</a></div>
+          <div class="ring" aria-hidden="true"></div>
+        </div>
+        <p class="pflege"><b>Für die Inhaberin:</b> Die Karte ist so gebaut, dass Sie montags in 2 Minuten nur drei Zeilen ändern. Später auch per Formular oder Google-Tabelle möglich.</p>
+      </div>
+      <div class="ill-box">
+        <div class="wash"><i style="inset:40% 12% 14% 12%;background:var(--kuerbis);opacity:.45"></i><i style="inset:46% 30% 26% 30%;background:var(--bete);opacity:.35"></i></div>
+        <svg class="ill" data-ill viewBox="0 0 400 400" role="img" aria-label="Gezeichnete dampfende Schüssel">
+          <path class="ink" d="M190,40 C168,70 214,92 196,122 C184,142 204,156 200,176 C130,178 72,188 72,204 C76,222 328,222 328,202 C326,186 272,176 200,176 C130,176 74,190 72,204 C78,290 150,330 200,330 C180,335 150,340 148,350 C180,357 222,357 252,350 C250,340 222,335 200,330 C250,330 322,290 328,204"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 CAFÉ -->
+  <section class="sec cafe" id="cafe" aria-labelledby="h-cafe">
+    <div class="wrap zwei dreh">
+      <div class="ill-box">
+        <div class="wash"><i style="inset:38% 22% 22% 20%;background:#9C6B43;opacity:.4"></i><i style="inset:10% 40% 58% 34%;background:var(--senf);opacity:.35"></i></div>
+        <svg class="ill" data-ill viewBox="0 0 400 400" role="img" aria-label="Gezeichnete Kaffeetasse auf Untertasse">
+          <path class="ink" d="M190,40 C170,70 210,96 190,126 C180,140 192,152 190,160 C140,160 100,164 100,172 C100,182 280,182 280,172 C280,162 240,160 190,160 M100,172 C105,240 130,292 190,292 C250,292 275,240 280,172 C320,170 336,200 322,224 C312,240 292,246 274,232 M240,300 C320,300 332,312 302,318 C250,330 130,330 80,318 C50,310 62,300 110,298 L240,300"/>
+        </svg>
+      </div>
+      <div>
+        <p class="eyebrow">Kaffee &amp; Kuchen · Di bis Sa</p>
+        <h2 id="h-cafe">Zeit für <em>Mokka.</em></h2>
+        <p class="text-m">Nachmittags wird aus dem Mittagscafé ein Kaffeehaus: duftender Kaffee, Mokka und alles, was frisch aus dem Ofen oder vom Crêpe-Eisen kommt.</p>
+        <div class="kacheln">
+          <div class="kachel"><b>Kaffee &amp; Mokka</b><span>Preis <span class="fehlt">[FEHLT]</span></span></div>
+          <div class="kachel"><b>Hausgemachter Kuchen</b><span>wechselnd</span></div>
+          <div class="kachel"><b>Frische Crêpes</b><span>Preis <span class="fehlt">[FEHLT]</span></span></div>
+          <div class="kachel"><b>Waffeln</b><span>Preis <span class="fehlt">[FEHLT]</span></span></div>
+        </div>
+        <figure class="polaroid"><div><span class="fehlt">[FEHLT: Foto vom Kuchen­tresen]</span></div><figcaption>unser Tresen</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 WOHNZIMMER -->
+  <section class="sec wohnzimmer" id="wohnzimmer" aria-labelledby="h-wohn">
+    <div class="wrap zwei">
+      <div>
+        <p class="eyebrow">ein Wohnzimmer fürs Viertel</p>
+        <h2 id="h-wohn">Kommen Sie zum</h2>
+        <ul class="verben" data-verben>
+          <li>Genießen<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path pathLength="1" d="M6,22 C4,8 40,3 70,5 C96,7 99,22 90,31 C76,40 20,40 8,30 C2,24 8,14 20,10"/></svg></li>
+          <li>Austauschen<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path pathLength="1" d="M94,20 C97,6 60,2 30,4 C5,7 1,22 10,31 C24,40 80,39 92,29 C98,23 92,13 78,9"/></svg></li>
+          <li>Arbeiten<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path pathLength="1" d="M8,18 C6,6 50,2 76,6 C98,10 98,26 86,33 C68,40 22,38 9,30 C3,25 6,16 18,12"/></svg></li>
+          <li>Feiern<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path pathLength="1" d="M90,16 C94,4 44,1 20,7 C0,12 2,30 16,35 C40,41 86,38 94,26 C97,20 90,13 80,10"/></svg></li>
+        </ul>
+        <div class="fakten">
+          <div class="fakt"><b>70&nbsp;m²</b><span>Gastraum</span></div>
+          <div class="fakt"><b>50&nbsp;m²</b><span>Sonnenterrasse</span></div>
+        </div>
+        <blockquote><p>„Seit der Eröffnung rennen mir die Leute die Bude ein.“</p><cite>Julia Wunderlich, Inhaberin, im Nordkurier (2026)</cite></blockquote>
+      </div>
+      <div class="ill-box">
+        <div class="wash"><i style="inset:16% 16% 16% 16%;background:var(--senf);opacity:.6"></i><i style="inset:36% 36% 36% 36%;background:var(--kuerbis);opacity:.5"></i></div>
+        <svg class="ill" data-ill viewBox="0 0 400 400" role="img" aria-label="Gezeichnete Sonne über der Terrasse">
+          <path class="ink" d="M200.0,50.0 L223.8,111.1 L275.0,70.1 L265.1,134.9 L329.9,125.0 L288.9,176.2 L350.0,200.0 L288.9,223.8 L329.9,275.0 L265.1,265.1 L275.0,329.9 L223.8,288.9 L200.0,350.0 L176.2,288.9 L125.0,329.9 L134.9,265.1 L70.1,275.0 L111.1,223.8 L50.0,200.0 L111.1,176.2 L70.1,125.0 L134.9,134.9 L125.0,70.1 L176.2,111.1 L200.0,50.0 L211.7,116.2 L222.8,119.9 L233.1,125.0 L242.4,131.5 L250.6,139.0 L257.5,147.5 L263.1,156.7 L267.2,166.4 L269.9,176.4 L271.2,186.6 L271.0,196.6 L269.4,206.3 L266.6,215.5 L262.5,224.1 L257.4,231.8 L251.4,238.6 L244.6,244.4 L237.3,249.0 L229.5,252.5 L221.4,254.8 L213.4,256.0 L205.4,255.9 L197.7,254.8 L190.4,252.6 L183.6,249.5 L177.6,245.5 L172.3,240.9 L167.8,235.6 L164.2,230.0 L161.6,224.0 L159.9,218.0 L159.1,211.9 L159.2,205.9 L160.1,200.2 L161.8,194.9 L164.2,190.0 L167.1,185.7 L170.6,182.0 L174.4,179.0 L178.5,176.7 L182.7,175.0 L186.9,174.1 L191.0,173.8 L195.0,174.1 L198.7,175.1 L202.0,176.5 L204.9,178.3 L207.4,180.4 L209.4,182.8 L210.9,185.4 L211.8,188.0 L212.3,190.6 L212.3,193.0 L211.9,195.3 L211.1,197.3 L210.0,199.0 L208.7,200.3 L207.2,201.3 L205.7,201.9"/>
+        </svg>
+        <span class="ill-note" style="right:-2%;bottom:-2%;left:auto">50 m² Sonne</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 EVENTS & CATERING -->
+  <section class="sec events" id="events" aria-labelledby="h-ev">
+    <div class="wrap">
+      <p class="eyebrow">Bistro · Events · Catering</p>
+      <h2 id="h-ev">Feiern Sie bei uns, <em>oder wir kommen zu Ihnen.</em></h2>
+      <div class="ev-grid">
+        <div class="ev-karte">
+          <div class="ill-box">
+            <div class="wash"><i style="inset:20% 6% 30% 6%;background:var(--bete);opacity:.35"></i><i style="inset:30% 40% 34% 30%;background:var(--senf);opacity:.5"></i></div>
+            <svg class="ill" data-ill viewBox="0 0 400 260" role="img" aria-label="Gezeichnete Wimpelkette">
+              <path class="ink" d="M20.0,70.0 L28.0,74.9 L50.0,183.1 L72.0,100.7 L88.0,109.1 L110.0,214.5 L132.0,128.0 L148.0,132.9 L170.0,232.6 L192.0,139.8 L208.0,139.8 L230.0,232.6 L252.0,132.9 L268.0,128.0 L290.0,214.5 L312.0,109.1 L328.0,100.7 L350.0,183.1 L372.0,74.9 L380.0,70.0"/>
+            </svg>
+          </div>
+          <h3>Events im Café</h3>
+          <p>Geburtstag, Team-Essen, Lesung oder Kurs: Kleine Veranstaltungen im Café sind auf Anfrage möglich, gern auch mit Terrasse.</p>
+          <ul class="haken"><li>pflanzliches Essen nach Absprache</li><li>Termine früh anfragen, die Nachfrage ist groß</li><li>Kosten <span class="fehlt">[FEHLT: Raummiete / Pauschale?]</span></li></ul>
+        </div>
+        <div class="ev-karte">
+          <div class="ill-box">
+            <div class="wash"><i style="inset:40% 14% 14% 14%;background:#C79A5B;opacity:.45"></i><i style="inset:14% 30% 56% 30%;background:var(--salbei);opacity:.4"></i></div>
+            <svg class="ill" data-ill viewBox="0 0 400 360" role="img" aria-label="Gezeichneter Picknickkorb">
+              <path class="ink" d="M110,190 C110,60 290,60 290,190 L330,190 L300,330 L100,330 L70,190 L290,190 L316,250 L84,250 L96,300 L304,300"/>
+            </svg>
+          </div>
+          <h3>Catering außer Haus</h3>
+          <p>Pflanzliches Catering mit individueller Auswahl der Speisen, zum Beispiel als Buffet oder mit Grillgemüse. Sie sagen, was Sie vorhaben, wir machen ein Angebot.</p>
+          <ul class="haken"><li>Firmenfeier, Familienfest, Seminar</li><li>Abholung oder Lieferung <span class="fehlt">[PRÜFEN]</span></li><li>Mindestmenge / Preise <span class="fehlt">[FEHLT]</span></li></ul>
+        </div>
+      </div>
+
+      <div class="zettel" id="anfrage">
+        <h3>Ihr <em>Anfragezettel</em></h3>
+        <p class="demo">Demo: In dieser Vorschau wird nichts verschickt.</p>
+        <form id="form" novalidate>
+          <fieldset class="voll">
+            <legend>Worum geht es?</legend>
+            <div class="wahl">
+              <label><input type="radio" name="art" value="Event im Café" checked><span class="box"><svg viewBox="0 0 34 34"><path pathLength="1" d="M4,18 C8,21 11,25 13,29 C18,18 24,9 32,3"/></svg></span>Event im Café</label>
+              <label><input type="radio" name="art" value="Catering außer Haus"><span class="box"><svg viewBox="0 0 34 34"><path pathLength="1" d="M4,18 C8,21 11,25 13,29 C18,18 24,9 32,3"/></svg></span>Catering außer Haus</label>
+            </div>
+          </fieldset>
+          <label><span>Datum</span><input type="date" name="datum" required></label>
+          <label><span>Wie viele Personen?</span><input type="number" name="personen" min="1" inputmode="numeric" placeholder="z. B. 25" required></label>
+          <label class="voll nur-catering" hidden><span>Wo soll das Essen hin?</span><input type="text" name="ort" placeholder="Ort / Adresse"></label>
+          <label class="voll"><span>Was schwebt Ihnen vor?</span><textarea name="wuensche" placeholder="z. B. Buffet, Fingerfood, Kuchen, Unverträglichkeiten, Budget"></textarea></label>
+          <label><span>Ihr Name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label><span>Telefon oder E-Mail</span><input type="text" name="kontakt" autocomplete="email" required></label>
+          <label class="dsgvo voll"><input type="checkbox" name="ds" required> Ich bin einverstanden, dass Café Mokka meine Angaben zur Bearbeitung der Anfrage nutzt. <span class="fehlt">[FEHLT: Link Datenschutzerklärung]</span></label>
+          <div class="abschicken voll">
+            <button class="btn" type="submit">Zettel abgeben</button>
+            <span class="hand" style="font-size:24px;color:var(--tinte-2)">oder einfach anrufen: <a href="tel:+491784080619">0178 4080619</a></span>
+          </div>
+        </form>
+        <div class="danke" role="status" aria-live="polite">
+          <div class="stempel">Danke!</div>
+          <p class="hand" style="font-size:32px;line-height:1.1;margin:0 0 10px">Ihr Zettel liegt jetzt bei Julia.</p>
+          <p style="max-width:52ch;margin:0 auto 18px;color:var(--tinte-2)">Demo-Modus: Es wurde nichts verschickt. In der fertigen Seite landet die Anfrage direkt im Postfach von Café Mokka. Hier können Sie sie testweise als Mail öffnen:</p>
+          <a class="btn hell" id="mailto" href="mailto:kontakt.cafemokka@mail.de">Als E-Mail öffnen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 BESUCH -->
+  <section class="sec besuch" id="besuch" aria-labelledby="h-besuch">
+    <div class="wrap besuch-grid">
+      <div>
+        <p class="eyebrow">so finden Sie uns</p>
+        <h2 id="h-besuch">Im <em>Beginenhof.</em></h2>
+        <p class="live" data-live>Öffnungszeiten</p>
+        <table class="zeiten" data-zeiten>
+          <caption class="sr">Öffnungszeiten Café Mokka</caption>
+          <tr data-tag="1" class="zu"><td>Montag</td><td>geschlossen</td></tr>
+          <tr data-tag="2"><td>Dienstag</td><td>11:30 – 17:30</td></tr>
+          <tr data-tag="3"><td>Mittwoch</td><td>11:30 – 17:30</td></tr>
+          <tr data-tag="4"><td>Donnerstag</td><td>11:30 – 17:30</td></tr>
+          <tr data-tag="5"><td>Freitag</td><td>11:30 – 17:30</td></tr>
+          <tr data-tag="6"><td>Samstag</td><td>12:30 – 17:30</td></tr>
+          <tr data-tag="0" class="zu"><td>Sonntag</td><td>geschlossen</td></tr>
+        </table>
+        <p style="font-size:14px;color:var(--tinte-2)">Mittagstisch Di bis Fr ab 11:30. <span class="fehlt">[PRÜFEN: Zeiten laut alter Website · Feiertage / zwischen den Jahren FEHLT]</span></p>
+      </div>
+      <div>
+        <ul class="kontakt">
+          <li>Café Mokka · Beginenhof<br>Ernst-Haeckel-Straße 1, 18059 Rostock</li>
+          <li><a class="krit" href="tel:+491784080619">0178 4080619</a> <span class="fehlt">[PRÜFEN]</span></li>
+          <li><a class="krit" href="mailto:kontakt.cafemokka@mail.de">kontakt.cafemokka@mail.de</a></li>
+          <li>Instagram <span class="fehlt">[FEHLT: Handle, falls vorhanden]</span></li>
+        </ul>
+        <div class="ctas">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Caf%C3%A9%20Mokka%2C%20Ernst-Haeckel-Stra%C3%9Fe%201%2C%2018059%20Rostock" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn hell" href="tel:+491784080619">Anrufen</a>
+        </div>
+        <div class="ill-box" style="width:min(250px,60%);margin:30px 0 0 auto">
+          <div class="wash"><i style="inset:16% 22% 20% 22%;background:var(--bete);opacity:.4"></i></div>
+          <svg class="ill" data-ill viewBox="0 0 400 400" role="img" aria-label="Gezeichnete Ortsmarke">
+            <path class="ink" d="M200,100 C240,100 280,130 280,180 C280,240 240,280 200,340 C160,280 120,240 120,180 C120,130 160,100 200,100 M200,215 C176,215 168,190 175,172 C184,152 216,152 225,172 C232,192 222,215 200,215 M140,372 C180,366 230,368 270,374"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fuss-grid">
+      <div>
+        <span class="bisbald">bis bald im Beginenhof</span>
+        <p class="riesig">Mok<span>ka</span></p>
+      </div>
+      <div class="ill-box">
+        <svg class="ill" data-ill viewBox="0 0 400 300" role="img" aria-label="Gezeichnetes Herz">
+          <path class="ink" d="M200,90 C190,50 120,40 110,90 C105,135 160,170 200,210 C240,170 295,135 290,90 C280,40 210,50 200,90 C215,60 260,30 320,40 C360,48 380,70 385,92"/>
+        </svg>
+      </div>
+    </div>
+    <div class="fuss-links">
+      <a class="krit" href="#">Impressum <span class="fehlt">[Gerüst]</span></a>
+      <a class="krit" href="#">Datenschutz <span class="fehlt">[FEHLT]</span></a>
+      <a class="krit" href="#anfrage">Event &amp; Catering anfragen</a>
+    </div>
+    <p class="fuss-klein">Café Mokka – Bistro | Events | Catering · Inhaberin Julia Wunderlich · Ernst-Haeckel-Straße 1, 18059 Rostock. Entwurf: Farben, Schriften und Zeichnungen sind ein Vorschlag und noch nicht mit Café Mokka abgestimmt.</p>
+  </div>
+</footer>
+
+<nav class="daumen" aria-label="Schnellzugriff">
+  <a href="tel:+491784080619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Caf%C3%A9%20Mokka%2C%20Ernst-Haeckel-Stra%C3%9Fe%201%2C%2018059%20Rostock" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Route</a>
+  <a class="haupt" href="#anfrage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg>Anfragen</a>
+</nav>
+
+<script>
+(()=>{
+const B=document.body;
+B.classList.remove('no-js');document.documentElement.classList.add('js');
+const ruhig=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(ruhig)B.classList.add('ruhig');
+
+/* ---------- Öffnungszeiten (Europe/Berlin) ---------- */
+const ZEITEN={2:[690,1050],3:[690,1050],4:[690,1050],5:[690,1050],6:[750,1050]}; // Minuten ab 0:00
+const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
+function jetztBerlin(){
+  const p=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;
+  const wd=TAGE.indexOf(g('weekday').replace('.',''));
+  return {wd,min:(+g('hour')%24)*60+ +g('minute'),d:new Date(Date.UTC(+g('year'),+g('month')-1,+g('day')))};
+}
+const hhmm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+function status(){
+  const {wd,min}=jetztBerlin();const z=ZEITEN[wd];
+  if(z&&min>=z[0]&&min<z[1])return{offen:true,kurz:'Geöffnet · bis '+hhmm(z[1]),lang:'Jetzt geöffnet, noch bis '+hhmm(z[1])+' Uhr.'};
+  if(z&&min<z[0])return{offen:false,kurz:'Heute ab '+hhmm(z[0]),lang:'Heute öffnen wir um '+hhmm(z[0])+' Uhr.'};
+  for(let i=1;i<=7;i++){const t=(wd+i)%7;if(ZEITEN[t]){const n=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'][t];
+    return{offen:false,kurz:'Geschlossen · '+(i===1?'morgen':TAGE[t])+' ab '+hhmm(ZEITEN[t][0]),lang:'Gerade geschlossen. Wieder da: '+(i===1?'morgen':n)+' ab '+hhmm(ZEITEN[t][0])+' Uhr.'}}}
+}
+function zeigeStatus(){
+  const s=status();
+  document.querySelectorAll('[data-status]').forEach(e=>{e.classList.toggle('offen',s.offen);e.querySelector('span').textContent=s.kurz});
+  document.querySelectorAll('[data-live]').forEach(e=>e.textContent=s.lang);
+}
+zeigeStatus();setInterval(zeigeStatus,60000);
+// heutigen Tag einkringeln
+(function(){const {wd}=jetztBerlin();const tr=document.querySelector('[data-zeiten] tr[data-tag="'+wd+'"]');if(!tr)return;tr.classList.add('heute');
+  const td=tr.querySelector('td');td.insertAdjacentHTML('beforeend','<svg class="kreis" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M8,24 C2,10 40,2 72,5 C98,8 100,26 86,33 C66,41 18,39 7,29 C2,24 8,15 22,11"/></svg>');
+  td.style.whiteSpace='nowrap';})();
+// Kalenderwoche
+(function(){const {d}=jetztBerlin();const t=new Date(d);const tag=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-tag+3);const f=new Date(Date.UTC(t.getUTCFullYear(),0,4));
+  const kw=1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7);document.querySelectorAll('[data-kw]').forEach(e=>e.textContent='KW '+kw);})();
+
+/* ---------- Sichtbarkeit: Einblenden, Kringel, Wochenkarte schreibt sich ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;
+  if(el.matches('[data-karte]')){[...el.querySelectorAll('li')].forEach((li,i)=>setTimeout(()=>li.classList.add('geschrieben'),ruhig?0:i*650));}
+  else if(el.matches('[data-verben],[data-zeiten]'))el.classList.add('an');
+  else el.classList.add('da');
+  io.unobserve(el);}),{threshold:.35});
+document.querySelectorAll('.auf,[data-karte],[data-verben],[data-zeiten]').forEach(e=>io.observe(e));
+
+/* ---------- Formular (Demo) ---------- */
+const form=document.getElementById('form');
+form.addEventListener('change',()=>{const c=form.art.value.startsWith('Catering');form.querySelector('.nur-catering').hidden=!c});
+form.addEventListener('submit',ev=>{ev.preventDefault();
+  if(!form.checkValidity()){const f=[...form.elements].find(x=>!x.checkValidity());f&&f.focus();form.reportValidity();return}
+  const d=new FormData(form);
+  const text=['Anfrage über die Website (Demo)','Art: '+d.get('art'),'Datum: '+d.get('datum'),'Personen: '+d.get('personen'),d.get('ort')?'Ort: '+d.get('ort'):'', 'Wünsche: '+d.get('wuensche'),'Name: '+d.get('name'),'Kontakt: '+d.get('kontakt')].filter(Boolean).join('\n');
+  document.getElementById('mailto').href='mailto:kontakt.cafemokka@mail.de?subject='+encodeURIComponent('Anfrage: '+d.get('art')+' am '+d.get('datum'))+'&body='+encodeURIComponent(text);
+  const z=document.getElementById('anfrage');z.classList.add('weg');z.querySelector('.danke').classList.add('zeigen');
+});
+
+/* ================= SIGNATURE: Ein Strich vom Feld bis zum Teller =================
+   Alle Illustrationen + Verbindungen werden zu EINER Linie zusammengesetzt.
+   Der Scroll führt die Feder: was über ~62 % der Bildschirmhöhe liegt, ist gezeichnet. */
+const svg=document.getElementById('strich'),pfad=document.getElementById('strich-pfad'),feder=document.getElementById('feder');
+let P=[],L=[],MY=[],total=1,shown=0,target=0,gebaut=false,illEnds=[];
+const handy=()=>innerWidth<=860;
+
+function abtasten(path,n){ // Punkte eines SVG-Pfads (mit Unterpfaden) in Seitenkoordinaten
+  const svgEl=path.ownerSVGElement,vb=svgEl.viewBox.baseVal,r=svgEl.getBoundingClientRect();
+  const s=Math.min(r.width/vb.width,r.height/vb.height),ox=r.left+scrollX+(r.width-vb.width*s)/2,oy=r.top+scrollY+(r.height-vb.height*s)/2;
+  const len=path.getTotalLength(),out=[];
+  for(let i=0;i<=n;i++){const p=path.getPointAtLength(len*i/n);out.push([ox+p.x*s,oy+p.y*s])}
+  return out;
+}
+function catmull(pts,step){ // glatte Kurve durch Stützpunkte
+  const o=[];for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+    const d=Math.hypot(p2[0]-p1[0],p2[1]-p1[1]),n=Math.max(2,Math.ceil(d/step));
+    for(let k=0;k<n;k++){const t=k/n,t2=t*t,t3=t2*t;o.push([0,1].map(j=>.5*((2*p1[j])+(-p0[j]+p2[j])*t+(2*p0[j]-5*p1[j]+4*p2[j]-p3[j])*t2+(-p0[j]+3*p1[j]-3*p2[j]+p3[j])*t3)))}}
+  o.push(pts[pts.length-1]);return o;
+}
+function bauen(){
+  const W=document.documentElement.clientWidth,H=document.documentElement.scrollHeight,mob=handy();
+  svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const ills=[...document.querySelectorAll('[data-ill]')];
+  const wrapR=document.querySelector('.hero .wrap').getBoundingClientRect();
+  const gutL=Math.max(10,wrapR.left+ (mob?8:18)), gutR=Math.min(W-10,wrapR.right-(mob?8:18));
+  const anker=document.querySelector('[data-anker]').getBoundingClientRect();
+  // 1) Unterstreichung unter "gekocht."
+  const uy=anker.bottom+scrollY+4,ux0=anker.left+scrollX-6,ux1=anker.right+scrollX+4;
+  let pts=catmull([[ux0,uy+3],[ux0+(ux1-ux0)*.35,uy-2],[ux0+(ux1-ux0)*.7,uy+4],[ux1,uy]],6);
+  illEnds=[];
+  const sec=el=>el.closest('section,footer');
+  let prevEl=document.querySelector('[data-anker]');
+  ills.forEach((svgEl,i)=>{
+    const path=svgEl.querySelector('.ink');
+    const sp=abtasten(path,mob?160:260);
+    const E=pts[pts.length-1],S=sp[0];
+    const seite=x=>x>W/2?gutR:gutL;
+    let via;
+    const sameSec=sec(prevEl)===sec(svgEl);
+    if(mob){ // Handy: immer am rechten Rand entlang
+      via=[[gutR,E[1]+(sameSec?8:30)],[gutR,S[1]-30]];
+    }else if(sameSec){
+      const g=seite(S[0]);via=[[ (E[0]+g)/2,E[1]+14],[g,S[1]-24]];
+    }else{
+      const top=sec(svgEl).getBoundingClientRect().top+scrollY+46,gE=seite(E[0]),gS=seite(S[0]);
+      via=gE===gS?[[gE,E[1]+30],[gS,S[1]-30]]:[[gE,E[1]+30],[gE,top],[gS,top+10],[gS,S[1]-30]];
+    }
+    const verb=catmull([E,...via,S],10);verb.shift();
+    pts=pts.concat(verb,sp.slice(1));
+    illEnds.push({len:0,idx:pts.length-1,box:svgEl.closest('.ill-box')});
+    prevEl=svgEl;
+  });
+  // 2) Hand-Zittern: leichte, ruhige Abweichung quer zur Linie
+  L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+  const Q=pts.map((p,i)=>{const a=pts[Math.max(0,i-1)],b=pts[Math.min(pts.length-1,i+1)];const dx=b[0]-a[0],dy=b[1]-a[1],m=Math.hypot(dx,dy)||1;
+    const w=Math.sin(L[i]/41+1.3)*.9+Math.sin(L[i]/13.7+.4)*.45;return[p[0]-dy/m*w,p[1]+dx/m*w]});
+  P=Q;MY=[];let m=-1e9;P.forEach(p=>{m=Math.max(m,p[1]);MY.push(m)});
+  total=L[L.length-1];illEnds.forEach(e=>e.len=L[e.idx]);
+  pfad.setAttribute('d','M'+P.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join('L'));
+  pfad.style.strokeDasharray=total+' '+(total+10);
+  gebaut=true;
+}
+function lenAtY(y){let lo=0,hi=MY.length-1;if(y<MY[0])return 0;while(lo<hi){const mid=(lo+hi+1)>>1;if(MY[mid]<=y)lo=mid;else hi=mid-1}return L[lo]}
+function punktBei(len){let lo=0,hi=L.length-1;while(lo<hi){const mid=(lo+hi)>>1;if(L[mid]<len)lo=mid+1;else hi=mid}const i=Math.max(1,lo),a=P[i-1],b=P[i],t=(len-L[i-1])/((L[i]-L[i-1])||1);return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]}
+function zeichnen(len){
+  pfad.style.strokeDashoffset=total-len;
+  illEnds.forEach(e=>e.box&&e.box.classList.toggle('inked',len>=e.len-2));
+  const p=punktBei(len);feder.style.transform=`translate(${Math.min(p[0]-4,document.documentElement.clientWidth-30)}px,${p[1]-(handy()?26:32)}px)`;
+  feder.style.opacity=(len>2&&len<total-2)?1:0;
+}
+if(!ruhig){
+  B.classList.add('js-line');
+  let intro=true,t0=0;
+  const start=()=>{bauen();target=lenAtY(scrollY+innerHeight*.62);t0=performance.now();requestAnimationFrame(loop)};
+  function loop(now){
+    if(intro){const k=Math.min(1,(now-t0)/2400),e=1-Math.pow(1-k,3);shown=target*e;if(k>=1)intro=false}
+    else{target=lenAtY(scrollY+innerHeight*.62);const d=target-shown;shown+=Math.abs(d)<.5?d:d*.12+Math.sign(d)*Math.min(Math.abs(d),2)}
+    zeichnen(shown);requestAnimationFrame(loop);
+  }
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(start,60));
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{bauen();},200)});
+  // falls sich die Höhe ändert (Formular, Bilder): neu vermessen
+  new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(bauen,200)}).observe(document.body);
+  // Testhilfe für Screenshots: ?sofort springt ohne Nachlauf
+  if(location.search.includes('sofort'))window.__sofort=()=>{target=lenAtY(scrollY+innerHeight*.62);shown=target;intro=false;zeichnen(shown)};
+}
+})();
+</script>
+</body>
+</html>

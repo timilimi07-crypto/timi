@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diyar Grill House – Döner & Lammspieße vom Holzkohlegrill · Rostock-KTV</title>
+<meta name="description" content="Diyar Grill House am Barnstorfer Weg 29 in Rostock (KTV): Döner, Seitan-Döner, Lammspieße vom Holzkohlegrill, hausgemachtes Brot und Soßen.">
+<meta name="theme-color" content="#0E0B09">
+<!--
+  PROTOTYP „KINO / FEUER“ – Design-Wettbewerb Diyar Grill House
+  Signature: „Anfachen“ – Scrollen ist Luft für die Glut.
+  Farben + Schriften = VORSCHLAG (kein Logo / keine Hausfarben vorhanden).
+  Keine fremden Fotos, alles gezeichnet. Platzhalter: [FEHLT] / [PRÜFEN].
+-->
+<style>
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Familjen";src:url(fonts/familjen-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Familjen";src:url(fonts/familjen-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Gloock";src:url(fonts/gloock-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Gloock";src:url(fonts/gloock-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --kohle:#0E0B09;     /* Grundfarbe: Holzkohle */
+  --asche:#2A2420;     /* kalte Kohle, Linien */
+  --rauch:#8C8178;     /* Nebentext auf dunkel */
+  --glut:#FF5A1F;      /* Akzent: Glut */
+  --glutkern:#FFB347;  /* heißester Punkt, Funken */
+  --kruste:#C98A4B;    /* Brotkruste */
+  --mehl:#F3E9DA;      /* heller Grund: Mehl, Teig */
+  --teig:#EAD9BC;
+  --lauch:#7E9B4A;     /* nur für fleischlos/Seitan */
+  --ink:#1B1310;       /* Text auf hell */
+  --display:"Big Shoulders",Impact,"Arial Narrow",sans-serif;
+  --serif:"Gloock",Georgia,serif;
+  --text:"Familjen",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--kohle);color:var(--mehl);font-family:var(--text);font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+a{color:inherit}
+img,svg,canvas{display:block}
+::selection{background:var(--glut);color:var(--kohle)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ph{font:500 .78rem/1.3 var(--text);letter-spacing:.02em;color:var(--glutkern);background:rgba(255,90,31,.12);border:1px dashed rgba(255,179,71,.55);border-radius:6px;padding:.15em .5em;display:inline-block}
+.light .ph{color:#9a3d12;background:rgba(201,138,75,.15);border-color:rgba(154,61,18,.45)}
+.quelle{font-size:.78rem;color:var(--rauch);letter-spacing:.01em}
+.light .quelle{color:#7a6a5a}
+
+/* ---------- Kopfleiste ---------- */
+.bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px var(--pad);mix-blend-mode:normal;transition:transform .4s}
+.bar::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,11,9,.85),rgba(14,11,9,0));pointer-events:none}
+.mark{position:relative;display:flex;align-items:baseline;gap:.45em;text-decoration:none}
+.bar.hell::before{background:linear-gradient(rgba(243,233,218,.92),rgba(243,233,218,0))}
+.bar.hell .mark b,.bar.hell nav a:not(.tel){color:var(--ink)}
+.bar.hell .mark i{color:#b4470f}
+.mark b{font:800 1.7rem/1 var(--display);letter-spacing:.04em}
+.mark i{font:400 .95rem/1 var(--serif);font-style:normal;color:var(--glutkern)}
+.bar nav{position:relative;display:flex;gap:6px;align-items:center}
+.bar nav a{font:600 .82rem/1 var(--text);text-transform:uppercase;letter-spacing:.12em;text-decoration:none;padding:12px 12px;border-radius:99px}
+.bar nav a.tel{background:var(--glut);color:var(--kohle)}
+@media (max-width:720px){.bar nav a:not(.tel){display:none}.bar nav a.tel{padding:11px 14px}}
+
+/* ---------- Buttons ---------- */
+.btn{--bg:var(--glut);--fg:var(--kohle);display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:0 1.4em;border-radius:99px;background:var(--bg);color:var(--fg);font:700 .95rem/1 var(--text);letter-spacing:.04em;text-decoration:none;border:0;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.btn.ghost{--bg:transparent;--fg:var(--mehl);box-shadow:inset 0 0 0 1.5px rgba(243,233,218,.45)}
+.light .btn.ghost{--fg:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(27,19,16,.35)}
+.btn svg{width:18px;height:18px;flex:none}
+@media (hover:hover) and (pointer:fine){.btn:hover{box-shadow:0 0 0 6px rgba(255,90,31,.18),0 10px 40px -8px rgba(255,90,31,.7)}}
+
+/* ---------- Pin-Kapitel (sticky) ---------- */
+.pin{position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#glut{height:260vh}
+#spiess{height:230vh}
+#brot{height:230vh}
+@media (max-width:720px){#glut{height:210vh}#spiess{height:190vh}#brot{height:190vh}}
+
+/* ===== 1 GLUT (Hero) ===== */
+#glut .stage{background:radial-gradient(120% 70% at 50% 110%,#2a140b 0%,#120c09 55%,#0b0807 100%)}
+#coals{position:absolute;inset:0;width:100%;height:100%}
+.heatwash{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 100%,rgba(255,90,31,.55),rgba(255,90,31,0) 70%);opacity:0;pointer-events:none}
+.heroword{position:absolute;left:0;right:0;top:15vh;text-align:center;font:900 clamp(7rem,31vw,30rem)/.8 var(--display);letter-spacing:-.01em;pointer-events:none;user-select:none}
+.heroword span{display:block}
+.heroword .cold{color:#1d1714;-webkit-text-stroke:1px rgba(140,129,120,.22);text-shadow:0 1px 0 rgba(255,255,255,.03)}
+.heroword .hotwrap{position:absolute;inset:0;filter:drop-shadow(0 0 26px rgba(255,90,31,.55))}
+.heroword .hot{position:absolute;inset:0;background:linear-gradient(180deg,#fff1c9 0%,var(--glutkern) 28%,var(--glut) 62%,#8f1d06 100%);-webkit-background-clip:text;background-clip:text;color:transparent;clip-path:inset(100% 0 0 0)}
+.herocopy{position:absolute;left:var(--pad);right:var(--pad);bottom:calc(env(safe-area-inset-bottom) + 28px);display:grid;gap:18px;max-width:1200px;margin:0 auto}
+.herocopy::before{content:"";position:absolute;left:calc(-1*var(--pad) - 40px);right:-20%;top:-60px;bottom:-60px;z-index:-1;background:radial-gradient(70% 80% at 20% 70%,rgba(11,8,7,.88),rgba(11,8,7,.55) 55%,rgba(11,8,7,0) 80%);pointer-events:none}
+.herocopy{z-index:2}
+.lines p{text-shadow:0 2px 24px rgba(0,0,0,.75)}
+.herocopy h1{font:600 .82rem/1.4 var(--text);text-transform:uppercase;letter-spacing:.16em;color:var(--rauch);max-width:34em}
+.herocopy h1 strong{color:var(--mehl);font-weight:700}
+.lines{position:relative;height:clamp(3.4rem,8vw,6.6rem)}
+.lines p{position:absolute;inset:0;font:800 clamp(2.6rem,7.4vw,6.2rem)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;opacity:0;transform:translateY(40%)}
+.lines p em{font:400 .82em/1 var(--serif);font-style:normal;text-transform:none;color:var(--glutkern);letter-spacing:0}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.hint{position:absolute;top:calc(74px + 1vh);right:var(--pad);display:flex;align-items:center;gap:10px;font:600 .72rem/1.3 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--rauch);text-align:right}
+.hint i{width:9px;height:9px;border-radius:50%;background:var(--glut);box-shadow:0 0 12px var(--glut);animation:puls 1.6s ease-in-out infinite}
+@keyframes puls{50%{transform:scale(.55);opacity:.5}}
+.gauge{position:absolute;left:var(--pad);top:96px;width:3px;height:min(34vh,260px);background:rgba(140,129,120,.18);border-radius:3px;overflow:hidden}
+.gauge b{position:absolute;inset:0;background:linear-gradient(0deg,var(--glut),var(--glutkern));transform-origin:bottom;transform:scaleY(0)}
+.gauge-l{position:absolute;left:calc(var(--pad) + 12px);top:96px;font:600 .66rem/1 var(--text);letter-spacing:.2em;text-transform:uppercase;color:var(--rauch);writing-mode:vertical-rl}
+@media (max-width:720px){
+  .heroword{top:18vh;font-size:36vw}
+  .hint{top:auto;bottom:auto;top:72px;font-size:.64rem}
+  .gauge,.gauge-l{display:none}
+  .herocopy{gap:14px;bottom:calc(env(safe-area-inset-bottom) + 92px)}
+  .ctas .btn{flex:1 1 auto;justify-content:center}
+}
+
+/* ===== 2 SPIESS ===== */
+#spiess .stage{background:linear-gradient(180deg,#0b0807 0%,#160d09 60%,#24110a 100%)}
+.chap{position:absolute;left:var(--pad);top:clamp(84px,12vh,130px);max-width:min(640px,88vw);z-index:3}
+.kicker{display:flex;align-items:center;gap:12px;font:600 .72rem/1 var(--text);letter-spacing:.22em;text-transform:uppercase;color:var(--glutkern)}
+.kicker::before{content:"";width:28px;height:1.5px;background:currentColor}
+h2{font:800 clamp(3rem,8.6vw,8.4rem)/.88 var(--display);text-transform:uppercase;letter-spacing:.005em;margin-top:14px}
+h2 em{font:400 .74em/1 var(--serif);font-style:normal;text-transform:none;color:var(--glutkern);letter-spacing:-.01em}
+.light h2 em{color:#b4470f}
+.chap h2 em{display:block;font-size:.46em;margin-top:.12em;line-height:1}
+.chap p.lead{margin-top:16px;font-size:clamp(1rem,1.4vw,1.2rem);max-width:30em;color:#d9cdbd}
+.skewer-wrap{position:absolute;left:0;right:0;top:56%;transform:translateY(-8%);height:clamp(170px,28vw,330px)}
+#skewer{width:118%;height:100%;margin-left:-4%;will-change:transform}
+.grate{position:absolute;left:0;right:0;bottom:0;height:34%;}
+.grate svg{width:100%;height:100%}
+.emberglow{position:absolute;left:-10%;right:-10%;bottom:-8%;height:40%;background:radial-gradient(60% 100% at 50% 100%,rgba(255,90,31,.75),rgba(255,90,31,0) 70%);opacity:.25;filter:blur(6px)}
+.drops{position:absolute;inset:0;pointer-events:none}
+.drop{position:absolute;top:58%;width:5px;height:7px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#f6c56f;opacity:0}
+.flare{position:absolute;bottom:4%;width:60px;height:60px;margin-left:-28px;border-radius:50%;background:radial-gradient(circle,rgba(255,220,140,.95),rgba(255,90,31,.6) 35%,rgba(255,90,31,0) 70%);opacity:0;transform:scale(.4)}
+.cooking .drop{animation:drip 2.4s cubic-bezier(.5,0,1,1) infinite}
+.cooking .flare{animation:flare 2.4s ease-out infinite}
+@keyframes drip{0%{opacity:0;transform:translateY(0)}12%{opacity:1}70%{opacity:1;transform:translateY(22vh)}72%,100%{opacity:0;transform:translateY(22vh)}}
+@keyframes flare{0%,68%{opacity:0;transform:scale(.4)}74%{opacity:1;transform:scale(1.25)}100%{opacity:0;transform:scale(.7)}}
+.prices{position:absolute;left:var(--pad);right:var(--pad);bottom:calc(env(safe-area-inset-bottom) + 24px);display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;z-index:3}
+.chip{display:flex;gap:14px;align-items:baseline;padding:12px 16px;border-radius:14px;background:rgba(14,11,9,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1px rgba(255,179,71,.22);opacity:0;transform:translateY(18px)}
+.chip span{font-size:.92rem}
+.chip b{white-space:nowrap;font:800 1.4rem/1 var(--display);color:var(--glutkern);letter-spacing:.02em}
+.prices .quelle{width:100%;opacity:0}
+@media (max-width:720px){.skewer-wrap{top:40%;height:190px}#skewer{width:250%;margin-left:0}.grate{height:30%}.chip{padding:10px 12px}.chip span{font-size:.84rem}.prices{bottom:calc(env(safe-area-inset-bottom) + 86px)}}
+
+/* ===== 3 BROT ===== */
+#brot .stage{background:#1a0f0a}
+.flour{position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 40%,#fbf4e9,var(--mehl) 55%,#e9dcc6);opacity:0}
+#brot .chap{transition:color .6s}
+#brot.hell .chap{color:var(--ink)}
+#brot.hell .chap h2 em{color:#b4470f}
+#brot.hell .chap p.lead{color:#4a3a2e}
+#brot.hell .brotnote{color:#6a5848}
+#brot.hell .kicker{color:#b4470f}
+.oven{position:absolute;right:max(-6vw,-60px);bottom:-2vh;width:min(70vw,860px);aspect-ratio:1/0.82}
+.oven svg{width:100%;height:100%;overflow:visible}
+.ovenwrap{position:absolute;inset:0;will-change:opacity}
+.bread{position:absolute;left:23%;width:54%;bottom:22%;transform-origin:50% 100%;will-change:transform}
+.bread svg{width:100%;height:auto;overflow:visible}
+.steam{position:absolute;left:30%;width:40%;bottom:46%;height:40%;opacity:0;pointer-events:none}
+.steam svg{width:100%;height:100%}
+.steam path{fill:none;stroke:rgba(255,255,255,.75);stroke-width:5;stroke-linecap:round;filter:blur(3px);stroke-dasharray:140 400;animation:steam 3.6s linear infinite}
+#brot.hell .steam path{stroke:rgba(180,150,120,.55)}
+.steam path:nth-child(2){animation-delay:-1.2s}.steam path:nth-child(3){animation-delay:-2.4s}
+@keyframes steam{0%{stroke-dashoffset:140;opacity:0;transform:translateY(20px)}30%{opacity:1}100%{stroke-dashoffset:-260;opacity:0;transform:translateY(-30px)}}
+.brotnote{position:absolute;left:var(--pad);bottom:calc(env(safe-area-inset-bottom) + 28px);max-width:420px;opacity:0;transform:translateY(16px);z-index:3}
+#brot.hell .brotnote{color:var(--ink)}
+@media (max-width:720px){.oven{width:104vw;right:-2vw;bottom:19vh}.bread{bottom:16%}.brotnote{bottom:calc(env(safe-area-inset-bottom) + 86px)}}
+
+/* ===== Helle Inhaltsabschnitte ===== */
+.sec{position:relative;padding:clamp(80px,12vw,170px) var(--pad)}
+.light{background:var(--mehl);color:var(--ink)}
+.inner{max-width:1240px;margin:0 auto}
+
+/* Karte = Grillrost */
+#karte h2{color:var(--ink)}
+.karte-head{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,80px);align-items:end}
+.karte-head p{max-width:32em}
+.rost{list-style:none;margin-top:clamp(40px,6vw,80px);border-top:2px solid var(--ink)}
+.rost li{position:relative;display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:baseline;padding:22px 0 22px;border-bottom:1px solid rgba(27,19,16,.18);overflow:hidden}
+.rost li .n{font:800 clamp(1.6rem,3.4vw,2.8rem)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;position:relative;z-index:1}
+.rost li .d{grid-column:1;color:#5a4a3e;font-size:.95rem;position:relative;z-index:1}
+.rost li .p{grid-row:1/3;grid-column:2;font:800 clamp(1.6rem,3.4vw,2.8rem)/1 var(--display);position:relative;z-index:1}
+.rost li .tag{font:700 .66rem/1 var(--text);letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;border-radius:99px;background:var(--lauch);color:#fff;vertical-align:middle;margin-left:10px;position:relative;top:-.4em}
+.rost li .tag.grill{background:var(--glut);color:var(--kohle)}
+/* Grillstreifen brennen sich ein */
+.marks{position:absolute;inset:0;pointer-events:none;z-index:0}
+.marks i{position:absolute;top:-20%;bottom:-20%;width:16px;border-radius:8px;background:linear-gradient(90deg,rgba(60,25,10,0),rgba(60,25,10,.16) 30%,rgba(60,25,10,.22) 50%,rgba(60,25,10,.16) 70%,rgba(60,25,10,0));transform:rotate(28deg) scaleY(0);transform-origin:50% 0;transition:transform .7s cubic-bezier(.6,0,.2,1)}
+.marks i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(255,90,31,0),rgba(255,140,40,.9),rgba(255,90,31,0));opacity:0;transition:opacity 1.4s .5s}
+.marks i:nth-child(1){right:26%}.marks i:nth-child(2){right:calc(26% + 44px)}.marks i:nth-child(3){right:calc(26% + 88px)}
+.rost li.on .marks i{transform:rotate(28deg) scaleY(1)}
+.rost li.on .marks i::after{animation:sear 1.6s .35s ease-out}
+@keyframes sear{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+@media (hover:hover) and (pointer:fine){.rost li{transition:padding .3s}.rost li:hover{padding-left:14px}.rost li:hover .marks i::after{animation:sear 1.2s ease-out}}
+.karte-foot{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+@media (max-width:720px){.karte-head{grid-template-columns:1fr}.marks i{width:10px}.marks i:nth-child(1){right:24%}.marks i:nth-child(2){right:calc(24% + 26px)}.marks i:nth-child(3){right:calc(24% + 52px)}}
+
+/* Seitan */
+.seitan{margin-top:clamp(60px,8vw,110px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(24px,4vw,48px);border-radius:28px;background:#e6dcc6}
+.seitan .big{font:900 clamp(4rem,11vw,9rem)/.85 var(--display);color:var(--lauch);text-transform:uppercase}
+.seitan h3{font:400 clamp(1.6rem,3vw,2.4rem)/1.1 var(--serif)}
+@media (max-width:720px){.seitan{grid-template-columns:1fr}}
+
+/* Stimmen (Nacht) */
+#stimmen{background:radial-gradient(80% 60% at 50% 100%,#2a1209,var(--kohle) 70%);overflow:hidden}
+.quote{font:400 clamp(3.6rem,13vw,13rem)/.95 var(--serif);letter-spacing:-.02em;margin-top:20px}
+.quote .w{display:inline-block;color:#2e2520;transition:color 1.2s,text-shadow 1.2s}
+.quote.on .w{color:var(--glutkern);text-shadow:0 0 30px rgba(255,90,31,.55),0 0 80px rgba(255,90,31,.25)}
+.quote.on .w:nth-child(2){transition-delay:.35s}.quote.on .w:nth-child(3){transition-delay:.7s}
+.quote.cool .w{color:var(--mehl);text-shadow:0 0 0 rgba(0,0,0,0);transition-duration:2.4s}
+.quote-src{margin-top:22px;max-width:40em;color:#cfc2b2}
+.stats{margin-top:clamp(50px,8vw,100px);display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stat{padding:26px;border-radius:22px;background:rgba(243,233,218,.04);box-shadow:inset 0 0 0 1px rgba(243,233,218,.1)}
+.stat b{display:block;font:800 clamp(3rem,6vw,5rem)/1 var(--display);color:var(--glutkern)}
+.stat p{margin-top:8px;font-size:.95rem}
+@media (max-width:720px){.stats{grid-template-columns:1fr}}
+
+/* Laden */
+#laden .grid{display:grid;grid-template-columns:minmax(280px,440px) 1fr;gap:clamp(30px,6vw,100px);align-items:center;margin-top:50px}
+.clock{position:relative;aspect-ratio:1;width:100%;max-width:440px}
+.clock svg{width:100%;height:100%;overflow:visible}
+.clock .status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:4px}
+.status .now{font:800 clamp(1.5rem,3vw,2.1rem)/1 var(--display);text-transform:uppercase}
+.clock .status{padding:0 24%}
+.status .left{font-size:.95rem;color:#5a4a3e}
+.status .dot{width:10px;height:10px;border-radius:50%;margin:0 auto 6px;background:var(--glut);box-shadow:0 0 0 6px rgba(255,90,31,.18)}
+.status.zu .dot{background:#8c8178;box-shadow:none}
+#ring{transform-origin:50% 50%;filter:drop-shadow(0 0 8px rgba(255,90,31,.55))}
+.addr{font:800 clamp(2.2rem,5vw,4rem)/.95 var(--display);text-transform:uppercase}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:24px 0 28px}
+.info dt{font:700 .72rem/1.9 var(--text);text-transform:uppercase;letter-spacing:.16em;color:#8a6a50}
+.info .ctas{gap:10px}
+@media (max-width:720px){#laden .grid{grid-template-columns:1fr}.clock{max-width:330px;margin:0 auto}}
+
+/* Footer */
+footer{position:relative;background:var(--kohle);padding:clamp(70px,10vw,140px) var(--pad) calc(env(safe-area-inset-bottom) + 110px);overflow:hidden}
+.footword{position:relative;font:900 clamp(6rem,30vw,32rem)/.78 var(--display);text-align:center;letter-spacing:-.01em;user-select:none}
+.footword .ash{color:#2b2521}
+.footword .hot{position:absolute;inset:0;background:linear-gradient(180deg,var(--glutkern),var(--glut) 55%,#5a1405);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:1;filter:drop-shadow(0 0 30px rgba(255,90,31,.45))}
+.foot-row{max-width:1240px;margin:50px auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;color:var(--rauch);font-size:.9rem}
+.foot-row a{color:var(--mehl)}
+.draft{max-width:1240px;margin:26px auto 0;font-size:.78rem;color:#6d625a}
+
+/* Daumen-Leiste (Handy) */
+.dock{position:fixed;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 10px);z-index:60;display:none;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:6px;border-radius:22px;background:rgba(14,11,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 40px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,179,71,.18)}
+.dock a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border-radius:16px;text-decoration:none;font:700 .74rem/1 var(--text);letter-spacing:.06em;text-transform:uppercase;color:var(--mehl)}
+.dock a:first-child{background:var(--glut);color:var(--kohle)}
+.dock svg{width:20px;height:20px}
+@media (max-width:720px){.dock{display:grid}}
+
+/* Bewegungssprache: alles kommt heiß an und kühlt ab */
+.js .rise{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rise.on{opacity:1;transform:none}
+.js .sear{transition:color 1.6s ease .2s,text-shadow 1.6s ease .2s}
+.js .sear:not(.on){color:var(--glut)!important;text-shadow:0 0 22px rgba(255,90,31,.7)}
+
+/* Cursor (nur Maus) */
+.ember{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--glutkern);box-shadow:0 0 14px 4px rgba(255,90,31,.7);pointer-events:none;z-index:100;opacity:0;transition:width .25s,height .25s,margin .25s,opacity .3s;mix-blend-mode:screen}
+.ember.big{width:44px;height:44px;margin:-22px 0 0 -22px;background:rgba(255,179,71,.25)}
+@media (hover:hover) and (pointer:fine){.ember.live{opacity:1}}
+
+/* Ruhige Variante */
+@media (prefers-reduced-motion:reduce){
+  #glut,#spiess,#brot{height:auto}
+  .stage{position:relative;height:100vh;height:100svh}
+  .js .rise{opacity:1;transform:none;transition:none}
+  .js .sear:not(.on){color:inherit!important;text-shadow:none}
+  .steam path,.drop,.flare,.hint i{animation:none!important}
+  .ember{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="bar">
+  <a class="mark" href="#glut" aria-label="Diyar Grill House – nach oben"><b>DIYAR</b><i>Grill House</i></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#karte">Karte</a>
+    <a href="#laden">Laden</a>
+    <a class="tel" href="tel:+493814582854">Anrufen</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ 1 · GLUT (Hero, Signature „Anfachen“) ============ -->
+<section id="glut" class="pin" aria-labelledby="h1">
+  <div class="stage">
+    <canvas id="coals" aria-hidden="true"></canvas>
+    <div class="heatwash" aria-hidden="true"></div>
+    <div class="gauge" aria-hidden="true"><b></b></div><span class="gauge-l" aria-hidden="true">Glut</span>
+    <div class="hint" aria-hidden="true"><span>Scrollen gibt Luft</span><i></i></div>
+    <div class="heroword" aria-hidden="true"><span class="cold">DIYAR</span><span class="hotwrap"><span class="hot">DIYAR</span></span></div>
+    <div class="herocopy">
+      <h1 id="h1"><strong>Diyar Grill House</strong> · Döner, Lammspieße &amp; Brot vom Holzkohlegrill · Barnstorfer Weg 29, Rostock-KTV</h1>
+      <div class="lines" aria-hidden="true">
+        <p>Erst die <em>Kohle.</em></p>
+        <p>Dann die <em>Glut.</em></p>
+        <p>Dann wird <em>gegrillt.</em></p>
+      </div>
+      <div class="ctas">
+        <a class="btn mag" href="tel:+493814582854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Anrufen &amp; abholen</a>
+        <a class="btn ghost mag" href="#karte">Zur Karte</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 · SPIESS ============ -->
+<section id="spiess" class="pin" aria-labelledby="h2-spiess">
+  <div class="stage">
+    <div class="chap">
+      <div class="kicker">Kapitel 2 · Der Spieß</div>
+      <h2 id="h2-spiess">Lamm&shy;spieße <em>vom Holzkohlegrill</em></h2>
+      <p class="lead">Seit dem Umbau 2025 ist aus dem Döner-Bistro ein Grillhaus geworden – mit echtem Holzkohlegrill.</p>
+    </div>
+    <div class="skewer-wrap" aria-hidden="true">
+      <div class="emberglow"></div>
+      <div class="grate"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><g stroke="#2d2622" stroke-width="7" stroke-linecap="round"><line x1="0" y1="20" x2="1200" y2="20"/><line x1="0" y1="52" x2="1200" y2="52"/><line x1="0" y1="84" x2="1200" y2="84"/></g></svg></div>
+      <svg id="skewer" viewBox="0 0 1400 300" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="drops"></div>
+    </div>
+    <div class="prices">
+      <div class="chip"><span>Kuzu Şiş Dürüm</span><b>14,00 €</b></div>
+      <div class="chip"><span>Scharfer Lammhackspieß mit Reis oder Pommes</span><b>19,00 €</b></div>
+      <div class="chip"><span>Grillplatte für 2 Personen</span><b>46,00 €</b></div>
+      <p class="quelle">Lieferpreise Uber Eats, Stand 12/2026 · Ladenpreise <span class="ph">[FEHLT: aktuelle Karte vom Inhaber]</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · BROT ============ -->
+<section id="brot" class="pin" aria-labelledby="h2-brot">
+  <div class="stage">
+    <div class="flour" aria-hidden="true"></div>
+    <div class="oven" aria-hidden="true">
+      <div class="ovenwrap">
+        <svg viewBox="0 0 860 705">
+          <defs>
+            <radialGradient id="ovenfire" cx="50%" cy="85%" r="70%"><stop offset="0" stop-color="#ffcf7a"/><stop offset=".35" stop-color="#ff6a22"/><stop offset=".75" stop-color="#5a1606"/><stop offset="1" stop-color="#1a0906"/></radialGradient>
+            <pattern id="brick" width="80" height="40" patternUnits="userSpaceOnUse"><rect width="80" height="40" fill="#3a2118"/><path d="M0 0H80M0 20H80M40 0V20M0 20V40M80 20V40" stroke="#1d100b" stroke-width="3"/></pattern>
+          </defs>
+          <path d="M0 705V300C0 134 192 0 430 0s430 134 430 300v405Z" fill="url(#brick)"/>
+          <path d="M150 705V380c0-120 125-218 280-218s280 98 280 218v325Z" fill="url(#ovenfire)" id="mouth"/>
+          <path d="M150 705V380c0-120 125-218 280-218s280 98 280 218v325Z" fill="none" stroke="#120806" stroke-width="16"/>
+        </svg>
+      </div>
+      <div class="steam"><svg viewBox="0 0 200 200" preserveAspectRatio="none"><path d="M60 200c-20-40 30-60 10-100s20-60 10-100"/><path d="M100 200c-20-40 30-60 10-100s20-60 10-100"/><path d="M140 200c-20-40 30-60 10-100s20-60 10-100"/></svg></div>
+      <div class="bread">
+        <svg viewBox="0 0 480 170">
+          <defs>
+            <radialGradient id="dough" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#f4e6cc"/><stop offset="1" stop-color="#dcc39b"/></radialGradient>
+            <radialGradient id="crust" cx="50%" cy="30%" r="75%"><stop offset="0" stop-color="#e6a85c"/><stop offset=".7" stop-color="#b86a2a"/><stop offset="1" stop-color="#7a3d14"/></radialGradient>
+          </defs>
+          <ellipse cx="240" cy="160" rx="220" ry="10" fill="rgba(0,0,0,.35)"/>
+          <path id="loaf" d="M20 150C20 70 110 20 240 20s220 50 220 130c0 12-10 18-30 18H50c-20 0-30-6-30-18Z" fill="url(#dough)"/>
+          <path id="loafbaked" d="M20 150C20 70 110 20 240 20s220 50 220 130c0 12-10 18-30 18H50c-20 0-30-6-30-18Z" fill="url(#crust)" opacity="0"/>
+          <g id="dimples" fill="none" stroke="#8a4a1c" stroke-width="5" stroke-linecap="round" opacity="0">
+            <path d="M70 130L160 40M130 140L240 32M200 145L310 34M270 145L370 48M340 140L410 75"/>
+            <path d="M70 75L150 145M120 45L230 145M200 34L310 145M280 36L380 140M360 52L420 115" opacity=".8"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="chap">
+      <div class="kicker">Kapitel 3 · Das Brot</div>
+      <h2 id="h2-brot">Das Brot <em>machen wir selbst.</em></h2>
+      <p class="lead">Döner-Brot und Soßen sind hier hausgemacht. Das Brot geht auf, kommt heiß aus dem Ofen – und wird gefüllt.</p>
+    </div>
+    <p class="brotnote quelle">Quelle: Nordkurier (Bericht zum Umbau, 2026). Ofen-Illustration ist ein gezeichneter Platzhalter <span class="ph">[FEHLT: Foto Ofen &amp; Brot]</span></p>
+  </div>
+</section>
+
+<!-- ============ 4 · KARTE (Grillrost) ============ -->
+<section id="karte" class="sec light" aria-labelledby="h2-karte">
+  <div class="inner">
+    <div class="karte-head">
+      <div>
+        <div class="kicker rise" style="color:#b4470f">Kapitel 4 · Vom Rost</div>
+        <h2 id="h2-karte" class="sear rise">Die <em>Karte.</em></h2>
+      </div>
+      <p class="rise">Im Laden kostete der Döner laut Nordkurier <strong>7 €</strong>. Die Preise unten sind <strong>Lieferpreise bei Uber Eats</strong> (Stand 12/2026) und können vom Ladenpreis abweichen. <span class="ph">[FEHLT: vollständige Karte mit Ladenpreisen]</span></p>
+    </div>
+    <ul class="rost">
+      <li><span class="n">Döner Kebab</span><span class="d">Normal, mit hausgemachtem Brot</span><span class="p">8,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Käsedöner</span><span class="d">Fleisch, Salat, Weißkäse</span><span class="p">8,50 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Döner XXL</span><span class="d">Viel Fleisch und Salat</span><span class="p">9,50 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Seitan-Döner<span class="tag">fleischlos</span></span><span class="d">Seitan statt Fleisch <span class="ph">[PRÜFEN: komplett vegan?]</span></span><span class="p">8,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Lahmacun klassisch</span><span class="d">&nbsp;</span><span class="p">6,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Ekmek İçi Köfte</span><span class="d">&nbsp;</span><span class="p">10,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Kuzu Şiş Dürüm<span class="tag grill">Holzkohle</span></span><span class="d">Lammspieß im Dürüm</span><span class="p">14,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Scharfer Lammhackspieß<span class="tag grill">Holzkohle</span></span><span class="d">mit Reis oder Pommes frites</span><span class="p">19,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+      <li><span class="n">Grillplatte für 2<span class="tag grill">Holzkohle</span></span><span class="d">für 2 Personen</span><span class="p">46,00 €</span><span class="marks"><i></i><i></i><i></i></span></li>
+    </ul>
+    <div class="karte-foot">
+      <a class="btn mag" href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Liefern lassen (Uber Eats)</a>
+      <a class="btn ghost mag" href="tel:+493814582854">Anrufen &amp; abholen</a>
+      <span class="quelle">Uber-Eats-Link <span class="ph">[PRÜFEN]</span> · Außerdem: Pide, Burger, Suppen, frischer Ayran, zwei Tagesgerichte (laut Nordkurier) <span class="ph">[FEHLT: Preise]</span></span>
+    </div>
+
+    <div class="seitan rise">
+      <div class="big">Seitan</div>
+      <div>
+        <h3>Der Döner ohne Fleisch – gleiche Glut, gleiches Brot.</h3>
+        <p style="margin-top:10px">Der Seitan-Döner wird in Bewertungen immer wieder empfohlen. <span class="ph">[FEHLT: echte Bewertung wörtlich mit Vorname + Datum]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 · STIMMEN (Nacht) ============ -->
+<section id="stimmen" class="sec" aria-labelledby="h2-stimmen">
+  <div class="inner">
+    <div class="kicker rise">Kapitel 5 · Was man hört</div>
+    <h2 id="h2-stimmen" class="sr">Stimmen</h2>
+    <blockquote>
+      <p class="quote" id="quote"><span class="w">„Geht</span> <span class="w">hier</span> <span class="w">essen!“</span></p>
+    </blockquote>
+    <p class="quote-src rise">K.I.Z. in einem Instagram-Post vor dem Laden – laut Nordkurier. <span class="ph">[Freigabe vom Inhaber, Screenshot des Posts]</span><br>
+    Zu den Stammgästen zählt laut Nordkurier auch Monchi von Feine Sahne Fischfilet. <span class="ph">[nur nach Rückfrage beim Inhaber zeigen]</span></p>
+    <div class="stats">
+      <div class="stat rise"><b>4,6</b><p>bei 409 Bewertungen (Google-Daten über Wanderlog, Stand 12/2026) <span class="ph">[PRÜFEN: Google direkt]</span></p></div>
+      <div class="stat rise"><b>4,5</b><p>bei über 110 Bewertungen auf Uber Eats (Stand 12/2026)</p></div>
+      <div class="stat rise"><b>100–150</b><p>Döner am Tag – laut Nordkurier</p></div>
+    </div>
+    <p class="rise" style="margin-top:28px"><span class="ph">[FEHLT: 2–3 Google-Bewertungen wörtlich, Vorname + Initial, Datum – als Laufband]</span></p>
+  </div>
+</section>
+
+<!-- ============ 6 · LADEN ============ -->
+<section id="laden" class="sec light" aria-labelledby="h2-laden">
+  <div class="inner">
+    <div class="kicker rise" style="color:#b4470f">Kapitel 6 · Der Laden</div>
+    <h2 id="h2-laden" class="sear rise">Ab <em>ans Feuer.</em></h2>
+    <p class="rise" style="max-width:38em;margin-top:16px">Ein Familienbetrieb: Inhaber Bahri Oktan führt den Laden laut Nordkurier seit fast 20 Jahren – seit 2025 als Grillhaus mit Holzkohlegrill.</p>
+    <div class="grid">
+      <div class="clock rise" aria-hidden="true">
+        <svg viewBox="0 0 400 400" id="clocksvg">
+          <circle cx="200" cy="200" r="172" fill="none" stroke="rgba(27,19,16,.12)" stroke-width="22"/>
+          <g id="ticks"></g>
+          <path id="ring" fill="none" stroke="url(#ringgrad)" stroke-width="22" stroke-linecap="round"/>
+          <defs><linearGradient id="ringgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB347"/><stop offset="1" stop-color="#FF5A1F"/></linearGradient></defs>
+          <g id="hand"><line x1="200" y1="62" x2="200" y2="14" stroke="#1B1310" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="28" r="11" fill="#FF5A1F" stroke="#F3E9DA" stroke-width="4"/></g>
+        </svg>
+        <div class="status" id="status"><i class="dot"></i><span class="now">…</span><span class="left"></span></div>
+      </div>
+      <div class="info rise">
+        <p class="addr">Barnstorfer Weg 29<br>18057 Rostock</p>
+        <p class="quelle" style="margin-top:6px">Kröpeliner-Tor-Vorstadt (KTV)</p>
+        <dl>
+          <dt>Telefon</dt><dd><a href="tel:+493814582854">0381 4582854</a> <span class="ph">[PRÜFEN]</span></dd>
+          <dt>Geöffnet</dt><dd>täglich 11–23 Uhr (laut Nordkurier) <span class="ph">[bitte bestätigen – andere Quellen: 11–22 Uhr]</span></dd>
+          <dt>Lieferung</dt><dd>über Uber Eats, 11:30–21:30 Uhr <span class="ph">[PRÜFEN]</span></dd>
+        </dl>
+        <div class="ctas">
+          <a class="btn mag" href="tel:+493814582854">Anrufen</a>
+          <a class="btn ghost mag" href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn ghost mag" href="https://www.facebook.com/DiyarBistro/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer aria-label="Fußbereich">
+  <div class="footword" aria-hidden="true"><span class="ash">DIYAR</span><span class="hot" id="foothot">DIYAR</span></div>
+  <div class="foot-row">
+    <p>Diyar Grill House · Barnstorfer Weg 29 · 18057 Rostock · <a href="tel:+493814582854">0381 4582854</a></p>
+    <p><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a> <span class="ph">[FEHLT: Rechtstexte vom Inhaber]</span></p>
+  </div>
+  <p class="draft">Design-Entwurf: Farben, Schriften und Wortmarke sind ein Vorschlag (kein Logo vorhanden). Alle Bilder sind Illustrationen, keine Fotos des Ladens.</p>
+</footer>
+
+<nav class="dock" aria-label="Schnellzugriff">
+  <a href="tel:+493814582854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Route</a>
+  <a href="#karte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg>Karte</a>
+</nav>
+<div class="ember" aria-hidden="true"></div>
+
+<script>
+(()=>{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const MOBILE = innerWidth < 720;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const ss=(a,b,v)=>{v=clamp((v-a)/(b-a));return v*v*(3-2*v)};
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+/* ================= SIGNATURE: Glutbett auf Canvas ================= */
+const cv=$('#coals'), ctx=cv.getContext('2d');
+let W=0,H=0,DPR=1, base, glowA, glowB, lumps=[];
+let heat=0, heatT=0, fan=0, px=-999, py=-999, t0=performance.now();
+const sparks=[]; const MAXS = MOBILE?70:160;
+function rnd(a,b){return a+Math.random()*(b-a)}
+function lumpPath(c,l){c.beginPath();l.pts.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath()}
+function build(){
+  DPR=Math.min(devicePixelRatio||1, MOBILE?1.25:1.5);
+  W=cv.clientWidth; H=cv.clientHeight;
+  cv.width=W*DPR|0; cv.height=H*DPR|0;
+  const mk=()=>{const c=document.createElement('canvas');c.width=cv.width;c.height=cv.height;const x=c.getContext('2d');x.scale(DPR,DPR);return [c,x]};
+  let bx,ax,gx; [base,bx]=mk(); [glowA,ax]=mk(); [glowB,gx]=mk();
+  lumps=[];
+  const top=H*0.42, s=MOBILE?0.7:1;
+  // Kohlestücke dicht packen, unten größer
+  for(let y=top; y<H+60*s; y+=rnd(24,38)*s){
+    for(let x=-40+rnd(0,40); x<W+60; x+=rnd(40,84)*s){
+      const depth=(y-top)/(H-top);
+      const r=rnd(22,40)*s*(0.7+depth*0.7);
+      const n=7+(Math.random()*4|0), pts=[], rot=Math.random()*6.28;
+      const cx=x+rnd(-16,16), cy=y+rnd(-12,12);
+      for(let i=0;i<n;i++){const a=rot+i/n*6.283, rr=r*rnd(.68,1.05);pts.push([cx+Math.cos(a)*rr*1.25, cy+Math.sin(a)*rr*.78])}
+      lumps.push({cx,cy,r,pts,depth,hot:Math.random()});
+    }
+  }
+  lumps.sort((a,b)=>a.cy-b.cy);
+  // Basis: dunkler Grund, Fugen tief rotbraun
+  bx.fillStyle='#0b0807';bx.fillRect(0,0,W,H);
+  const gapg=bx.createLinearGradient(0,top,0,H);gapg.addColorStop(0,'#120a07');gapg.addColorStop(1,'#2a1208');
+  bx.fillStyle=gapg;bx.fillRect(0,top-30,W,H-top+30);
+  // Basis: kalte Kohle
+  for(const l of lumps){
+    const g=bx.createLinearGradient(l.cx,l.cy-l.r,l.cx,l.cy+l.r);
+    const k=10+l.depth*8;
+    g.addColorStop(0,`rgb(${k+26},${k+22},${k+20})`);g.addColorStop(.5,`rgb(${k+6},${k+5},${k+4})`);g.addColorStop(1,'rgb(6,5,4)');
+    lumpPath(bx,l);bx.fillStyle=g;bx.fill();
+    bx.strokeStyle='rgba(120,110,100,.10)';bx.lineWidth=1;bx.stroke();
+    // Holzmaserung (Holzkohle-Risse)
+    bx.save();lumpPath(bx,l);bx.clip();bx.strokeStyle='rgba(0,0,0,.55)';bx.lineWidth=1.2;
+    for(let i=0;i<3;i++){bx.beginPath();const yy=l.cy+rnd(-l.r*.5,l.r*.5);bx.moveTo(l.cx-l.r*1.3,yy);bx.quadraticCurveTo(l.cx,yy+rnd(-6,6),l.cx+l.r*1.3,yy+rnd(-4,4));bx.stroke()}
+    bx.restore();
+  }
+  // Nebel oben (Dunkel nach oben)
+  const fade=bx.createLinearGradient(0,top-40,0,top+H*.18);fade.addColorStop(0,'rgba(11,8,7,1)');fade.addColorStop(1,'rgba(11,8,7,0)');
+  bx.fillStyle=fade;bx.fillRect(0,0,W,top+H*.2);
+  // Glut-Karten A/B: Fugen + glühende Kerne
+  const glow=(x,seed)=>{
+    // 1) Fugen glühen: Fläche füllen, Kohlestücke ausstanzen
+    const fg=x.createLinearGradient(0,top,0,H);fg.addColorStop(0,'rgba(255,70,15,.35)');fg.addColorStop(1,'rgba(255,110,30,.9)');
+    x.fillStyle=fg;x.fillRect(0,top-30,W,H-top+30);
+    x.globalCompositeOperation='destination-out';x.fillStyle='#000';
+    for(const l of lumps){lumpPath(x,l);x.fill()}
+    x.globalCompositeOperation='lighter';
+    for(const l of lumps){
+      const h=(Math.sin(l.hot*999+seed)*.5+.5);
+      const depth=l.depth;
+      // Fugen
+      if(h>.35){lumpPath(x,l);x.lineWidth=(1.5+h*2.5)*(MOBILE?.8:1);
+      x.strokeStyle=`rgba(255,${70+h*70|0},20,${(h-.3)*.55*(.4+depth*.7)})`;
+      x.shadowColor='rgba(255,80,20,.8)';x.shadowBlur=8+h*8;x.stroke();}
+      // glühender Kern
+      if(h>.62){
+        x.shadowBlur=0;
+        const g=x.createRadialGradient(l.cx,l.cy+l.r*.2,0,l.cx,l.cy,l.r*1.2);
+        g.addColorStop(0,`rgba(255,${130+h*60|0},60,${.38*h})`);g.addColorStop(.5,`rgba(255,70,20,${.22*h})`);g.addColorStop(1,'rgba(255,60,10,0)');
+        lumpPath(x,l);x.fillStyle=g;x.fill();
+      }
+    }
+    x.shadowBlur=0;
+    const fade2=x.createLinearGradient(0,top-40,0,top+H*.2);fade2.addColorStop(0,'rgba(0,0,0,1)');fade2.addColorStop(1,'rgba(0,0,0,0)');
+    x.globalCompositeOperation='destination-out';x.fillStyle=fade2;x.fillRect(0,0,W,top+H*.2);
+  };
+  glow(ax,1.3); glow(gx,7.7);
+}
+function spawn(n,x,y){for(let i=0;i<n&&sparks.length<MAXS;i++){
+  const l = (x==null)? lumps[(Math.random()*lumps.length)|0] : null;
+  sparks.push({x: x??l.cx+rnd(-l.r,l.r), y: y??l.cy-l.r*.4, vx:rnd(-.4,.4), vy:rnd(-1.6,-.6)*(1+heat), life:1, d:rnd(.004,.012), s:rnd(1,2.6), w:rnd(0,6.28)});
+}}
+function draw(now){
+  const t=(now-t0)/1000;
+  heat += (heatT-heat)*0.08;
+  fan *= 0.94;
+  const c=ctx; c.setTransform(1,0,0,1,0,0);
+  c.globalCompositeOperation='source-over'; c.globalAlpha=1; c.drawImage(base,0,0);
+  c.globalCompositeOperation='lighter';
+  const a=clamp(heat*.8*(.6+.4*Math.sin(t*1.1))), b=clamp(heat*.8*(.6+.4*Math.sin(t*1.7+2)));
+  c.globalAlpha=a; c.drawImage(glowA,0,0);
+  c.globalAlpha=b; c.drawImage(glowB,0,0);
+  // Anfachen: unter dem Finger/Mauszeiger glüht es auf
+  if(fan>.02 && px>-900){
+    c.save(); c.setTransform(DPR,0,0,DPR,0,0);
+    const R=MOBILE?130:190;
+    c.beginPath(); c.arc(px,py,R,0,6.283); c.clip();
+    c.setTransform(1,0,0,1,0,0); c.globalAlpha=clamp(fan*1.2); c.drawImage(glowA,0,0); c.drawImage(glowB,0,0);
+    c.restore();
+    c.save(); c.setTransform(DPR,0,0,DPR,0,0); c.globalCompositeOperation='lighter';
+    const g=c.createRadialGradient(px,py,0,px,py,R); g.addColorStop(0,`rgba(255,120,40,${.22*fan})`); g.addColorStop(1,'rgba(255,90,20,0)');
+    c.fillStyle=g; c.fillRect(px-R,py-R,R*2,R*2); c.restore();
+    if(Math.random()<fan) spawn(1,px+rnd(-40,40),py);
+  }
+  // Funken
+  if(Math.random() < heat*(MOBILE?.5:.9)) spawn(1);
+  c.setTransform(DPR,0,0,DPR,0,0); c.globalAlpha=1;
+  for(let i=sparks.length-1;i>=0;i--){
+    const s=sparks[i]; s.life-=s.d; s.w+=.08;
+    s.x+=s.vx+Math.sin(s.w)*.5; s.y+=s.vy; s.vy*=.996;
+    if(s.life<=0||s.y<-10){sparks.splice(i,1);continue}
+    c.fillStyle=`rgba(255,${170+s.life*70|0},${80*s.life|0},${s.life})`;
+    c.fillRect(s.x,s.y,s.s,s.s*1.6);
+  }
+}
+let heroOn=true, raf=0;
+function loop(now){ if(heroOn) draw(now); raf=requestAnimationFrame(loop) }
+build();
+if(RM){ heat=heatT=.75; draw(performance.now()); }
+else { new IntersectionObserver(e=>{heroOn=e[0].isIntersecting},{threshold:0}).observe($('#glut .stage')); raf=requestAnimationFrame(loop); }
+let rz; addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(Math.abs(cv.clientWidth-W)>40||Math.abs(cv.clientHeight-H)>120){build(); if(RM) draw(performance.now());}},200)});
+const stageEl=$('#glut .stage');
+function fanAt(x,y,amt){const r=stageEl.getBoundingClientRect();px=x-r.left;py=y-r.top;fan=Math.min(1,fan+amt)}
+stageEl.addEventListener('pointermove',e=>fanAt(e.clientX,e.clientY,e.pointerType==='mouse'?.08:.2),{passive:true});
+stageEl.addEventListener('pointerdown',e=>{fanAt(e.clientX,e.clientY,.8);if(!RM)spawn(14,e.clientX-stageEl.getBoundingClientRect().left,e.clientY-stageEl.getBoundingClientRect().top)},{passive:true});
+
+/* ================= Spieß (SVG wird erzeugt) ================= */
+const NS='http://www.w3.org/2000/svg', sk=$('#skewer');
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+el('rect',{x:20,y:143,width:1360,height:14,rx:7,fill:'#9a9590'},sk);
+el('rect',{x:20,y:143,width:1360,height:5,rx:2.5,fill:'#d9d4cc'},sk);
+el('circle',{cx:1370,cy:150,r:22,fill:'none',stroke:'#9a9590','stroke-width':10},sk);
+const defs=el('defs',{},sk);
+const _old=[
+  {w:118,h:132,fill:'#8a3f22',raw:'#a9533a',k:'lamm'},
+  {w:44,h:150,fill:'#d8c7a5',raw:'#e9ddc6',k:'zwiebel'},
+  {w:118,h:126,fill:'#8a3f22',raw:'#b05b40',k:'lamm'},
+  {w:58,h:140,fill:'#b3321d',raw:'#d4442a',k:'paprika'},
+  {w:120,h:134,fill:'#863c20',raw:'#a9533a',k:'lamm'},
+  {w:44,h:150,fill:'#d8c7a5',raw:'#e9ddc6',k:'zwiebel'},
+  {w:118,h:128,fill:'#8a3f22',raw:'#b05b40',k:'lamm'},
+  {w:58,h:140,fill:'#4f7a2a',raw:'#6e9a3c',k:'paprika'},
+  {w:120,h:132,fill:'#8a3f22',raw:'#a9533a',k:'lamm'},
+];
+const parts=[]; let x=70;
+// weiche, unregelmäßige Form (Superellipse + Rauschen), geglättet
+function blob(cx,cy,w,h,n,rough,pw){let pts=[];for(let i=0;i<n;i++){const a=i/n*6.283,c=Math.cos(a),s2=Math.sin(a);
+  const rx=Math.sign(c)*Math.pow(Math.abs(c),pw)*w/2, ry=Math.sign(s2)*Math.pow(Math.abs(s2),pw)*h/2, k=1+rnd(-rough,rough);pts.push([cx+rx*k,cy+ry*k])}
+  let d='';for(let i=0;i<n;i++){const p0=pts[i],p1=pts[(i+1)%n],m=[(p0[0]+p1[0])/2,(p0[1]+p1[1])/2];d+=(i?'':`M${m[0].toFixed(1)} ${m[1].toFixed(1)}`)+`Q${p1[0].toFixed(1)} ${p1[1].toFixed(1)} ${((p1[0]+pts[(i+2)%n][0])/2).toFixed(1)} ${((p1[1]+pts[(i+2)%n][1])/2).toFixed(1)}`}return d+'Z'}
+const grad=(id,stops,cx='45%',cy='35%',r='75%')=>{const g=el('radialGradient',{id,cx,cy,r},defs);stops.forEach(([o,c])=>el('stop',{offset:o,'stop-color':c},g))};
+grad('lammRaw',[[0,'#d27a5e'],[.6,'#b0553c'],[1,'#7c3220']]);
+grad('lammDone',[[0,'#b4652f'],[.55,'#7d3714'],[1,'#2e1207']]);
+grad('zwRaw',[[0,'#fbf3e3'],[1,'#d9c8a6']]); grad('zwDone',[[0,'#e9c98f'],[1,'#7a4a1c']]);
+grad('rotRaw',[[0,'#f0674a'],[1,'#a8261a']]); grad('rotDone',[[0,'#c9472a'],[1,'#4a0f08']]);
+grad('grRaw',[[0,'#8fbd57'],[1,'#3f6a22']]); grad('grDone',[[0,'#6d8a33'],[1,'#22320c']]);
+const kinds=[['lamm',120,134],['zw',40,150],['lamm',114,126],['rot',56,140],['lamm',124,136],['zw',40,150],['lamm',116,128],['gr',56,140],['lamm',122,132]];
+const ids={lamm:['lammRaw','lammDone'],zw:['zwRaw','zwDone'],rot:['rotRaw','rotDone'],gr:['grRaw','grDone']};
+kinds.forEach(([k,w,h],i)=>{
+  const g=el('g',{},sk), cx=x+w/2;
+  const d=blob(cx,150,w,h,k==='lamm'?14:10,k==='lamm'?.07:.03,k==='lamm'?.55:.4);
+  const cp=el('clipPath',{id:'cp'+i},defs); el('path',{d},cp);
+  el('path',{d:blob(cx+4,156,w,h,10,0,.5),fill:'rgba(0,0,0,.45)'},g); // Schatten
+  const inner=el('g',{'clip-path':`url(#cp${i})`},g);
+  el('path',{d,fill:`url(#${ids[k][0]})`},inner);
+  const cooked=el('path',{d,fill:`url(#${ids[k][1]})`,opacity:0},inner);
+  if(k==='lamm'){for(let f=0;f<5;f++)el('ellipse',{cx:cx+rnd(-w*.35,w*.35),cy:150+rnd(-h*.35,h*.35),rx:rnd(3,8),ry:rnd(2,4),fill:'rgba(255,235,210,.28)'},inner)}
+  if(k==='zw'){for(let f=1;f<4;f++)el('line',{x1:x+w*f/4,y1:60,x2:x+w*f/4,y2:240,stroke:'rgba(160,130,90,.35)','stroke-width':2},inner)}
+  const band=el('rect',{x:x-10,y:150-h/2-20,width:w+20,height:h*.22,fill:'rgba(255,236,210,.20)'},inner);
+  const charG=el('g',{opacity:0},inner);
+  for(let m=0;m<3;m++) el('rect',{x:x+w*(.12+m*.3),y:40,width:k==='lamm'?11:7,height:220,rx:4,fill:'#1d0a04',transform:`rotate(-32 ${cx} 150)`,opacity:.8},charG);
+  const rim=el('path',{d,fill:'none',stroke:'rgba(255,120,40,0)','stroke-width':4},g);
+  parts.push({cooked,band,charG,rim,h});
+  x+=w+14;
+});
+// Tropfen + Stichflammen
+const drops=$('.drops'); for(let i=0;i<(MOBILE?4:7);i++){const l=12+i*(76/(MOBILE?4:7))+Math.random()*6;const d=document.createElement('i');d.className='drop';d.style.left=l+'%';d.style.animationDelay=(i*.37)+'s';drops.appendChild(d);const f=document.createElement('i');f.className='flare';f.style.left=l+'%';f.style.animationDelay=(i*.37)+'s';drops.appendChild(f)}
+
+/* ================= Kapitel-Fortschritt ================= */
+const pins=$$('.pin'); const prog={};
+const lines=$$('#glut .lines p'), hot=$('#glut .hot'), wash=$('.heatwash'), gauge=$('.gauge b'), hint=$('.hint');
+const chips=$$('#spiess .chip'), pq=$('#spiess .prices .quelle'), skWrap=$('#skewer'), emb=$('.emberglow'), dropsEl=$('.drops'), sp=$('#spiess');
+const flour=$('.flour'), bread=$('.bread'), baked=$('#loafbaked'), dimples=$('#dimples'), steam=$('.steam'), ovenwrap=$('.ovenwrap'), brot=$('#brot'), brotnote=$('.brotnote'), mouth=$('#mouth');
+function progress(sec){const r=sec.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight))}
+function heroUpdate(p){
+  heatT = RM ? .75 : .08 + ss(0,.8,p)*.92;
+  const hv=RM?.75:ss(0,.85,p);
+  hot.style.clipPath=`inset(${(1-hv)*100}% 0 0 0)`;
+  wash.style.opacity=(hv*.8).toFixed(3);
+  gauge.style.transform=`scaleY(${hv.toFixed(3)})`;
+  hint.style.opacity=(1-ss(.05,.25,p)).toFixed(2);
+  const idx = RM?2 : p<.3?0 : p<.62?1 : 2;
+  lines.forEach((l,i)=>{const on=i===idx;l.style.opacity=on?1:0;l.style.transform=on?'none':(i<idx?'translateY(-40%)':'translateY(40%)');l.style.transition='opacity .6s, transform .7s cubic-bezier(.2,.7,.2,1)'});
+}
+function spiessUpdate(p){
+  if(RM)p=1;
+  const inP=ss(0,.35,p), cook=ss(.2,.85,p);
+  skWrap.style.transform = MOBILE ? `translateX(${(4-ss(0,.9,p)*46).toFixed(2)}%)` : `translateX(${((1-inP)*70).toFixed(2)}%)`;
+  parts.forEach((q,i)=>{
+    q.cooked.setAttribute('opacity',cook.toFixed(3));
+    q.charG.setAttribute('opacity',(ss(.45,.95,p)*.9).toFixed(3));
+    const ph=((p*5+i*.13)%1); q.band.setAttribute('transform',`translate(0 ${(-q.h*.4+ph*q.h*1.3).toFixed(1)})`);
+    q.rim.setAttribute('stroke',`rgba(255,120,40,${(ss(.3,.7,p)*.35*(1-ss(.85,1,p))).toFixed(3)})`);
+  });
+  emb.style.opacity=(.25+cook*.75).toFixed(3);
+  sp.classList.toggle('cooking', !RM && cook>.3 && p<1);
+  chips.forEach((c,i)=>{const v=ss(.55+i*.08,.7+i*.08,p);c.style.opacity=v;c.style.transform=`translateY(${(1-v)*18}px)`});
+  pq.style.opacity=ss(.8,.9,p);
+}
+function brotUpdate(p){
+  if(RM)p=1;
+  const rise=ss(.05,.5,p), bake=ss(.3,.7,p), out=ss(.62,.92,p);
+  bread.style.transform=`translateY(${(-out*18).toFixed(2)}%) scale(${(1+out*.18).toFixed(3)},${(.38+rise*.62+out*.18).toFixed(3)})`;
+  baked.setAttribute('opacity',bake.toFixed(3)); dimples.setAttribute('opacity',(ss(.35,.65,p)*.8).toFixed(3));
+  mouth.style.opacity=(1-out*.4).toFixed(3);
+  flour.style.opacity=ss(.6,.9,p).toFixed(3);
+  ovenwrap.style.opacity=(1-ss(.68,.95,p)).toFixed(3);
+  steam.style.opacity=ss(.55,.75,p).toFixed(3);
+  brot.classList.toggle('hell', p>.7);
+  brotnote.style.opacity=ss(.82,.95,p); brotnote.style.transform=`translateY(${(1-ss(.82,.95,p))*16}px)`;
+}
+const upd={glut:heroUpdate,spiess:spiessUpdate,brot:brotUpdate};
+let ticking=false;
+function onScroll(){ if(ticking) return; ticking=true; requestAnimationFrame(()=>{ticking=false;
+  for(const s of pins){const r=s.getBoundingClientRect(); if(r.bottom<-50||r.top>innerHeight+50) continue; upd[s.id](progress(s))}
+  footUpdate(); barUpdate();
+})}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+pins.forEach(s=>upd[s.id](RM?1:progress(s)));
+
+const bar=$('.bar');
+function barUpdate(){let hell=false;for(const id of ['karte','laden']){const r=document.getElementById(id).getBoundingClientRect();if(r.top<40&&r.bottom>40)hell=true}
+  const br=brot.getBoundingClientRect(); if(br.top<=0&&br.bottom>innerHeight&&brot.classList.contains('hell'))hell=true; bar.classList.toggle('hell',hell)}
+/* ================= Footer: Glut geht aus ================= */
+const fh=$('#foothot'), foot=$('footer');
+function footUpdate(){const r=foot.getBoundingClientRect();const p=clamp((innerHeight-r.top)/(r.height+innerHeight*.2));fh.style.opacity=RM?.25:(1-ss(.25,.9,p)*.92).toFixed(3)}
+
+/* ================= Reveals: kommt heiß an, kühlt ab ================= */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+$$('.rise,.sear,.rost li').forEach((e,i)=>{if(RM)e.classList.add('on');else io.observe(e)});
+$$('.rost li').forEach((li,i)=>li.style.transitionDelay=(i%3*60)+'ms');
+const q=$('#quote'); new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){q.classList.add('on');setTimeout(()=>q.classList.add('cool'),RM?0:3200);o.disconnect()}},{threshold:.5}).observe(q);
+
+/* ================= Glut-Uhr (24 h) + Live-Status ================= */
+const OPEN=[11,23]; // [bitte bestätigen] laut Nordkurier täglich 11–23 Uhr
+const ticks=$('#ticks');
+for(let h=0;h<24;h++){const a=h/24*6.283-1.5708, r1=h%6?150:142, r2=158;
+  el('line',{x1:200+Math.cos(a)*r1,y1:200+Math.sin(a)*r1,x2:200+Math.cos(a)*r2,y2:200+Math.sin(a)*r2,stroke:'rgba(27,19,16,.45)','stroke-width':h%6?1.5:3},ticks);
+  if(h%6===0){const t=el('text',{x:200+Math.cos(a)*126,y:200+Math.sin(a)*126+7,'text-anchor':'middle','font-family':'Big Shoulders, sans-serif','font-weight':700,'font-size':20,fill:'#5a4a3e'},ticks);t.textContent=h}
+}
+function arc(h1,h2,r){const a1=h1/24*6.283-1.5708,a2=h2/24*6.283-1.5708,large=(h2-h1)>12?1:0;return `M${200+Math.cos(a1)*r} ${200+Math.sin(a1)*r}A${r} ${r} 0 ${large} 1 ${200+Math.cos(a2)*r} ${200+Math.sin(a2)*r}`}
+$('#ring').setAttribute('d',arc(OPEN[0],OPEN[1],172));
+function berlinNow(){const f=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=k=>+f.find(x=>x.type===k).value;return g('hour')%24+g('minute')/60}
+function tickClock(){
+  const h=berlinNow(); $('#hand').setAttribute('transform',`rotate(${h/24*360} 200 200)`);
+  const st=$('#status'), open=h>=OPEN[0]&&h<OPEN[1];
+  st.classList.toggle('zu',!open);
+  const fmt=x=>{const m=Math.round(x*60);return (m>=60?Math.floor(m/60)+' Std. ':'')+(m%60)+' Min.'};
+  $('.now',st).textContent=open?'Jetzt geöffnet':'Gerade zu';
+  $('.left',st).textContent=open?`noch ${fmt(OPEN[1]-h)} · bis ${OPEN[1]} Uhr`:`öffnet ${h<OPEN[0]?'heute':'morgen'} um ${OPEN[0]} Uhr`;
+}
+tickClock(); setInterval(tickClock,30000);
+
+/* ================= Cursor-Glutpunkt + Magnet (nur Maus) ================= */
+if(FINE && !RM){
+  const em=$('.ember'); let mx=-50,my=-50,ex=-50,ey=-50;
+  addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;em.classList.add('live')},{passive:true});
+  (function f(){ex+=(mx-ex)*.22;ey+=(my-ey)*.22;em.style.transform=`translate(${ex}px,${ey}px)`;requestAnimationFrame(f)})();
+  $$('a,button').forEach(a=>{a.addEventListener('pointerenter',()=>em.classList.add('big'));a.addEventListener('pointerleave',()=>em.classList.remove('big'))});
+  $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+}
+})();
+</script>
+</body>
+</html>

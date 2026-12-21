@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>To Steki – Griechisches Imbisslokal in der KTV Rostock · Prototyp „Spielerisch“</title>
+<meta name="description" content="To Steki, das griechische Imbisslokal im Herzen der KTV von Rostock. Gyros Pita, Gyros Teller, Salate und Vegetarisches. City Winner Rostock bei den Uber Eats Awards 2026.">
+<meta name="theme-color" content="#2E4620">
+<style>
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-ext-standard-normal.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  /* Farb-VORSCHLAG (kein Kunden-Logo vorhanden): Oregano, Zitrone, Glut, Pita, Papier */
+  --oregano:#2E4620; --oregano-2:#3B5A2A; --tinte:#1E2B14;
+  --zitrone:#F5D04A; --glut:#E9531D; --glut-2:#FF7A3D;
+  --pita:#F7E9C8; --papier:#FFFDF6; --fleisch:#9A5428;
+  --f:"Bricolage", "Arial Narrow", system-ui, sans-serif;
+  --mono:"DM Mono", ui-monospace, monospace;
+  --pad:clamp(20px,5vw,72px);
+  --bar:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--f);font-size:17px;line-height:1.5;color:var(--tinte);background:var(--pita);overflow-x:hidden;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+@media (min-width:900px){body{padding-bottom:0}}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--glut);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.display{font-weight:800;font-stretch:75%;line-height:.86;letter-spacing:-.01em}
+
+/* ---------- Kopfzeile ---------- */
+.top{position:absolute;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad);color:var(--pita)}
+.mark{font-weight:800;font-stretch:75%;font-size:30px;letter-spacing:-.02em;text-decoration:none;line-height:1;display:inline-flex;align-items:baseline}
+.mark .i{position:relative;display:inline-block}
+.mark .i::after{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:var(--glut);box-shadow:0 0 10px var(--glut-2)}
+.mark .i span{display:inline-block;clip-path:inset(.24em 0 0 0)}
+.top nav{display:flex;gap:22px;align-items:center;font-weight:600}
+.top nav a{text-decoration:none}
+.top nav .hide-s{display:none}
+@media (min-width:900px){.top nav .hide-s{display:inline}}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--zitrone);color:var(--tinte);text-decoration:none;font-weight:700;border:0}
+
+/* ---------- Buttons mit Messer-Schnitt ---------- */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid currentColor;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:-2px;z-index:-1;background:var(--zitrone);transform:translateX(-102%) skewX(-18deg);transition:transform .35s cubic-bezier(.7,0,.2,1)}
+@media (hover:hover){.btn:hover::before{transform:translateX(0) skewX(0)} .btn:hover{color:var(--tinte);border-color:var(--zitrone)}}
+.btn--voll{background:var(--glut);border-color:var(--glut);color:#fff}
+.btn--voll::before{background:var(--zitrone)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ---------- HERO: Der Spieß ---------- */
+.hero{position:relative;background:var(--oregano);color:var(--pita);padding:84px var(--pad) 0;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}
+.hero__grid{display:grid;gap:8px;max-width:1360px;margin:0 auto}
+.hero{z-index:2}
+.hero__text{padding-bottom:90px}
+.hero__titel{font-size:clamp(60px,17vw,210px);color:var(--zitrone);position:relative}
+.cut{display:block;position:relative}
+.cut .h{display:block}
+.cut .h2{position:absolute;inset:0}
+.js .cut .h1{clip-path:polygon(0 0,100% 0,100% 46%,0 58%)}
+.js .cut .h2{clip-path:polygon(0 58%,100% 46%,100% 100%,0 100%)}
+.js .cut .h1{animation:cutA .9s .25s cubic-bezier(.2,.9,.2,1) both}
+.js .cut .h2{animation:cutB .9s .25s cubic-bezier(.2,.9,.2,1) both}
+.js .cut:nth-child(2) .h{animation-delay:.42s}
+.js .cut.fertig-geschnitten .h1{clip-path:none;animation:none}
+.js .cut.fertig-geschnitten .h2{display:none}
+.js .cut:nth-child(3) .h{animation-delay:.59s}
+@keyframes cutA{from{transform:translate(-.18em,-.06em)}to{transform:none}}
+@keyframes cutB{from{transform:translate(.18em,.08em);opacity:.0}to{transform:none;opacity:1}}
+.hero__h1{font-size:clamp(17px,1.6vw,21px);font-weight:500;max-width:30ch;color:var(--pita);margin-top:14px}
+.hero__h1 b{font-weight:700;color:#fff}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero__cta .btn{color:var(--pita)}
+.hero__cta .btn--voll{color:#fff}
+.winner{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;font-size:15px;color:var(--pita)}
+.winner i{font-style:normal;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--zitrone);color:var(--tinte);font-weight:800;font-size:13px;transform:rotate(-12deg)}
+
+.stage{position:relative;height:min(58svh,520px);min-height:430px;margin:6px calc(var(--pad) * -1) 0;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.zone{position:absolute;touch-action:none;border-radius:40% 40% 30% 30%;cursor:none}
+.stage__hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 24px);text-align:center;font-size:14px;font-weight:600;color:var(--pita);background:rgba(30,43,20,.8);padding:8px 14px;border-radius:999px;transition:opacity .4s}
+.stage__hint .lang{display:none}
+@media (min-width:900px){.stage__hint{bottom:auto;top:76px}.stage__hint .lang{display:inline}.stage__hint .kurz{display:none}}
+.zaehler{position:absolute;right:calc(var(--pad));top:14px;text-align:right;font-weight:800;font-stretch:75%;line-height:.9;color:var(--zitrone)}
+.zaehler b{font-size:58px;display:block}
+.zaehler span{font-size:14px;font-weight:600;font-stretch:100%;color:var(--pita)}
+.schneid-btn{position:absolute;left:var(--pad);top:14px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--pita);background:transparent;color:var(--pita);font-weight:700;font-size:15px}
+.schneid-btn:active{transform:scale(.96)}
+
+/* Ergebnis-Karte nach 7 Scheiben */
+.fertig{position:absolute;left:50%;top:50%;width:min(92%,380px);transform:translate(-50%,-50%) rotate(-2deg);background:var(--papier);color:var(--tinte);border-radius:6px;padding:22px 22px 20px;box-shadow:0 18px 0 -6px rgba(0,0,0,.18),0 30px 60px rgba(0,0,0,.35);z-index:5;visibility:hidden;opacity:0}
+.fertig.on{visibility:visible;opacity:1;animation:wrap .7s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes wrap{from{transform:translate(-50%,-30%) rotate(8deg) scale(.6);opacity:0}to{transform:translate(-50%,-50%) rotate(-2deg) scale(1);opacity:1}}
+.fertig h2{font-size:38px;font-weight:800;font-stretch:75%;line-height:.95}
+.fertig p{font-size:15px;margin-top:8px}
+.fertig .preis{font-family:var(--mono);font-size:15px;margin-top:10px;border-top:1.5px dashed var(--tinte);padding-top:10px;display:flex;justify-content:space-between}
+.fertig .klein{font-size:12.5px;opacity:.72}
+.fertig .reihe{display:grid;gap:8px;margin-top:14px}
+.fertig .btn{min-height:48px;font-size:16px;width:100%}
+.fertig .neu{background:none;border:0;text-decoration:underline;margin-top:10px;font-size:15px;min-height:44px}
+
+@media (min-width:900px){
+  .hero{padding-top:110px}
+  .hero__grid{grid-template-columns:1.05fr 1fr;grid-template-areas:'titel stage' 'text stage';align-items:end;column-gap:40px}
+  .hero__titel{grid-area:titel}.stage{grid-area:stage}.hero__text{grid-area:text}
+  .stage{height:min(calc(100vh - 120px),720px);margin:0;align-self:center}
+  .hero__text{padding-bottom:80px}
+}
+
+/* ---------- Sticker-Bogen ---------- */
+.treff{background:var(--zitrone);padding:110px var(--pad) 120px;margin-top:-46px;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - 40px));position:relative;z-index:1}
+.treff__in{max-width:1360px;margin:0 auto;display:grid;gap:30px}
+.treff h2{font-size:clamp(54px,11vw,150px)}
+.treff p{max-width:44ch;font-size:clamp(18px,1.7vw,22px)}
+.bogen{position:relative;height:460px;list-style:none;border:2px dashed rgba(30,43,20,.35);border-radius:22px;background:rgba(255,253,246,.35)}
+.bogen__tipp{position:absolute;right:16px;bottom:12px;font-size:14px;font-weight:600;opacity:.7}
+.st{position:absolute;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;transition:box-shadow .2s;will-change:transform}
+.st:active{cursor:grabbing}
+.st.zieh{box-shadow:0 18px 30px rgba(0,0,0,.25)!important;z-index:9}
+.st--rund{width:170px;height:170px;border-radius:50%;background:var(--glut);color:#fff;display:grid;place-items:center;text-align:center;padding:18px;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.st--rund b{display:block;font-size:30px;font-weight:800;font-stretch:75%;line-height:.9}
+.st--rund small{display:block;font-size:12.5px;line-height:1.25;margin-top:6px;font-weight:600}
+.st--eck{background:var(--papier);padding:14px 16px;border-radius:10px;max-width:220px;box-shadow:0 5px 0 rgba(0,0,0,.14);font-weight:600;line-height:1.25}
+.st--eck b{display:block;font-size:34px;font-weight:800;font-stretch:75%;line-height:.95}
+.st--gruen{background:var(--oregano);color:var(--pita)}
+.st--zack{background:var(--tinte);color:var(--zitrone);padding:18px 20px;clip-path:polygon(0 8%,8% 0,16% 8%,24% 0,32% 8%,40% 0,48% 8%,56% 0,64% 8%,72% 0,80% 8%,88% 0,96% 8%,100% 4%,100% 100%,0 100%);border-radius:0 0 10px 10px;font-weight:800;font-stretch:75%;font-size:28px;line-height:.95;max-width:220px}
+.st small.q{display:block;font-size:11.5px;font-weight:500;opacity:.75;margin-top:6px;font-stretch:100%}
+@media (max-width:899px){.bogen{height:500px}.st--rund{width:138px;height:138px;padding:12px}.st--rund b{font-size:23px}.st--rund small{font-size:11px}.st--eck{max-width:168px;font-size:14px}.st--eck b{font-size:27px}.st--zack{font-size:21px;max-width:170px}}
+@media (min-width:900px){.treff__in{grid-template-columns:1fr 1.2fr;align-items:center}.bogen{height:520px}}
+
+/* ---------- Speisekarte + Bon ---------- */
+.karte{padding:110px var(--pad) 90px;background:var(--pita)}
+.karte__in{max-width:1360px;margin:0 auto;display:grid;gap:36px}
+.karte h2{font-size:clamp(54px,11vw,150px)}
+.karte__lead{max-width:46ch;margin-top:14px;font-size:18px}
+.stand{font-size:14px;margin-top:10px;padding:10px 14px;border-left:4px solid var(--glut);background:rgba(233,83,29,.08);max-width:60ch}
+.gruppe{margin-top:30px}
+.gruppe h3{font-size:24px;font-weight:800;font-stretch:75%;margin-bottom:4px;color:var(--oregano)}
+.gericht{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1.5px solid rgba(30,43,20,.16)}
+.gericht b{font-size:20px;font-weight:700;display:block;line-height:1.2}
+.gericht span{font-size:15px;opacity:.78}
+.gericht .p{font-family:var(--mono);font-size:16px;white-space:nowrap}
+.plus{width:48px;height:48px;border-radius:50%;border:2px solid var(--tinte);background:transparent;font-size:26px;line-height:1;font-weight:500;display:grid;place-items:center;transition:transform .15s,background .15s}
+.plus:active{transform:scale(.88)}
+@media (hover:hover){.plus:hover{background:var(--zitrone)}}
+.plus.hop{animation:hop .4s}
+@keyframes hop{40%{transform:scale(1.25) rotate(90deg);background:var(--glut);color:#fff}}
+
+.bon-wrap{position:relative}
+.bon{position:sticky;top:20px;background:var(--papier);font-family:var(--mono);font-size:14.5px;padding:26px 22px 34px;box-shadow:0 2px 0 rgba(0,0,0,.06),0 20px 40px rgba(30,43,20,.15);transform:rotate(.6deg);max-width:420px;margin:0 auto;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 12px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 12px repeat-x}
+.bon__kopf{text-align:center;border-bottom:1.5px dashed var(--tinte);padding-bottom:12px;margin-bottom:10px;line-height:1.4}
+.bon__kopf strong{font-family:var(--f);font-size:30px;font-weight:800;font-stretch:75%;display:block;letter-spacing:-.01em}
+.bon ol{list-style:none;min-height:60px}
+.bon li{display:grid;grid-template-columns:auto 1fr auto auto;gap:8px;align-items:center;padding:3px 0;overflow:hidden}
+.bon li.neu{animation:druck .45s steps(6) both}
+@keyframes druck{from{clip-path:inset(0 0 100% 0);transform:translateY(-6px)}to{clip-path:inset(0);transform:none}}
+.bon li button{border:0;background:none;width:32px;height:32px;font-size:18px;opacity:.6}
+.bon__leer{opacity:.6;padding:8px 0}
+.bon__summe{display:flex;justify-content:space-between;border-top:1.5px dashed var(--tinte);margin-top:10px;padding-top:10px;font-weight:500;font-size:17px}
+.bon__fuss{font-size:12px;opacity:.75;margin-top:8px;line-height:1.45}
+.bon .btn{width:100%;margin-top:14px;font-family:var(--f);font-size:16px}
+.bon__alt{display:flex;gap:8px;margin-top:8px}
+.bon__alt a{flex:1;text-align:center;min-height:44px;display:grid;place-items:center;border:1.5px solid var(--tinte);border-radius:12px;text-decoration:none;font-family:var(--f);font-weight:600;font-size:15px}
+@media (min-width:900px){.karte__in{grid-template-columns:1.3fr 1fr;align-items:start}.bon-wrap{height:100%}}
+
+/* ---------- Spieß-Status / Besuch ---------- */
+.besuch{background:var(--oregano);color:var(--pita);padding:110px var(--pad) 100px;clip-path:polygon(0 40px,100% 0,100% 100%,0 100%);margin-top:-40px}
+.besuch__in{max-width:1360px;margin:0 auto;display:grid;gap:40px}
+.status{display:flex;align-items:center;gap:22px}
+.mini{width:88px;height:120px;flex:none}
+.mini .m{transform-origin:44px 60px;animation:dreh 1.2s linear infinite}
+.zu .mini .m{animation:none}
+.zu .mini{opacity:.55;filter:grayscale(1)}
+@keyframes dreh{to{transform:scaleX(-1)}}
+.status h2{font-size:clamp(44px,8vw,110px);color:var(--zitrone)}
+.status p{font-size:19px;margin-top:6px}
+.zeiten{width:100%;max-width:440px;border-collapse:collapse;font-size:17px}
+.zeiten td{padding:10px 0;border-bottom:1px solid rgba(247,233,200,.2)}
+.zeiten td+td{text-align:right;font-family:var(--mono);font-size:15.5px}
+.zeiten tr.heute td{color:var(--zitrone);font-weight:700}
+.adr{font-size:clamp(26px,3vw,38px);font-weight:800;font-stretch:75%;line-height:1.05}
+.besuch .reihe{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.besuch .btn{color:var(--pita)}
+.besuch .btn--voll{color:#fff}
+.hinweis{font-size:13.5px;opacity:.75;margin-top:12px;max-width:52ch}
+@media (min-width:900px){.besuch__in{grid-template-columns:1.2fr 1fr}.status{grid-column:1/-1}}
+
+/* ---------- Footer ---------- */
+.fuss{background:var(--glut);color:var(--tinte);padding:60px var(--pad) 40px;overflow:hidden}
+.wort{font-size:clamp(96px,27vw,420px);font-weight:800;font-stretch:75%;line-height:.8;letter-spacing:-.03em;display:flex;justify-content:center;white-space:nowrap;color:var(--tinte)}
+.wort span{display:inline-block;transition:transform .5s cubic-bezier(.3,1.8,.5,1)}
+.wort span.hop{animation:buchst .7s cubic-bezier(.3,1.6,.5,1)}
+@keyframes buchst{30%{transform:translateY(-.22em) rotate(var(--r,8deg))}}
+.fuss__zeile{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;margin-top:30px;font-weight:600;font-size:15px}
+.fuss__zeile a{min-height:44px;display:inline-flex;align-items:center}
+
+/* ---------- Daumenleiste Handy ---------- */
+.daumen{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--tinte);padding-bottom:env(safe-area-inset-bottom)}
+.daumen a{min-height:var(--bar);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-weight:700;font-size:14px;background:var(--tinte);color:var(--pita)}
+.daumen a:first-child{background:var(--glut);color:#fff}
+.daumen svg{width:22px;height:22px}
+.daumen .anz{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--zitrone);color:var(--tinte);font-size:12px;margin-left:4px;padding:0 5px}
+@media (min-width:900px){.daumen{display:none}}
+
+/* Messer-Cursor (nur Maus) */
+.messer{position:fixed;left:0;top:0;width:70px;height:70px;pointer-events:none;z-index:60;opacity:0;transition:opacity .2s}
+@media not ((hover:hover) and (pointer:fine)){.messer{display:none}}
+
+/* Ruhige Variante */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .cut .h1,.js .cut .h2{clip-path:none}
+  .js .cut .h2{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="top">
+  <a class="mark" href="#" aria-label="To Steki – Startseite">to&nbsp;stek<span class="i"><span>i</span></span></a>
+  <nav aria-label="Hauptmenü">
+    <a class="hide-s" href="#karte">Speisekarte</a>
+    <a class="hide-s" href="#besuch">Öffnungszeiten</a>
+    <a class="pill" href="tel:+4938151088900">Anrufen</a>
+  </nav>
+</header>
+
+<main>
+<!-- ================= HERO / SIGNATURE ================= -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero__grid">
+      <p class="hero__titel display" aria-hidden="true">
+        <span class="cut"><span class="h h1">Schneid</span><span class="h h2">Schneid</span></span>
+        <span class="cut"><span class="h h1">dir dein</span><span class="h h2">dir dein</span></span>
+        <span class="cut"><span class="h h1">Gyros.</span><span class="h h2">Gyros.</span></span>
+      </p>
+    <div class="stage" id="stage">
+      <canvas id="spiess" aria-hidden="true"></canvas>
+      <div class="zone" id="zone" aria-hidden="true"></div>
+      <button class="schneid-btn" id="schneidBtn" type="button">Scheibe abschneiden</button>
+      <p class="zaehler" aria-live="polite"><b id="anzahl">0/7</b><span>Scheiben in der Pita</span></p>
+      <p class="stage__hint" id="hint"><span class="lang">Am Spieß runterstreichen: schneiden. Seitlich wischen: drehen.</span><span class="kurz">Runterstreichen schneidet, Wischen dreht</span></p>
+
+      <div class="fertig" id="fertig" role="status" aria-live="polite">
+        <h2>Fertig. Ihre Gyros Pita.</h2>
+        <p>Gyros im Brot mit frischem Salat und würziger Sauce – so steht sie auf der Karte.</p>
+        <p class="preis"><span>1× Gyros Pita</span><span>9,90 €</span></p>
+        <p class="klein">Preis laut Uber Eats, Stand 2026. Im Laden ggf. anders.</p>
+        <div class="reihe">
+          <a class="btn btn--voll" href="tel:+4938151088900">Anrufen und abholen</a>
+          <a class="btn" href="https://www.ubereats.com/de/store/to-steki-griechisches-imbisslokal/-P-lYZWbXDeTVWzyg9jcWw" target="_blank" rel="noopener">Liefern lassen (Uber Eats)</a>
+        </div>
+        <button class="neu" id="nochmal" type="button">Noch eine schneiden</button>
+      </div>
+    </div>
+    <div class="hero__text">
+      <h1 id="h1" class="hero__h1"><b>To Steki</b> – das griechische Imbisslokal im Herzen der KTV von Rostock. Gyros Pita, Teller, Salate und Vegetarisches, seit Februar 2019 im Barnstorfer Weg 3.</h1>
+      <div class="hero__cta">
+        <a class="btn btn--voll" href="tel:+4938151088900"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Zum Abholen anrufen</a>
+        <a class="btn" href="#karte">Speisekarte</a>
+      </div>
+      <p class="winner"><i>2026</i>City Winner Rostock bei den Uber Eats Awards 2026</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TREFFPUNKT / STICKER ================= -->
+<section class="treff" aria-labelledby="h-treff">
+  <div class="treff__in">
+    <div>
+      <h2 id="h-treff" class="display">Steki heißt Treffpunkt.</h2>
+      <p style="margin-top:18px">Ein kleiner griechischer Imbiss in der KTV, mit Terrasse, Mittagstisch und Gyros, über das man in Rostock spricht. Im Sommer 2026 haben das auch die Uber Eats Awards gesehen.</p>
+    </div>
+    <ul class="bogen" id="bogen" aria-label="Auszeichnungen und Fakten">
+      <li class="st st--rund" data-x=".06" data-y=".08" data-r="-10"><span><b>City Winner Rostock</b><small>Uber Eats Awards 2026 · Landessieger M-V</small></span></li>
+      <li class="st st--eck" data-x=".50" data-y=".05" data-r="6"><b>4,8 ★</b>bei Uber Eats, über 480 Bewertungen<small class="q">Stand 2026, Quelle Uber Eats</small></li>
+      <li class="st st--zack" data-x=".56" data-y=".42" data-r="-4">Finale der Uber Eats Awards 2024</li>
+      <li class="st st--eck st--gruen" data-x=".05" data-y=".64" data-r="5"><b>seit 2019</b>im Barnstorfer Weg 3, KTV</li>
+      <li class="st st--eck" data-x=".50" data-y=".80" data-r="-7">Terrasse · Mittagstisch · Kartenzahlung</li>
+      <li class="bogen__tipp" aria-hidden="true">Sticker lassen sich verschieben</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SPEISEKARTE + BON ================= -->
+<section class="karte" id="karte" aria-labelledby="h-karte">
+  <div class="karte__in">
+    <div>
+      <h2 id="h-karte" class="display">Was darf’s sein?</h2>
+      <p class="karte__lead">Tippen Sie auf +, dann druckt der Bon mit. Die Bestellung geben Sie am Telefon durch und holen sie im Laden ab.</p>
+      <p class="stand"><b>Preise beispielhaft:</b> laut Uber Eats bzw. Wolt, Stand 2026. Die Preise im Laden können abweichen. [vom Inhaber bestätigen lassen]</p>
+
+      <div class="gruppe">
+        <h3>Gyros &amp; Pita</h3>
+        <div class="gericht"><div><b>Gyros Pita</b><span>Gyros im Brot mit frischem Salat und würziger Sauce</span></div><span class="p">9,90 €</span><button class="plus" data-n="Gyros Pita" data-p="9.90" aria-label="Gyros Pita auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Suzukaki Pita</b><span>Hacksteak im Brot mit Salat und Soße</span></div><span class="p">9,30 €</span><button class="plus" data-n="Suzukaki Pita" data-p="9.30" aria-label="Suzukaki Pita auf den Bon">+</button></div>
+      </div>
+      <div class="gruppe">
+        <h3>Teller</h3>
+        <div class="gericht"><div><b>Gyros Teller 1</b><span>Gyros, Tsatsiki, Krautsalat</span></div><span class="p">15,00 €</span><button class="plus" data-n="Gyros Teller 1" data-p="15.00" aria-label="Gyros Teller 1 auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Gyros Teller 2</b><span>Gyros, Tsatsiki, Krautsalat, Pommes frites</span></div><span class="p">18,10 €</span><button class="plus" data-n="Gyros Teller 2" data-p="18.10" aria-label="Gyros Teller 2 auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Gyros Metaxasoße</b><span>laut Wolt</span></div><span class="p">16,20 €</span><button class="plus" data-n="Gyros Metaxasoße" data-p="16.20" aria-label="Gyros Metaxasoße auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Hackfleischbällchen</b><span>mit Metaxasauce und Pommes</span></div><span class="p">16,20 €</span><button class="plus" data-n="Hackfleischbällchen" data-p="16.20" aria-label="Hackfleischbällchen auf den Bon">+</button></div>
+      </div>
+      <div class="gruppe">
+        <h3>Salate, Vegetarisches, Vorspeisen</h3>
+        <div class="gericht"><div><b>Salat Choriatiki</b><span>griechischer Bauernsalat</span></div><span class="p">10,60 €</span><button class="plus" data-n="Salat Choriatiki" data-p="10.60" aria-label="Salat Choriatiki auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Feta Fournou</b><span>gebackener griechischer Schafskäse</span></div><span class="p">10,60 €</span><button class="plus" data-n="Feta Fournou" data-p="10.60" aria-label="Feta Fournou auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Gefüllte Weinblätter</b><span>mit Reis und Tzatziki</span></div><span class="p">7,80 €</span><button class="plus" data-n="Gefüllte Weinblätter" data-p="7.80" aria-label="Gefüllte Weinblätter auf den Bon">+</button></div>
+        <div class="gericht"><div><b>Pita Veggie · Gigantes · Pita Knoblauch</b><span>laut bisheriger Website, Preis [FEHLT]</span></div><span class="p">–</span><span></span></div>
+      </div>
+    </div>
+
+    <div class="bon-wrap">
+      <div class="bon" id="bon">
+        <div class="bon__kopf"><strong>to steki</strong>Barnstorfer Weg 3 · 18057 Rostock<br>Tel. 0381 510 88 900</div>
+        <ol id="bonListe" aria-live="polite"><li class="bon__leer">Noch leer. Tippen Sie links auf +.</li></ol>
+        <div class="bon__summe"><span>Summe</span><span id="summe">0,00 €</span></div>
+        <p class="bon__fuss">Beispielpreise laut Plattform, Stand 2026. Abholung: Bestellung am Telefon durchgeben, im Laden bezahlen.</p>
+        <a class="btn btn--voll" href="tel:+4938151088900">Bestellung telefonisch aufgeben</a>
+        <div class="bon__alt">
+          <a href="https://www.ubereats.com/de/store/to-steki-griechisches-imbisslokal/-P-lYZWbXDeTVWzyg9jcWw" target="_blank" rel="noopener">Uber Eats</a>
+          <a href="https://wolt.com/de/deu/rostock/restaurant/to-steki-griechisches-imbisslokal" target="_blank" rel="noopener">Wolt</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BESUCH / SPIESS-STATUS ================= -->
+<section class="besuch" id="besuch" aria-labelledby="h-status">
+  <div class="besuch__in">
+    <div class="status" id="status">
+      <svg class="mini" viewBox="0 0 88 120" aria-hidden="true">
+        <rect x="42" y="2" width="4" height="116" rx="2" fill="#F7E9C8"/>
+        <g class="m"><path d="M14 16h60l-10 76H24z" fill="#B86A30"/><path d="M14 16h30v76H24z" fill="#9A5428"/><path d="M20 36h50M22 56h46M23 74h43" stroke="#6B3818" stroke-width="3"/></g>
+        <rect x="26" y="100" width="36" height="6" rx="3" fill="#F7E9C8"/>
+      </svg>
+      <div>
+        <h2 id="h-status" class="display">Der Spieß dreht sich.</h2>
+        <p id="statusText">Öffnungszeiten werden geladen …</p>
+      </div>
+    </div>
+    <div>
+      <table class="zeiten" aria-label="Öffnungszeiten">
+        <tbody id="zeiten">
+          <tr data-t="1"><td>Montag</td><td>11:00–22:00</td></tr>
+          <tr data-t="2"><td>Dienstag</td><td>11:00–22:00</td></tr>
+          <tr data-t="3"><td>Mittwoch</td><td>11:00–22:00</td></tr>
+          <tr data-t="4"><td>Donnerstag</td><td>11:00–22:00</td></tr>
+          <tr data-t="5"><td>Freitag</td><td>11:00–22:00</td></tr>
+          <tr data-t="6"><td>Samstag</td><td>11:00–22:00</td></tr>
+          <tr data-t="0"><td>Sonntag</td><td>12:00–22:00</td></tr>
+        </tbody>
+      </table>
+      <p class="hinweis">Zeiten laut bisheriger Website. Andere Portale nennen abweichende Zeiten [vom Inhaber bestätigen lassen].</p>
+    </div>
+    <div>
+      <p class="adr">Barnstorfer Weg 3<br>18057 Rostock (KTV)</p>
+      <div class="reihe">
+        <a class="btn btn--voll" href="https://www.google.com/maps/search/?api=1&amp;query=To+Steki+Barnstorfer+Weg+3+18057+Rostock" target="_blank" rel="noopener">Route planen</a>
+        <a class="btn" href="tel:+4938151088900">0381 510 88 900</a>
+        <a class="btn" href="mailto:info@tosteki-rostock.de">E-Mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="fuss">
+  <p class="wort" id="wort" aria-label="To Steki"><span>t</span><span>o</span><span>&nbsp;</span><span>s</span><span>t</span><span>e</span><span>k</span><span>i</span></p>
+  <div class="fuss__zeile">
+    <span>To Steki – Griechisches Imbisslokal · Barnstorfer Weg 3 · 18057 Rostock</span>
+    <span><a href="#impressum">Impressum</a> &nbsp;·&nbsp; <a href="#datenschutz">Datenschutz</a></span>
+  </div>
+  <p style="font-size:13px;margin-top:10px;opacity:.8">Impressum und Datenschutz: Entwurf, Angaben aus dem bestehenden Impressum [vom Kunden bestätigen]. Illustrationen sind Platzhalter, keine Produktfotos.</p>
+</footer>
+
+<nav class="daumen" aria-label="Schnellzugriff">
+  <a href="tel:+4938151088900"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=To+Steki+Barnstorfer+Weg+3+18057+Rostock" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Route</a>
+  <a href="#bon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg><span>Bon<span class="anz" id="anzBar" hidden>0</span></span></a>
+</nav>
+
+<svg class="messer" id="messer" viewBox="0 0 70 70" aria-hidden="true">
+  <g transform="rotate(-35 35 35)">
+    <path d="M33 4c6 0 9 6 9 14v20H30V8c0-2 1-4 3-4z" fill="#E8ECEF" stroke="#1E2B14" stroke-width="2"/>
+    <path d="M33 8v28" stroke="#fff" stroke-width="2" opacity=".8"/>
+    <rect x="28" y="38" width="16" height="4" rx="1" fill="#1E2B14"/>
+    <rect x="30" y="42" width="12" height="24" rx="5" fill="#2E4620" stroke="#1E2B14" stroke-width="2"/>
+    <circle cx="36" cy="50" r="1.6" fill="#F5D04A"/><circle cx="36" cy="58" r="1.6" fill="#F5D04A"/>
+  </g>
+</svg>
+
+<script>
+(()=>{
+'use strict';
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FEIN = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const MAX = 7;
+
+/* ============ SIGNATURE: Der Spieß zum Selberschneiden ============ */
+const stage=document.getElementById('stage'), cv=document.getElementById('spiess'), ctx=cv.getContext('2d');
+const zone=document.getElementById('zone'), messer=document.getElementById('messer');
+const anzahlEl=document.getElementById('anzahl'), fertigEl=document.getElementById('fertig'), hint=document.getElementById('hint');
+let W=0,H=0,DPR=1, G={};
+let rot=0, vel=RM?0:0.55, idle=RM?0:0.55;
+const BINS=72, frisch=new Float32Array(BINS);
+const flieg=[], drin=[], dampf=[];
+let knife={x:0,y:0,on:false,ghost:false}, interagiert=false, fertig=false, t0=performance.now(), last=t0, sichtbar=true;
+
+function layout(){
+  const r=stage.getBoundingClientRect(); W=r.width; H=r.height;
+  DPR=Math.min(devicePixelRatio||1, W<700?1.5:2);
+  cv.width=Math.round(W*DPR); cv.height=Math.round(H*DPR);
+  const cx=W*0.5, yT=H*0.18, yB=H*0.66;
+  const rTop=Math.min(W*0.24,(yB-yT)*0.44), rBot=rTop*0.52;
+  const pY=H*(W<700?0.72:0.80), pW=Math.min(W*(W<700?0.5:0.6),280);
+  G={cx,yT,yB,rTop,rBot,pY,pW};
+  baueTextur();
+  Object.assign(zone.style,{left:(cx-rTop-14)+'px',top:(yT-10)+'px',width:(rTop*2+28)+'px',height:(yB-yT+20)+'px'});
+}
+const rad=y=>{const t=(y-G.yT)/(G.yB-G.yT);return G.rTop+(G.rBot-G.rTop)*t+Math.sin(t*Math.PI)*G.rTop*0.07;};
+const mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
+const C_DUNKEL=[78,38,16],C_MITTE=[160,92,40],C_KRUSTE=[222,152,74],C_FRISCH=[205,140,108];
+const TAU=Math.PI*2, binOf=u=>((Math.floor(((u%TAU)+TAU)%TAU/TAU*BINS))%BINS);
+
+function zeichneGrill(t){
+  const {cx,yT,yB,rTop}=G, gx=cx-rTop*1.75, gw=rTop*0.32;
+  // Glut-Schein hinter dem Fleisch
+  const gl=ctx.createRadialGradient(cx-rTop*0.9,(yT+yB)/2,10,cx-rTop*0.9,(yT+yB)/2,rTop*1.9);
+  gl.addColorStop(0,'rgba(255,122,61,.55)');gl.addColorStop(1,'rgba(255,122,61,0)');
+  ctx.fillStyle=gl;ctx.fillRect(cx-rTop*3,yT-60,rTop*4,yB-yT+120);
+  ctx.fillStyle='#1E2B14';ctx.beginPath();ctx.roundRect(gx-6,yT-14,gw+12,yB-yT+28,8);ctx.fill();
+  const n=7,h=(yB-yT)/n;
+  for(let i=0;i<n;i++){
+    const f=RM?0.85:0.75+0.25*Math.sin(t*3.1+i*1.7)*Math.sin(t*1.3+i);
+    ctx.fillStyle=`rgba(255,${Math.round(90+60*f)},40,${0.55+0.45*f})`;
+    ctx.beginPath();ctx.roundRect(gx,yT+i*h+h*0.22,gw,h*0.56,4);ctx.fill();
+  }
+}
+function kegelPfad(){
+  const {cx,yT,yB}=G;ctx.beginPath();
+  for(let y=yT;y<=yB;y+=4)ctx.lineTo(cx+rad(y),y);
+  ctx.lineTo(cx+rad(yB),yB);
+  for(let y=yB;y>=yT;y-=4)ctx.lineTo(cx-rad(y),y);
+  ctx.closePath();
+}
+// Fleisch-Textur einmal "abgewickelt" erzeugen (u = Winkel, y = Höhe), pro Frame per Pixel auf den Kegel projizieren
+const TW=512; let TEX=null, TH=0, off=null, octx=null, img=null, Q=1;
+function hash(x,y){let h=(x*374761393+y*668265263)|0;h=(h^(h>>>13))*1274126177|0;return ((h^(h>>>16))>>>0)/4294967295;}
+function vnoise(x,y,P){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);
+  const a=hash(((xi%P)+P)%P,yi),b=hash((((xi+1)%P)+P)%P,yi),c=hash(((xi%P)+P)%P,yi+1),d=hash((((xi+1)%P)+P)%P,yi+1);
+  return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v;}
+function baueTextur(){
+  Q=W<700?0.6:0.8; TH=Math.max(2,Math.round((G.yB-G.yT)*Q));
+  TEX=new Float32Array(TW*TH*3);
+  for(let y=0;y<TH;y++){const yy=y/Q;for(let x=0;x<TW;x++){const ux=x/TW;
+    const v=0.5*vnoise(ux*10,yy*0.06,10)+0.3*vnoise(ux*28,yy*0.22,28)+0.2*vnoise(ux*80,yy*0.7,80);
+    const by=yy+9*vnoise(ux*6,yy*0.03+7,6), fr=(by/14)%1, kante=Math.max(0,(fr-0.78)/0.22);
+    let c=mix(C_DUNKEL,C_MITTE,Math.min(1,Math.max(0,(v-0.25)*1.6)));
+    if(v>0.6)c=mix(c,C_KRUSTE,Math.min(1,(v-0.6)*2.2));
+    c=mix(c,[60,28,12],kante*0.75);
+    const i=(y*TW+x)*3;TEX[i]=c[0];TEX[i+1]=c[1];TEX[i+2]=c[2];}}
+  const bw=Math.ceil(G.rTop*2*Q)+2;
+  off=document.createElement('canvas');off.width=bw;off.height=TH;octx=off.getContext('2d');img=octx.createImageData(bw,TH);
+}
+function zeichneFleisch(){
+  const {cx,yT,yB,rTop}=G, bw=off.width, d=img.data, mitte=bw/2;
+  for(let y=0;y<TH;y++){const r=rad(yT+y/Q)*Q;
+    for(let x=0;x<bw;x++){const o=(y*bw+x)*4, dx=x+0.5-mitte;
+      if(Math.abs(dx)>r+0.5){d[o+3]=0;continue;}
+      const s=Math.max(-1,Math.min(1,dx/r)), th=Math.asin(s), u=th+rot;
+      const ui=((Math.floor(u/TAU*TW)%TW)+TW)%TW, ti=(y*TW+ui)*3;
+      let R=TEX[ti],Gc=TEX[ti+1],B=TEX[ti+2];
+      const f=frisch[binOf(u)]; if(f>0.01){const k=f*0.45;R+=(C_FRISCH[0]-R)*k;Gc+=(C_FRISCH[1]-Gc)*k;B+=(C_FRISCH[2]-B)*k;}
+      const L=0.4+0.6*Math.cos(th), hz=Math.max(0,-s)*0.4;
+      d[o]=Math.min(255,R*L+70*hz);d[o+1]=Math.min(255,Gc*L+22*hz);d[o+2]=B*L;
+      d[o+3]=Math.abs(dx)>r-0.5?Math.round(255*(r+0.5-Math.abs(dx))):255;}}
+  octx.putImageData(img,0,0);
+  ctx.imageSmoothingEnabled=true;ctx.drawImage(off,cx-bw/2/Q,yT,bw/Q,TH/Q);
+}
+function zeichneSpiess(){
+  const {cx,yT,yB,rTop,rBot}=G;
+  ctx.fillStyle='#C9D1D6';ctx.fillRect(cx-3,yT-H*0.1,6,yB-yT+H*0.2);
+  ctx.fillStyle='#9AA4AB';ctx.beginPath();ctx.ellipse(cx,yT,rTop*0.92,rTop*0.13,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#E3E8EB';ctx.beginPath();ctx.ellipse(cx,yT-3,rTop*0.92,rTop*0.11,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#9AA4AB';ctx.beginPath();ctx.ellipse(cx,yB+H*0.06,rBot*1.5,rBot*0.24,0,0,TAU);ctx.fill();
+}
+function zeichneDampf(dt){
+  if(RM)return;
+  if(dampf.length<14&&Math.random()<0.25)dampf.push({x:G.cx+(Math.random()-.5)*G.rTop*1.4,y:G.yT-6,a:0,s:6+Math.random()*10,v:18+Math.random()*16,w:Math.random()*6});
+  for(let i=dampf.length-1;i>=0;i--){const d=dampf[i];d.a+=dt;d.y-=d.v*dt;d.x+=Math.sin(d.a*2+d.w)*0.4;d.s+=dt*10;
+    const al=Math.max(0,0.22*Math.sin(Math.min(1,d.a/2.2)*Math.PI));
+    ctx.fillStyle=`rgba(247,233,200,${al})`;ctx.beginPath();ctx.arc(d.x,d.y,d.s,0,TAU);ctx.fill();
+    if(d.a>2.2)dampf.splice(i,1);}
+}
+// Pita: hinterer Teil, Scheiben, vorderer Papier-Rand
+function zeichnePitaHinten(){
+  const {cx,pY,pW}=G;
+  ctx.fillStyle='#E7C27A';ctx.beginPath();ctx.ellipse(cx,pY,pW/2,pW*0.2,0,Math.PI,TAU);ctx.fill();
+  ctx.fillStyle='#F2D59A';ctx.beginPath();ctx.ellipse(cx,pY+4,pW/2-10,pW*0.15,0,Math.PI,TAU);ctx.fill();
+}
+function scheibe(x,y,a,len,k){
+  ctx.save();ctx.translate(x,y);ctx.rotate(a);
+  ctx.beginPath();ctx.moveTo(-len/2,0);ctx.quadraticCurveTo(0,-len*0.28*k,len/2,0);ctx.quadraticCurveTo(0,-len*0.28*k+8,-len/2,0);
+  ctx.fillStyle='#B8692E';ctx.fill();ctx.lineWidth=2;ctx.strokeStyle='#5E2E12';ctx.stroke();
+  ctx.restore();
+}
+function zeichnePitaVorne(){
+  const {cx,pY,pW}=G;
+  if(fertig){ // Toppings
+    for(let i=0;i<5;i++){ctx.fillStyle='#D8342A';ctx.beginPath();ctx.arc(cx-pW*0.3+i*pW*0.15,pY-14-(i%2)*6,7,0,TAU);ctx.fill();}
+    ctx.strokeStyle='#F4EFF6';ctx.lineWidth=3;for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(cx-pW*0.2+i*pW*0.2,pY-22,11,6,0.3,0,TAU);ctx.stroke();}
+    ctx.fillStyle='#F7F5E8';ctx.beginPath();ctx.ellipse(cx+6,pY-26,pW*0.14,9,0,0,TAU);ctx.fill();
+    ctx.fillStyle='#6B8E3A';for(let i=0;i<6;i++){ctx.fillRect(cx-20+i*8,pY-28+(i%2)*3,2,2);}
+  }
+  ctx.fillStyle='#E7C27A';ctx.beginPath();ctx.ellipse(cx,pY,pW/2,pW*0.2,0,0,Math.PI);ctx.fill();
+  // Papier
+  ctx.fillStyle='#FFFDF6';ctx.beginPath();
+  ctx.moveTo(cx-pW*0.52,pY+2);ctx.lineTo(cx+pW*0.52,pY+2);ctx.lineTo(cx+pW*0.3,pY+pW*0.42);ctx.lineTo(cx-pW*0.3,pY+pW*0.42);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(30,43,20,.15)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx-pW*0.2,pY+4);ctx.lineTo(cx-pW*0.12,pY+pW*0.42);ctx.moveTo(cx+pW*0.22,pY+4);ctx.lineTo(cx+pW*0.14,pY+pW*0.42);ctx.stroke();
+  ctx.fillStyle='#2E4620';ctx.font=`800 ${Math.round(pW*0.11)}px Bricolage, sans-serif`;ctx.textAlign='center';ctx.fillText('to steki',cx,pY+pW*0.24);
+}
+function zeichneMesser(){
+  if(!knife.on)return;
+  if(FEIN&&!knife.ghost)return; // Maus: SVG-Cursor übernimmt
+  ctx.save();ctx.translate(knife.x+16,knife.y-6);ctx.rotate(-0.5);
+  ctx.fillStyle='#E8ECEF';ctx.strokeStyle='#1E2B14';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(-4,-46);ctx.quadraticCurveTo(10,-40,8,-4);ctx.lineTo(-6,-4);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.fillStyle='#2E4620';ctx.fillRect(-7,-2,16,26);ctx.strokeRect(-7,-2,16,26);
+  ctx.restore();
+}
+
+function schneiden(y){
+  if(fertig||drin.length+flieg.length>=MAX)return;
+  const r=rad(y), s=0.15+Math.random()*0.15;
+  const ziel=drin.length+flieg.length;
+  for(let k=-1;k<=1;k++)frisch[binOf(rot+k*0.08)]=1;
+  const tx=G.cx+((ziel%4)-1.5)*G.pW*0.16+(Math.random()-.5)*8, ty=G.pY-10-Math.floor(ziel/4)*9;
+  flieg.push({x0:G.cx+r*0.15,y0:y,tx,ty,t:0,d:RM?0:0.75,a0:-0.4,a1:(Math.random()-.5)*0.6,len:Math.min(46,r*0.7),k:1+s});
+}
+function update(dt,t){
+  // Drehung mit Schwung
+  vel+=(idle-vel)*Math.min(1,dt*0.9); rot+=vel*dt;
+  for(let i=0;i<BINS;i++){const u=i/BINS*TAU, th=((u-rot)%TAU+TAU+Math.PI)%TAU-Math.PI; frisch[i]=Math.max(0,frisch[i]-dt*(Math.cos(th)<0?0.16:0.025));}
+  for(let i=flieg.length-1;i>=0;i--){const f=flieg[i];f.t+=dt;
+    if(f.d===0||f.t>=f.d){drin.push(f);flieg.splice(i,1);zaehle();}}
+}
+function zaehle(){
+  anzahlEl.textContent=drin.length+'/'+MAX;
+  if(drin.length>=MAX&&!fertig){fertig=true;setTimeout(()=>fertigEl.classList.add('on'),RM?0:350);}
+}
+function render(t,dt){
+  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
+  zeichneGrill(t);zeichneSpiess();zeichneFleisch();zeichneDampf(dt);
+  zeichnePitaHinten();
+  for(const f of drin)scheibe(f.tx,f.ty,f.a1,f.len,f.k);
+  zeichnePitaVorne();
+  for(const f of flieg){const p=f.t/f.d, e=p*p;
+    const x=f.x0+(f.tx-f.x0)*p+Math.sin(p*Math.PI)*40, y=f.y0+(f.ty-f.y0)*e-Math.sin(p*Math.PI)*30;
+    scheibe(x,y,f.a0+(f.a1-f.a0)*p+p*TAU,f.len,f.k*(1-p*0.3));}
+  zeichneMesser();
+}
+function loop(now){
+  const dt=Math.min(0.05,(now-last)/1000);last=now;
+  if(sichtbar){update(dt,now/1000);render(now/1000,dt);}
+  requestAnimationFrame(loop);
+}
+
+// Gesten
+let start=null, akku=0;
+function lokal(e){const r=stage.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top};}
+function ersteAktion(){if(!interagiert){interagiert=true;hint.style.opacity=0;}}
+zone.addEventListener('pointerdown',e=>{ersteAktion();zone.setPointerCapture(e.pointerId);const p=lokal(e);start={...p,lx:p.x,ly:p.y,mode:null};akku=0;knife={x:p.x,y:p.y,on:true,ghost:false};});
+stage.addEventListener('pointerdown',e=>{if(e.target!==stage)return;const p=lokal(e);start={...p,lx:p.x,ly:p.y,mode:'dreh'};});
+addEventListener('pointermove',e=>{
+  if(FEIN){messer.style.transform=`translate(${e.clientX-20}px,${e.clientY-50}px)`;}
+  if(!start)return;const p=lokal(e),dx=p.x-start.lx,dy=p.y-start.ly;start.lx=p.x;start.ly=p.y;
+  if(!start.mode){if(Math.abs(p.x-start.x)+Math.abs(p.y-start.y)>8)start.mode=Math.abs(p.y-start.y)>Math.abs(p.x-start.x)?'schnitt':'dreh';}
+  if(start.mode==='dreh'){ersteAktion();rot+=dx/(G.rTop*1.2);vel=dx/(G.rTop*1.2)/0.016;}
+  if(start.mode==='schnitt'){knife.x=p.x;knife.y=p.y;if(dy>0&&p.y>G.yT&&p.y<G.yB){akku+=dy;if(akku>30){akku=0;schneiden(p.y);}}}
+});
+const ende=()=>{start=null;knife.on=false;};
+addEventListener('pointerup',ende);addEventListener('pointercancel',ende);
+if(FEIN){zone.addEventListener('pointerenter',()=>messer.style.opacity=1);zone.addEventListener('pointerleave',()=>messer.style.opacity=0);}
+document.getElementById('schneidBtn').addEventListener('click',()=>{ersteAktion();schneiden(G.yT+(G.yB-G.yT)*(0.2+Math.random()*0.6));vel+=0.8;});
+document.getElementById('nochmal').addEventListener('click',()=>{drin.length=0;flieg.length=0;fertig=false;fertigEl.classList.remove('on');zaehle();});
+
+// Vorführung: Geistermesser schneidet zweimal, solange niemand anfasst
+function demo(){
+  if(interagiert||RM)return;let p=0;const y0=G.yT+(G.yB-G.yT)*0.15;
+  knife={x:G.cx+G.rTop*0.1,y:y0,on:true,ghost:true};let schn=0;
+  const step=()=>{if(interagiert){knife.on=false;return;}p+=0.018;knife.y=y0+(G.yB-G.yT)*0.7*p;
+    if(p>0.3&&schn===0){schn=1;schneiden(knife.y);} if(p>0.75&&schn===1){schn=2;schneiden(knife.y);}
+    if(p<1)requestAnimationFrame(step);else knife.on=false;};
+  step();
+}
+new IntersectionObserver(es=>{sichtbar=es[0].isIntersecting;},{threshold:0}).observe(stage);
+addEventListener('resize',layout);
+layout();requestAnimationFrame(t=>{last=t;loop(t);});
+setTimeout(demo,1300);
+window.__steki={schneiden:()=>schneiden(G.yT+(G.yB-G.yT)*0.5),G:()=>G};
+
+document.querySelectorAll('.cut').forEach(c=>c.querySelector('.h2').addEventListener('animationend',()=>c.classList.add('fertig-geschnitten')));
+
+/* ============ Sticker-Bogen ============ */
+const bogen=document.getElementById('bogen');
+function stickerSetzen(){const b=bogen.getBoundingClientRect();
+  bogen.querySelectorAll('.st').forEach(s=>{const x=Math.min(+s.dataset.x*b.width,b.width-s.offsetWidth-8),y=Math.min(+s.dataset.y*b.height,b.height-s.offsetHeight-8);
+    s._x=x;s._y=y;s._r=+s.dataset.r;s.style.transform=`translate(${x}px,${y}px) rotate(${s._r}deg)`;});}
+let z=10;
+bogen.querySelectorAll('.st').forEach(s=>{let st=null;
+  s.addEventListener('pointerdown',e=>{s.setPointerCapture(e.pointerId);st={x:e.clientX,y:e.clientY,ox:s._x,oy:s._y};s.classList.add('zieh');s.style.zIndex=++z;});
+  s.addEventListener('pointermove',e=>{if(!st)return;const b=bogen.getBoundingClientRect();
+    s._x=Math.max(-20,Math.min(b.width-s.offsetWidth+20,st.ox+e.clientX-st.x));s._y=Math.max(-20,Math.min(b.height-s.offsetHeight+20,st.oy+e.clientY-st.y));
+    const tilt=Math.max(-14,Math.min(14,(e.movementX||0)*1.5));
+    s.style.transform=`translate(${s._x}px,${s._y}px) rotate(${s._r+tilt}deg) scale(1.06)`;});
+  const los=()=>{if(!st)return;st=null;s.classList.remove('zieh');s.style.transform=`translate(${s._x}px,${s._y}px) rotate(${s._r}deg)`;};
+  s.addEventListener('pointerup',los);s.addEventListener('pointercancel',los);
+});
+stickerSetzen();addEventListener('resize',stickerSetzen);
+
+/* ============ Bon ============ */
+const liste=document.getElementById('bonListe'), summeEl=document.getElementById('summe'), anzBar=document.getElementById('anzBar');
+const bon=[]; const eur=v=>v.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+function bonZeichnen(neuIdx){
+  liste.innerHTML='';
+  if(!bon.length){liste.innerHTML='<li class="bon__leer">Noch leer. Tippen Sie links auf +.</li>';}
+  bon.forEach((b,i)=>{const li=document.createElement('li');if(i===neuIdx)li.className='neu';
+    li.innerHTML=`<span>${b.m}×</span><span>${b.n}</span><span>${eur(b.m*b.p)}</span><button type="button" aria-label="${b.n} entfernen">×</button>`;
+    li.querySelector('button').onclick=()=>{b.m--;if(!b.m)bon.splice(i,1);bonZeichnen();};liste.appendChild(li);});
+  const s=bon.reduce((a,b)=>a+b.m*b.p,0), n=bon.reduce((a,b)=>a+b.m,0);
+  summeEl.textContent=eur(s); anzBar.hidden=!n; anzBar.textContent=n;
+}
+document.querySelectorAll('.plus').forEach(btn=>btn.addEventListener('click',()=>{
+  const n=btn.dataset.n,p=+btn.dataset.p;let i=bon.findIndex(b=>b.n===n);
+  if(i<0){bon.push({n,p,m:1});i=bon.length-1;}else bon[i].m++;
+  bonZeichnen(i);btn.classList.remove('hop');void btn.offsetWidth;btn.classList.add('hop');
+}));
+
+/* ============ Spieß-Status (Europe/Berlin) ============ */
+const ZEITEN={0:[12,22],1:[11,22],2:[11,22],3:[11,22],4:[11,22],5:[11,22],6:[11,22]};
+const TAGE=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+function status(){
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  const g=k=>parts.find(p=>p.type===k).value;
+  const tag=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')), min=(+g('hour')%24)*60+(+g('minute'));
+  const [a,b]=ZEITEN[tag], offen=min>=a*60&&min<b*60;
+  document.querySelectorAll('#zeiten tr').forEach(tr=>tr.classList.toggle('heute',+tr.dataset.t===tag));
+  const el=document.getElementById('status'),h=document.getElementById('h-status'),p=document.getElementById('statusText');
+  el.classList.toggle('zu',!offen);
+  if(offen){const rest=b*60-min;h.textContent='Der Spieß dreht sich.';
+    p.textContent=`Jetzt geöffnet, bis ${b}:00 Uhr – noch ${Math.floor(rest/60)} Std. ${rest%60} Min.`;}
+  else{const morgen=min>=b*60;const nt=morgen?(tag+1)%7:tag;h.textContent='Der Spieß steht still.';
+    p.textContent=`Gerade geschlossen. ${morgen?(nt===(tag+1)%7?'Morgen':TAGE[nt]):'Heute'} ab ${ZEITEN[nt][0]}:00 Uhr wieder da.`;}
+}
+status();setInterval(status,60000);
+
+/* ============ Footer-Buchstaben hüpfen ============ */
+document.querySelectorAll('#wort span').forEach((s,i)=>{const go=()=>{if(RM)return;s.style.setProperty('--r',(i%2?-1:1)*(6+Math.random()*10)+'deg');s.classList.remove('hop');void s.offsetWidth;s.classList.add('hop');};
+  s.addEventListener('pointerenter',go);s.addEventListener('pointerdown',go);});
+})();
+</script>
+</body>
+</html>

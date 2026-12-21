@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diyar Grill House – Döner & Holzkohlegrill in der KTV Rostock</title>
+<meta name="description" content="Diyar Grill House, Barnstorfer Weg 29, 18057 Rostock (KTV): Döner, Seitan-Döner, Lammspieße vom Holzkohlegrill, Pide, Lahmacun. Anrufen, Route, Bestellen.">
+<meta name="theme-color" content="#16130F">
+<!--
+  PROTOTYP „STREET" – Design-Wettbewerb Diyar Grill House (Entwurf, Stand 2026-12-21)
+  Signature: „Plakat-Abriss“ – Plakatwand, deren oberstes Tourplakat beim Scrollen abgerissen wird.
+  Keine externen Server: Schriften liegen lokal in ./fonts (DSGVO), keine Bibliotheken, kein CDN.
+  Wortmarke, Farben und Illustrationen sind ein VORSCHLAG, kein offizielles Logo des Kunden.
+  Test-Parameter: ?zeit=09:30 (Live-Status prüfen)
+-->
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-standard-normal.woff2) format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-ext-standard-normal.woff2) format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Space Mono";src:url(fonts/space-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/space-mono-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/space-mono-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:"Space Mono";src:url(fonts/space-mono-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:"Marker";src:url(fonts/permanent-marker-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+
+:root{
+  --papier:#EFE7D6; --kreide:#F8F4EA; --tinte:#16130F; --beton:#2A2724; --beton-2:#3A3632;
+  --glut:#FF5B1F; --glut-dunkel:#C8400E; --riso:#2E3FD1; --gelb:#FFD93B;
+  --display:"Archivo",Impact,"Arial Narrow",sans-serif; --mono:"Space Mono",ui-monospace,monospace; --marker:"Marker","Comic Sans MS",cursive;
+  --kopf:64px; --leiste:0px;
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.32'/></svg>");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--kopf)}
+body{font-family:var(--display);font-stretch:100%;font-size:17px;line-height:1.5;color:var(--tinte);background:var(--beton)}
+main{display:block;overflow-x:clip}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:3px}
+.mono{font-family:var(--mono);letter-spacing:.02em}
+.fehlt{font-family:var(--mono);font-size:.78em;background:var(--gelb);color:var(--tinte);padding:.05em .35em;border-radius:2px;white-space:normal}
+
+/* ---------- Wortmarke (VORSCHLAG): DIYAR, das I ist ein Grillspieß ---------- */
+.wm{font-family:var(--display);font-stretch:62%;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.8;display:inline-flex;align-items:flex-end}
+.wm .spiess{position:relative;color:transparent;display:inline-block}
+.wm .spiess::before{content:"";position:absolute;left:28%;right:28%;top:.02em;bottom:-.06em;background:var(--glut);clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+.wm .spiess::after{content:"";position:absolute;left:18%;right:18%;top:-.17em;aspect-ratio:1;border:.055em solid var(--glut);border-radius:50%}
+.wm .spiess i{position:absolute;left:12%;right:12%;height:.13em;background:currentColor;border-radius:.02em;color:var(--tinte)}
+.wm .spiess i:nth-child(1){top:.22em}.wm .spiess i:nth-child(2){top:.40em}.wm .spiess i:nth-child(3){top:.58em}
+
+/* ---------- Kopfleiste ---------- */
+.kopf{position:fixed;inset:0 0 auto 0;height:var(--kopf);z-index:50;display:flex;align-items:center;gap:16px;padding:0 clamp(14px,3vw,32px);background:var(--tinte);color:var(--kreide)}
+.kopf .wm{font-size:34px;color:var(--kreide)}
+.kopf .wm .spiess i{color:var(--kreide)}
+.kopf .wmzeile{display:flex;align-items:flex-end;gap:10px;text-decoration:none}
+.kopf .wmzeile small{font-family:var(--mono);font-size:10px;line-height:1.1;text-transform:uppercase;letter-spacing:.08em;opacity:.75;padding-bottom:2px}
+.status-pill{font-family:var(--mono);font-size:12px;display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid rgba(248,244,234,.35);border-radius:99px;white-space:nowrap}
+.status-pill::before{content:"";width:9px;height:9px;border-radius:50%;background:#8a8a8a}
+.ist-offen .status-pill::before{background:#3BD16F;box-shadow:0 0 0 3px rgba(59,209,111,.25)}
+.kopf nav{margin-left:auto;display:flex;align-items:center;gap:6px}
+.kopf nav a{font-family:var(--mono);font-size:13px;text-decoration:none;padding:8px 10px;text-transform:uppercase;letter-spacing:.05em}
+.kopf nav a:hover{color:var(--glut)}
+.btn{--sh:var(--riso);display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.2em;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:18px;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;color:var(--tinte);background:var(--glut);border:2px solid var(--tinte);box-shadow:5px 5px 0 var(--sh);transition:transform .18s cubic-bezier(.3,1.6,.5,1),box-shadow .18s}
+.btn:hover{transform:translate(5px,5px);box-shadow:0 0 0 var(--sh)}
+.btn.hell{background:var(--kreide)}
+.btn.dunkel{background:var(--tinte);color:var(--kreide);border-color:var(--kreide);--sh:var(--glut)}
+.kopf .btn{min-height:40px;font-size:15px;padding:.45em .9em;box-shadow:3px 3px 0 var(--riso)}
+.nur-desk{display:none}
+@media (min-width:900px){.nur-desk{display:inline-flex}}
+@media (max-width:899px){.kopf nav a.navlink{display:none}}
+
+/* Handy-Aktionsleiste (Daumen) */
+.leiste{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--tinte)}
+.leiste a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-decoration:none;font-family:var(--display);font-stretch:70%;font-weight:800;font-size:17px;text-transform:uppercase;color:var(--kreide);border:1.5px solid rgba(248,244,234,.35)}
+.leiste a small{font-family:var(--mono);font-size:10px;font-weight:400;opacity:.75;text-transform:none}
+.leiste a.haupt{background:var(--glut);color:var(--tinte);border-color:var(--glut)}
+@media (max-width:899px){:root{--leiste:76px} body{padding-bottom:var(--leiste)}}
+@media (min-width:900px){.leiste{display:none}}
+
+/* ---------- Plakatwand (Signature) ---------- */
+.wand{position:relative;background:var(--beton)}
+.stage{position:relative}
+.poster{position:relative;min-height:100svh;overflow:hidden}
+.sheet{position:absolute;inset:0;overflow:hidden;background:var(--bg,var(--papier));color:var(--fg,var(--tinte));padding:calc(var(--kopf) + 7vh) 9% 7% 9%;display:flex;flex-direction:column}
+.sheet::after{content:"";position:absolute;inset:0;background-image:var(--grain),linear-gradient(100deg,transparent 0 30%,rgba(255,255,255,.07) 34%,transparent 38% 63%,rgba(0,0,0,.06) 66%,transparent 70%);pointer-events:none;mix-blend-mode:multiply}
+.fiber{position:absolute;inset:0;background:#FBF8F0;pointer-events:none}
+.shade{position:absolute;inset:0;background:rgba(10,8,6,.55);opacity:0;pointer-events:none}
+.keep,.rip,.shade{will-change:transform}
+.kicker{font-family:var(--mono);font-size:clamp(11px,1.1vw,14px);text-transform:uppercase;letter-spacing:.12em;display:flex;flex-wrap:wrap;gap:.3em 1.4em}
+.plakatnr{position:absolute;right:11%;bottom:5%;font-family:var(--mono);font-size:11px;letter-spacing:.1em;opacity:.7;z-index:2}
+
+/* P1 – Titelplakat */
+.p1 .sheet{--bg:var(--papier);justify-content:space-between}
+@media (min-width:900px){.p1 .sheet{padding-bottom:7%}.p1 .sheet .reisshinweis{left:auto;right:13%;bottom:4%}.p1 .plakatnr{display:none}}
+.p1 .dots{position:absolute;width:85vmax;aspect-ratio:1;left:58%;top:52%;translate:-50% -50%;background-image:radial-gradient(var(--glut) 42%,transparent 45%);background-size:11px 11px;-webkit-mask-image:radial-gradient(circle,#000 18%,rgba(0,0,0,.55) 40%,transparent 66%);mask-image:radial-gradient(circle,#000 18%,rgba(0,0,0,.55) 40%,transparent 66%)}
+.p1 h1{position:relative;font-weight:900;line-height:.8;text-transform:uppercase}
+.p1 h1 .gross{display:block;padding-top:.16em;font-stretch:62%;font-size:var(--fit,30vw);letter-spacing:-.015em;color:var(--tinte);text-shadow:.025em .018em 0 var(--glut)}
+.p1 h1 .gross .wm{font-size:1em;text-shadow:inherit}
+.p1 h1 .gh{display:block;font-stretch:62%;font-size:calc(var(--fit,30vw) * .335);color:var(--riso);letter-spacing:.005em;margin-top:.06em}
+.p1 h1 .unter{display:block;font-family:var(--mono);font-weight:700;font-size:clamp(14px,1.6vw,20px);text-transform:none;letter-spacing:0;margin-top:1.1em;line-height:1.35;max-width:32ch}
+.p1 .fuss{position:relative;display:flex;flex-wrap:wrap;gap:.4em 1.2em;font-family:var(--mono);font-size:clamp(12px,1.2vw,15px);text-transform:uppercase;border-top:2px solid var(--tinte);padding-top:.7em}
+.aufkleber{position:absolute;z-index:3;display:grid;place-items:center;text-align:center;border-radius:50%;font-family:var(--display);font-stretch:70%;font-weight:900;text-transform:uppercase;line-height:.95;box-shadow:3px 4px 0 rgba(0,0,0,.25)}
+.p1 .aufkleber{right:12%;top:calc(var(--kopf) + 4vh);width:clamp(120px,13vw,190px);aspect-ratio:1;background:var(--gelb);font-size:clamp(17px,1.75vw,25px);rotate:12deg;padding:12px}
+.p1 .aufkleber small{display:block;font-family:var(--mono);font-weight:400;font-size:.45em;letter-spacing:.04em;margin-top:.5em;text-transform:none}
+.eselsohr{position:absolute;left:0;bottom:0;width:clamp(64px,7vw,96px);aspect-ratio:1;z-index:4;background:linear-gradient(45deg,var(--beton) 0 50%,#d9d0bd 50%,#fff 75%);box-shadow:4px -4px 8px rgba(0,0,0,.25);transform-origin:0 100%}
+.motion .eselsohr{animation:ohr 2.6s ease-in-out infinite}
+@keyframes ohr{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.22)}90%{transform:scale(.96)}}
+.reisshinweis{position:absolute;left:clamp(74px,8vw,108px);bottom:2.4%;z-index:4;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;background:var(--tinte);color:var(--kreide);padding:4px 8px;rotate:-3deg}
+.no-motion .eselsohr,.no-motion .reisshinweis{display:none}
+
+/* P2 – Holzkohle */
+.p2 .sheet{--bg:var(--tinte);--fg:var(--kreide);justify-content:space-between}
+.p2 .titel{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(86px,15vw,250px);line-height:.78;color:var(--glut);text-shadow:-.02em .015em 0 var(--riso)}
+.p2 .titel span{display:block;color:var(--kreide);text-shadow:.02em .015em 0 var(--glut)}
+.p2 .grill{position:absolute;right:8%;bottom:13%;width:min(54%,640px)}
+.p2 .text{position:relative;max-width:38ch;font-size:clamp(16px,1.4vw,20px);line-height:1.45;z-index:2}
+.p2 .text b{color:var(--glut)}
+.quelle{display:block;font-family:var(--mono);font-size:11px;opacity:.7;margin-top:.6em}
+.glut{animation:glimm 2.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.glut:nth-of-type(2n){animation-duration:1.6s;animation-delay:-.7s}.glut:nth-of-type(3n){animation-duration:2.9s;animation-delay:-1.3s}
+@keyframes glimm{from{opacity:.35}to{opacity:1}}
+.funke{animation:funke 2.4s linear infinite;transform-box:fill-box}
+.funke:nth-of-type(2){animation-delay:-.8s;animation-duration:2s}.funke:nth-of-type(3){animation-delay:-1.6s;animation-duration:2.8s}.funke:nth-of-type(4){animation-delay:-.3s}
+@keyframes funke{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(14px,-120px);opacity:0}}
+.ruhig .glut,.ruhig .funke{animation-play-state:paused}
+
+/* P3 – Line-up */
+.p3 .sheet{--bg:var(--riso);--fg:var(--kreide);text-align:center;align-items:center;justify-content:center;gap:clamp(10px,2vh,22px);padding-left:10%;padding-right:10%}
+.p3 .praes{font-family:var(--mono);font-size:clamp(11px,1.1vw,14px);letter-spacing:.2em;text-transform:uppercase}
+.p3 .head{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(70px,12.5vw,210px);line-height:.8;color:var(--kreide);text-shadow:.03em .02em 0 var(--glut)}
+.p3 .head small{display:block;font-size:.3em;font-stretch:75%;color:var(--gelb);text-shadow:none;margin-top:.15em;letter-spacing:.06em}
+.p3 .reihe{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;font-weight:800;font-stretch:68%;text-transform:uppercase;line-height:1.05;max-width:24em}
+.p3 .reihe span{white-space:nowrap}
+.p3 .reihe em{font-style:normal;color:var(--gelb);font-family:var(--mono);font-weight:700;font-size:.62em;vertical-align:.2em;margin-left:.25em}
+.p3 .r1{font-size:clamp(24px,3.3vw,52px)}.p3 .r2{font-size:clamp(19px,2.3vw,36px)}.p3 .r3{font-size:clamp(17px,1.8vw,28px)}
+.p3 .sep{color:var(--glut);margin:0 .3em}
+.p3 .quelle{opacity:.85;max-width:60ch}
+
+/* P4 – Zitat */
+.p4 .sheet{--bg:var(--glut);--fg:var(--tinte);justify-content:center}
+.p4 .vor{position:relative;max-width:44ch;font-size:clamp(16px,1.5vw,21px);font-weight:600;line-height:1.4}
+.p4 blockquote{position:relative;margin:.25em 0 .3em;font-family:var(--marker);font-size:clamp(72px,13.5vw,230px);line-height:.92;rotate:-4deg;transform-origin:left;color:var(--tinte);text-shadow:.03em .03em 0 var(--kreide)}
+.p4 .wer{position:relative;font-family:var(--mono);font-size:clamp(13px,1.3vw,17px);font-weight:700}
+.p4 .wer a{text-underline-offset:3px}
+.p4 .tape{position:absolute;width:150px;height:34px;background:rgba(248,244,234,.6);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+
+/* P5 – unterste Lage: Tourplakat mit Status */
+.p5 .sheet{--bg:var(--papier);justify-content:center;gap:clamp(14px,2.6vh,28px)}
+.p5 .gross{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(78px,12vw,200px);line-height:.8}
+.p5 .gross span{color:var(--glut);text-shadow:.025em .02em 0 var(--riso)}
+.p5 .nr29{position:absolute;right:11%;top:50%;translate:0 -50%;font-weight:900;font-stretch:62%;font-size:min(62vh,46vw);line-height:.8;color:transparent;-webkit-text-stroke:3px var(--tinte);opacity:.9;pointer-events:none}
+.p5 .nr29::after{content:"29";position:absolute;left:.04em;top:.03em;color:var(--glut);-webkit-text-stroke:0;opacity:.85;background-image:radial-gradient(var(--glut) 40%,transparent 44%);background-size:9px 9px;-webkit-background-clip:text;background-clip:text;color:transparent}
+.p5 .adr{font-family:var(--mono);font-weight:700;font-size:clamp(15px,1.5vw,20px)}
+.stempel{display:inline-flex;flex-direction:column;align-self:flex-start;padding:.45em .9em .5em;border:4px solid currentColor;color:var(--glut-dunkel);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(28px,3.4vw,52px);line-height:.95;rotate:-5deg;border-radius:6px;mix-blend-mode:multiply}
+.stempel small{font-family:var(--mono);font-size:.3em;font-weight:700;letter-spacing:.05em;margin-top:.35em}
+.ist-zu .stempel{color:#555}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.p5 .hinweis{font-family:var(--mono);font-size:12px;max-width:62ch;opacity:.8}
+
+/* Bewegung: Plakatwand gestapelt */
+.motion .wand{height:calc(100svh + 4 * 95svh)}
+.motion .stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.motion .poster{position:absolute;inset:0;min-height:0}
+.motion .p1{z-index:5}.motion .p2{z-index:4}.motion .p3{z-index:3}.motion .p4{z-index:2}.motion .p5{z-index:1}
+@media (max-width:899px){.motion .wand{height:calc(100svh + 4 * 72svh)}}
+.zaehler{position:absolute;left:50%;bottom:calc(14px);translate:-50% 0;z-index:20;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--kreide);background:var(--tinte);padding:4px 10px;display:none}
+.motion .zaehler{display:block}
+
+/* Ohne Bewegung / ohne JS: Plakate untereinander, unten gerissene Kante */
+.no-motion .poster,.no-js .poster{min-height:auto}
+.no-motion .sheet,.no-js .sheet{position:relative;min-height:88svh;clip-path:polygon(0 0,100% 0,100% 97%,93% 99%,85% 96.5%,74% 99.5%,62% 97%,49% 99%,37% 96.8%,24% 99.4%,12% 97.2%,0 99%)}
+.no-motion .p2 .grill,.no-js .p2 .grill{position:relative;right:auto;bottom:auto;width:100%;max-width:520px;margin:20px 0}
+
+/* ---------- Absperrband ---------- */
+.band{position:relative;z-index:6;background:var(--gelb);color:var(--tinte);border-block:3px solid var(--tinte);rotate:-1.6deg;margin:-14px -20px;overflow:hidden;white-space:nowrap}
+.band .lauf{display:inline-flex;gap:0;padding:12px 0;font-weight:900;font-stretch:65%;font-size:clamp(22px,2.6vw,36px);text-transform:uppercase;will-change:transform}
+.band .lauf span{padding:0 .5em}
+.band .lauf span:nth-child(2n){color:var(--glut-dunkel)}
+
+/* ---------- Abschnitte ---------- */
+.abschnitt{position:relative;padding:clamp(80px,12vw,160px) clamp(18px,6vw,90px)}
+.abschnitt::before{content:"";position:absolute;inset:0;background-image:var(--grain);pointer-events:none;mix-blend-mode:multiply;opacity:.9}
+.abschnitt > *{position:relative}
+.ueber{font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.8;font-size:clamp(76px,15vw,240px);letter-spacing:-.01em}
+.ueber .kl{display:block;font-family:var(--mono);font-weight:700;font-size:clamp(12px,1.1vw,14px);letter-spacing:.15em;line-height:1.3;margin-bottom:1.4em;font-stretch:100%}
+.paste{transition:clip-path .9s cubic-bezier(.7,0,.2,1),transform .9s cubic-bezier(.2,1.4,.4,1),opacity .4s}
+.motion .paste:not(.drin){clip-path:inset(0 0 100% 0);transform:translateY(24px) rotate(-2deg);opacity:.2}
+.motion .paste.drin{clip-path:inset(-20% -10% -20% -10%)}
+
+/* Setlist */
+.setlist{background:var(--papier);color:var(--tinte)}
+.setlist .kopfzeile{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.setlist .ueber{color:var(--tinte);text-shadow:.02em .02em 0 var(--glut)}
+.setlist .info{max-width:36ch;font-size:15px}
+.liste{list-style:none;margin-top:clamp(36px,5vw,64px);border-top:3px solid var(--tinte);counter-reset:s}
+.liste li{counter-increment:s;display:grid;grid-template-columns:3.2em 1fr auto;align-items:baseline;gap:12px;padding:18px 8px;border-bottom:1.5px solid var(--tinte);transition:background .2s,color .2s,transform .25s cubic-bezier(.3,1.5,.5,1)}
+.liste li::before{content:counter(s,decimal-leading-zero);font-family:var(--mono);font-size:14px;opacity:.7}
+.liste .name{font-weight:800;font-stretch:70%;text-transform:uppercase;font-size:clamp(24px,3.2vw,46px);line-height:.95}
+.liste .name small{display:block;font-family:var(--display);font-stretch:100%;font-weight:400;text-transform:none;font-size:14px;line-height:1.4;margin-top:6px;opacity:.75}
+.liste .preis{font-family:var(--mono);font-weight:700;font-size:clamp(18px,2vw,26px);white-space:nowrap}
+.tag{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:700;background:var(--riso);color:var(--kreide);padding:2px 7px;margin-left:8px;vertical-align:.35em;letter-spacing:.04em}
+@media (hover:hover) and (pointer:fine){
+  .liste li:hover{background:var(--tinte);color:var(--kreide);transform:translateX(10px) skewX(-3deg)}
+  .liste li:hover .preis{color:var(--glut)}
+}
+.auch{margin-top:34px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+.zettel{background:var(--kreide);border:2px solid var(--tinte);padding:20px 22px;box-shadow:6px 6px 0 var(--tinte);rotate:-.8deg}
+.zettel:nth-child(2){rotate:1deg;box-shadow:6px 6px 0 var(--glut)}
+.zettel h3{font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:26px;line-height:1;margin-bottom:8px}
+
+/* Tourdaten */
+.tour{background:var(--tinte);color:var(--kreide)}
+.tour .ueber{color:var(--kreide)}
+.tour .ueber em{font-style:normal;color:var(--glut)}
+.daten{list-style:none;margin-top:clamp(30px,5vw,60px);border-top:2px solid rgba(248,244,234,.4)}
+.daten li{display:grid;grid-template-columns:5.5em 1fr auto;gap:14px;align-items:baseline;padding:14px 6px;border-bottom:1px solid rgba(248,244,234,.25);font-family:var(--mono);font-size:clamp(14px,1.5vw,18px)}
+.daten li b{font-family:var(--display);font-stretch:68%;font-weight:900;font-size:clamp(26px,3vw,42px);text-transform:uppercase;line-height:1}
+.daten li .ort{opacity:.7}
+.daten li.heute{background:var(--glut);color:var(--tinte);border-color:var(--glut)}
+.daten li.heute .ort{opacity:1}
+.daten li.heute::after{content:"HEUTE";grid-column:1/-1;font-weight:700;font-size:11px;letter-spacing:.2em}
+.tour .unterzeile{display:grid;gap:30px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.tour .unterzeile p{font-size:15px;max-width:52ch}
+.tour address{font-style:normal;font-weight:800;font-stretch:72%;font-size:clamp(28px,3.2vw,44px);line-height:1;text-transform:uppercase}
+
+/* Ruf */
+.ruf{background:var(--glut);color:var(--tinte)}
+.ruf .ueber{text-shadow:.02em .02em 0 var(--kreide)}
+.stimmen{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px);margin-top:clamp(34px,5vw,60px);align-items:center}
+.siegel{width:clamp(200px,22vw,280px);aspect-ratio:1;border-radius:50%;background:var(--tinte);color:var(--kreide);display:grid;place-content:center;text-align:center;padding:24px;rotate:-6deg;box-shadow:8px 8px 0 var(--riso);position:relative}
+.siegel:nth-child(2){rotate:5deg;background:var(--kreide);color:var(--tinte);box-shadow:8px 8px 0 var(--tinte)}
+.siegel b{font-weight:900;font-stretch:62%;font-size:clamp(76px,8vw,112px);line-height:.85}
+.siegel span{font-family:var(--mono);font-size:12px;line-height:1.35;margin-top:8px}
+.ausschnitt{flex:1 1 320px;max-width:520px;background:var(--kreide);padding:24px 26px 22px;rotate:1.2deg;box-shadow:0 2px 0 rgba(0,0,0,.2);position:relative}
+.ausschnitt::before{content:"";position:absolute;top:-14px;left:40%;width:110px;height:28px;background:rgba(255,217,59,.85);rotate:-4deg}
+.ausschnitt .kl{font-family:var(--mono);font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+.ausschnitt p{font-size:17px;line-height:1.45;margin-top:8px}
+.platzhalter-reviews{margin-top:34px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.platzhalter-reviews div{border:2px dashed var(--tinte);padding:18px;font-family:var(--mono);font-size:13px;min-height:110px}
+
+/* Backstage / Stickerwand */
+.backstage{background:var(--beton);color:var(--kreide);overflow:hidden;cursor:crosshair}
+.backstage::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 179px,rgba(0,0,0,.18) 179px 181px),repeating-linear-gradient(0deg,transparent 0 119px,rgba(0,0,0,.14) 119px 121px);pointer-events:none}
+.backstage .ueber{color:var(--kreide)}
+.backstage .ueber em{font-style:normal;color:var(--gelb);font-family:var(--marker);font-stretch:100%;font-weight:400;font-size:.62em;display:inline-block;rotate:-6deg;margin-left:.15em}
+.karten{position:relative;z-index:3;display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:1100px;cursor:auto}
+.karte{background:var(--kreide);color:var(--tinte);padding:20px;border:2px solid var(--tinte);box-shadow:5px 5px 0 var(--glut)}
+.karte h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.karte p,.karte a{font-weight:800;font-stretch:75%;font-size:24px;line-height:1.1}
+.karte a{text-decoration-thickness:2px;text-underline-offset:4px}
+.karte .klein{display:block;font-family:var(--mono);font-weight:400;font-size:12px;margin-top:8px;font-stretch:100%}
+.stickerhinweis{font-family:var(--mono);font-size:13px;margin-top:22px;opacity:.85}
+.stickerflaeche{position:absolute;inset:0;z-index:1}
+.sticker{position:absolute;z-index:2;translate:-50% -50%;display:grid;place-items:center;text-align:center;font-weight:900;font-stretch:66%;text-transform:uppercase;line-height:.9;pointer-events:none;user-select:none;box-shadow:2px 3px 0 rgba(0,0,0,.35)}
+.sticker.rund{border-radius:50%;width:var(--s);aspect-ratio:1;padding:10px}
+.sticker.eckig{padding:.4em .7em;border-radius:4px}
+.sticker.stern{width:var(--s);aspect-ratio:1;clip-path:polygon(50% 0,61% 32%,95% 20%,72% 47%,100% 68%,64% 68%,58% 100%,45% 72%,18% 92%,28% 62%,0 45%,33% 38%,20% 8%);box-shadow:none;padding:0 26px;font-size:13px!important}
+.sticker.slap{animation:slap .42s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes slap{from{transform:scale(1.9) rotate(calc(var(--r) - 12deg));opacity:0}60%{opacity:1}to{transform:scale(1) rotate(var(--r))}}
+
+/* Footer */
+.fuss-ende{background:var(--tinte);color:var(--kreide);padding:60px clamp(18px,5vw,60px) 30px;overflow:hidden}
+.fuss-ende .riesig{display:block;text-align:center;color:var(--kreide);font-size:var(--fitf,34vw);margin:10px 0 30px}
+.fuss-ende .riesig .spiess i{color:var(--kreide)}
+.fuss-ende .zeilen{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-family:var(--mono);font-size:13px;border-top:1px solid rgba(248,244,234,.3);padding-top:18px}
+.fuss-ende .zeilen a{text-underline-offset:3px}
+.vorschlag{display:inline-block;font-family:var(--mono);font-size:11px;background:var(--gelb);color:var(--tinte);padding:3px 8px;rotate:-2deg}
+
+/* Cursor (nur Maus) */
+.cursor{position:fixed;left:0;top:0;z-index:80;pointer-events:none;display:none}
+@media (hover:hover) and (pointer:fine){
+  .js .cursor{display:block}
+  .cursor .punkt{width:14px;height:14px;border-radius:50%;background:var(--glut);border:2px solid var(--tinte);translate:-50% -50%;transition:scale .2s}
+  .cursor .label{position:absolute;left:14px;top:10px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--tinte);color:var(--kreide);padding:3px 7px;white-space:nowrap;opacity:0;transition:opacity .2s}
+  .cursor.mit .label{opacity:1}
+  .cursor.mit .punkt{scale:1.5}
+}
+
+/* Handy */
+@media (max-width:899px){
+  :root{--kopf:56px}
+  .kopf .wm{font-size:28px}
+  .kopf .wmzeile small{display:none}
+  .sheet{padding:calc(var(--kopf) + 4vh) 10% calc(var(--leiste) + 7%) 9%}
+  .p1 .fuss{font-size:11px;gap:.3em .9em;margin-bottom:28px}
+  .p2 .grill{position:relative;right:auto;bottom:auto;width:100%;margin:10px 0}
+  .p2 .titel{font-size:27vw}
+  .p4 blockquote{font-size:21vw}
+  .eselsohr{bottom:var(--leiste)}
+  .reisshinweis{bottom:calc(var(--leiste) + 12px)}
+  .zaehler{bottom:calc(var(--leiste) + 10px)}
+  .plakatnr{bottom:calc(var(--leiste) + 2%)}
+  .liste li{grid-template-columns:2em 1fr auto;padding:16px 2px;gap:10px}
+  .liste .name{font-size:25px}
+  .liste .preis{font-size:16px}
+  .daten li{grid-template-columns:3em 1fr;font-size:15px}
+  .daten li .ort{display:none}
+  .plakatnr{display:none}
+  .zaehler{left:auto;right:12px;translate:none;top:calc(var(--kopf) + 10px);bottom:auto}
+  .p1 .aufkleber{top:calc(var(--kopf) + 9vh);bottom:auto;right:9%;width:104px;font-size:14px}
+  .p3 .r1{font-size:21px}.p3 .r2{font-size:17px}.p3 .r3{font-size:15px}
+  .p3 .reihe span{white-space:nowrap}
+  .p5 .nr29{display:none}
+  .p5 .ctas{gap:10px}
+  .p5 .ctas .btn{min-height:46px;font-size:16px}
+  .siegel{width:min(60vw,240px)}
+  .band{margin:-10px -20px}
+  .stempel{font-size:30px}
+  .ctas .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body class="no-js">
+<script>document.body.classList.replace('no-js','js');</script>
+
+<a class="sr" href="#setlist">Zur Speisekarte springen</a>
+
+<header class="kopf">
+  <a class="wmzeile" href="#start" aria-label="Diyar Grill House – nach oben">
+    <span class="wm" aria-hidden="true">D<span class="spiess">I<i></i><i></i><i></i></span>YAR</span>
+    <small>Grill House<br>KTV Rostock</small>
+  </a>
+  <span class="status-pill" data-status-kurz>Öffnungszeiten</span>
+  <nav aria-label="Hauptnavigation">
+    <a class="navlink" href="#setlist">Setlist</a>
+    <a class="navlink" href="#tourdaten">Tourdaten</a>
+    <a class="navlink" href="#backstage">Backstage</a>
+    <a class="btn nur-desk" href="tel:+493814582854">Anrufen</a>
+  </nav>
+</header>
+
+<main>
+<!-- ================= SIGNATURE: PLAKAT-ABRISS ================= -->
+<section class="wand" id="start" aria-label="Plakatwand">
+  <div class="stage">
+
+    <article class="poster p1" data-plakat="1">
+      <div class="sheet">
+        <div class="dots" aria-hidden="true"></div>
+        <div class="kicker" style="position:relative"><span>Kiez-Tour · täglich</span><span>KTV · Rostock</span></div>
+        <h1>
+          <span class="gross" data-fit><span class="wm" aria-hidden="true">D<span class="spiess">I<i></i><i></i><i></i></span>YAR</span><span class="sr">Diyar</span></span>
+          <span class="gh">Grill House</span>
+          <span class="unter">Döner &amp; Holzkohlegrill in der KTV – Barnstorfer Weg 29, Rostock.</span>
+        </h1>
+        <div class="aufkleber" aria-hidden="false"><span>Seit fast 20&nbsp;Jahren derselbe Chef<small>laut Nordkurier</small></span></div>
+        <div class="fuss"><span>Döner</span><span>Seitan-Döner</span><span>Lammspieße</span><span>Pide</span><span>Lahmacun</span><span>Ayran</span></div>
+        <span class="plakatnr" aria-hidden="true">SIEBDRUCK 1/5</span>
+        <div class="eselsohr" aria-hidden="true"></div>
+        <div class="reisshinweis" aria-hidden="true">Scroll = Plakat abreißen ↓</div>
+      </div>
+    </article>
+
+    <article class="poster p2" data-plakat="2">
+      <div class="sheet">
+        <div class="kicker"><span>Neu seit dem Umbau 2025</span><span>Live am Grill</span></div>
+        <h2 class="titel">Holz<span>kohle.</span></h2>
+        <svg class="grill" viewBox="0 0 640 300" role="img" aria-label="Illustration: Spieße über glühender Holzkohle">
+          <g fill="none" stroke="#F8F4EA" stroke-width="4" stroke-linecap="round" opacity=".55">
+            <path d="M140 70c-14-20 12-30-2-52"/><path d="M330 64c-14-20 12-30-2-52"/><path d="M500 70c-14-20 12-30-2-52"/>
+          </g>
+          <g>
+            <circle class="funke" cx="200" cy="200" r="3" fill="#FFD93B"/><circle class="funke" cx="320" cy="205" r="2.5" fill="#FF5B1F"/>
+            <circle class="funke" cx="430" cy="198" r="3" fill="#FFD93B"/><circle class="funke" cx="520" cy="202" r="2" fill="#FF5B1F"/>
+          </g>
+          <!-- Spieße -->
+          <g stroke="#F8F4EA" stroke-width="5" stroke-linecap="round"><line x1="20" y1="120" x2="620" y2="120"/><line x1="30" y1="168" x2="610" y2="168"/></g>
+          <g fill="#C8400E" stroke="#16130F" stroke-width="3">
+            <rect x="90" y="102" width="46" height="36" rx="10"/><rect x="146" y="100" width="44" height="40" rx="12"/><rect x="200" y="103" width="48" height="34" rx="10"/><rect x="258" y="101" width="44" height="38" rx="12"/>
+            <rect x="360" y="102" width="46" height="36" rx="10"/><rect x="416" y="100" width="44" height="40" rx="12"/><rect x="470" y="103" width="48" height="34" rx="10"/>
+          </g>
+          <g fill="#FF5B1F" stroke="#16130F" stroke-width="3">
+            <rect x="110" y="152" width="40" height="32" rx="14"/><rect x="160" y="150" width="44" height="36" rx="14"/><rect x="214" y="153" width="40" height="30" rx="14"/>
+            <rect x="380" y="152" width="40" height="32" rx="14"/><rect x="430" y="150" width="44" height="36" rx="14"/><rect x="484" y="153" width="40" height="30" rx="14"/><rect x="534" y="151" width="40" height="34" rx="14"/>
+          </g>
+          <!-- Grillkasten -->
+          <path d="M20 206h600l-30 74H50z" fill="#2A2724" stroke="#F8F4EA" stroke-width="4"/>
+          <g>
+            <circle class="glut" cx="90" cy="214" r="14" fill="#FF5B1F"/><circle class="glut" cx="130" cy="218" r="12" fill="#FFD93B"/>
+            <circle class="glut" cx="175" cy="213" r="15" fill="#FF5B1F"/><circle class="glut" cx="222" cy="217" r="11" fill="#C8400E"/>
+            <circle class="glut" cx="265" cy="213" r="14" fill="#FFD93B"/><circle class="glut" cx="310" cy="218" r="13" fill="#FF5B1F"/>
+            <circle class="glut" cx="355" cy="214" r="15" fill="#C8400E"/><circle class="glut" cx="400" cy="217" r="12" fill="#FF5B1F"/>
+            <circle class="glut" cx="445" cy="213" r="14" fill="#FFD93B"/><circle class="glut" cx="492" cy="218" r="13" fill="#FF5B1F"/>
+            <circle class="glut" cx="538" cy="214" r="12" fill="#C8400E"/><circle class="glut" cx="575" cy="216" r="10" fill="#FFD93B"/>
+          </g>
+          <text x="320" y="262" text-anchor="middle" font-family="Space Mono, monospace" font-size="13" fill="#F8F4EA" opacity=".6">ILLUSTRATION · PLATZHALTER FÜR EIGENES GRILL-FOTO</text>
+        </svg>
+        <p class="text">Nach dem Umbau <b>2025</b> wurde aus dem Döner-Bistro ein <b>Grillhaus</b>: Lammspieße vom Holzkohlegrill, dazu Soßen und Döner-Brot aus eigener Herstellung.<span class="quelle">Quelle: Nordkurier</span></p>
+        <span class="plakatnr" aria-hidden="true">SIEBDRUCK 2/5</span>
+      </div>
+    </article>
+
+    <article class="poster p3" data-plakat="3">
+      <div class="sheet">
+        <p class="praes">Diyar Grill House präsentiert · Barnstorfer Weg 29</p>
+        <h2 class="head">Döner Kebab<small>Headliner · 8,00 €</small></h2>
+        <p class="reihe r1"><span>Käsedöner<em>8,50</em></span><span class="sep">✶</span><span>Döner XXL<em>9,50</em></span><span class="sep">✶</span><span>Seitan-Döner<em>8,00</em></span></p>
+        <p class="reihe r2"><span>Lahmacun<em>6,00</em></span><span class="sep">✶</span><span>Ekmek İçi Köfte<em>10,00</em></span><span class="sep">✶</span><span>Kuzu Şiş Dürüm<em>14,00</em></span></p>
+        <p class="reihe r3"><span>Scharfer Lammhackspieß<em>19,00</em></span><span class="sep">✶</span><span>Grillplatte für 2<em>46,00</em></span></p>
+        <p class="quelle">Lieferpreise laut Uber Eats, Stand 12/2026 · im Laden kostete der Döner laut Nordkurier 7&nbsp;€ · <span class="fehlt">[FEHLT: aktuelle Ladenpreise]</span></p>
+        <span class="plakatnr" aria-hidden="true">SIEBDRUCK 3/5</span>
+      </div>
+    </article>
+
+    <article class="poster p4" data-plakat="4">
+      <div class="sheet">
+        <span class="tape" style="left:12%;top:calc(var(--kopf) + 3vh);rotate:-8deg" aria-hidden="true"></span>
+        <span class="tape" style="right:12%;bottom:12%;rotate:6deg" aria-hidden="true"></span>
+        <p class="vor">Die Berliner Band K.I.Z. hat auf Instagram ein Foto vor dem Laden gepostet. Die Bildunterschrift:</p>
+        <blockquote lang="de"><p>Geht hier essen!</p></blockquote>
+        <p class="wer">— K.I.Z. auf Instagram, laut <a href="https://www.nordkurier.de/regional/rostock/geht-hier-essen-warum-dieses-grillhaus-einen-kult-musiker-zum-schwaermen-bringt-4403786" target="_blank" rel="noopener">Nordkurier ↗</a></p>
+        <span class="plakatnr" aria-hidden="true">SIEBDRUCK 4/5</span>
+      </div>
+    </article>
+
+    <article class="poster p5" data-plakat="5">
+      <div class="sheet">
+        <div class="kicker"><span>Tourdaten</span><span>Mo – So</span></div>
+        <h2 class="gross">Jeden Tag<br><span>live.</span></h2>
+        <span class="nr29" aria-hidden="true">29</span>
+        <p class="adr">Barnstorfer Weg 29 · 18057 Rostock (KTV)</p>
+        <p class="stempel" data-status-gross>Heute geöffnet<small>Zeiten bitte bestätigen</small></p>
+        <div class="ctas">
+          <a class="btn" href="tel:+493814582854">Anrufen · 0381 4582854</a>
+          <a class="btn hell" href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route ↗</a>
+          <a class="btn dunkel" href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Bestellen (Uber Eats) ↗</a>
+        </div>
+        <p class="hinweis">Öffnungszeit 11–23 Uhr laut Nordkurier; andere Portale nennen 11–22 Uhr. <span class="fehlt">[bitte bestätigen]</span> · Telefonnummer aus Branchenverzeichnissen <span class="fehlt">[PRÜFEN]</span></p>
+        <span class="plakatnr" aria-hidden="true">SIEBDRUCK 5/5</span>
+      </div>
+    </article>
+
+    <div class="zaehler" aria-hidden="true">PLAKAT <span data-zaehler>1</span>/5</div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="lauf" data-lauf>
+  <span>Döner</span><span>Holzkohle</span><span>KTV</span><span>Barnstorfer Weg 29</span><span>Brot hausgemacht</span><span>Seitan-Döner</span><span>Ayran</span><span>Lammspieße</span>
+</div></div>
+
+<!-- ================= SETLIST ================= -->
+<section class="abschnitt setlist" id="setlist" aria-labelledby="h-setlist">
+  <div class="kopfzeile">
+    <h2 class="ueber paste" id="h-setlist"><span class="kl">Speisekarte · Auszug</span>Setlist</h2>
+    <p class="info">Alles, was wir mit Preis belegen können. Preise sind <b>Lieferpreise bei Uber Eats</b>, Stand 12/2026 – im Laden laut Nordkurier etwas günstiger (Döner 7&nbsp;€).</p>
+  </div>
+  <ol class="liste">
+    <li><span class="name">Döner Kebab<small>Normal</small></span><span class="preis">8,00 €</span></li>
+    <li><span class="name">Seitan-Döner <span class="tag">VEGAN</span><small>Döner mit Seitan statt Fleisch</small></span><span class="preis">8,00 €</span></li>
+    <li><span class="name">Käsedöner<small>Fleisch, Salat, Weißkäse</small></span><span class="preis">8,50 €</span></li>
+    <li><span class="name">Döner XXL<small>viel Fleisch und Salat</small></span><span class="preis">9,50 €</span></li>
+    <li><span class="name">Lahmacun<small>klassisch</small></span><span class="preis">6,00 €</span></li>
+    <li><span class="name">Ekmek İçi Köfte</span><span class="preis">10,00 €</span></li>
+    <li><span class="name">Kuzu Şiş Dürüm</span><span class="preis">14,00 €</span></li>
+    <li><span class="name">Scharfer Lammhackspieß<small>mit Reis oder Pommes frites</small></span><span class="preis">19,00 €</span></li>
+    <li><span class="name">Grillplatte für 2 Personen</span><span class="preis">46,00 €</span></li>
+  </ol>
+  <div class="auch">
+    <div class="zettel"><h3>Auch auf der Karte</h3><p>Pide, Burger, Suppen, frischer Ayran und zwei Tagesgerichte (laut Nordkurier). <span class="fehlt">[FEHLT: Preise]</span></p></div>
+    <div class="zettel"><h3>Ganze Karte</h3><p><span class="fehlt">[FEHLT: vollständige Speisekarte mit Ladenpreisen]</span><br>Bis dahin: <a href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Karte bei Uber Eats ↗</a></p></div>
+  </div>
+</section>
+
+<!-- ================= TOURDATEN ================= -->
+<section class="abschnitt tour" id="tourdaten" aria-labelledby="h-tour">
+  <h2 class="ueber paste" id="h-tour"><span class="kl">Öffnungszeiten · <span data-status-text>live</span></span>Tour<em>daten</em></h2>
+  <ul class="daten" data-tage></ul>
+  <div class="unterzeile">
+    <div>
+      <address>Barnstorfer Weg 29<br>18057 Rostock · KTV</address>
+      <div class="ctas" style="margin-top:22px">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route planen ↗</a>
+        <a class="btn hell" href="tel:+493814582854">0381 4582854</a>
+      </div>
+    </div>
+    <p>Zeiten laut Nordkurier: täglich 11–23 Uhr. Andere Portale nennen 11–22 Uhr, Lieferung über Uber Eats 11:30–21:30 Uhr. <span class="fehlt">[bitte vom Inhaber bestätigen]</span></p>
+  </div>
+</section>
+
+<!-- ================= RUF ================= -->
+<section class="abschnitt ruf" id="stimmen" aria-labelledby="h-ruf">
+  <h2 class="ueber paste" id="h-ruf"><span class="kl">Bewertungen · Presse</span>Kritiken</h2>
+  <div class="stimmen">
+    <div class="siegel"><b>4,6</b><span>bei 409 Stimmen<br>Google-Daten (via Wanderlog)<br>Stand 12/2026</span></div>
+    <div class="siegel"><b>4,5</b><span>bei 110+ Bewertungen<br>Uber Eats<br>Stand 12/2026</span></div>
+    <div class="ausschnitt">
+      <span class="kl">Presse · Nordkurier</span>
+      <p>Umbau 2025 vom Döner-Bistro zum Grillhaus, 100 bis 150 Döner am Tag – und Besuch von K.I.Z. <a href="https://www.nordkurier.de/regional/rostock/geht-hier-essen-warum-dieses-grillhaus-einen-kult-musiker-zum-schwaermen-bringt-4403786" target="_blank" rel="noopener">Artikel lesen ↗</a></p>
+    </div>
+  </div>
+  <div class="platzhalter-reviews">
+    <div>[FEHLT: Google-Bewertung 1 – wörtlich, Vorname + Initial, Datum]</div>
+    <div>[FEHLT: Google-Bewertung 2]</div>
+    <div>[FEHLT: Google-Bewertung 3]</div>
+  </div>
+</section>
+
+<!-- ================= BACKSTAGE / STICKERWAND ================= -->
+<section class="abschnitt backstage" id="backstage" aria-labelledby="h-back">
+  <div class="stickerflaeche" data-sticker aria-hidden="true"></div>
+  <h2 class="ueber paste" id="h-back"><span class="kl">Kontakt · Anfahrt · Social</span>Backstage<em>kleb was dran!</em></h2>
+  <p class="stickerhinweis">Tipp auf die Wand – sie gehört dir.</p>
+  <div class="karten">
+    <div class="karte"><h3>Anrufen &amp; abholen</h3><a href="tel:+493814582854">0381 4582854</a><span class="klein">Nummer aus Branchenverzeichnissen <span class="fehlt">[PRÜFEN]</span></span></div>
+    <div class="karte"><h3>Adresse</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Barnstorfer Weg 29, Rostock ↗</a><span class="klein">Kröpeliner-Tor-Vorstadt</span></div>
+    <div class="karte"><h3>Liefern lassen</h3><a href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Uber Eats ↗</a><span class="klein">Lieferzeiten laut Uber Eats 11:30–21:30</span></div>
+    <div class="karte"><h3>Social</h3><a href="https://www.facebook.com/DiyarBistro/" target="_blank" rel="noopener">Facebook ↗</a><span class="klein">Instagram <span class="fehlt">[FEHLT]</span></span></div>
+  </div>
+</section>
+</main>
+
+<footer class="fuss-ende">
+  <span class="vorschlag">Wortmarke, Farben &amp; Illustrationen: Entwurf / Vorschlag – kein offizielles Logo</span>
+  <span class="wm riesig" data-fitf aria-label="Diyar">D<span class="spiess">I<i></i><i></i><i></i></span>YAR</span>
+  <div class="zeilen">
+    <span>Diyar Grill House · Barnstorfer Weg 29 · 18057 Rostock</span>
+    <span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a> <span class="fehlt">[Rechtstexte vom Inhaber]</span></span>
+    <span>Demo-Entwurf · Stand 12/2026</span>
+  </div>
+</footer>
+
+<div class="leiste">
+  <a class="haupt" href="tel:+493814582854">Anrufen<small>& abholen</small></a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route<small>Barnstorfer W. 29</small></a>
+  <a href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Bestellen<small>Uber Eats</small></a>
+</div>
+
+<div class="cursor" aria-hidden="true"><div class="punkt"></div><div class="label">Abreißen</div></div>
+
+<script>
+(() => {
+const html = document.documentElement, body = document.body;
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+body.classList.add(RM ? 'no-motion' : 'motion');
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+const Q = (s, r=document) => r.querySelector(s), QA = (s, r=document) => [...r.querySelectorAll(s)];
+
+/* ---------- Live-Status (Europe/Berlin), Zeiten laut Nordkurier 11–23 Uhr [bestätigen] ---------- */
+const AUF = 11, ZU = 23;
+const TAGE = ['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
+function jetzt(){
+  const p = new URLSearchParams(location.search).get('zeit');
+  const f = new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  const g = t => (f.find(x=>x.type===t)||{}).value;
+  const wd = ['Mo','Di','Mi','Do','Fr','Sa','So'].indexOf(g('weekday').replace('.',''));
+  let h = +g('hour') % 24, m = +g('minute');
+  if (p && /^\d{1,2}:\d{2}$/.test(p)) { [h,m] = p.split(':').map(Number); }
+  return {wd: wd < 0 ? 0 : wd, min: h*60+m};
+}
+function status(){
+  const {wd, min} = jetzt(), offen = min >= AUF*60 && min < ZU*60;
+  body.classList.toggle('ist-offen', offen); body.classList.toggle('ist-zu', !offen);
+  let kurz, gross;
+  if (offen){ const r = ZU*60-min; kurz = `Jetzt offen · bis ${ZU} Uhr`; gross = `Jetzt offen<small>noch ${Math.floor(r/60)} Std. ${r%60} Min. · bis ${ZU} Uhr*</small>`; }
+  else if (min < AUF*60){ kurz = `Zu · öffnet ${AUF} Uhr`; gross = `Öffnet um ${AUF}<small>heute · Zeiten bitte bestätigen*</small>`; }
+  else { kurz = `Zu · morgen ab ${AUF} Uhr`; gross = `Feierabend<small>morgen ab ${AUF} Uhr wieder am Grill*</small>`; }
+  QA('[data-status-kurz]').forEach(e => e.textContent = kurz);
+  QA('[data-status-gross]').forEach(e => e.innerHTML = gross);
+  QA('[data-status-text]').forEach(e => e.textContent = kurz);
+  const ul = Q('[data-tage]');
+  if (ul) ul.innerHTML = TAGE.map((t,i)=>`<li class="${i===wd?'heute':''}"><b>${t.slice(0,2)}</b><span class="ort">Barnstorfer Weg 29 · Rostock</span><span>${AUF}:00 – ${ZU}:00</span></li>`).join('');
+}
+status(); setInterval(status, 60000);
+
+/* ---------- Riesen-Typo auf Breite setzen ---------- */
+function fit(){
+  QA('[data-fit]').forEach(el => {
+    const box = el.closest('.sheet'), w = box.clientWidth - parseFloat(getComputedStyle(box).paddingLeft) - parseFloat(getComputedStyle(box).paddingRight);
+    el.parentElement.style.setProperty('--fit','100px');
+    const iw = el.querySelector('.wm').getBoundingClientRect().width;
+    const maxH = (box.clientHeight) * (innerWidth < 900 ? .3 : .36) / .8;
+    const s = Math.min(100 * w / iw * .98, maxH);
+    el.parentElement.style.setProperty('--fit', s + 'px');
+  });
+  QA('[data-fitf]').forEach(el => {
+    el.style.fontSize = '100px'; const w = el.parentElement.clientWidth - 2;
+    el.style.fontSize = (100 * w / el.getBoundingClientRect().width) + 'px';
+  });
+}
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(fit); fit();
+addEventListener('resize', () => requestAnimationFrame(fit));
+
+/* ---------- Paste-Reveals ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('drin'); io.unobserve(e.target);} }), {rootMargin:'0px 0px -12% 0px'});
+QA('.paste').forEach(e => io.observe(e));
+
+if (RM) { stickerInit(true); return; }
+
+/* =================================================================
+   SIGNATURE „PLAKAT-ABRISS“
+   Jedes Plakat wird in zwei Teile geschnitten (gezackte Risslinie per clip-path):
+   .rip fliegt weg (nur transform), .keep bleibt als Fetzen an der Wand.
+   .fiber = weiße Papierfaser an der Rissstelle, .shade = harter Schatten.
+   ================================================================= */
+let seed = 29; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function jag(a, b, step, amp){
+  const dx = b[0]-a[0], dy = b[1]-a[1], len = Math.hypot(dx,dy), n = Math.max(8, Math.round(len/step));
+  const nx = -dy/len, ny = dx/len, pts = [];
+  for (let i=0;i<=n;i++){
+    const t = i/n; let o = (i===0||i===n) ? 0 : (rnd()-.5)*2*amp;
+    if (i && i<n && rnd() < .12) o *= 2.6;          // gelegentlich tiefere Kerbe
+    pts.push([a[0]+dx*t+nx*o, a[1]+dy*t+ny*o]);
+  }
+  return pts;
+}
+const poly = pts => `polygon(${pts.map(p=>`${p[0].toFixed(2)}% ${p[1].toFixed(2)}%`).join(',')})`;
+const TEARS = [
+  // Plakat 1: Fetzen bleibt rechts, Rest wird nach links oben gerissen
+  {a:[93,0], b:[89.5,100], keep:[[100,100],[100,0]], rip:[[0,100],[0,0]], fib:[-.9,0], origin:'92% 0%', fly:[-112,22,-26]},
+  // Plakat 2: Ecke unten links bleibt, Rest fliegt nach oben rechts
+  {a:[0,91], b:[19,100], keep:[[0,100]], rip:[[100,100],[100,0],[0,0]], fib:[.7,-.9], origin:'0% 100%', fly:[22,-118,13]},
+  // Plakat 3: Streifen oben bleibt, Rest fällt nach unten
+  {a:[0,11], b:[100,14], keep:[[100,0],[0,0]], rip:[[100,100],[0,100]], fib:[0,1], origin:'50% 0%', fly:[-6,118,-9]},
+  // Plakat 4: Streifen links bleibt, Rest nach rechts
+  {a:[6,0], b:[4.5,100], keep:[[0,100],[0,0]], rip:[[100,100],[100,0]], fib:[.9,0], origin:'0% 40%', fly:[116,8,21]},
+];
+const posters = QA('.poster'), tears = [];
+const mobil = innerWidth < 900;
+posters.forEach((po, i) => {
+  const c = TEARS[i]; if (!c) return;
+  const sheet = Q('.sheet', po);
+  const line = jag(c.a, c.b, mobil ? 4 : 2.6, mobil ? 1.1 : .8);
+  const keep = sheet.cloneNode(true);
+  keep.removeAttribute('id'); QA('[id]', keep).forEach(e=>e.removeAttribute('id'));
+  QA('h1,h2', keep).forEach(h => { const d=document.createElement('div'); d.className=h.className; d.innerHTML=h.innerHTML; h.replaceWith(d); });
+  keep.setAttribute('aria-hidden','true'); keep.inert = true; keep.classList.add('keep');
+  QA('.eselsohr,.reisshinweis', keep).forEach(e=>e.remove());
+  const fiber = document.createElement('div'); fiber.className = 'fiber';
+  const shade = document.createElement('div'); shade.className = 'shade';
+  const fibLine = line.map(([x,y],k) => [x + c.fib[0]*(1+rnd()*.9), y + c.fib[1]*(1+rnd()*.9)]);
+  keep.style.clipPath = poly(line.concat(c.keep));
+  fiber.style.clipPath = poly(fibLine.concat(c.keep));
+  const ripPoly = poly(line.concat(c.rip));
+  sheet.style.clipPath = shade.style.clipPath = ripPoly;
+  sheet.classList.add('rip'); sheet.style.transformOrigin = shade.style.transformOrigin = c.origin;
+  po.prepend(shade); po.prepend(keep); po.prepend(fiber);
+  tears.push({po, sheet, shade, c, done:false});
+});
+
+const wand = Q('.wand'), zaehler = Q('[data-zaehler]');
+const easeIn = t => t*t*(1.6 - .6*t);
+let letzte = -1;
+function abriss(){
+  const r = wand.getBoundingClientRect(), total = r.height - innerHeight;
+  const p = clamp(-r.top / total, 0, 1);
+  if (Math.abs(p - letzte) < .0004) return; letzte = p;
+  const pp = clamp(p / .9, 0, 1) * tears.length;           // letzte 10 % = Plakat 5 steht
+  let aktiv = 1;
+  tears.forEach((T, i) => {
+    const t = clamp(pp - i, 0, 1);
+    // Phasen: 0–.12 ruhig · .12–.3 Anriss (zittert, hebt sich) · .3–1 wegreißen
+    const an = clamp((t - .12) / .18, 0, 1), weg = easeIn(clamp((t - .3) / .7, 0, 1));
+    const zit = an > 0 && an < 1 ? Math.sin(t*180) * .6 * an : 0;
+    const [fx, fy, fr] = T.c.fly;
+    const x = fx*weg + fx*.012*an, y = fy*weg + fy*.012*an, rot = fr*weg + Math.sign(fr)*1.6*an + zit, sc = 1 + .05*an + .03*weg;
+    T.sheet.style.transform = `translate(${x}%, ${y}%) rotate(${rot}deg) scale(${sc})`;
+    const off = 1.4*an + 2.5*weg;
+    T.shade.style.transform = `translate(${x + off}%, ${y + off*1.3}%) rotate(${rot}deg) scale(${sc})`;
+    T.shade.style.opacity = (an * .9 * (1 - weg*.4)).toFixed(3);
+    const fertig = t >= 1;
+    if (fertig !== T.done){ T.done = fertig; T.sheet.style.visibility = T.shade.style.visibility = fertig ? 'hidden' : ''; T.sheet.inert = fertig; }
+    if (t > .5) aktiv = i + 2;
+  });
+  if (zaehler) zaehler.textContent = Math.min(aktiv, posters.length);
+}
+let tick = false;
+addEventListener('scroll', () => { if (!tick){ tick = true; requestAnimationFrame(() => { tick = false; abriss(); lauf(); }); } }, {passive:true});
+abriss();
+
+/* Grill-Glut nur animieren, wenn sichtbar */
+const p2 = Q('.p2');
+new IntersectionObserver(([e]) => p2.classList.toggle('ruhig', !e.isIntersecting)).observe(wand);
+
+/* ---------- Absperrband: läuft mit Scrollrichtung ---------- */
+const band = Q('[data-lauf]'); band.innerHTML += band.innerHTML;
+let bx = 0, lastY = scrollY, richtung = -1;
+function lauf(){ const d = scrollY - lastY; lastY = scrollY; if (d) richtung = d > 0 ? -1 : 1; }
+(function loop(){ bx += richtung * .6 + 0; const w = band.scrollWidth/2; if (bx < -w) bx += w; if (bx > 0) bx -= w; band.style.transform = `translateX(${bx}px)`; requestAnimationFrame(loop); })();
+
+stickerInit(false);
+
+/* ---------- Cursor (nur Maus) ---------- */
+if (matchMedia('(hover:hover) and (pointer:fine)').matches){
+  const cur = Q('.cursor'), lab = Q('.label', cur); let cx=0, cy=0, tx=0, ty=0;
+  addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY;
+    const t = e.target; let txt = '';
+    if (t.closest('a,button')) txt = 'Los';
+    else if (t.closest('#backstage')) txt = 'Kleben';
+    else if (t.closest('.stage')) txt = 'Scroll = abreißen';
+    else if (t.closest('.liste li')) txt = 'Lecker';
+    cur.classList.toggle('mit', !!txt); if (txt) lab.textContent = txt;
+  });
+  (function c(){ cx += (tx-cx)*.25; cy += (ty-cy)*.25; cur.style.transform = `translate(${cx}px,${cy}px)`; requestAnimationFrame(c); })();
+}
+
+/* ---------- Stickerwand ---------- */
+function stickerInit(ruhig){
+  const fl = Q('[data-sticker]'), sec = Q('#backstage'); if (!fl) return;
+  const S = [
+    ['KTV','rund','var(--glut)','var(--tinte)'], ['Holzkohle','eckig','var(--tinte)','var(--glut)'],
+    ['Hausgemacht','stern','var(--gelb)','var(--tinte)'], ['Seitan-Döner','eckig','var(--riso)','var(--kreide)'],
+    ['Barnstorfer Weg 29','eckig','var(--kreide)','var(--tinte)'], ['Diyar','rund','var(--tinte)','var(--kreide)'],
+    ['Ayran','stern','var(--glut)','var(--tinte)'], ['Grill House','rund','var(--gelb)','var(--riso)'],
+  ];
+  let k = 0;
+  function kleben(x, y, idx, anim){
+    const [txt, form, bg, fg] = S[idx % S.length];
+    const el = document.createElement('div'); const r = (Math.random()*30-15).toFixed(1);
+    el.className = `sticker ${form}` + (anim ? ' slap' : '');
+    el.style.cssText = `left:${x}px;top:${y}px;background:${bg};color:${fg};--r:${r}deg;rotate:${anim?0:r}deg;--s:${form==='stern'?120:96}px;font-size:${form==='eckig'?24:20}px`;
+    if (anim) el.style.rotate = '0deg';
+    el.textContent = txt; fl.appendChild(el);
+    if (fl.children.length > 40) fl.firstElementChild.remove();
+  }
+  // Startbelegung
+  const W = () => sec.clientWidth, H = () => sec.clientHeight;
+  (innerWidth < 900 ? [[.9,.6],[.08,.74],[.86,.96],[.3,.985]] : [[.86,.2],[.94,.6],[.76,.9],[.1,.93],[.45,.96]]).forEach(([fx,fy],i)=>kleben(fx*W(), fy*H(), i+2, false));
+  sec.addEventListener('click', e => {
+    if (e.target.closest('a,.karte,button')) return;
+    const b = sec.getBoundingClientRect();
+    kleben(e.clientX - b.left, e.clientY - b.top, k++, !ruhig);
+  });
+}
+})();
+</script>
+</body>
+</html>

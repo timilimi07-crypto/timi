@@ -6,3 +6,6 @@ Stand: 2026-12-21 · von: Chef
 - Pitch-Idee: eigene Seite mit Abhol-Bestellung/Speisekarte spart Plattform-Provision.
 - Tim ist unterwegs: komplett automatisch, Chef wählt Design.
 - Regeln: nichts erfinden, Platzhalter markieren, keine fremden Fotos ohne Recht.
+
+## Nachtrag Chef 2026-12-21
+To Steki HAT eine Website (tosteki-rostock.de), laut Recherche veraltet (alte Preise, kein City-Winner-Hinweis, keine Abhol-Bestellung sichtbar; Zustand nicht direkt prüfbar). Bleibt Lead – Tim wollte "keine ODER veraltete Website". Pitch: "Ihre Seite zeigt nicht, wie gut Sie sind" statt "Sie haben keine Seite".

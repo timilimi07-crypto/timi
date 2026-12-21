@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café Mokka – pflanzlicher Mittagstisch, Events &amp; Catering in der Südstadt Rostock (Prototyp Editorial)</title>
+<meta name="description" content="Café Mokka im Beginenhof, Südstadt Rostock: pflanzlicher Mittagstisch, Kaffee und hausgemachter Kuchen, Events im Café und pflanzliches Catering für Büro und Feier.">
+<meta name="theme-color" content="#2A1A12">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTOTYP „EDITORIAL“ – Design-Wettbewerb Café Mokka (Tims Agentur, 21.12.2026)
+  Signature-Effekt: „Vom Mokka zum Blatt“ – Kaffee steigt in den Buchstaben von „Mokka“ auf,
+  die Kamera taucht durch das o in die Tasse, eine Latte-Art-Rosetta wird gegossen und
+  verwandelt sich in ein Farnblatt; ein grüner Kreis öffnet die pflanzliche Seite.
+  Farben/Schriften sind ein VORSCHLAG (kein Logo/keine Hausfarben vorhanden).
+  Alle Texte echtes HTML. Keine externen Skripte, Schriften lokal.
+-->
+<style>
+@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-moda-latin-opsz-normal.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-moda-latin-opsz-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --crema:#EFE5D5;      /* Grund – Milchschaum/Papier */
+  --papier:#F8F3EA;     /* helle Flächen, Formular */
+  --hafer:#E6D6BC;      /* Milch der Rosetta, Haarlinien auf dunkel */
+  --karamell:#B06A34;   /* Crema-Rand – Akzent, Etiketten */
+  --mokka:#2A1A12;      /* Tinte, Text */
+  --espresso:#150D09;   /* dunkle Abschnitte */
+  --blatt:#38533A;      /* pflanzlich – zweite Hauptfarbe */
+  --blatt-hell:#AFC08F; /* Blattadern, Akzent auf Grün */
+  --linie:rgba(42,26,18,.18);
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(20px,5vw,72px);
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --pour:cubic-bezier(.65,0,.15,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--mokka);font-family:var(--sans);font-size:17px;line-height:1.55;overflow-x:hidden;font-feature-settings:"kern","liga"}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--karamell);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--mokka);color:var(--crema);padding:10px 14px;border-radius:999px}
+.skip:focus{top:12px}
+
+/* Etiketten / Kleintext */
+.kicker{font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.folio{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;font-variant-numeric:tabular-nums}
+.ph{background:rgba(176,106,52,.14);border:1px dashed var(--karamell);padding:0 .35em;border-radius:3px;font-family:var(--sans);font-size:.82em;letter-spacing:0;font-style:normal;white-space:normal}
+.on-dark .ph{background:rgba(230,214,188,.12);border-color:var(--hafer)}
+
+/* ===== Kopfzeile (Masthead) ===== */
+.mast{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--pad);color:var(--mokka);transition:color .5s,background .5s,transform .5s var(--ease)}
+.mast.dark{color:var(--crema)}
+.mast.solid{background:rgba(239,229,213,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.mast.solid.dark{background:rgba(21,13,9,.82)}
+.mast.hide{transform:translateY(-110%)}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:-.01em;font-variation-settings:"opsz" 28}
+.brand b i{font-weight:400}
+.brand small{display:none;font-size:10px;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.mast-r{display:flex;align-items:center;gap:8px}
+.cupmeter{width:18px;height:20px;position:relative;margin-right:4px}
+.cupmeter svg{width:18px;height:20px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid currentColor;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.02em;background:none;cursor:pointer}
+.pill.fill{background:var(--mokka);color:var(--crema);border-color:var(--mokka)}
+.mast.dark .pill.fill{background:var(--crema);color:var(--mokka);border-color:var(--crema)}
+.pill .ic{width:16px;height:16px}
+.pill .lbl-long{display:none}
+@media (min-width:760px){.brand small{display:inline}.pill .lbl-long{display:inline}.pill .lbl-short{display:none}}
+
+/* ===== Inhalt (Menü) ===== */
+.toc{position:fixed;inset:0;z-index:90;background:var(--espresso);color:var(--crema);padding:90px var(--pad) 40px;display:flex;flex-direction:column;justify-content:center;clip-path:circle(0% at calc(100% - 60px) 34px);transition:clip-path .9s var(--pour);visibility:hidden}
+.toc.open{clip-path:circle(150% at calc(100% - 60px) 34px);visibility:visible}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:none}
+.toc li{border-top:1px solid rgba(230,214,188,.2);overflow:hidden}
+.toc li:last-child{border-bottom:1px solid rgba(230,214,188,.2)}
+.toc a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 0;text-decoration:none;font-family:var(--serif);font-size:clamp(30px,7vw,76px);line-height:1.05;font-variation-settings:"opsz" 96;transform:translateY(105%);transition:transform .8s var(--ease),color .3s}
+.toc.open a{transform:none}
+.toc a span{font-family:var(--sans);font-size:12px;letter-spacing:.2em;opacity:.6}
+.toc a:hover{color:var(--blatt-hell);font-style:italic}
+.toc .close{position:absolute;top:12px;right:var(--pad)}
+
+/* ===== HERO / SIGNATURE ===== */
+.hero{position:relative;height:430vh;background:var(--crema)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.cover{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto;padding:76px var(--pad) 22px}
+.cover-top{display:flex;justify-content:space-between;border-top:2px solid var(--mokka);border-bottom:1px solid var(--mokka);padding:7px 0;gap:10px}
+.cover-mid{display:flex;flex-direction:column;justify-content:center;min-height:0}
+.word{width:100%;height:auto;overflow:visible}
+.word text{font-family:var(--serif);font-weight:500;font-variation-settings:"opsz" 96}
+.wave{animation:wave 3.2s linear infinite}
+@keyframes wave{to{transform:translateX(-200px)}}
+.lines{display:grid;gap:14px;margin-top:clamp(10px,2.5vh,28px)}
+.lines .dek{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3.2vw,40px);line-height:1.12;font-variation-settings:"opsz" 40;max-width:21ch;margin:0}
+.coverlines{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;border-top:1px solid var(--linie);padding-top:12px;font-size:13px;line-height:1.3}
+.coverlines b{display:block;font-family:var(--serif);font-weight:600;font-size:16px}
+.cover-bot{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.01em;border:1px solid var(--mokka);transition:background .3s,color .3s;cursor:pointer;background:none}
+.btn.dark{background:var(--mokka);color:var(--crema)}
+.btn.green{background:var(--blatt);border-color:var(--blatt);color:var(--crema)}
+.btn.light{background:var(--crema);color:var(--mokka);border-color:var(--crema)}
+.btn.ghost-light{border-color:var(--hafer);color:var(--crema)}
+.btn .arr{transition:transform .4s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.scrollcue{font-size:11px;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.scrollcue i{display:block;width:1px;height:34px;background:var(--mokka);transform-origin:top;animation:drip 2s var(--pour) infinite}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+.cup-layer{position:absolute;inset:0;display:grid;place-items:center;opacity:0;pointer-events:none}
+.cup{width:min(78vmin,640px);height:auto;will-change:transform}
+.caption{position:absolute;left:var(--pad);bottom:24px;max-width:min(420px,80vw);opacity:0;transform:translateY(12px)}
+.caption .folio{display:block;margin-bottom:6px}
+.caption p{margin:0;font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);line-height:1.15;font-variation-settings:"opsz" 30}
+.caption p em{color:var(--blatt)}
+.disk{position:absolute;left:50%;top:50%;width:200px;height:200px;margin:-100px 0 0 -100px;border-radius:50%;background:var(--blatt);transform:scale(0);will-change:transform}
+.final{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--crema);padding:0 var(--pad);opacity:0}
+.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(52px,11vw,170px);line-height:.92;letter-spacing:-.02em;margin:0;font-variation-settings:"opsz" 96}
+.final h2 em{color:var(--blatt-hell)}
+.final p{margin:18px auto 0;max-width:34ch;font-size:16px;opacity:.9}
+.skipfilm{opacity:0;position:absolute;right:var(--pad);bottom:24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;opacity:.7;padding:12px 0}
+
+/* ===== Allgemeine Abschnitte ===== */
+section{position:relative}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(80px,13vw,180px) 0}
+.on-dark{color:var(--crema)}
+.green-bg{background:var(--blatt);color:var(--crema)}
+.dark-bg{background:var(--espresso);color:var(--crema)}
+.paper-bg{background:var(--papier)}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid currentColor;border-bottom:1px solid currentColor;padding:8px 0;margin-bottom:clamp(36px,6vw,80px)}
+h2.big{font-family:var(--serif);font-weight:500;font-size:clamp(46px,9.5vw,150px);line-height:.92;letter-spacing:-.025em;margin:0 0 .3em;font-variation-settings:"opsz" 96}
+h2.big em{font-weight:400}
+h3{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.6vw,34px);line-height:1.1;margin:0 0 .4em;font-variation-settings:"opsz" 30}
+p.lead{font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);line-height:1.3;font-variation-settings:"opsz" 30;max-width:30ch;margin:0 0 1em}
+
+/* Masken-Reveal: Zeilen gießen sich von unten ein */
+.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.ln>span{display:block}
+.js .ln>span{transform:translateY(108%);transition:transform 1.15s var(--ease)}
+.js .in .ln>span,.js .ln.in>span{transform:none}
+.js .in .ln:nth-child(2)>span{transition-delay:.1s}
+.js .in .ln:nth-child(3)>span{transition-delay:.2s}
+.js .in .ln:nth-child(4)>span{transition-delay:.3s}
+.js .fade{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .fade.in{opacity:1;transform:none}
+/* Bild-Platzhalter: Vorhang von unten (wie Kaffee, der steigt) */
+.frame{position:relative;background:repeating-linear-gradient(135deg,rgba(176,106,52,.13) 0 1px,transparent 1px 11px),var(--hafer);overflow:hidden}
+.frame::after{content:attr(data-ph);position:absolute;left:12px;bottom:10px;right:12px;font-size:12px;letter-spacing:.06em;color:var(--mokka);opacity:.75}
+.js .frame{clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--pour)}
+.js .frame.in{clip-path:inset(0 0 0 0)}
+.figcap{font-size:12px;letter-spacing:.06em;margin-top:8px;opacity:.7}
+
+/* ===== Leitartikel ===== */
+.lead-grid{display:grid;gap:40px}
+.dropcap::first-letter{font-family:var(--serif);float:left;font-size:5.4em;line-height:.8;padding:.06em .08em 0 0;font-weight:500;color:var(--blatt-hell)}
+.cols{columns:1;column-gap:40px}
+.cols p{margin:0 0 1em;break-inside:avoid}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(30px,4.6vw,66px);line-height:1.05;margin:0;font-variation-settings:"opsz" 72;text-indent:-.4em}
+.quote-src{margin-top:16px;font-size:13px;letter-spacing:.08em}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid rgba(239,229,213,.3)}
+.facts div{padding:18px 0;border-bottom:1px solid rgba(239,229,213,.3)}
+.facts div:nth-child(odd){padding-right:14px;border-right:1px solid rgba(239,229,213,.3)}
+.facts div:nth-child(even){padding-left:14px}
+.facts b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(40px,6vw,78px);line-height:1;font-variation-settings:"opsz" 96}
+.facts span{font-size:13px;opacity:.85}
+
+/* ===== Die Woche (Wochenkarte) ===== */
+.week-grid{display:grid;gap:28px}
+.week-grid>*,.lead-grid>*,.event-grid>*,.visit-grid>*,.fgrid>*{min-width:0}
+@media (max-width:759px){.week-days div{font-size:11px;padding:10px 2px}.week-days b{font-size:19px}}
+.dish{border-top:2px solid var(--mokka);padding-top:16px}
+.dish .day{display:flex;justify-content:space-between}
+.dish h3{font-size:clamp(34px,5vw,64px);font-variation-settings:"opsz" 72;margin:.3em 0 .2em;font-weight:500}
+.dish p{margin:0 0 .6em;max-width:44ch}
+.week-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
+.week-days div{hyphens:manual;overflow-wrap:break-word;padding:12px 6px;text-align:center;font-size:13px;border-right:1px solid var(--linie);line-height:1.25}
+.week-days div:last-child{border-right:0}
+.week-days b{display:block;font-family:var(--serif);font-size:22px;font-weight:500}
+.week-days .today{background:var(--mokka);color:var(--crema)}
+.week-days .closed{opacity:.45}
+.menu-list{list-style:none;margin:0;padding:0}
+.menu-list li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--linie)}
+.menu-list li span:first-child{font-family:var(--serif);font-size:22px;font-variation-settings:"opsz" 30}
+.menu-list .dots{flex:1;border-bottom:1px dotted var(--mokka);opacity:.35;transform:translateY(-5px)}
+.note{font-size:13px;opacity:.75;margin-top:14px}
+
+/* ===== Catering-Dossier ===== */
+.dossier h2.big{color:var(--crema)}
+.pitch{display:grid;gap:0;border-top:1px solid rgba(230,214,188,.25);margin-top:40px}
+.pitch div{padding:24px 0;border-bottom:1px solid rgba(230,214,188,.25);display:grid;grid-template-columns:56px 1fr;gap:6px 16px}
+.pitch .n{font-family:var(--serif);font-style:italic;font-size:34px;line-height:1;color:var(--karamell)}
+.pitch h3{margin:0;color:var(--crema)}
+.pitch p{grid-column:2;margin:0;opacity:.85;max-width:50ch}
+/* Wortliste mit Fokus (Anlässe) */
+.occ{position:relative;margin:clamp(60px,10vw,120px) 0}
+.occ ul{list-style:none;margin:0;padding:0;text-align:center}
+.occ li{font-family:var(--serif);font-size:clamp(38px,8vw,120px);line-height:1.04;font-variation-settings:"opsz" 96;color:rgba(239,229,213,.16);transition:color .45s,transform .6s var(--ease);font-weight:500}
+.occ li.on{color:var(--crema);font-style:italic}
+.occ li.on::after{content:"";display:inline-block;width:.18em;height:.18em;margin-left:.12em;border-radius:50%;background:var(--blatt-hell);vertical-align:.12em}
+.steps{display:grid;gap:14px;counter-reset:s;margin-top:40px}
+.step{border:1px solid rgba(230,214,188,.3);border-radius:2px;padding:22px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;color:var(--karamell);display:block;margin-bottom:12px}
+.step p{margin:0;opacity:.85}
+
+/* ===== Feiern ===== */
+.event-grid{display:grid;gap:32px;align-items:end}
+.counter{font-variant-numeric:tabular-nums}
+
+/* ===== Anfrage (Bestellschein) ===== */
+.form-wrap{background:var(--papier);border:1px solid var(--mokka);padding:clamp(20px,4vw,56px);position:relative}
+.form-wrap::before{content:"";position:absolute;inset:6px;border:1px solid var(--linie);pointer-events:none}
+.form-head{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--mokka);padding-bottom:10px;margin-bottom:26px}
+.kind{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 22px;padding:0;border:0}
+.kind legend{margin-bottom:10px}
+.kind label{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;border:1px solid var(--mokka);cursor:pointer;font-family:var(--serif);font-size:21px;transition:background .3s,color .3s}
+.kind input{position:absolute;opacity:0;pointer-events:none}
+.kind label:has(input:checked){background:var(--mokka);color:var(--crema)}
+.kind label i{font-style:normal;margin-left:auto;font-family:var(--sans);font-size:12px;letter-spacing:.1em;opacity:.7}
+.fgrid{display:grid;gap:18px}
+.field label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;min-height:50px;padding:10px 0;border:0;border-bottom:1px solid var(--mokka);background:transparent;border-radius:0;font-size:18px;font-family:var(--serif)}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom:2px solid var(--blatt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--linie);border-radius:999px;font-size:14px;cursor:pointer;text-transform:none;letter-spacing:0;font-weight:500;margin:0}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label:has(input:checked){background:var(--blatt);border-color:var(--blatt);color:var(--crema)}
+.consent{display:flex;gap:10px;font-size:14px;align-items:flex-start}
+.consent input{width:22px;height:22px;margin-top:2px;accent-color:var(--blatt)}
+.demo-flag{display:inline-block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--karamell);color:var(--papier);padding:4px 8px}
+.done{display:none;text-align:left}
+.done.show{display:block}
+.done h3{font-size:clamp(34px,5vw,60px);font-weight:500}
+.done pre{white-space:pre-wrap;font-family:var(--sans);font-size:14px;background:var(--crema);padding:16px;border-left:3px solid var(--blatt)}
+
+/* ===== Besuch ===== */
+.visit-grid{display:grid;gap:36px}
+.status{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--mokka);color:var(--crema);font-size:14px;font-weight:600}
+.status i{width:9px;height:9px;border-radius:50%;background:#C9A27A}
+.status.open i{background:var(--blatt-hell);box-shadow:0 0 0 0 rgba(175,192,143,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(175,192,143,0)}100%{box-shadow:0 0 0 0 rgba(175,192,143,0)}}
+.hours{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px solid var(--linie)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today td{font-weight:700}
+.hours tr.today td:first-child::before{content:"→ ";color:var(--blatt)}
+.addr{font-family:var(--serif);font-size:clamp(28px,3.6vw,48px);line-height:1.1;font-variation-settings:"opsz" 48;margin:0 0 20px;font-style:normal}
+.contact-list{display:grid;gap:10px;margin-top:24px}
+.contact-list a{display:flex;justify-content:space-between;align-items:center;min-height:56px;border-bottom:1px solid var(--mokka);text-decoration:none;font-size:18px;gap:12px}
+.contact-list a span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.contact-list a:hover{color:var(--blatt)}
+.mapframe{aspect-ratio:4/3}
+
+/* ===== Footer ===== */
+footer{background:var(--espresso);color:var(--crema);padding:70px 0 26px;overflow:hidden}
+.foot-word{font-family:var(--serif);font-weight:500;font-size:29vw;line-height:.8;letter-spacing:-.04em;margin:30px 0 20px;white-space:nowrap;font-variation-settings:"opsz" 96;color:transparent;-webkit-text-stroke:1px rgba(230,214,188,.5)}
+.foot-word em{color:var(--blatt-hell);-webkit-text-stroke:0;font-weight:400}
+.foot-grid{display:grid;gap:24px;font-size:14px}
+.foot-grid a{text-decoration:none;opacity:.85}
+.foot-grid a:hover{opacity:1;text-decoration:underline}
+.foot-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(230,214,188,.2);margin-top:40px;padding-top:16px;font-size:12px;opacity:.7}
+
+/* Handy-Leiste: Daumen-Zone */
+.thumbbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:6px;padding:6px;background:rgba(21,13,9,.92);border-radius:999px;transform:translateY(140%);transition:transform .6s var(--ease)}
+.thumbbar.show{transform:none}
+.thumbbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:999px;color:var(--crema);text-decoration:none;font-size:14px;font-weight:600}
+.thumbbar a.main{background:var(--blatt)}
+.thumbbar svg{width:16px;height:16px}
+
+/* Cursor (nur Maus) */
+.cur{display:none}
+@media (hover:hover) and (pointer:fine){
+  .cur{display:block;opacity:0;position:fixed;left:0;top:0;z-index:300;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--karamell);mix-blend-mode:multiply;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s}
+  .cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(176,106,52,.35)}
+  .cur.dark{mix-blend-mode:screen;background:var(--hafer)}
+}
+
+/* ===== Breakpoints ===== */
+@media (min-width:760px){
+  body{font-size:18px}
+  .coverlines{grid-template-columns:repeat(4,1fr)}
+  .lead-grid{grid-template-columns:1.1fr 1fr;gap:80px}
+  .cols{columns:2}
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .facts div:nth-child(n){padding:22px 18px;border-right:1px solid rgba(239,229,213,.3)}
+  .facts div:last-child{border-right:0}
+  .week-grid{grid-template-columns:1.3fr 1fr;gap:64px}
+  .pitch{grid-template-columns:repeat(3,1fr);gap:0 36px;border-top:0}
+  .pitch div{border-top:1px solid rgba(230,214,188,.25)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .event-grid{grid-template-columns:1fr 1fr;gap:80px}
+  .kind{grid-template-columns:repeat(3,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr;gap:26px 36px}
+  .fgrid .full{grid-column:1/-1}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:80px}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .thumbbar{display:none}
+  .foot-word{font-size:27vw}
+}
+@media (max-width:759px){
+  .hero{height:330vh}
+  .cover{padding-top:68px}
+  .cover-bot .scrollcue{display:none}
+  .cover-top .folio:nth-child(2){display:none}
+  .word{margin:0 -2%;width:104%}
+  .lines .dek{font-size:27px}
+  .btn{flex:1 1 auto}
+  .caption{bottom:96px}
+  .skipfilm{bottom:auto;top:70px}
+}
+
+/* Ruhige Variante */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero{height:auto}
+  .stage{position:relative;height:auto;min-height:100svh}
+  .cover{position:relative;min-height:100svh}
+  .cup-layer,.disk,.final,.caption,.skipfilm{display:none}
+  .wave,.scrollcue i,.status.open i{animation:none}
+  .js .ln>span,.js .fade,.js .frame{transform:none!important;opacity:1!important;clip-path:none!important;transition:none}
+  .toc,.toc a{transition:none}
+  .rm-static{display:block!important}
+}
+.rm-static{display:none}
+/* Bodoni Moda (dieser Schnitt) kerned W + Kleinbuchstabe nicht */
+.kw{margin-right:-.13em}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="cur" aria-hidden="true"></div>
+
+<!-- ===== Kopfzeile ===== -->
+<header class="mast" id="mast">
+  <a class="brand" href="#top" aria-label="Café Mokka – zum Anfang">
+    <b>Café <i>Mokka</i></b><small>Bistro | Events | Catering</small>
+  </a>
+  <div class="mast-r">
+    <span class="cupmeter" aria-hidden="true" title="Lesefortschritt">
+      <svg viewBox="0 0 18 20"><defs><clipPath id="cupc"><path d="M2 5h12l-1.4 12.5a1.8 1.8 0 0 1-1.8 1.5H5.2a1.8 1.8 0 0 1-1.8-1.5z"/></clipPath></defs>
+        <g clip-path="url(#cupc)"><rect id="cupfill" x="0" y="0" width="18" height="20" fill="currentColor" style="transform-origin:0 19px;transform:scaleY(0)"/></g>
+        <path d="M2 5h12l-1.4 12.5a1.8 1.8 0 0 1-1.8 1.5H5.2a1.8 1.8 0 0 1-1.8-1.5z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M14 7.5h1.2a2 2 0 0 1 0 4H13.6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M6 3c0-1 1-1 1-2M9 3c0-1 1-1 1-2" stroke="currentColor" stroke-width=".9" fill="none" stroke-linecap="round"/></svg>
+    </span>
+    <a class="pill" href="tel:+491784080619" aria-label="Café Mokka anrufen"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="lbl-long">0178 4080619</span></a>
+    <button class="pill fill" id="tocBtn" aria-expanded="false" aria-controls="toc">Inhalt</button>
+  </div>
+</header>
+
+<nav class="toc" id="toc" aria-label="Inhalt">
+  <button class="pill close" id="tocClose" style="color:var(--crema)">Schließen</button>
+  <p class="kicker" style="margin:0 0 18px;opacity:.6">In dieser Ausgabe</p>
+  <ol>
+    <li><a href="#leitartikel">Ein Wohnzimmer für die Südstadt <span>S. 03</span></a></li>
+    <li><a href="#woche">Die Woche <span>S. 06</span></a></li>
+    <li><a href="#catering">Catering-Dossier <span>S. 10</span></a></li>
+    <li><a href="#feiern">Feiern im Mokka <span>S. 14</span></a></li>
+    <li><a href="#anfrage">Anfrage stellen <span>S. 18</span></a></li>
+    <li><a href="#besuch">Besuch &amp; Öffnungszeiten <span>S. 20</span></a></li>
+  </ol>
+</nav>
+
+<main id="top">
+<!-- ===== 1 HERO: Signature „Vom Mokka zum Blatt“ ===== -->
+<section class="hero" id="hero" aria-label="Titelseite">
+  <div class="stage" id="stage">
+    <div class="cover" id="cover">
+      <div class="cover-top">
+        <span class="folio" id="issue">Ausgabe KW –</span>
+        <span class="folio">Südstadt · Rostock</span>
+        <span class="folio" id="greet" style="text-align:right">Beginenhof</span>
+      </div>
+      <div class="cover-mid">
+        <h1 class="sr">Café Mokka – pflanzlicher Mittagstisch, Kaffee und Kuchen, Events und Catering im Beginenhof, Südstadt Rostock</h1>
+        <svg class="word" id="word" viewBox="0 0 1000 330" aria-hidden="true">
+          <defs>
+            <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#C98A52"/><stop offset=".05" stop-color="#9A5A2C"/><stop offset=".22" stop-color="#4A2B1A"/><stop offset="1" stop-color="#1E120C"/>
+            </linearGradient>
+            <mask id="wordmask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="330">
+              <rect width="1000" height="330" fill="#000"/>
+              <text id="wtext" x="500" y="292" text-anchor="middle" font-size="368" textLength="960" lengthAdjust="spacingAndGlyphs" fill="#fff">Mokka</text>
+            </mask>
+          </defs>
+          <g mask="url(#wordmask)">
+            <g id="level" transform="translate(0 330)">
+              <path class="wave" fill="url(#coffee)" d="M-400 0 q50 -14 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V400 H-400z"/>
+            </g>
+          </g>
+          <text x="500" y="292" text-anchor="middle" font-size="368" textLength="960" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#2A1A12" stroke-width="1.3">Mokka</text>
+        </svg>
+        <div class="lines">
+          <p class="dek">Mittags pflanzlich, nachmittags Kuchen, abends gefeiert.</p>
+          <div class="coverlines">
+            <div><b>Mittagstisch</b>Di–Fr ab 11:30, jede Woche neu</div>
+            <div><b>Kaffee &amp; Kuchen</b>hausgemacht, Di–Sa</div>
+            <div><b>Catering</b>für Büro, Feier, Empfang</div>
+            <div><b>Terrasse</b>50 m² in der Sonne</div>
+          </div>
+        </div>
+      </div>
+      <div class="cover-bot">
+        <div class="cta-row">
+          <a class="btn dark mag" href="#anfrage">Catering anfragen <span class="arr">→</span></a>
+          <a class="btn mag" href="#woche">Diese Woche</a>
+        </div>
+        <span class="scrollcue"><i></i>Weiterlesen</span>
+      </div>
+    </div>
+
+    <div class="cup-layer" id="cupLayer" aria-hidden="true">
+      <svg class="cup" id="cup" viewBox="-110 -110 220 220">
+        <defs>
+          <radialGradient id="crema" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(70)">
+            <stop offset="0" stop-color="#8A4E26"/><stop offset=".7" stop-color="#6B3A1C"/><stop offset=".93" stop-color="#B07A48"/><stop offset="1" stop-color="#3B2213"/>
+          </radialGradient>
+          <radialGradient id="saucer" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(104)">
+            <stop offset=".72" stop-color="#F8F3EA"/><stop offset=".9" stop-color="#E8DCCB"/><stop offset="1" stop-color="#D9C9B2"/>
+          </radialGradient>
+        </defs>
+        <circle r="104" fill="url(#saucer)"/>
+        <circle r="84" fill="#FBF7F0" stroke="#D9C9B2" stroke-width="1"/>
+        <path d="M84 -12 h18 a12 12 0 0 1 0 24 h-18" fill="#FBF7F0" stroke="#D9C9B2" stroke-width="1"/>
+        <circle r="72" fill="url(#crema)"/>
+        <g id="rotor">
+          <!-- Blatt (erscheint beim Verwandeln) -->
+          <g id="leaf" opacity="0">
+            <path d="M0 64 L0 74" stroke="#38533A" stroke-width="3" stroke-linecap="round"/>
+            <path d="M0 62 C 44 36 50 -22 0 -64 C -50 -22 -44 36 0 62 Z" fill="#38533A"/>
+            <g id="veins" fill="none" stroke="#AFC08F" stroke-width="1.6" stroke-linecap="round"></g>
+            <path d="M0 62 L0 -58" stroke="#AFC08F" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+          <!-- Milch-Rosetta (wird per JS aus Halbmonden gebaut) -->
+          <g id="milk" fill="#F3E7D3"></g>
+          <path id="stem" d="M0 -50 L0 52" stroke="#F3E7D3" stroke-width="3.2" stroke-linecap="round" fill="none" stroke-dasharray="102" stroke-dashoffset="102"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="caption" id="cap1"><span class="folio">Abb. 1 · Illustration</span><p>Ein Mokka, von oben. Gleich wird gegossen.</p></div>
+    <div class="caption" id="cap2"><span class="folio">Abb. 2 · Illustration</span><p>Latte-Art „Rosetta“: Sie sieht aus wie ein Blatt …</p></div>
+    <div class="caption" id="cap3"><span class="folio">Abb. 3 · Illustration</span><p>… und genau darum geht es hier: <em>pflanzlich.</em></p></div>
+
+    <div class="disk" id="disk" aria-hidden="true"></div>
+    <div class="final" id="final">
+      <p class="kicker" style="margin:0 0 18px;opacity:.8">Café Mokka · Beginenhof</p>
+      <h2>Pflanzlich<br><em>gekocht.</em></h2>
+      <p>Ein warmes Gericht, das jede Woche wechselt. Gemüse und Kräuter von einer Bäuerin aus der Umgebung.</p>
+    </div>
+    <a class="skipfilm" href="#leitartikel">Titel überspringen ↓</a>
+  </div>
+</section>
+
+<div id="inhalt"></div>
+
+<!-- ===== 2 LEITARTIKEL ===== -->
+<section class="sec green-bg on-dark" id="leitartikel" data-dark>
+  <div class="wrap">
+    <div class="sechead"><span class="folio">S. 03 · Leitartikel</span><span class="folio">Südstadt</span></div>
+    <div class="lead-grid">
+      <div class="rv">
+        <h2 class="big"><span class="ln"><span>Ein Wohn&shy;zimmer</span></span><span class="ln"><span><em>für die</em></span></span><span class="ln"><span>Südstadt.</span></span></h2>
+      </div>
+      <div class="cols fade rv">
+        <p class="dropcap">Seit Mai 2026 gibt es im Beginenhof wieder ein Café. Julia Wunderlich kocht hier selbst: mittags ein warmes Gericht, das jede Woche wechselt, dazu Sandwiches, Salate oder Wraps. Nachmittags gibt es Kaffee, hausgemachten Kuchen, Crêpes und Waffeln.</p>
+        <p>Alles ist pflanzlich. Gemüse und Kräuter kommen von einer Bäuerin aus der Umgebung. Man kommt zum Essen, zum Arbeiten, zum Reden oder zum Feiern – auf 70 m² drinnen und auf der Sonnenterrasse draußen.</p>
+        <p class="ph">[PRÜFEN: Text mit Frau Wunderlich abstimmen]</p>
+      </div>
+    </div>
+    <figure class="rv" style="margin:clamp(60px,9vw,120px) 0 0">
+      <blockquote class="quote"><span class="ln"><span>„Seit der Eröffnung</span></span><span class="ln"><span>rennen mir die Leute</span></span><span class="ln"><span>die Bude ein.“</span></span></blockquote>
+      <figcaption class="quote-src fade">Julia Wunderlich im Nordkurier, 2026</figcaption>
+    </figure>
+    <div class="facts fade rv" style="margin-top:clamp(50px,8vw,100px)">
+      <div><b class="counter" data-to="70">70</b><span>m² Gastraum</span></div>
+      <div><b class="counter" data-to="50">50</b><span>m² Sonnenterrasse</span></div>
+      <div><b class="counter" data-to="6">6</b><span>Veranstaltungen schon vor der Eröffnung gebucht</span></div>
+      <div><b>Di–Sa</b><span>geöffnet <span class="ph">[PRÜFEN]</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3 DIE WOCHE ===== -->
+<section class="sec" id="woche">
+  <div class="wrap">
+    <div class="sechead"><span class="folio">S. 06 · Die Woche</span><span class="folio" id="weekRange">KW</span></div>
+    <div class="week-grid">
+      <div>
+        <div class="rv"><h2 class="big"><span class="ln"><span>Diese Woche</span></span><span class="ln"><span><em>auf dem Teller.</em></span></span></h2></div>
+        <article class="dish fade rv">
+          <div class="day"><span class="kicker">Gericht der Woche · Di–Fr ab 11:30</span><span class="kicker" style="color:var(--blatt)">pflanzlich</span></div>
+          <h3 id="dishName"><span class="ph">[FEHLT: Name des Gerichts dieser Woche]</span></h3>
+          <p id="dishText"><span class="ph">[FEHLT: kurze Beschreibung, Zutaten, Allergene]</span></p>
+          <p class="kicker">Preis <span class="ph">[FEHLT]</span></p>
+        </article>
+        <div class="week-days fade rv" id="weekDays" aria-label="Wochentage"></div>
+        <p class="note">Die Wochenkarte pflegt das Café selbst in einem einfachen Feld (z. B. jeden Montag). Bis dahin stehen hier Platzhalter.</p>
+      </div>
+      <div class="fade rv">
+        <div class="frame" style="aspect-ratio:4/5" data-ph="[FOTO: Mittagsgericht von oben, Tageslicht]"></div>
+        <p class="figcap">Abb. 4 · Platzhalter für ein echtes Foto aus dem Café</p>
+        <h3 style="margin-top:34px">Außerdem täglich</h3>
+        <ul class="menu-list">
+          <li><span>Sandwiches, Salate, Wraps</span><span class="dots"></span><span class="ph">[FEHLT: Preis]</span></li>
+          <li><span>Hausgemachter Kuchen</span><span class="dots"></span><span class="ph">[FEHLT: Preis]</span></li>
+          <li><span>Crêpes &amp; Waffeln</span><span class="dots"></span><span class="ph">[FEHLT: Preis]</span></li>
+          <li><span>Kaffee, auch Mokka</span><span class="dots"></span><span class="ph">[FEHLT: Preis]</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4 CATERING-DOSSIER ===== -->
+<section class="sec dark-bg on-dark dossier" id="catering" data-dark>
+  <div class="wrap">
+    <div class="sechead"><span class="folio">S. 10 · Dossier</span><span class="folio">Catering außer Haus</span></div>
+    <div class="rv"><h2 class="big"><span class="ln"><span>Pflanzliches</span></span><span class="ln"><span><em>Catering,</em> über das</span></span><span class="ln"><span>alle reden.</span></span></h2></div>
+    <p class="lead fade rv" style="color:var(--hafer)">Für das Team-Mittagessen, die Tagung oder die Feier: Das Mokka kocht für Sie und stellt die Speisen individuell mit Ihnen zusammen.</p>
+
+    <div class="pitch">
+      <div class="fade rv"><span class="n">i</span><h3>Für alle am Tisch</h3><p>Pflanzliche Küche passt für Gäste, die Fleisch essen, und für alle, die es nicht tun. Niemand muss eine Sonderbestellung aufgeben.</p></div>
+      <div class="fade rv"><span class="n">ii</span><h3>Aus der Region</h3><p>Gemüse und Kräuter kommen von einer Bäuerin aus der Umgebung. Gekocht wird von der Inhaberin selbst.</p></div>
+      <div class="fade rv"><span class="n">iii</span><h3>Eine Anfrage genügt</h3><p>Datum, Personen, Anlass – einmal ausfüllen, und Sie bekommen ein Angebot. Ohne Telefonieren in der Mittagszeit.</p></div>
+    </div>
+
+    <div class="occ" id="occ" aria-label="Anlässe">
+      <p class="kicker" style="text-align:center;opacity:.6;margin-bottom:22px">Zum Beispiel für</p>
+      <ul>
+        <li>Teamessen</li><li>Tagung</li><li>Empfang</li><li>Geburtstag</li><li>Sommerfest</li><li>Jubiläum</li><li>Weihnachtsfeier</li>
+      </ul>
+      <p class="note" style="text-align:center">Anlässe als Beispiel <span class="ph">[PRÜFEN mit Inhaberin]</span> · bisher genannt: Buffet, Grillgemüse <span class="ph">[PRÜFEN]</span></p>
+    </div>
+
+    <div class="rv"><h3 class="fade" style="font-size:clamp(30px,4vw,52px);font-weight:500">So läuft es ab</h3></div>
+    <div class="steps">
+      <div class="step fade rv"><h3>Anfragen</h3><p>Formular ausfüllen: Datum, Personen, Anlass, Wünsche.</p></div>
+      <div class="step fade rv"><h3>Abstimmen</h3><p>Das Mokka meldet sich und stellt mit Ihnen die Speisen zusammen.</p></div>
+      <div class="step fade rv"><h3>Bestätigen</h3><p>Sie bekommen ein Angebot und sagen zu. <span class="ph">[PRÜFEN: Vorlauf, Mindestmenge]</span></p></div>
+      <div class="step fade rv"><h3>Genießen</h3><p>Abholung oder Lieferung <span class="ph">[PRÜFEN]</span> – und alle fragen, wo das Essen herkommt.</p></div>
+    </div>
+    <div class="cta-row" style="margin-top:44px">
+      <a class="btn light mag" href="#anfrage" data-kind="catering">Catering anfragen <span class="arr">→</span></a>
+      <a class="btn ghost-light" href="mailto:kontakt.cafemokka@mail.de?subject=Catering-Anfrage">Lieber per Mail</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5 FEIERN ===== -->
+<section class="sec paper-bg" id="feiern">
+  <div class="wrap">
+    <div class="sechead"><span class="folio">S. 14 · Feiern im Mokka</span><span class="folio">Events auf Anfrage</span></div>
+    <div class="event-grid">
+      <div>
+        <div class="rv"><h2 class="big"><span class="ln"><span>Ihr Abend,</span></span><span class="ln"><span><em>unser</em> Wohn&shy;zimmer.</span></span></h2></div>
+        <p class="lead fade rv">Kleine Veranstaltungen finden direkt im Café statt – drinnen auf 70 m² und draußen auf der 50 m² großen Terrasse.</p>
+        <p class="fade rv">Geplant sind außerdem Kulturabende und Kurse. <span class="ph">[PRÜFEN: Termine, z. B. Kochkurse]</span></p>
+        <div class="cta-row fade rv" style="margin-top:28px"><a class="btn green mag" href="#anfrage" data-kind="event">Event im Café anfragen <span class="arr">→</span></a></div>
+      </div>
+      <div class="fade rv">
+        <div class="frame" style="aspect-ratio:3/4" data-ph="[FOTO: Gastraum mit gedeckter Tafel, Abendlicht]"></div>
+        <p class="figcap">Abb. 5 · Platzhalter für ein echtes Foto</p>
+        <div class="frame" style="aspect-ratio:16/9;margin-top:18px;width:72%;margin-left:auto" data-ph="[FOTO: Terrasse im Sommer]"></div>
+        <p class="figcap" style="text-align:right">Abb. 6 · Platzhalter</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6 ANFRAGE ===== -->
+<section class="sec" id="anfrage">
+  <div class="wrap" style="max-width:1100px">
+    <div class="sechead"><span class="folio">S. 18 · Anfrage</span><span class="folio">Antwort per Mail oder Telefon</span></div>
+    <div class="rv"><h2 class="big"><span class="ln"><span>Was dürfen</span></span><span class="ln"><span>wir <em>kochen?</em></span></span></h2></div>
+    <div class="form-wrap fade rv">
+      <form id="form" novalidate>
+        <div class="form-head"><span class="kicker">Anfrageschein</span><span class="demo-flag">Demo-Modus · wird nicht gesendet</span></div>
+        <fieldset class="kind">
+          <legend class="kicker">Worum geht es?</legend>
+          <label><input type="radio" name="art" value="Catering außer Haus" checked> Catering <i>außer Haus</i></label>
+          <label><input type="radio" name="art" value="Event im Café"> Event <i>im Café</i></label>
+          <label><input type="radio" name="art" value="Tisch / Gruppe"> Tisch <i>Gruppe</i></label>
+        </fieldset>
+        <div class="fgrid">
+          <div class="field"><label for="f-date">Datum</label><input id="f-date" name="datum" type="date" required></div>
+          <div class="field"><label for="f-pers">Personen</label><input id="f-pers" name="personen" type="number" min="1" inputmode="numeric" placeholder="z. B. 25" required></div>
+          <div class="field full"><label>Anlass</label>
+            <div class="chips">
+              <label><input type="radio" name="anlass" value="Firma / Team"> Firma / Team</label>
+              <label><input type="radio" name="anlass" value="Tagung"> Tagung</label>
+              <label><input type="radio" name="anlass" value="Geburtstag"> Geburtstag</label>
+              <label><input type="radio" name="anlass" value="Familienfeier"> Familienfeier</label>
+              <label><input type="radio" name="anlass" value="Anderes"> Anderes</label>
+            </div>
+          </div>
+          <div class="field"><label for="f-budget">Budget pro Person (optional)</label><input id="f-budget" name="budget" type="text" placeholder="Ihre Vorstellung"></div>
+          <div class="field"><label for="f-ort">Ort / Lieferadresse</label><input id="f-ort" name="ort" type="text" placeholder="z. B. Büro in der Südstadt"></div>
+          <div class="field full"><label for="f-msg">Wünsche</label><textarea id="f-msg" name="wuensche" placeholder="Buffet oder Fingerfood, Allergien, Uhrzeit …"></textarea></div>
+          <div class="field"><label for="f-name">Name / Firma</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-mail">E-Mail oder Telefon</label><input id="f-mail" name="kontakt" type="text" autocomplete="email" required></div>
+          <div class="full consent"><input id="f-ok" type="checkbox" required><label for="f-ok">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. <a href="#datenschutz">Datenschutz</a></label></div>
+          <div class="full cta-row"><button class="btn dark mag" type="submit">Anfrage absenden <span class="arr">→</span></button><a class="btn" href="tel:+491784080619">Lieber anrufen</a></div>
+        </div>
+      </form>
+      <div class="done" id="done" role="status" aria-live="polite">
+        <span class="demo-flag">Demo-Modus</span>
+        <h3>Danke! So käme Ihre Anfrage an:</h3>
+        <pre id="summary"></pre>
+        <p>In der fertigen Seite landet diese Anfrage direkt im Postfach des Cafés. Jetzt testen? <a id="mailLink" href="#">Als E-Mail öffnen</a></p>
+        <button class="btn" type="button" id="again">Neue Anfrage</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7 BESUCH ===== -->
+<section class="sec paper-bg" id="besuch">
+  <div class="wrap">
+    <div class="sechead"><span class="folio">S. 20 · Besuch</span><span class="folio">Beginenhof · Südstadt</span></div>
+    <div class="visit-grid">
+      <div>
+        <div class="rv"><h2 class="big"><span class="ln"><span>Kommen</span></span><span class="ln"><span><em>Sie vorbei.</em></span></span></h2></div>
+        <address class="addr fade rv">Café Mokka<br>im Beginenhof<br>Ernst-Haeckel-Straße 1<br>18059 Rostock</address>
+        <span class="status" id="status"><i></i><span id="statusText">Öffnungszeiten werden geladen</span></span>
+        <div class="contact-list">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ernst-Haeckel-Stra%C3%9Fe+1%2C+18059+Rostock" target="_blank" rel="noopener">Route planen <span>Google Maps ↗</span></a>
+          <a href="tel:+491784080619">0178 4080619 <span>Anrufen</span></a>
+          <a href="mailto:kontakt.cafemokka@mail.de">kontakt.cafemokka@mail.de <span>Mail</span></a>
+          <a href="#" aria-disabled="true">Instagram <span class="ph">[FEHLT: Handle]</span></a>
+        </div>
+      </div>
+      <div class="fade rv">
+        <table class="hours" id="hours" aria-label="Öffnungszeiten">
+          <tbody></tbody>
+        </table>
+        <p class="note">Laut Website des Cafés · Feiertage und zwischen den Jahren <span class="ph">[PRÜFEN]</span></p>
+        <div class="frame mapframe" style="margin-top:28px" data-ph="[KARTE: statisches Kartenbild Beginenhof – kein Google-Embed ohne Einwilligung]"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><p style="font-family:var(--serif);font-size:24px;margin:0 0 8px">Café <i>Mokka</i></p><p style="margin:0;opacity:.75">Bistro | Events | Catering<br>Ernst-Haeckel-Straße 1 · 18059 Rostock</p></div>
+      <div><p class="kicker" style="opacity:.6">Kontakt</p><a href="tel:+491784080619">0178 4080619</a><br><a href="mailto:kontakt.cafemokka@mail.de">kontakt.cafemokka@mail.de</a></div>
+      <div><p class="kicker" style="opacity:.6">Ausgabe</p><a href="#woche">Die Woche</a><br><a href="#catering">Catering</a><br><a href="#feiern">Feiern</a></div>
+      <div><p class="kicker" style="opacity:.6">Rechtliches</p><a href="#impressum" id="impressum">Impressum <span class="ph">[FEHLT]</span></a><br><a href="#datenschutz" id="datenschutz">Datenschutz <span class="ph">[FEHLT]</span></a></div>
+    </div>
+    <div class="foot-word" aria-hidden="true">Mok<em>ka</em></div>
+    <div class="foot-meta"><span id="nextIssue">Nächste Ausgabe: Montag, mit neuem Gericht.</span><span>Prototyp · Farben &amp; Schriften als Vorschlag</span></div>
+  </div>
+</footer>
+
+<nav class="thumbbar" id="thumbbar" aria-label="Schnellzugriff">
+  <a href="tel:+491784080619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ernst-Haeckel-Stra%C3%9Fe+1%2C+18059+Rostock" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Route</a>
+  <a class="main" href="#anfrage">Anfrage</a>
+</nav>
+
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const seg=(p,a,b)=>clamp((p-a)/(b-a));
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const easeOut=t=>1-Math.pow(1-t,3);
+
+/* ---------- Zeit in Berlin ---------- */
+function berlinNow(){
+  const f=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hour12:false});
+  const o={}; f.formatToParts(new Date()).forEach(p=>o[p.type]=p.value);
+  const wd={'Mo':1,'Di':2,'Mi':3,'Do':4,'Fr':5,'Sa':6,'So':0}[o.weekday.replace('.','')];
+  return {y:+o.year,m:+o.month,d:+o.day,h:+o.hour%24,min:+o.minute,wd};
+}
+const now=berlinNow();
+/* Kerning-Korrektur: W vor Kleinbuchstaben in großen Serifen-Zeilen */
+$$('h2.big .ln>span, .quote, .toc a, .final h2').forEach(root=>{
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT), ns=[];
+  while(w.nextNode()) ns.push(w.currentNode);
+  ns.forEach(n=>{
+    if(!/W(?=[a-zäöü])/.test(n.nodeValue)) return;
+    const f=document.createElement('span');
+    f.innerHTML=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/W(?=[a-zäöü])/g,'<span class="kw">W</span>');
+    n.replaceWith(...f.childNodes);
+  });
+});
+function isoWeek(y,m,d){const t=new Date(Date.UTC(y,m-1,d));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y0)/864e5+1)/7)}
+const kw=isoWeek(now.y,now.m,now.d);
+$('#issue').textContent=`Ausgabe KW ${kw} · ${now.y}`;
+const g=now.h<11?'Guten Morgen':now.h<14?'Mahlzeit':now.h<18?'Guten Tag':'Guten Abend';
+$('#greet').textContent=g;
+
+/* Woche: Di–Sa mit Datum */
+(function week(){
+  const base=new Date(Date.UTC(now.y,now.m-1,now.d));
+  const off=(now.wd||7)-1; // Montag = 0
+  const mon=new Date(base); mon.setUTCDate(base.getUTCDate()-off);
+  const names=['Di','Mi','Do','Fr','Sa'];
+  const fmt=d=>`${d.getUTCDate()}.${d.getUTCMonth()+1}.`;
+  const tue=new Date(mon);tue.setUTCDate(mon.getUTCDate()+1);
+  const sat=new Date(mon);sat.setUTCDate(mon.getUTCDate()+5);
+  $('#weekRange').textContent=`KW ${kw} · ${fmt(tue)}–${fmt(sat)}`;
+  const box=$('#weekDays');
+  names.forEach((n,i)=>{
+    const d=new Date(mon);d.setUTCDate(mon.getUTCDate()+1+i);
+    const el=document.createElement('div');
+    if(now.wd===i+2) el.className='today';
+    el.innerHTML=`<b>${n}</b>${fmt(d)}<br>${i<4?'Mittags&shy;tisch':'Kaffee &amp; Kuchen'}`;
+    box.appendChild(el);
+  });
+})();
+
+/* Öffnungszeiten + Live-Status (laut Website, [PRÜFEN]) */
+const HOURS={2:[11.5,17.5],3:[11.5,17.5],4:[11.5,17.5],5:[11.5,17.5],6:[12.5,17.5]};
+const DAYN=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+const hm=x=>`${String(Math.floor(x)).padStart(2,'0')}:${String(Math.round(x%1*60)).padStart(2,'0')}`;
+(function hours(){
+  const tb=$('#hours tbody');
+  [1,2,3,4,5,6,0].forEach(d=>{
+    const tr=document.createElement('tr'); if(d===now.wd) tr.className='today';
+    tr.innerHTML=`<td>${DAYN[d]}</td><td>${HOURS[d]?hm(HOURS[d][0])+' – '+hm(HOURS[d][1])+' Uhr':'geschlossen'}</td>`;
+    tb.appendChild(tr);
+  });
+  const t=now.h+now.min/60, h=HOURS[now.wd], st=$('#status'), tx=$('#statusText');
+  if(h&&t>=h[0]&&t<h[1]){
+    const r=h[1]-t, H=Math.floor(r), M=Math.round((r-H)*60);
+    st.classList.add('open'); tx.textContent=`Jetzt geöffnet · noch ${H?H+' Std. ':''}${M} Min.`;
+  } else {
+    let d=now.wd, add=0;
+    if(h&&t<h[0]){ tx.textContent=`Heute ab ${hm(h[0])} Uhr geöffnet`; return; }
+    do{d=(d+1)%7;add++}while(!HOURS[d]&&add<8);
+    tx.textContent=`Geschlossen · ${add===1?'morgen':DAYN[d]} ab ${hm(HOURS[d][0])} Uhr`;
+  }
+  const nx=$('#nextIssue'); if(nx) nx.textContent=`Ausgabe KW ${kw+0} · Nächste Ausgabe: Montag, mit neuem Gericht.`;
+})();
+
+/* ---------- Rosetta bauen ---------- */
+const N=9, milk=$('#milk'), veins=$('#veins'), layers=[];
+for(let i=0;i<N;i++){
+  const t=i/(N-1);
+  const y=40-t*80;              // Basis unten (y=40) → Spitze (y=-40)
+  const w=46-t*34;              // breit → schmal
+  const d=12-t*5;               // Tiefe des Bogens
+  const th=5.2-t*2;             // Dicke
+  const p=`M${-w} ${y} Q 0 ${y+d*2} ${w} ${y} Q ${w*.86} ${y-th} ${w*.78} ${y-th*.6} Q 0 ${y+d*2-th*2.2} ${-w*.78} ${y-th*.6} Q ${-w*.86} ${y-th} ${-w} ${y} Z`;
+  const el=document.createElementNS('http://www.w3.org/2000/svg','path');
+  el.setAttribute('d',p); el.style.transformBox='fill-box'; el.style.transformOrigin='50% 100%';
+  el.style.opacity=0; milk.appendChild(el); layers.push(el);
+  const v=document.createElementNS('http://www.w3.org/2000/svg','path');
+  v.setAttribute('d',`M${-w*.82} ${y-1} Q 0 ${y+d*1.7} ${w*.82} ${y-1}`); veins.appendChild(v);
+}
+// Herz an der Spitze
+const heart=document.createElementNS('http://www.w3.org/2000/svg','path');
+heart.setAttribute('d','M0 -36 C 9 -48 18 -40 10 -32 L0 -22 L-10 -32 C -18 -40 -9 -48 0 -36 Z');
+heart.style.transformBox='fill-box';heart.style.transformOrigin='50% 100%';heart.style.opacity=0;milk.appendChild(heart);layers.push(heart);
+
+/* ---------- Signature-Scroll ---------- */
+const hero=$('#hero'), word=$('#word'), level=$('#level'), cover=$('#cover'), cupLayer=$('#cupLayer'), cup=$('#cup'), rotor=$('#rotor'),
+      stem=$('#stem'), leaf=$('#leaf'), disk=$('#disk'), final=$('#final'), caps=[$('#cap1'),$('#cap2'),$('#cap3')], mast=$('#mast'), skip=$('.skipfilm');
+// Mittelpunkt des Innenraums vom „o“ (gemessen für Bodoni Moda 500, textLength 960)
+word.style.transformOrigin='35.4% 63%';
+
+let target=0, cur=0;
+function heroProgress(){
+  const r=hero.getBoundingClientRect(), total=hero.offsetHeight-innerHeight;
+  return clamp(-r.top/total);
+}
+function render(p){
+  // A 0–.26: Kaffee steigt in den Buchstaben
+  const a=ease(seg(p,0.02,0.26));
+  level.setAttribute('transform',`translate(0 ${330-a*300})`);
+  // B .26–.42: Kamera taucht durch das o
+  const b=seg(p,0.26,0.42), be=ease(b);
+  word.style.transform=`scale(${1+be*be*22})`;
+  const lines=cover.querySelectorAll('.lines,.cover-top,.cover-bot');
+  lines.forEach(l=>{l.style.opacity=1-seg(p,0.24,0.32);l.style.transform=`translateY(${-seg(p,.24,.32)*30}px)`});
+  word.style.opacity=1-seg(p,0.37,0.42);
+  cupLayer.style.opacity=seg(p,0.33,0.42);
+  const cs=0.35+0.65*easeOut(seg(p,0.3,0.46));
+  // C .42–.74: Rosetta wird gegossen
+  const c=seg(p,0.44,0.74);
+  layers.forEach((el,i)=>{
+    const s=seg(c,i/(N+1)*.85,i/(N+1)*.85+.22);
+    el.style.opacity=s; el.style.transform=`scale(${0.25+0.75*easeOut(s)},${0.4+0.6*easeOut(s)}) translateY(${(1-s)*6}px)`;
+  });
+  stem.style.strokeDashoffset=102*(1-easeOut(seg(p,0.72,0.79)));
+  // D .79–.88: Milch wird Blatt
+  const d=ease(seg(p,0.79,0.88));
+  leaf.setAttribute('opacity',d.toFixed(3));
+  milk.style.opacity=1-d; stem.style.opacity=1-d;
+  rotor.style.transform=`rotate(${-d*18}deg) scale(${1+d*.08})`;
+  cup.style.transform=`scale(${cs}) rotate(${(p-0.4)*40}deg)`;
+  // Bildunterschriften
+  const capW=[[0.42,0.5,0.56],[0.56,0.62,0.74],[0.8,0.84,0.9]];
+  caps.forEach((el,i)=>{const [s,m,e]=capW[i];const o=p<m?seg(p,s,m):1-seg(p,e-0.03,e);el.style.opacity=o;el.style.transform=`translateY(${(1-o)*12}px)`});
+  // E .88–1: grüner Kreis öffnet die pflanzliche Seite
+  const e=ease(seg(p,0.88,0.98));
+  const R=Math.hypot(innerWidth,innerHeight)/200*1.25;
+  disk.style.transform=`scale(${e*R})`;
+  final.style.opacity=seg(p,0.93,0.99); final.style.transform=`translateY(${(1-seg(p,.93,.99))*24}px)`;
+  mast.classList.toggle('dark',p>0.93);
+  skip.style.opacity=(seg(p,.28,.34)*(1-seg(p,.88,.92))).toFixed(3);skip.style.pointerEvents=p>.28&&p<.9?'auto':'none';
+}
+if(!RM){
+  hero.style.setProperty('--h','');
+  const loop=()=>{target=heroProgress();cur+= (target-cur)*0.14; if(Math.abs(target-cur)<0.0004)cur=target; if(hero.getBoundingClientRect().bottom>-50) render(cur); requestAnimationFrame(loop)};
+  requestAnimationFrame(loop);
+}else{
+  level.setAttribute('transform','translate(0 30)');
+}
+
+/* ---------- Kopfzeile: hell/dunkel, ausblenden beim Runterscrollen, Tassen-Füllstand ---------- */
+const darks=$$('[data-dark]'), footer=$('#footer'), fill=$('#cupfill'), thumb=$('#thumbbar');
+let lastY=scrollY;
+function onScroll(){
+  const y=scrollY, heroEnd=hero.offsetTop+hero.offsetHeight-innerHeight;
+  const inHero=y<heroEnd-10;
+  mast.classList.toggle('solid',!inHero);
+  if(!inHero){
+    let dark=false; [...darks,footer].forEach(s=>{const r=s.getBoundingClientRect(); if(r.top<40&&r.bottom>40) dark=true});
+    mast.classList.toggle('dark',dark);
+    mast.classList.toggle('hide',y>lastY+4&&y>heroEnd+200&&!document.body.classList.contains('tocopen'));
+    if(y<lastY-4) mast.classList.remove('hide');
+  } else mast.classList.remove('hide');
+  lastY=y;
+  const prog=clamp(y/(document.documentElement.scrollHeight-innerHeight));
+  fill.style.transform=`scaleY(${prog})`;
+  thumb.classList.toggle('show', y>innerHeight*.6);
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+/* ---------- Inhalt-Menü ---------- */
+const toc=$('#toc'), tocBtn=$('#tocBtn');
+function setToc(o){toc.classList.toggle('open',o);tocBtn.setAttribute('aria-expanded',o);document.body.classList.toggle('tocopen',o);document.body.style.overflow=o?'hidden':'';$$('.toc a').forEach((a,i)=>a.style.transitionDelay=o?(.25+i*.06)+'s':'0s'); if(o) setTimeout(()=>$('#tocClose').focus(),300)}
+tocBtn.addEventListener('click',()=>setToc(true));
+$('#tocClose').addEventListener('click',()=>setToc(false));
+$$('.toc a').forEach(a=>a.addEventListener('click',()=>setToc(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')setToc(false)});
+
+/* ---------- Reveals ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.fade,.frame').forEach(x=>x.classList.add('in'));io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+$$('.rv,.frame,.fade').forEach(el=>io.observe(el));
+
+/* Zähler */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to;cio.unobserve(el);if(RM){el.textContent=to;return}const t0=performance.now();const step=t=>{const k=clamp((t-t0)/1400);el.textContent=Math.round(easeOut(k)*to);if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
+$$('.counter').forEach(el=>cio.observe(el));
+
+/* Anlässe: Wort in der Bildmitte leuchtet */
+const occ=$$('#occ li');
+function occFocus(){let best=null,bd=1e9;const mid=innerHeight/2;occ.forEach(li=>{const r=li.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-mid);if(d<bd){bd=d;best=li}});occ.forEach(li=>li.classList.toggle('on',li===best))}
+addEventListener('scroll',occFocus,{passive:true}); occFocus();
+
+/* ---------- Formular (Demo) ---------- */
+const form=$('#form'), done=$('#done');
+$$('[data-kind]').forEach(a=>a.addEventListener('click',()=>{const v=a.dataset.kind==='event'?'Event im Café':'Catering außer Haus';const r=form.querySelector(`input[name=art][value="${v}"]`);if(r)r.checked=true}));
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return}
+  const fd=new FormData(form); const lines=[];
+  const lab={art:'Art',datum:'Datum',personen:'Personen',anlass:'Anlass',budget:'Budget p. P.',ort:'Ort',wuensche:'Wünsche',name:'Name/Firma',kontakt:'Kontakt'};
+  for(const [k,v] of fd.entries()){ if(v) lines.push(`${lab[k]||k}: ${v}`) }
+  const txt=lines.join('\n');
+  $('#summary').textContent=txt;
+  $('#mailLink').href='mailto:kontakt.cafemokka@mail.de?subject='+encodeURIComponent('Anfrage: '+(fd.get('art')||''))+'&body='+encodeURIComponent(txt);
+  form.style.display='none'; done.classList.add('show'); done.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});
+});
+$('#again').addEventListener('click',()=>{form.reset();form.style.display='';done.classList.remove('show')});
+const dateIn=$('#f-date'); dateIn.min=`${now.y}-${String(now.m).padStart(2,'0')}-${String(now.d).padStart(2,'0')}`;
+
+/* ---------- Cursor + Magnet (nur Maus) ---------- */
+if(FINE&&!RM){
+  const c=$('.cur'); let x=-100,y=-100,cx=x,cy=y;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;if(e.clientX||e.clientY)c.style.opacity=1});
+  (function tick(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(tick)})();
+  $$('a,button,label').forEach(el=>{el.addEventListener('pointerenter',()=>c.classList.add('big'));el.addEventListener('pointerleave',()=>c.classList.remove('big'))});
+  const dz=()=>{let dark=false;[...darks,footer,toc].forEach(s=>{const r=s.getBoundingClientRect();if(r.top<y&&r.bottom>y&&(s!==toc||toc.classList.contains('open')))dark=true});c.classList.toggle('dark',dark)};
+  addEventListener('pointermove',dz,{passive:true});
+  $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`});b.addEventListener('pointerleave',()=>{b.style.transform=''});b.style.transition='transform .4s cubic-bezier(.2,.7,.1,1),background .3s,color .3s'});
+}
+})();
+</script>
+</body>
+</html>

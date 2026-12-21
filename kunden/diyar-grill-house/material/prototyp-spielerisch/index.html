@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diyar Grill House – Döner &amp; Holzkohlegrill in der KTV Rostock (Entwurf)</title>
+<meta name="description" content="Diyar Grill House, Barnstorfer Weg 29, 18057 Rostock: Döner, Seitan-Döner, Lahmacun und Spieße vom Holzkohlegrill. Brot und Soßen hausgemacht.">
+<meta name="theme-color" content="#15100D">
+<!-- ENTWURF Design-Wettbewerb „spielerisch“ · Farben/Schriften sind ein VORSCHLAG, kein Kunden-CI -->
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-fat-one-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-fat-one-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-ext-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Caveat";src:url(fonts/caveat-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Caveat";src:url(fonts/caveat-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF}
+
+:root{
+  --kohle:#15100D; --asche:#2A211C; --rauch:#4A3E36;
+  --glut:#FF5B1A; --feuer:#E8341C; --funke:#FFC14D;
+  --fladen:#EED3A0; --kruste:#C98B45; --ayran:#FFF7E8;
+  --petersilie:#3E8E41; --tomate:#D9412B;
+  --display:"Bagel Fat One", "Arial Black", system-ui, sans-serif;
+  --text:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --hand:"Caveat", "Comic Sans MS", cursive;
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --out:cubic-bezier(.22,1,.36,1);
+  --r:22px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--kohle);color:var(--ayran);font:400 17px/1.5 var(--text);overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hand{font-family:var(--hand);font-weight:700}
+.ph{display:inline-block;background:repeating-linear-gradient(45deg,#ffffff14 0 6px,transparent 6px 12px);border:1.5px dashed currentColor;border-radius:8px;padding:.05em .45em;font:700 .78em/1.4 var(--text);opacity:.85}
+.quelle{font-size:12.5px;opacity:.7;line-height:1.35}
+.entwurf{position:absolute;left:12px;top:max(64px,calc(env(safe-area-inset-top) + 58px));z-index:60;background:var(--funke);color:var(--kohle);font:800 11px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:99px;transform:rotate(-4deg);pointer-events:none}
+@media (min-width:900px){.entwurf{position:fixed;top:auto;bottom:16px}}
+
+/* ---------- Buttons ---------- */
+.btn{--bg:var(--glut);--fg:var(--kohle);display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 22px;border-radius:99px;border:0;background:var(--bg);color:var(--fg);font:800 16px/1 var(--text);text-decoration:none;cursor:pointer;transition:transform .35s var(--spring),box-shadow .3s;box-shadow:0 5px 0 #0006;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:translateY(3px) scale(.96);box-shadow:0 1px 0 #0006}
+.btn.hell{--bg:var(--ayran)}
+.btn.rand{--bg:transparent;--fg:var(--ayran);box-shadow:inset 0 0 0 2px var(--ayran)}
+.btn svg{width:19px;height:19px}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-3px) rotate(-1.5deg)}}
+
+/* ---------- Kopfleiste ---------- */
+.kopf{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));background:#15100De8;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
+.marke{font:28px/1 var(--display);text-decoration:none;letter-spacing:-.01em;color:var(--ayran)}
+.marke small{display:block;font:800 9.5px/1 var(--text);letter-spacing:.28em;text-transform:uppercase;color:var(--funke);margin-top:3px}
+.live{margin-left:auto;display:flex;align-items:center;gap:7px;font:700 13px/1.1 var(--text);background:#ffffff12;border-radius:99px;padding:8px 12px}
+.live i{width:9px;height:9px;border-radius:50%;background:#888;flex:none}
+.live.offen i{background:#59D16B;box-shadow:0 0 0 0 #59D16B88;animation:puls 1.8s infinite}
+.live.zu i{background:var(--feuer)}
+@keyframes puls{70%{box-shadow:0 0 0 9px #59D16B00}}
+.kopf .btn{min-height:44px;padding:0 16px;font-size:14px;display:none}
+@media (min-width:900px){.kopf{padding:14px 28px}.kopf .btn{display:inline-flex}}
+
+/* Daumenleiste Handy */
+.daumen{position:fixed;inset:auto 0 0;z-index:55;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;padding:10px 12px;padding-bottom:max(10px,env(safe-area-inset-bottom));background:#15100Dee;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #ffffff14}
+.daumen a{min-height:50px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:800 13px/1 var(--text);text-decoration:none;background:#ffffff10;color:var(--ayran)}
+.daumen a:first-child{background:var(--glut);color:var(--kohle)}
+.daumen svg{width:20px;height:20px}
+@media (min-width:900px){.daumen{display:none}}
+
+/* ---------- 1 HERO: Dreh den Spieß ---------- */
+.hero{position:relative;min-height:100svh;padding:96px 0 110px;overflow:hidden;background:radial-gradient(120% 80% at 70% 45%,#3a1a0c 0,var(--kohle) 62%)}
+.hero .wrap{display:grid;gap:0;align-items:center;grid-template-areas:"text" "buehne" "fuss"}
+.hero-text{grid-area:text}.buehne{grid-area:buehne}.hero-fuss{grid-area:fuss;position:relative;z-index:2}
+.hero-text{position:relative;z-index:2}
+.hero h1.sr + .titel{margin-top:6px}
+.titel{font:clamp(64px,19vw,176px)/.84 var(--display);letter-spacing:-.02em;color:var(--ayran);text-wrap:balance}
+.titel em{font-style:normal;color:var(--glut);display:inline-block;transform:rotate(-4deg)}
+.titel .w{display:inline-block}
+.js .titel .w{transform:translateY(110%) rotate(6deg);opacity:0;transition:transform .9s var(--spring),opacity .5s}
+.js .titel.da .w{transform:none;opacity:1}
+.js .titel.da .w:nth-child(2){transition-delay:.08s}.js .titel.da .w:nth-child(3){transition-delay:.16s}
+.unterzeile{font-size:clamp(17px,2.2vw,21px);max-width:30ch;margin:18px 0 22px;color:#FFF7E8d9}
+.unterzeile b{color:var(--funke)}
+.knoepfe{display:flex;flex-wrap:wrap;gap:10px}
+.buehne{position:relative;height:min(60svh,540px);margin:-34px -20px 0;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.buehne:active{cursor:grabbing}
+.buehne canvas{width:100%;height:100%}
+.tipp{position:absolute;left:22px;top:9%;transform:rotate(-3deg);font:700 23px/1 var(--hand);color:var(--funke);white-space:nowrap;pointer-events:none;transition:opacity .5s}
+.tipp .pfeil{display:inline-block;animation:wisch 1.6s ease-in-out infinite}
+@keyframes wisch{0%,100%{transform:translateX(-14px)}50%{transform:translateX(14px)}}
+.tipp.weg{opacity:0}
+.steuer{position:absolute;left:0;right:0;bottom:2px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:0 12px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #FFF7E840;background:#15100Dcc;color:var(--ayran);font:800 14px/1 var(--text);cursor:pointer;transition:transform .35s var(--spring),background .2s;touch-action:manipulation}
+.chip[aria-pressed="true"]{background:var(--ayran);color:var(--kohle);border-color:var(--ayran)}
+.chip.seitan[aria-pressed="true"]{background:var(--petersilie);color:#fff;border-color:var(--petersilie)}
+.chip:active{transform:scale(.93)}
+.zaehler{position:absolute;right:16px;top:10px;text-align:right;font:700 13px/1.2 var(--text);color:#FFF7E8b0}
+.zaehler b{display:block;font:34px/1 var(--display);color:var(--ayran)}
+.fertig{position:absolute;inset:4% 12px auto;z-index:3;margin:auto;max-width:360px;background:var(--ayran);color:var(--kohle);border-radius:24px;padding:18px 18px 16px;box-shadow:0 18px 40px #0008;transform:translateY(30px) scale(.8) rotate(-3deg);opacity:0;pointer-events:none;transition:transform .7s var(--spring),opacity .3s}
+.fertig.an{transform:rotate(-2deg);opacity:1;pointer-events:auto}
+.fertig h3{font:26px/1 var(--display);margin-bottom:4px}
+.fertig p{font-size:14px;line-height:1.35;margin-bottom:10px}
+.fertig .knoepfe{gap:8px}
+.fertig .btn{min-height:46px;font-size:14px;padding:0 15px}
+.fertig .nochmal{background:none;border:0;font:700 14px var(--text);text-decoration:underline;cursor:pointer;padding:10px 4px;color:var(--kohle)}
+@media (min-width:900px){
+  .hero{padding-top:110px}
+  .hero .wrap{grid-template-columns:1.05fr 1fr;gap:0 20px;grid-template-areas:"text buehne" "fuss buehne";align-content:center}
+  .hero-text{align-self:end}.hero-fuss{align-self:start}
+  .buehne{height:min(78vh,700px);margin:0}
+  .fertig{inset:auto auto 110px -150px;max-width:310px}
+  .titel{font-size:clamp(80px,9.4vw,140px)}
+  .tipp{left:50%;transform:translateX(-50%) rotate(-3deg);font-size:27px;top:5%}
+}
+
+/* ---------- Laufband ---------- */
+.band{background:var(--glut);color:var(--kohle);overflow:hidden;transform:rotate(-2deg);margin:-26px 0 0;width:104%;margin-left:-2%;position:relative;z-index:4;padding:12px 0}
+.band-in{display:flex;gap:34px;width:max-content;font:clamp(22px,4vw,34px)/1 var(--display);white-space:nowrap;animation:lauf 26s linear infinite}
+.band-in span::after{content:"✺";margin-left:34px;color:var(--ayran)}
+@keyframes lauf{to{transform:translateX(-50%)}}
+
+/* ---------- Abschnitte allgemein ---------- */
+section{position:relative}
+.ab{padding:96px 0}
+.kicker{font:700 28px/1 var(--hand);color:var(--glut);transform:rotate(-2deg);display:inline-block;margin-bottom:8px}
+.h2{font:clamp(48px,11vw,118px)/.88 var(--display);letter-spacing:-.015em;margin-bottom:22px;text-wrap:balance}
+.h2 em{font-style:normal;color:var(--glut)}
+.lead{font-size:clamp(17px,2vw,21px);max-width:46ch}
+.js .rein{opacity:0;transform:translateY(40px) rotate(1.5deg);transition:transform .9s var(--spring),opacity .6s var(--out)}
+.js .rein.da{opacity:1;transform:none}
+
+/* ---------- 2 GLUT ---------- */
+.glut{background:linear-gradient(#15100D,#1d120c 40%,#15100D)}
+.glut .wrap{display:grid;gap:26px}
+.rost{position:relative;height:min(64svh,520px);border-radius:28px;overflow:hidden;background:#0b0806;box-shadow:inset 0 0 0 2px #ffffff10;touch-action:pan-y;cursor:crosshair}
+.rost canvas{width:100%;height:100%}
+.thermo{position:absolute;left:14px;right:14px;top:12px;display:flex;align-items:center;gap:10px;font:800 13px/1 var(--text);pointer-events:none}
+.thermo .leiste{flex:1;height:10px;border-radius:99px;background:#ffffff18;overflow:hidden}
+.thermo .leiste i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(.1);background:linear-gradient(90deg,#7a1d10,var(--feuer),var(--glut),var(--funke));transition:transform .2s linear}
+.facheln{position:absolute;right:12px;bottom:12px}
+.rost .tipp{top:auto;bottom:22px;left:16px;transform:rotate(-3deg);font-size:24px}
+.spiesse{display:grid;gap:12px}
+.spiess{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:baseline;padding:18px 20px;border-radius:20px;background:#ffffff0c;border:1.5px solid #ffffff18;transition:transform .7s var(--spring),background .5s,border-color .5s,opacity .5s}
+.spiess h3{font:800 19px/1.2 var(--text)}
+.spiess .preis{font:26px/1 var(--display);color:var(--funke)}
+.spiess p{grid-column:1/-1;margin:0;font-size:14.5px;opacity:.75}
+.js .glut:not(.heiss) .spiess{opacity:.35;transform:scale(.96)}
+.glut.heiss .spiess{background:#FF5B1A1f;border-color:#FF5B1A88}
+.glut.heiss .spiess:nth-child(2){transition-delay:.1s}.glut.heiss .spiess:nth-child(3){transition-delay:.2s}
+.heiss-hinweis{font:700 26px/1.1 var(--hand);color:var(--funke);min-height:1.2em}
+@media (min-width:900px){.glut .wrap{grid-template-columns:1.2fr 1fr;align-items:center}.rost{height:560px}}
+
+/* ---------- 3 TEIG ---------- */
+.teig{background:var(--fladen);color:var(--kohle)}
+.teig .kicker{color:var(--feuer)}
+.teig .h2 em{color:var(--feuer)}
+.teig .wrap{display:grid;gap:20px;align-items:center}
+.teigflaeche{position:relative;height:min(52svh,440px);touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.teigflaeche svg{width:100%;height:100%;overflow:visible}
+.teig-stand{position:absolute;left:0;right:0;bottom:0;text-align:center;font:700 28px/1 var(--hand);color:var(--feuer)}
+.teig .quelle{opacity:.75}
+@media (min-width:900px){.teig .wrap{grid-template-columns:1fr 1fr}.teigflaeche{height:480px}}
+
+/* ---------- 4 KARTE + ZETTEL ---------- */
+.karte{background:var(--ayran);color:var(--kohle)}
+.karte .h2 em{color:var(--feuer)}
+.karte .kicker{color:var(--feuer)}
+.karte-grid{display:grid;gap:26px;align-items:start}
+.gerichte{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gericht{display:grid;grid-template-columns:1fr auto 52px;gap:4px 12px;align-items:center;padding:14px 12px 14px 18px;border-radius:18px;background:#fff;box-shadow:0 2px 0 #15100D14,0 0 0 1.5px #15100D12}
+.gericht h3{font:800 17.5px/1.2 var(--text)}
+.gericht small{grid-column:1/2;font-size:13.5px;opacity:.65;line-height:1.3}
+.gericht .preis{grid-row:1/3;grid-column:2;font:24px/1 var(--display)}
+.gericht .plus{grid-row:1/3;grid-column:3;width:52px;height:52px;border-radius:50%;border:0;background:var(--kohle);color:var(--ayran);font:30px/1 var(--display);cursor:pointer;transition:transform .35s var(--spring);touch-action:manipulation}
+.gericht .plus:active{transform:scale(.85) rotate(90deg)}
+.gericht .veg{display:inline-block;background:var(--petersilie);color:#fff;font:800 10.5px/1 var(--text);letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:99px;vertical-align:2px;margin-left:4px}
+.zettel{position:relative;background:#fff;border-radius:6px 6px 0 0;padding:22px 20px 26px;box-shadow:0 14px 30px #15100D22;transform:rotate(1.5deg);font:600 15px/1.45 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color:#2a211c}
+.zettel::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(-45deg,transparent 8px,#fff 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,#fff 0) 0 0/16px 12px;filter:drop-shadow(0 4px 3px #15100D12)}
+.zettel h3{font:30px/1 var(--display);margin-bottom:2px;color:var(--kohle)}
+.zettel .leer{opacity:.55;margin:14px 0}
+.zettel ul{list-style:none;margin:12px 0;padding:0;border-top:2px dashed #15100D33}
+.zettel li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #15100D22;animation:druck .5s var(--spring)}
+.zettel li button{border:0;background:none;font:inherit;color:var(--feuer);cursor:pointer;padding:0 4px;min-width:28px;min-height:28px}
+@keyframes druck{from{transform:translateY(-12px);opacity:0}}
+.summe{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin:10px 0 16px}
+.zettel .btn{width:100%}
+.zettel .klein{font:400 12.5px/1.35 var(--text);opacity:.7;margin:10px 0 0}
+@media (min-width:900px){.karte-grid{grid-template-columns:1.4fr 1fr}.zettel{position:sticky;top:100px}}
+
+/* ---------- 5 SCHAUFENSTER ---------- */
+.fenster{background:linear-gradient(180deg,#15100D,#241812)}
+.scheibe{position:relative;height:min(78svh,620px);border-radius:30px;background:linear-gradient(135deg,#ffffff10,#ffffff04 40%,#ffffff0d 60%,#ffffff03);box-shadow:inset 0 0 0 2px #ffffff1a,inset 0 0 80px #FF5B1A14;overflow:hidden}
+.scheibe::before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,#ffffff12 46%,transparent 50%,transparent 56%,#ffffff0a 58%,transparent 61%);pointer-events:none}
+.scheibe .schild{position:absolute;inset:auto 0 26px;text-align:center;font:clamp(56px,13vw,150px)/.85 var(--display);color:#FF5B1A2e;pointer-events:none;letter-spacing:-.02em}
+.sticker{position:absolute;max-width:min(270px,72%);padding:16px 18px;border-radius:18px;font:700 16px/1.3 var(--text);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 10px 24px #0007;transition:box-shadow .2s;will-change:transform}
+.sticker:active{cursor:grabbing;box-shadow:0 22px 40px #000a}
+.sticker b{display:block;font:26px/1.02 var(--display);margin-bottom:6px}
+.sticker .quelle{display:block;margin-top:8px;font-weight:600}
+.s1{background:var(--funke);color:var(--kohle)}
+.s2{background:var(--ayran);color:var(--kohle);border-radius:50%;width:190px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.s3{background:var(--petersilie);color:#fff}
+.s4{background:var(--feuer);color:#fff}
+.s5{background:#fff;color:var(--kohle);border:2px dashed var(--kohle)}
+.fenster .hand{color:var(--funke);font-size:26px}
+@media (max-width:640px){
+  .scheibe{height:1000px}
+  .sticker{max-width:78%;font-size:15px}
+  .scheibe .s1{left:5%!important;top:2%!important}
+  .scheibe .s2{right:5%!important;top:21%!important;width:170px;height:170px}
+  .scheibe .s3{left:6%!important;top:43%!important}
+  .scheibe .s4{right:5%!important;top:58%!important}
+  .scheibe .s5{left:10%!important;top:79%!important}
+}
+
+/* ---------- 6 LADEN ---------- */
+.laden{background:var(--glut);color:var(--kohle)}
+.laden .kicker{color:var(--ayran)}
+.laden-grid{display:grid;gap:18px}
+.karte-box{background:var(--ayran);border-radius:26px;padding:24px 22px}
+.karte-box h3{font:30px/1 var(--display);margin-bottom:12px}
+.zeiten{width:100%;border-collapse:collapse;font-size:16px}
+.zeiten td{padding:7px 0;border-bottom:1px dashed #15100D26}
+.zeiten td:last-child{text-align:right;font-weight:700}
+.zeiten tr.heute td{font-weight:800;color:var(--feuer)}
+.status-gross{display:flex;align-items:center;gap:10px;font:800 19px/1.2 var(--text);margin:4px 0 14px}
+.status-gross i{width:14px;height:14px;border-radius:50%;background:#888}
+.offen .status-gross i{background:#2fae44}
+.zu .status-gross i{background:var(--feuer)}
+.laden .knoepfe .btn{--bg:var(--kohle);--fg:var(--ayran)}
+.bewertung{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.bewertung .note{font:72px/1 var(--display)}
+@media (min-width:900px){.laden-grid{grid-template-columns:1.1fr 1fr 1fr}}
+
+/* ---------- Footer ---------- */
+footer{background:var(--kohle);padding:70px 0 130px;overflow:hidden}
+.riesig{font:clamp(90px,30vw,420px)/.78 var(--display);letter-spacing:-.03em;color:var(--glut);margin:0 0 30px -.04em;white-space:nowrap}
+.fuss{display:grid;gap:18px;font-size:15px}
+.fuss a{text-decoration:underline;text-underline-offset:3px}
+@media (min-width:900px){.fuss{grid-template-columns:repeat(3,1fr)}footer{padding-bottom:50px}}
+
+/* ---------- Cursor (nur Maus) ---------- */
+.funke-cursor{display:none}
+@media (hover:hover) and (pointer:fine){
+  .funke-cursor{display:block;position:fixed;left:0;top:0;z-index:90;pointer-events:none;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--glut);box-shadow:0 0 18px 4px #FF5B1A88;transition:width .3s var(--spring),height .3s var(--spring),margin .3s var(--spring),background .3s;mix-blend-mode:screen}
+  .funke-cursor span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:800 11px/1 var(--text);color:var(--kohle);white-space:nowrap;opacity:0;transition:opacity .2s}
+  .funke-cursor.gross{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--funke);mix-blend-mode:normal}
+  .funke-cursor.gross span{opacity:1}
+}
+
+/* ---------- Ruhige Variante ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .js .rein,.js .titel .w{opacity:1;transform:none}
+  .tipp .pfeil{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="entwurf" aria-hidden="true">Entwurf · Farben &amp; Fotos folgen</div>
+<div class="funke-cursor" aria-hidden="true"><span>drehen</span></div>
+
+<header class="kopf">
+  <a class="marke" href="#start" aria-label="Diyar Grill House – zum Anfang">Diyar<small>Grill House</small></a>
+  <div class="live" id="live" aria-live="polite"><i></i><span>Öffnungszeiten …</span></div>
+  <a class="btn" href="tel:+493814582854">Anrufen</a>
+</header>
+
+<main id="start">
+<!-- ================= 1 HERO ================= -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1 id="h1" class="sr">Diyar Grill House – Döner, Seitan-Döner und Spieße vom Holzkohlegrill in der KTV Rostock</h1>
+      <p class="titel" aria-hidden="true"><span class="w">Dreh</span> <span class="w">den</span> <span class="w"><em>Spieß.</em></span></p>
+    </div>
+    <div class="buehne" id="buehne" role="group" aria-label="Spiel: Döner-Spieß drehen. Zur Seite wischen oder die Taste Drehen nutzen.">
+      <canvas id="spiessCanvas" aria-hidden="true"></canvas>
+      <div class="tipp" id="tipp1"><span class="pfeil">←</span> wisch zur Seite <span class="pfeil">→</span></div>
+      <div class="zaehler" aria-live="polite"><b id="portion">0 %</b>Portion</div>
+      <div class="steuer">
+        <button class="chip" id="chipFleisch" aria-pressed="true">Fleisch</button>
+        <button class="chip seitan" id="chipSeitan" aria-pressed="false">Seitan · vegan</button>
+        <button class="chip" id="drehKnopf">⟳ Drehen</button>
+      </div>
+      <div class="fertig" id="fertig" role="dialog" aria-labelledby="fertigH">
+        <h3 id="fertigH">Sieht gut aus!</h3>
+        <p>Der hier ist nur gemalt. Den echten gibt es am Barnstorfer Weg 29, mit selbst gemachtem Brot.</p>
+        <div class="knoepfe">
+          <a class="btn" href="tel:+493814582854">Anrufen</a>
+          <a class="btn hell" style="box-shadow:inset 0 0 0 2px #15100D" href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route</a>
+          <button class="nochmal" id="nochmal">Noch einen</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-fuss">
+      <p class="unterzeile">Döner, Seitan-Döner, Lahmacun und Spieße vom <b>Holzkohlegrill</b>. Brot und Soßen machen wir selbst. Barnstorfer Weg 29, mitten in der KTV.</p>
+      <div class="knoepfe">
+        <a class="btn" href="tel:+493814582854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen &amp; abholen</a>
+        <a class="btn rand" href="#karte">Zur Karte</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-in">
+  <span>Döner</span><span>Seitan-Döner</span><span>Lahmacun</span><span>Kuzu Şiş</span><span>Pide</span><span>Grillplatte für 2</span><span>Ayran</span>
+  <span>Döner</span><span>Seitan-Döner</span><span>Lahmacun</span><span>Kuzu Şiş</span><span>Pide</span><span>Grillplatte für 2</span><span>Ayran</span>
+</div></div>
+
+<!-- ================= 2 GLUT ================= -->
+<section class="glut ab" id="glut" aria-labelledby="glutH">
+  <div class="wrap">
+    <div>
+      <span class="kicker rein">Seit dem Umbau 2025</span>
+      <h2 class="h2 rein" id="glutH">Mach die <em>Glut</em> an.</h2>
+      <p class="lead rein">Aus dem Döner-Bistro wurde ein Grillhaus: Lammspieße und Grillplatten kommen vom echten Holzkohlegrill. Wisch über die Kohlen, bis es glüht.</p>
+      <div class="rost rein" id="rost" role="group" aria-label="Spiel: Holzkohle anfachen">
+        <canvas id="glutCanvas" aria-hidden="true"></canvas>
+        <div class="thermo" aria-hidden="true"><span>Glut</span><span class="leiste"><i id="thermoBar"></i></span><span id="thermoTxt">10 %</span></div>
+        <div class="tipp" id="tipp2">wisch drüber! ~~~</div>
+        <button class="btn facheln" id="facheln" aria-label="Glut anfachen">Fächeln</button>
+      </div>
+    </div>
+    <div>
+      <p class="heiss-hinweis" id="heissHinweis" aria-live="polite"></p>
+      <div class="spiesse">
+        <article class="spiess"><h3>Kuzu Şiş Dürüm</h3><span class="preis">14,00 €</span><p>Lammspieß vom Holzkohlegrill im Fladen</p></article>
+        <article class="spiess"><h3>Scharfer Lammhackspieß</h3><span class="preis">19,00 €</span><p>mit Reis oder Pommes frites</p></article>
+        <article class="spiess"><h3>Grillplatte für 2 Personen</h3><span class="preis">46,00 €</span><p>für den großen Hunger zu zweit <span class="ph">[FEHLT: Inhalt der Platte]</span></p></article>
+      </div>
+      <p class="quelle" style="margin-top:14px">Preise: Uber Eats (Lieferpreise), Stand 12/2026. Im Laden können sie abweichen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3 TEIG ================= -->
+<section class="teig ab" aria-labelledby="teigH">
+  <div class="wrap">
+    <div>
+      <span class="kicker rein">Hausgemacht</span>
+      <h2 class="h2 rein" id="teigH">Drück mal <em>rein.</em></h2>
+      <p class="lead rein">Das Döner-Brot backen wir selbst, die Soßen rühren wir selbst an. Tipp viermal auf den Teig und schau, was passiert.</p>
+      <p class="quelle rein">Brot und Soßen hausgemacht: laut Nordkurier. <span class="ph">[FEHLT: Foto vom Brot aus dem Ofen]</span></p>
+    </div>
+    <div class="teigflaeche" id="teigflaeche" role="button" tabindex="0" aria-label="Teig drücken">
+      <svg viewBox="-200 -170 400 340" aria-hidden="true">
+        <defs>
+          <radialGradient id="teigFarbe" cx="40%" cy="35%" r="75%">
+            <stop offset="0" stop-color="#FFF3DA"/><stop offset="1" stop-color="#E9C98E"/>
+          </radialGradient>
+          <radialGradient id="brotFarbe" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#E9A54E"/><stop offset=".7" stop-color="#B8692A"/><stop offset="1" stop-color="#8A4519"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="0" cy="138" rx="170" ry="16" fill="#15100D" opacity=".14"/>
+        <path id="teigPfad" fill="url(#teigFarbe)" stroke="#15100D" stroke-width="4"/>
+        <g id="sesam" opacity="0"></g>
+        <g id="gesicht" stroke="#15100D" stroke-width="4" stroke-linecap="round" fill="none">
+          <path id="auge1" d="M-38 -6 q8 -8 16 0"/><path id="auge2" d="M22 -6 q8 -8 16 0"/>
+          <path id="mund" d="M-14 20 q14 12 28 0"/>
+        </g>
+      </svg>
+      <div class="teig-stand" id="teigStand" aria-live="polite">noch 4× drücken</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4 KARTE ================= -->
+<section class="karte ab" id="karte" aria-labelledby="karteH">
+  <div class="wrap">
+    <span class="kicker rein">Die Karte</span>
+    <h2 class="h2 rein" id="karteH">Stell dir was <em>zusammen.</em></h2>
+    <p class="lead rein" style="margin-bottom:30px">Tipp auf „+“, wir schreiben den Zettel. Dann anrufen, sagen, was draufsteht, und abholen.</p>
+    <div class="karte-grid">
+      <div>
+        <ul class="gerichte" id="gerichte"></ul>
+        <p class="quelle" style="margin-top:14px">Auswahl. Preise von Uber Eats (Lieferpreise), Stand 12/2026. Laut Nordkurier kostet der Döner im Laden 7 €. Außerdem auf der Karte: Pide, Burger, Suppen, frischer Ayran, zwei Tagesgerichte. <span class="ph">[FEHLT: vollständige Karte mit Ladenpreisen]</span></p>
+      </div>
+      <aside class="zettel" aria-labelledby="zettelH">
+        <h3 id="zettelH">Dein Zettel</h3>
+        <div class="hand" style="color:var(--feuer);font-size:22px">zum Vorlesen am Telefon</div>
+        <p class="leer" id="zettelLeer">Noch leer. Tipp links auf „+“.</p>
+        <ul id="zettelListe" aria-live="polite"></ul>
+        <div class="summe"><span>ca. Summe</span><span id="summe">0,00 €</span></div>
+        <a class="btn" href="tel:+493814582854">Anrufen &amp; abholen</a>
+        <a class="btn rand" style="--fg:var(--kohle);box-shadow:inset 0 0 0 2px #15100D;width:100%;margin-top:8px" href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Liefern lassen (Uber Eats)</a>
+        <p class="klein">Der Zettel ist eine Merkhilfe, keine Bestellung. Er bleibt nur auf Ihrem Handy.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5 SCHAUFENSTER ================= -->
+<section class="fenster ab" aria-labelledby="fensterH">
+  <div class="wrap">
+    <span class="kicker rein">Was man so hört</span>
+    <h2 class="h2 rein" id="fensterH">Die <em>Scheibe</em> ist voll.</h2>
+    <p class="lead rein" style="margin-bottom:24px">Sticker kann man verschieben. <span class="hand">(probier's!)</span></p>
+    <div class="scheibe rein" id="scheibe">
+      <div class="schild" aria-hidden="true">Diyar</div>
+      <div class="sticker s1" style="left:5%;top:6%;--r:-5deg">
+        <b>„Geht hier essen!“</b>
+        K.I.Z. auf Instagram, mit Foto vor dem Laden.
+        <span class="quelle">laut Nordkurier <span class="ph">[Freigabe Inhaber]</span></span>
+      </div>
+      <div class="sticker s2" style="right:6%;top:9%;--r:8deg">
+        <b style="font-size:46px">4,6 ★</b>
+        <span style="font-size:14px">bei 409 Stimmen</span>
+        <span class="quelle">Google-Daten via Wanderlog, Stand 12/2026</span>
+      </div>
+      <div class="sticker s3" style="left:8%;top:44%;--r:3deg">
+        <b>Seitan-Döner</b>
+        Vegan – und oft empfohlen.
+      </div>
+      <div class="sticker s4" style="right:5%;top:50%;--r:-7deg">
+        <b>100–150</b>
+        Döner gehen hier am Tag über den Tresen.
+        <span class="quelle">laut Nordkurier</span>
+      </div>
+      <div class="sticker s5" style="left:28%;top:73%;--r:-2deg">
+        <b>Fast 20 Jahre</b>
+        hinterm Tresen in der KTV.
+        <span class="quelle">laut Nordkurier</span>
+      </div>
+    </div>
+    <p class="quelle" style="margin-top:14px">Echte Kundenstimmen (Vorname, Datum, wörtlich): <span class="ph">[FEHLT: 2–3 Google-Bewertungen]</span></p>
+  </div>
+</section>
+
+<!-- ================= 6 LADEN ================= -->
+<section class="laden ab" id="laden" aria-labelledby="ladenH">
+  <div class="wrap">
+    <span class="kicker rein">Komm vorbei</span>
+    <h2 class="h2 rein" id="ladenH">Barnstorfer Weg 29.</h2>
+    <div class="laden-grid">
+      <div class="karte-box rein" id="zeitenBox">
+        <h3>Heute</h3>
+        <div class="status-gross"><i></i><span id="statusGross">…</span></div>
+        <table class="zeiten" id="zeiten"><tbody></tbody></table>
+        <p class="quelle" style="margin-top:10px">Zeiten laut Nordkurier (täglich 11–23 Uhr). Andere Portale nennen 11–22 Uhr. <span class="ph">[bitte bestätigen]</span></p>
+      </div>
+      <div class="karte-box rein">
+        <h3>Hin &amp; ran</h3>
+        <p><b>Diyar Grill House</b><br>Barnstorfer Weg 29<br>18057 Rostock (KTV)</p>
+        <p><a href="tel:+493814582854">0381 4582854</a> <span class="ph">[PRÜFEN]</span></p>
+        <div class="knoepfe">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn" href="tel:+493814582854">Anrufen</a>
+        </div>
+      </div>
+      <div class="karte-box rein">
+        <h3>Gäste sagen</h3>
+        <div class="bewertung"><span class="note">4,6</span><span>★★★★★<br><span class="quelle">409 Stimmen · Google-Daten via Wanderlog, Stand 12/2026</span></span></div>
+        <p style="margin-top:12px"><span class="ph">[FEHLT: wörtliche Bewertung mit Vorname + Datum]</span></p>
+        <div class="knoepfe">
+          <a class="btn" href="https://www.ubereats.com/de/store/diyar-grill-house/cn9j3htlW52Bg8k6rMaF7g" target="_blank" rel="noopener">Uber Eats</a>
+          <a class="btn" href="https://www.facebook.com/DiyarBistro/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="riesig" aria-hidden="true">Diyar</div>
+    <div class="fuss">
+      <div><b>Diyar Grill House</b><br>Barnstorfer Weg 29 · 18057 Rostock<br><a href="tel:+493814582854">0381 4582854</a></div>
+      <div><a href="#impressum">Impressum</a> <span class="ph">[FEHLT: Angaben Inhaber]</span><br><a href="#datenschutz">Datenschutz</a> <span class="ph">[FEHLT]</span></div>
+      <div class="quelle">Entwurf von Tim Martens. Farben, Schriften und Illustrationen sind ein Vorschlag. Keine fremden Fotos, keine Cookies, Schriften lokal.</div>
+    </div>
+  </div>
+</footer>
+
+<nav class="daumen" aria-label="Schnellzugriff">
+  <a href="tel:+493814582854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Diyar+Grill+House+Barnstorfer+Weg+29+18057+Rostock" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Route</a>
+  <a href="#karte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/></svg>Karte</a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RUHIG = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MAUS = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const DPR = Math.min(devicePixelRatio || 1, 1.5);
+const rnd = (a,b)=>a+Math.random()*(b-a);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+function mix(c1,c2,t){return c1.map((v,i)=>Math.round(lerp(v,c2[i],t)))}
+const rgb=(c,a=1)=>`rgba(${c[0]},${c[1]},${c[2]},${a})`;
+
+/* ---------- Reveal ---------- */
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('da');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rein').forEach(el=>io.observe(el));
+requestAnimationFrame(()=>document.querySelector('.titel').classList.add('da'));
+
+/* ---------- Öffnungszeiten (Nordkurier: täglich 11–23, bitte bestätigen) ---------- */
+const ZEITEN = {0:[11,23],1:[11,23],2:[11,23],3:[11,23],4:[11,23],5:[11,23],6:[11,23]};
+const TAGE=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+function berlinJetzt(){
+  const p=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;
+  const tag=['So','Mo','Di','Mi','Do','Fr','Sa'].indexOf(g('weekday').replace('.',''));
+  return {tag, min:(+g('hour'))%24*60+(+g('minute'))};
+}
+function status(){
+  const {tag,min}=berlinJetzt(); const [a,b]=ZEITEN[tag];
+  let txt,offen=false;
+  if(min>=a*60&&min<b*60){offen=true;const rest=b*60-min;txt=rest<=60?`Offen · noch ${rest} Min.`:`Jetzt offen · bis ${b} Uhr`;}
+  else if(min<a*60){txt=`Öffnet heute um ${a} Uhr`;}
+  else{const [n]=ZEITEN[(tag+1)%7];txt=`Geschlossen · morgen ab ${n} Uhr`;}
+  for(const el of [document.getElementById('live'),document.getElementById('zeitenBox')]){el.classList.toggle('offen',offen);el.classList.toggle('zu',!offen)}
+  document.querySelector('#live span').textContent=txt;
+  document.getElementById('statusGross').textContent=txt;
+  const tb=document.querySelector('#zeiten tbody');tb.innerHTML='';
+  [1,2,3,4,5,6,0].forEach(d=>{const tr=document.createElement('tr');if(d===tag)tr.className='heute';tr.innerHTML=`<td>${TAGE[d]}</td><td>${ZEITEN[d][0]}–${ZEITEN[d][1]} Uhr</td>`;tb.appendChild(tr)});
+}
+status(); setInterval(status,60000);
+
+/* ---------- Cursor ---------- */
+if(MAUS && !RUHIG){
+  const c=document.querySelector('.funke-cursor');let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY});
+  (function loop(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)})();
+  const label=c.querySelector('span');
+  const ziele=[['#buehne','← drehen →'],['#rost','fächeln'],['#teigflaeche','drücken'],['.sticker','ziehen']];
+  ziele.forEach(([sel,txt])=>document.querySelectorAll(sel).forEach(el=>{
+    el.addEventListener('pointerenter',()=>{c.classList.add('gross');label.textContent=txt});
+    el.addEventListener('pointerleave',()=>c.classList.remove('gross'));
+  }));
+}
+
+/* =====================================================================
+   SIGNATURE: „Dreh den Spieß“ – Spieß wischen, Messer schabt, Brot füllt sich
+   ===================================================================== */
+(function(){
+  const buehne=document.getElementById('buehne'), cv=document.getElementById('spiessCanvas'), ctx=cv.getContext('2d');
+  const portionEl=document.getElementById('portion'), fertigEl=document.getElementById('fertig'), tipp=document.getElementById('tipp1');
+  let W=0,H=0,s=1, theta=0, vel=0.7, t=0, seitan=false, fill=0, done=false, aktiv=true, knifeY=0.5;
+  const ZIEL=34; const teile=[], imBrot=[], deko=[];
+  const FARBEN={
+    fleisch:{base:[122,58,26],hell:[192,112,58],dunkel:[56,24,10],kruste:[92,38,14],stueck:[[168,92,44],[190,112,58],[130,64,30],[200,124,66]]},
+    seitan:{base:[196,146,74],hell:[232,190,118],dunkel:[120,82,36],kruste:[160,104,44],stueck:[[214,166,92],[226,182,110],[184,132,64],[236,196,126]]}
+  };
+  const lagen=[...Array(13)].map(()=>rnd(0,6.28));
+  const flecken=[...Array(70)].map(()=>({a:rnd(0,6.28),y:rnd(.03,.97),r:rnd(2,6),glanz:Math.random()<.3}));
+  const streifen=[...Array(44)].map((_,i)=>({a:i/44*Math.PI*2+rnd(-.05,.05),tint:rnd(-1,1),ph:rnd(0,6),w:rnd(.7,1.3)}));
+
+  function groesse(){const r=buehne.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);s=Math.min(W/520,H/640)*1.0;}
+  addEventListener('resize',groesse);groesse();
+
+  const geo=()=>{const cx=W*.5, y0=H*.17, y1=H*.64, wt=150*s*1.15, wb=wt*.5;return {cx,y0,y1,wt,wb,hw:y=>lerp(wt,wb,(y-y0)/(y1-y0)),bx:W*.5+22*s,by:H*.8,bw:150*s};};
+
+  /* --- Eingabe: zur Seite wischen (touch-action: pan-y lässt Hochscrollen frei) --- */
+  let lastX=null,lastT=0;
+  buehne.addEventListener('pointerdown',e=>{lastX=e.clientX;lastT=performance.now();weg();});
+  buehne.addEventListener('pointermove',e=>{
+    if(lastX===null){ if(MAUS){ /* Maus ohne Klick: leichtes Mitdrehen */ } return;}
+    const dx=e.clientX-lastX; lastX=e.clientX; vel=clamp(vel+dx*0.045,-18,18);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(n=>buehne.addEventListener(n,()=>lastX=null));
+  document.getElementById('drehKnopf').addEventListener('click',()=>{vel=clamp(vel+9,-18,18);weg();if(RUHIG){for(let i=0;i<8;i++)landen(null)}});
+  buehne.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){vel+= e.key==='ArrowRight'?6:-6;weg()}});
+  function weg(){tipp.classList.add('weg')}
+  const chipF=document.getElementById('chipFleisch'),chipS=document.getElementById('chipSeitan');
+  function setSeitan(v){seitan=v;chipF.setAttribute('aria-pressed',!v);chipS.setAttribute('aria-pressed',v);reset();}
+  chipF.onclick=()=>setSeitan(false);chipS.onclick=()=>setSeitan(true);
+  document.getElementById('nochmal').onclick=reset;
+  function reset(){fill=0;done=false;imBrot.length=0;deko.length=0;teile.length=0;fertigEl.classList.remove('an');portionEl.textContent='0 %';}
+
+  function spawn(g){
+    const y=lerp(g.y0+10*s,g.y1-10*s,knifeY), x=g.cx+g.hw(y)+4*s;
+    const pal=FARBEN[seitan?'seitan':'fleisch'].stueck;
+    const tx=g.bx+rnd(-g.bw*.32,g.bw*.32), dy=g.by-y; const tf=Math.sqrt(2*dy/(1400*s))+.12;
+    teile.push({x,y,vx:(tx-x)/tf,vy:-rnd(40,140)*s,r:rnd(0,6),vr:rnd(-9,9),len:rnd(14,24)*s,c:pal[(Math.random()*pal.length)|0]});
+  }
+  function landen(p){
+    const g=geo(); if(done)return;
+    const lvl=fill/ZIEL;
+    imBrot.push({dx:p?clamp(p.x-g.bx,-g.bw*.4,g.bw*.4):rnd(-g.bw*.38,g.bw*.38),dy:-lvl*30*s-rnd(0,8)*s,r:rnd(0,6),len:rnd(14,22)*s,c:p?p.c:FARBEN[seitan?'seitan':'fleisch'].stueck[0]});
+    fill++; portionEl.textContent=Math.min(100,Math.round(fill/ZIEL*100))+' %';
+    if(fill>=ZIEL&&!done){done=true;
+      const sal=[[62,142,65],[96,170,70],[217,65,43],[150,70,140],[245,240,225]];
+      for(let i=0;i<26;i++)deko.push({dx:rnd(-g.bw*.4,g.bw*.4),dy:-36*s-rnd(0,14)*s,r:rnd(0,6),len:rnd(10,18)*s,c:sal[i%5]});
+      setTimeout(()=>fertigEl.classList.add('an'),RUHIG?0:450);
+    }
+  }
+
+  /* --- Zeichnen --- */
+  function zeichneHeizung(g){
+    const x=g.cx-g.wt-34*s, w=22*s; const glow=.55+.25*Math.sin(t*3);
+    const grd=ctx.createRadialGradient(g.cx,(g.y0+g.y1)/2,10,g.cx,(g.y0+g.y1)/2,Math.min(W,H)*.48);
+    grd.addColorStop(0,`rgba(255,91,26,${.35*glow})`);grd.addColorStop(1,'rgba(255,91,26,0)');
+    ctx.fillStyle=grd;ctx.fillRect(0,0,W,H);
+    ctx.fillStyle='#2b2420';rr(x-6*s,g.y0-14*s,w+12*s,g.y1-g.y0+28*s,8*s);ctx.fill();
+    const n=9;for(let i=0;i<n;i++){const yy=lerp(g.y0,g.y1,i/n)+3*s;const h=(g.y1-g.y0)/n-6*s;
+      ctx.fillStyle=`rgba(255,${(90+60*Math.sin(t*4+i))|0},30,${.7+.3*Math.sin(t*5+i*1.3)})`;rr(x,yy,w,h,4*s);ctx.fill();}
+  }
+  function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+  function silhouette(g){
+    // Rand aus vielen Fleischlagen, jede etwas anders breit – dreht sich mit
+    const n=34, L=[], R=[];
+    for(let k=0;k<=n;k++){const y=lerp(g.y0,g.y1,k/n), hw=g.hw(y);
+      const bl=1+.035*Math.sin(k*2.3+theta*1.0+lagen[k%lagen.length])+.018*Math.sin(k*5.1-theta*2.0);
+      const br=1+.035*Math.sin(k*2.3+theta*1.0+lagen[(k+7)%lagen.length]+1.7)+.018*Math.sin(k*4.3+theta*2.0);
+      L.push([g.cx-hw*bl,y]);R.push([g.cx+hw*br,y]);}
+    ctx.beginPath();ctx.moveTo(L[0][0],L[0][1]);ctx.quadraticCurveTo(g.cx,g.y0-20*s,R[0][0],R[0][1]);
+    for(let k=1;k<R.length;k++){const m=R[k-1];ctx.quadraticCurveTo(m[0]+3*s,m[1],(m[0]+R[k][0])/2,(m[1]+R[k][1])/2);}
+    ctx.lineTo(R[n][0],R[n][1]);ctx.quadraticCurveTo(g.cx,g.y1+16*s,L[n][0],L[n][1]);
+    for(let k=n-1;k>=0;k--){const m=L[k+1];ctx.quadraticCurveTo(m[0]-3*s,m[1],(m[0]+L[k][0])/2,(m[1]+L[k][1])/2);}
+    ctx.closePath();
+  }
+  function zeichneSpiess(g){
+    const P=FARBEN[seitan?'seitan':'fleisch'];
+    ctx.strokeStyle='#9a9590';ctx.lineWidth=6*s;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(g.cx,g.y0-50*s);ctx.lineTo(g.cx,g.y1+40*s);ctx.stroke();
+    ctx.save();silhouette(g);
+    const lg=ctx.createLinearGradient(g.cx-g.wt*1.05,0,g.cx+g.wt*1.05,0);
+    lg.addColorStop(0,rgb(P.kruste));lg.addColorStop(.12,rgb(mix(P.kruste,[255,110,30],.45)));lg.addColorStop(.42,rgb(P.hell));lg.addColorStop(.75,rgb(P.base));lg.addColorStop(1,rgb(P.dunkel));
+    ctx.fillStyle=lg;ctx.fill();ctx.save();ctx.clip();
+    // rotierende Schnittkanten (hell = frisch angeschnitten, dunkel = Kruste)
+    for(const st of streifen){
+      const a=st.a+theta, c=Math.cos(a); if(c<-.2)continue; const sn=Math.sin(a), v=Math.max(0,c);
+      const col=st.tint>0?mix(P.base,P.hell,st.tint):mix(P.base,P.dunkel,-st.tint);
+      ctx.strokeStyle=rgb(col,.25+.7*v);ctx.lineWidth=(3.4*s*st.w)*(.25+v);
+      ctx.beginPath();
+      for(let k=0;k<=18;k++){const y=lerp(g.y0-10*s,g.y1+10*s,k/18);const x=g.cx+sn*g.hw(y)*1.02+Math.sin(k*1.9+st.ph)*3*s;k?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+      ctx.stroke();
+    }
+    // Kruste-Flecken und Fett-Glanz drehen mit
+    for(const f of flecken){const a=f.a+theta,c=Math.cos(a);if(c<0)continue;const y=lerp(g.y0,g.y1,f.y),x=g.cx+Math.sin(a)*g.hw(y)*.97;
+      ctx.fillStyle=f.glanz?`rgba(255,236,200,${.55*c})`:rgb(P.dunkel,.75*c);
+      ctx.beginPath();ctx.ellipse(x,y,f.r*s*(.35+.65*c),f.r*s*.55,0,0,7);ctx.fill();}
+    // Lagenfugen
+    ctx.strokeStyle=rgb(P.dunkel,.55);ctx.lineWidth=2*s;
+    for(let y=g.y0+11*s;y<g.y1;y+=11*s){const hw=g.hw(y)*1.06;ctx.beginPath();ctx.ellipse(g.cx,y,hw,5*s,0,.15,Math.PI-.15);ctx.stroke();}
+    const gl=ctx.createLinearGradient(g.cx-g.wt,0,g.cx+g.wt,0);gl.addColorStop(0,'rgba(255,90,20,.42)');gl.addColorStop(.3,'rgba(255,200,140,.10)');gl.addColorStop(.6,'rgba(0,0,0,0)');gl.addColorStop(1,'rgba(0,0,0,.45)');
+    ctx.fillStyle=gl;ctx.fillRect(0,0,W,H);ctx.restore();
+    ctx.strokeStyle='#15100D';ctx.lineWidth=3*s;ctx.stroke();ctx.restore();
+    ctx.fillStyle='#b9b3ad';ctx.beginPath();ctx.ellipse(g.cx,g.y0-10*s,g.wt*.5,7*s,0,0,7);ctx.fill();
+    ctx.fillStyle='#57504b';ctx.beginPath();ctx.ellipse(g.cx,g.y1+38*s,g.wt*.9,10*s,0,0,7);ctx.fill();
+  }
+  function zeichneMesser(g,an){
+    const y=lerp(g.y0+10*s,g.y1-10*s,knifeY), x=g.cx+g.hw(y)+16*s;
+    ctx.save();ctx.translate(x,y);ctx.rotate(-.15);
+    ctx.fillStyle='#1d1916';rr(14*s,-9*s,78*s,18*s,9*s);ctx.fill();      // Griff
+    ctx.fillStyle='#FF5B1A';rr(30*s,-4*s,22*s,8*s,4*s);ctx.fill();
+    const d=ctx.createRadialGradient(-3*s,-4*s,2,0,0,19*s);d.addColorStop(0,'#fff');d.addColorStop(1,'#8d8a87');
+    ctx.fillStyle=d;ctx.beginPath();ctx.arc(0,0,18*s,0,7);ctx.fill();ctx.strokeStyle='#15100D';ctx.lineWidth=2.5*s;ctx.stroke();
+    ctx.rotate(t*(an?40:3));ctx.strokeStyle='#5e5a56';ctx.lineWidth=1.6*s;
+    for(let i=0;i<6;i++){ctx.rotate(Math.PI/3);ctx.beginPath();ctx.moveTo(4*s,0);ctx.lineTo(15*s,0);ctx.stroke();}
+    ctx.restore();
+  }
+  function stueck(x,y,r,len,c,a=1){
+    ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.fillStyle=rgb(c,a);
+    ctx.beginPath();ctx.moveTo(-len/2,0);ctx.quadraticCurveTo(0,-len*.42,len/2,0);ctx.quadraticCurveTo(0,-len*.16,-len/2,0);ctx.fill();
+    ctx.restore();
+  }
+  function zeichneBrot(g,hinten){
+    const {bx,by,bw}=g;
+    if(hinten){
+      ctx.fillStyle='#8f5a2c';ctx.beginPath();ctx.ellipse(bx,by-6*s,bw*.5,30*s,0,Math.PI,0);ctx.fill();
+      ctx.fillStyle='#f3dcae';ctx.beginPath();ctx.ellipse(bx,by-4*s,bw*.46,24*s,0,Math.PI,0);ctx.fill();
+      return;
+    }
+    for(const p of imBrot)stueck(bx+p.dx,by+p.dy,p.r,p.len,p.c);
+    for(const p of deko)stueck(bx+p.dx,by+p.dy,p.r,p.len,p.c);
+    if(done){ // Soße
+      ctx.strokeStyle='#FFF7E8';ctx.lineWidth=5*s;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();
+      for(let i=0;i<=10;i++){const x=bx-bw*.38+i*bw*.076, y=by-46*s+(i%2?8:-6)*s;i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();
+    }
+    // Brot vorne
+    const gb=ctx.createLinearGradient(0,by-30*s,0,by+50*s);gb.addColorStop(0,'#F0C27A');gb.addColorStop(1,'#B9702F');
+    ctx.fillStyle=gb;ctx.beginPath();ctx.moveTo(bx-bw*.56,by-8*s);ctx.quadraticCurveTo(bx,by+16*s,bx+bw*.56,by-8*s);
+    ctx.quadraticCurveTo(bx+bw*.5,by+52*s,bx,by+54*s);ctx.quadraticCurveTo(bx-bw*.5,by+52*s,bx-bw*.56,by-8*s);ctx.fill();
+    ctx.strokeStyle='#15100D';ctx.lineWidth=3*s;ctx.stroke();
+    ctx.fillStyle='#FFF7E8';for(let i=0;i<9;i++){ctx.beginPath();ctx.ellipse(bx-bw*.4+i*bw*.1,by+18*s+(i%2)*10*s,2.2*s,1.2*s,.4,0,7);ctx.fill();}
+    // Papier
+    ctx.fillStyle='#FFF7E8';ctx.beginPath();ctx.moveTo(bx-bw*.6,by+26*s);ctx.lineTo(bx+bw*.6,by+26*s);ctx.lineTo(bx+bw*.48,by+70*s);ctx.lineTo(bx-bw*.48,by+70*s);ctx.closePath();ctx.fill();
+    ctx.fillStyle='#E8341C';ctx.font=`${14*s}px "Bagel Fat One", sans-serif`;ctx.textAlign='center';ctx.fillText('DIYAR',bx,by+56*s);
+  }
+
+  let vorher=performance.now(), shaveAcc=0;
+  function frame(now){
+    const dt=Math.min(.05,(now-vorher)/1000);vorher=now;
+    if(!aktiv){requestAnimationFrame(frame);return;}
+    t+=dt;
+    vel+=(0.7-vel)*Math.min(1,dt*(RUHIG?6:1.1));     // Reibung zurück zur Grunddrehung
+    theta+=vel*dt*(RUHIG?.4:1);
+    const speed=Math.abs(vel), schaben=speed>2.2&&!done;
+    knifeY+=((schaben?.5+.42*Math.sin(t*5.5):.5)-knifeY)*Math.min(1,dt*8);
+    const g=geo();
+    if(schaben&&!RUHIG){shaveAcc+=dt*Math.min(16,(speed-1.8)*1.6);while(shaveAcc>1){shaveAcc--;spawn(g);}}
+    for(let i=teile.length-1;i>=0;i--){const p=teile[i];p.vy+=1400*s*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.r+=p.vr*dt;
+      if(p.y>g.by-20*s-fill/ZIEL*26*s&&p.vy>0){teile.splice(i,1);landen(p);}}
+    ctx.clearRect(0,0,W,H);
+    zeichneHeizung(g);zeichneBrot(g,true);zeichneSpiess(g);zeichneMesser(g,schaben);
+    for(const p of teile)stueck(p.x,p.y,p.r,p.len,p.c);
+    zeichneBrot(g,false);
+    requestAnimationFrame(frame);
+  }
+  new IntersectionObserver(es=>{aktiv=es[0].isIntersecting;}).observe(buehne);
+  requestAnimationFrame(frame);
+  // Vorführ-Schubs: zeigt beim Laden einmal, was passiert
+  if(!RUHIG)setTimeout(()=>{if(fill===0)vel=7.5},1100);
+  window.__spiess={schubs:v=>vel=v,fuellen:()=>{while(!done)landen(null)}};
+})();
+
+/* =====================================================================
+   GLUT: Kohlen anfachen
+   ===================================================================== */
+(function(){
+  const box=document.getElementById('rost'),cv=document.getElementById('glutCanvas'),ctx=cv.getContext('2d');
+  const bar=document.getElementById('thermoBar'),txt=document.getElementById('thermoTxt'),sec=document.getElementById('glut'),hin=document.getElementById('heissHinweis'),tipp=document.getElementById('tipp2');
+  let W,H,kohlen=[],funken=[],aktiv=false,heiss=false,mx=null,my=null,t=0;
+  const SCHWARZ=[28,22,20],ROT=[150,26,12],ORANGE=[255,91,26],GELB=[255,205,90];
+  function farbe(h){return h<.35?mix(SCHWARZ,ROT,h/.35):h<.7?mix(ROT,ORANGE,(h-.35)/.35):mix(ORANGE,GELB,(h-.7)/.3)}
+  function bau(){
+    const r=box.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+    kohlen=[];const gr=W<500?26:32;
+    for(let y=H*.5;y<H+gr;y+=gr*.8)for(let x=-gr*.3;x<W+gr;x+=gr*.95){
+      const n=7,pts=[...Array(n)].map((_,i)=>[Math.cos(i/n*6.283),Math.sin(i/n*6.283),rnd(.7,1.05)]);
+      kohlen.push({x:x+rnd(-6,6),y:y+rnd(-6,6),r:gr*rnd(.45,.62),pts,h:.12,ph:rnd(0,6)});
+    }
+  }
+  addEventListener('resize',bau);bau();
+  const heize=(x,y,k)=>{for(const c of kohlen){const d=Math.hypot(c.x-x,c.y-y);if(d<90)c.h=Math.min(1,c.h+k*(1-d/90));}};
+  box.addEventListener('pointermove',e=>{const r=box.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+    if(mx!==null){const sp=Math.hypot(x-mx,y-my);heize(x,y,Math.min(.25,sp*.006));if(sp>4)tipp.style.opacity=0;}mx=x;my=y;});
+  box.addEventListener('pointerleave',()=>mx=null);
+  document.getElementById('facheln').addEventListener('click',()=>{for(const c of kohlen)c.h=Math.min(1,c.h+rnd(.12,.24));tipp.style.opacity=0;});
+  function spiesse(avg){
+    const roh=[196,84,90],gar=[122,58,24],farbeF=mix(roh,gar,clamp((avg-.15)/.6,0,1));
+    for(let i=0;i<3;i++){const y=H*(.25+i*.1)+Math.sin(t*1.5+i)*1.2;
+      ctx.strokeStyle='#c9c3bd';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(W*.08,y);ctx.lineTo(W*.92,y);ctx.stroke();
+      const n=W<500?6:9;for(let k=0;k<n;k++){const x=lerp(W*.16,W*.84,k/(n-1));
+        ctx.fillStyle=rgb(k%3===2?mix([210,60,40],[120,40,20],avg):farbeF);ctx.beginPath();ctx.ellipse(x,y,15,12,0,0,7);ctx.fill();
+        if(avg>.45){ctx.strokeStyle=rgb([40,20,10],clamp((avg-.45)*2,0,.8));ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x-8,y-6);ctx.lineTo(x-2,y+8);ctx.moveTo(x+2,y-8);ctx.lineTo(x+8,y+6);ctx.stroke();}}}
+    // Rost
+    ctx.strokeStyle='#3a332e';ctx.lineWidth=3;for(let x=W*.06;x<W*.95;x+=18){ctx.beginPath();ctx.moveTo(x,H*.18);ctx.lineTo(x,H*.48);ctx.stroke();}
+  }
+  function frame(){
+    if(aktiv){t+=1/60;ctx.clearRect(0,0,W,H);
+      let sum=0;
+      const gl=ctx.createLinearGradient(0,H*.3,0,H);let avg0=kohlen.reduce((a,c)=>a+c.h,0)/kohlen.length;
+      gl.addColorStop(0,'rgba(255,91,26,0)');gl.addColorStop(1,`rgba(255,91,26,${avg0*.35})`);ctx.fillStyle=gl;ctx.fillRect(0,0,W,H);
+      for(const c of kohlen){c.h+=(.1-c.h)*.0035;sum+=c.h;
+        const fl=c.h*(.85+.15*Math.sin(t*6+c.ph));const col=farbe(fl);
+        ctx.fillStyle=rgb(col);ctx.beginPath();c.pts.forEach((p,i)=>{const x=c.x+p[0]*c.r*p[2],y=c.y+p[1]*c.r*p[2]*.8;i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath();ctx.fill();
+        if(fl>.4){ctx.fillStyle=rgb(GELB,(fl-.4)*.9);ctx.beginPath();ctx.ellipse(c.x,c.y,c.r*.35,c.r*.25,0,0,7);ctx.fill();}
+        if(!RUHIG&&fl>.55&&Math.random()<fl*.03&&funken.length<120)funken.push({x:c.x,y:c.y,vx:rnd(-20,20),vy:rnd(-90,-170),l:1});
+      }
+      const avg=sum/kohlen.length;spiesse(avg);
+      for(let i=funken.length-1;i>=0;i--){const f=funken[i];f.x+=f.vx/60+Math.sin(t*8+i)*.4;f.y+=f.vy/60;f.l-=.012;if(f.l<=0){funken.splice(i,1);continue}
+        ctx.fillStyle=rgb(GELB,f.l);ctx.fillRect(f.x,f.y,2.2,2.2);}
+      const pct=Math.round(clamp((avg-.1)/.5,0,1)*100);
+      bar.style.transform=`scaleX(${Math.max(.04,pct/100)})`;txt.textContent=pct+' %';
+      if(pct>=80&&!heiss){heiss=true;sec.classList.add('heiss');hin.textContent='Jetzt ist der Grill heiß. Das kommt drauf:';}
+    }
+    requestAnimationFrame(frame);
+  }
+  new IntersectionObserver(es=>aktiv=es[0].isIntersecting).observe(box);
+  requestAnimationFrame(frame);
+  if(RUHIG){sec.classList.add('heiss');hin.textContent='Vom Holzkohlegrill:';}
+  window.__glut={heiss:()=>{for(const c of kohlen)c.h=1}};
+})();
+
+/* =====================================================================
+   TEIG: drücken, aufgehen, backen
+   ===================================================================== */
+(function(){
+  const flaeche=document.getElementById('teigflaeche'),pfad=document.getElementById('teigPfad'),sesam=document.getElementById('sesam'),stand=document.getElementById('teigStand'),mund=document.getElementById('mund');
+  const N=40,R=118;const pts=[...Array(N)].map((_,i)=>({a:i/N*6.283,r:R,v:0,ziel:R}));
+  let groesse=1,ziel=1,stoesse=0,gebacken=false;
+  for(let i=0;i<46;i++){const a=rnd(0,6.283),d=Math.sqrt(Math.random())*120;const e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
+    e.setAttribute('cx',(Math.cos(a)*d*1.25).toFixed(1));e.setAttribute('cy',(Math.sin(a)*d*.62-14).toFixed(1));e.setAttribute('rx',4);e.setAttribute('ry',2);e.setAttribute('fill','#FFF7E8');e.setAttribute('transform',`rotate(${rnd(0,180)|0} ${(Math.cos(a)*d*1.25).toFixed(1)} ${(Math.sin(a)*d*.62-14).toFixed(1)})`);sesam.appendChild(e);}
+  function form(){
+    let d='';const p=pts.map(q=>[Math.cos(q.a)*q.r*1.35*groesse,Math.sin(q.a)*q.r*.72*groesse-(groesse-1)*30]);
+    for(let i=0;i<N;i++){const a=p[i],b=p[(i+1)%N];const m=[(a[0]+b[0])/2,(a[1]+b[1])/2];d+=(i?'Q':'M'+((p[N-1][0]+a[0])/2)+' '+((p[N-1][1]+a[1])/2)+' Q')+a[0].toFixed(1)+' '+a[1].toFixed(1)+' '+m[0].toFixed(1)+' '+m[1].toFixed(1)+' ';}
+    pfad.setAttribute('d',d+'Z');
+  }
+  function druck(e){
+    const r=flaeche.getBoundingClientRect();let ang=-Math.PI/2;
+    if(e&&e.clientX!==undefined&&e.clientX!==0){const x=(e.clientX-r.left)/r.width*400-200,y=(e.clientY-r.top)/r.height*340-170;ang=Math.atan2(y/.72,x/1.35);}
+    for(const q of pts){let dd=Math.abs(((q.a-ang+9.42)%6.283)-3.14);q.v-=Math.max(0,1-dd/.9)*(RUHIG?0:60);}
+    mund.setAttribute('d','M-12 22 q12 -10 24 0');setTimeout(()=>mund.setAttribute('d','M-14 20 q14 12 28 0'),380);
+    if(gebacken)return;stoesse++;ziel=1+stoesse*.07;
+    if(stoesse<4)stand.textContent=`noch ${4-stoesse}× drücken`;
+    else{gebacken=true;pfad.setAttribute('fill','url(#brotFarbe)');sesam.style.transition='opacity .8s';sesam.setAttribute('opacity',1);stand.textContent='Fertig gebacken!';ziel=1.22;}
+  }
+  flaeche.addEventListener('pointerdown',druck);
+  flaeche.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();druck(null)}});
+  function frame(){
+    groesse+=(ziel-groesse)*.08;
+    const t=performance.now()/1000;
+    for(const q of pts){q.ziel=R*(1+.012*Math.sin(t*2+q.a*3));q.v+=(q.ziel-q.r)*.12;q.v*=.82;q.r+=q.v;}
+    form();requestAnimationFrame(frame);
+  }
+  frame();
+  window.__teig={backen:()=>{for(let i=0;i<4;i++)druck(null)}};
+})();
+
+/* =====================================================================
+   KARTE + ZETTEL (Preise: Uber Eats, Stand 12/2026)
+   ===================================================================== */
+(function(){
+  const G=[
+    ['Döner Kebab','normal',8.00],['Käsedöner','Fleisch, Salat, Weißkäse',8.50],['Döner XXL','viel Fleisch und Salat',9.50],
+    ['Seitan-Döner','vegan',8.00,true],['Lahmacun','klassisch',6.00],['Ekmek İçi Köfte','Köfte im Brot',10.00],
+    ['Kuzu Şiş Dürüm','Lammspieß vom Holzkohlegrill',14.00],['Grillplatte für 2','für zwei Personen',46.00]];
+  const eur=v=>v.toFixed(2).replace('.',',')+' €';
+  const ul=document.getElementById('gerichte'),liste=document.getElementById('zettelListe'),leer=document.getElementById('zettelLeer'),summe=document.getElementById('summe');
+  const zettel={};
+  G.forEach(([n,b,p,veg],i)=>{const li=document.createElement('li');li.className='gericht rein';li.style.transitionDelay=(i*.05)+'s';
+    li.innerHTML=`<h3>${n}${veg?'<span class="veg">vegan</span>':''}</h3><small>${b}</small><span class="preis">${eur(p)}</span><button class="plus" aria-label="${n} auf den Zettel">+</button>`;
+    li.querySelector('.plus').onclick=()=>{zettel[n]=(zettel[n]||0)+1;mal();};ul.appendChild(li);io.observe(li);});
+  function mal(){liste.innerHTML='';let s=0;
+    Object.entries(zettel).forEach(([n,k])=>{if(!k)return;const p=G.find(g=>g[0]===n)[2];s+=p*k;
+      const li=document.createElement('li');li.innerHTML=`<span>${k}× ${n}</span><span>${eur(p*k)} <button aria-label="${n} entfernen">−</button></span>`;
+      li.querySelector('button').onclick=()=>{zettel[n]--;mal();};liste.appendChild(li);});
+    leer.style.display=s?'none':'';summe.textContent=eur(s);}
+  window.__zettel=n=>{zettel[n]=(zettel[n]||0)+1;mal();};
+})();
+
+/* =====================================================================
+   SCHAUFENSTER: Sticker ziehen
+   ===================================================================== */
+(function(){
+  const sch=document.getElementById('scheibe');let z=10;
+  sch.querySelectorAll('.sticker').forEach(st=>{
+    let x=0,y=0,rot=parseFloat(getComputedStyle(st).getPropertyValue('--r'))||0,sx,sy,ziehen=false;
+    const set=(extra=0)=>st.style.transform=`translate(${x}px,${y}px) rotate(${rot+extra}deg)`;set();
+    st.addEventListener('pointerdown',e=>{ziehen=true;sx=e.clientX-x;sy=e.clientY-y;st.setPointerCapture(e.pointerId);st.style.zIndex=++z;st.style.transition='none';set(-3);});
+    st.addEventListener('pointermove',e=>{if(!ziehen)return;const r=sch.getBoundingClientRect(),b=st.getBoundingClientRect();
+      const nx=e.clientX-sx,ny=e.clientY-sy;x=nx;y=ny;
+      const o=st.offsetLeft,t=st.offsetTop;x=clamp(x,-o,r.width-o-st.offsetWidth);y=clamp(y,-t,r.height-t-st.offsetHeight);set(-3);});
+    st.addEventListener('pointerup',()=>{ziehen=false;st.style.transition='transform .6s cubic-bezier(.34,1.56,.64,1)';rot+=rnd(-6,6);set();});
+  });
+})();
+</script>
+</body>
+</html>
