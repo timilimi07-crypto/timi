@@ -667,7 +667,8 @@ function bauen(){
   pfad.style.strokeDasharray=total+' '+(total+10);
   gebaut=true;
 }
-function lenAtY(y){let lo=0,hi=MY.length-1;if(y<MY[0])return 0;while(lo<hi){const mid=(lo+hi+1)>>1;if(MY[mid]<=y)lo=mid;else hi=mid-1}return L[lo]}
+function zielY(){const max=document.documentElement.scrollHeight-innerHeight,rest=max-scrollY,f=Math.max(0,Math.min(1,1-rest/innerHeight));return rest<3?1e9:scrollY+innerHeight*(.62+.5*f)}
+function lenAtY(y){if(y>=1e9)return total;let lo=0,hi=MY.length-1;if(y<MY[0])return 0;while(lo<hi){const mid=(lo+hi+1)>>1;if(MY[mid]<=y)lo=mid;else hi=mid-1}return L[lo]}
 function punktBei(len){let lo=0,hi=L.length-1;while(lo<hi){const mid=(lo+hi)>>1;if(L[mid]<len)lo=mid+1;else hi=mid}const i=Math.max(1,lo),a=P[i-1],b=P[i],t=(len-L[i-1])/((L[i]-L[i-1])||1);return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]}
 function zeichnen(len){
   pfad.style.strokeDashoffset=total-len;
@@ -678,10 +679,10 @@ function zeichnen(len){
 if(!ruhig){
   B.classList.add('js-line');
   let intro=true,t0=0;
-  const start=()=>{bauen();target=lenAtY(scrollY+innerHeight*.62);t0=performance.now();requestAnimationFrame(loop)};
+  const start=()=>{bauen();target=lenAtY(zielY());t0=performance.now();requestAnimationFrame(loop)};
   function loop(now){
     if(intro){const k=Math.min(1,(now-t0)/2400),e=1-Math.pow(1-k,3);shown=target*e;if(k>=1)intro=false}
-    else{target=lenAtY(scrollY+innerHeight*.62);const d=target-shown;shown+=Math.abs(d)<.5?d:d*.12+Math.sign(d)*Math.min(Math.abs(d),2)}
+    else{target=lenAtY(zielY());const d=target-shown;shown+=Math.abs(d)<.5?d:d*.12+Math.sign(d)*Math.min(Math.abs(d),2)}
     zeichnen(shown);requestAnimationFrame(loop);
   }
   (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(start,60));
@@ -689,7 +690,7 @@ if(!ruhig){
   // falls sich die Höhe ändert (Formular, Bilder): neu vermessen
   new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(bauen,200)}).observe(document.body);
   // Testhilfe für Screenshots: ?sofort springt ohne Nachlauf
-  if(location.search.includes('sofort'))window.__sofort=()=>{target=lenAtY(scrollY+innerHeight*.62);shown=target;intro=false;zeichnen(shown)};
+  if(location.search.includes('sofort'))window.__sofort=()=>{target=lenAtY(zielY());shown=target;intro=false;zeichnen(shown)};
 }
 })();
 </script>

@@ -1,0 +1,136 @@
+{
+  "url": "http://localhost:8765/",
+  "analysiertAm": "2026-12-21",
+  "seitenGefunden": 5,
+  "seiten": [
+    {
+      "url": "http://localhost:8765/",
+      "title": "Gyros in Rostock: To Steki – griechischer Imbiss in der KTV",
+      "words": 760,
+      "sections": 7,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 7460
+    },
+    {
+      "url": "http://localhost:8765",
+      "title": "Gyros in Rostock: To Steki – griechischer Imbiss in der KTV",
+      "words": 760,
+      "sections": 7,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 7460
+    },
+    {
+      "url": "http://localhost:8765/impressum.html",
+      "title": "Impressum – To Steki, griechischer Imbiss Rostock",
+      "words": 112,
+      "sections": 1,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 1205
+    },
+    {
+      "url": "http://localhost:8765/datenschutz.html",
+      "title": "Datenschutz – To Steki, griechischer Imbiss Rostock",
+      "words": 180,
+      "sections": 1,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 1332
+    },
+    {
+      "url": "http://localhost:8765/index.html",
+      "title": "Gyros in Rostock: To Steki – griechischer Imbiss in der KTV",
+      "words": 760,
+      "sections": 7,
+      "images": 0,
+      "forms": 0,
+      "hoehePx": 7460
+    }
+  ],
+  "gesamt": {
+    "woerter": 2572,
+    "bilder": 0,
+    "formulare": 0,
+    "abschnitteStartseite": 7,
+    "startseiteHoehePx": 7460
+  },
+  "features": {
+    "threejs": false,
+    "gsap": true,
+    "lenisOderSmoothScroll": false,
+    "scrollAnimationen": true,
+    "stickyScroll": true,
+    "slider": false,
+    "karte": true,
+    "oeffnungszeitenLive": false,
+    "telLinks": 16,
+    "mailLinks": 2,
+    "shop": false,
+    "buchung": false,
+    "speisekarte": true,
+    "karriere": false,
+    "bewertungen": true,
+    "cookieBanner": false,
+    "mehrsprachig": false,
+    "impressum": true,
+    "datenschutz": true,
+    "eigeneSchriften": true,
+    "googleFontsExtern": false
+  },
+  "design": {
+    "farbenHaeufig": [
+      "#1b1310",
+      "#f3eee4",
+      "#120d0b",
+      "#d91e2b",
+      "#fff8ec",
+      "#d8cfc2",
+      "#ffffff",
+      "#f1e6d2",
+      "#c9f24e",
+      "#1e1714",
+      "#c41f19"
+    ],
+    "vorschlag": {
+      "akzentfarbe": "#d91e2b",
+      "zweitfarbe": "#c9f24e",
+      "dunkel": "#1b1310",
+      "hell": "#f3eee4"
+    },
+    "schriftUeberschrift": "Bungee, Impact, \"Arial Black\", sans-serif",
+    "schriftText": "Archivo, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "logo": null,
+    "fontFaceCss": "@font-face { font-family: Bungee; src: url(\"http://localhost:8765/fonts/bungee-latin-400-normal.woff2\") format(\"woff2\"); font-display: swap; unicode-range: U+0-FF, U+2013, U+2014, U+20AC, U+2605; }\n@font-face { font-family: Bungee; src: url(\"http://localhost:8765/fonts/bungee-latin-ext-400-normal.woff2\") format(\"woff2\"); font-display: swap; unicode-range: U+100-24F, U+1E00-1EFF; }\n@font-face { font-family: \"Bungee Hairline\"; src: url(\"http://localhost:8765/fonts/bungee-hairline-latin-400-normal.woff2\") format(\"woff2\"); font-display: swap; }\n@font-face { font-family: Archivo; src: url(\"http://localhost:8765/fonts/archivo-latin-wdth-normal.woff2\") format(\"woff2\"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; unicode-range: U+0-FF, U+2013, U+2014, U+20AC, U+2605, U+2022, U+201E, U+201C; }\n@font-face { font-family: Archivo; src: url(\"http://localhost:8765/fonts/archivo-latin-ext-wdth-normal.woff2\") format(\"woff2\"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; unicode-range: U+100-24F, U+1E00-1EFF; }\n@font-face { font-family: Marker; src: url(\"http://localhost:8765/fonts/permanent-marker-latin-400-normal.woff2\") format(\"woff2\"); font-display: swap; }\n@font-face { font-family: Comfortaa; src: url(\"http://localhost:8765/fonts/comfortaa-greek-700-normal.woff2\") format(\"woff2\"); font-weight: 700; font-display: swap; }",
+    "googleFonts": []
+  },
+  "handy": {
+    "scrollWidth": 390,
+    "viewport": 390,
+    "hoehe": 7366,
+    "ueberbreite": false
+  },
+  "startseite": {
+    "title": "Gyros in Rostock: To Steki – griechischer Imbiss in der KTV",
+    "headings": [
+      "Das griechische Imbisslokal im Herzen der KTV von Rostock.",
+      "Treffpunkt KTV. Seit 2019.",
+      "Die Karte.\nFrisch gesteckt.",
+      "Am meisten gelobt: das Gyros.",
+      "Anrufen. Abholen. Reinbeißen.",
+      "Vorbeikommen.\nBarnstorfer Weg 3, Rostock-KTV",
+      "To Steki",
+      "Öffnungszeiten",
+      "Rechtliches"
+    ],
+    "text": "Direkt zur Speisekarte TO STEKI Το Στέκι GERADE ZU TO STEKI Το Στέκι GYROS · PITA · TELLER · KTV Gerade zu Di ab 11:00 CITY WINNER 2026 GRIECHISCHER IMBISS · ROSTOCK Das griechische Imbisslokal im Herzen der KTV von Rostock. Gyros Pita, Gyros Teller, Salate und Vegetarisches. Seit Februar 2019 im Barnstorfer Weg 3 – und City Winner Rostock bei den Uber Eats Awards 2026. Jetzt anrufen: 0381 510 88 900 Karte ansehen UBER EATS AWARDS 2026 ★ CITY WINNER ROSTOCK ★ LANDESSIEGER MV ★ FINALE 2024 ★ 4,8 BEI UBER EATS · ÜBER 480 BEWERTUNGEN ★ UBER EATS AWARDS 2026 ★ CITY WINNER ROSTOCK ★ LANDESSIEGER MV ★ FINALE 2024 ★ 4,8 BEI UBER EATS · ÜBER 480 BEWERTUNGEN ★ στέκι [stéki], griechisch – Treffpunkt, Stammlokal. Treffpunkt KTV. Seit 2019. Der Name ist Programm: Hier holt man sich mittags die Pita, abends den Teller oder bleibt einfach sitzen. Barnstorfer Weg 3, mitten in der Kröpeliner-Tor-Vorstadt. PRÜFEN City Winner 2026 Uber Eats Awards: City Winner Rostock und Landessieger MV Quelle: Nordkurier, Juli 2026 Finale 2024 Schon 2024 im Finale der Uber Eats Awards Quelle: Nordkurier Seit 02/2019 im Barnstorfer Weg 3, mitten in der KTV Terrasse Mittagstisch, zum Mitnehmen, Kartenzahlung laut Verzeichnissen PRÜFEN SPEISEKARTE Die Karte. Frisch gesteckt. Gyros Pita, Gyros Teller, Salate und Vegetarisches – unsere Speisekarte in Rostock. Einfach weiterscrollen – die Buchstaben stecken sich von selbst an die Tafel. Preise wie bei Uber Eats, Stand 2026. Ladenpreise folgen! PRÜFEN TO STEKI · GYROS & CO T O S T E K I · G Y R O S & C O GYROS PITA Gyros im Brot mit frischem Salat und würziger Sauce 9,90 € GYROSPITA 9,90 Anrufen & abholen SUZUKAKI PITA Hacksteak im Brot mit Salat und Soße 9,30 € SUZUKAKIPITA 9,30 Anrufen & abholen GYROS TELLER 1 Gyros, Tzatziki, Krautsalat 15,00 € GYROSTELLER1 15,00 Anrufen & abholen GYROS TELLER 2 Gyros, Tzatziki, Krautsalat, Pommes frites 18,10 € GYROSTELLER2 18,10 Anrufen & abholen GYROS METAXASOSSE Gyros mit Metaxasoße, Preis laut Wolt 16,20 € GYROSMETAXASOSSE 16,20 Anrufen & abholen HACKFLEISCHBÄLLCHEN mit Metaxasauce und Pommes 16,20 € HACKFLEISCHBÄLLCHEN 16,20 Anrufen & abholen SALAT CHORIATIKI griechischer Bauernsalat 10,60 € SALATCHORIATIKI 10,60 Anrufen & abholen FETA FOURNOU gebackener griechischer Schafskäse 10,60 € FETAFOURNOU 10,60 Anrufen & abholen GEFÜLLTE WEINBLÄTTER mit Reis und Tzatziki 7,80 € GEF.WEINBLÄTTER 7,80 Anrufen & abholen ALLE PREISE IN EURO A L L E P R E I S E I N E U R O Buchstabenkiste Zum Abholen anrufen Ganze Karte bei Uber Eats Auszug aus der Karte. Preise laut Uber Eats (Gyros Metaxasoße laut Wolt), Stand 2026. Im Laden können die Preise abweichen. Außerdem vegetarisch: Pita Veggie, Gigantes, Pita Knoblauch FEHLT: PREISE DIE KLASSIKER Am meisten gelobt: das Gyros. Das sagen die Bewertungsportale, und zwar ziemlich einstimmig. Deshalb leuchtet es hier über dem Tresen ganz vorn. 1 Gyros Pita FOTO VOM KUNDEN FOLGT Gyros Pita 9,90 € 2 Gyros Teller 1 FOTO VOM KUNDEN FOLGT Gyros Teller 1 15,00 € 3 Salat Choriatiki FOTO VOM KUNDEN FOLGT Salat Choriatiki 10,60 € 4 Feta Fournou FOTO VOM KUNDEN FOLGT Feta Fournou 10,60 € 4,8 / 5 bei Uber Eats, über 480 Bewertungen Stand 2026 laut Plattform VOR LIVEGANG PRÜFEN 4,7 / 5 bei Restaurant Guru, 446 Bewertungen Stand laut Portal PRÜFEN Google FEHLT: GOOGLE-DURCHSCHNITT UND ANZAHL, FREIGABE VOM KUNDEN Durchschnittswerte der Portale. Die Preise in den Kästen sind Plattformpreise, Stand 2026. ABHOLUNG · NUMMER 0 0 0 IHRE BESTELLUNG IST FERTIG BESTELLEN Anrufen. Abholen. Reinbeißen. Gyros zum Mitnehmen im Barnstorfer Weg 3 – oder liefern lassen über Uber Eats und Wolt. Rufen Sie an, sagen Sie, was es sein darf, und holen Sie es im Barnstorfer Weg 3 ab. Lieber liefern lassen? Dann geht's über Uber Eats oder Wolt. PRÜFEN Jetzt anrufen Bei Uber Eats bestellen Bei Wolt bestellen Auf den Lieferplattformen gelten deren Preise und Lieferzeiten. LINKS VOR LIVEGANG TESTEN ZU ZU Gerade zu · Di ab 11:00 SO FINDEN SIE UNS Vorbeikommen. Barnstorfer Weg 3, Rostock-K",
+    "iframes": [],
+    "scripts": [
+      "http://localhost:8765/js/gsap.min.js",
+      "http://localhost:8765/js/ScrollTrigger.min.js",
+      "http://localhost:8765/js/main.js"
+    ]
+  },
+  "fehlerseiten": []
+}

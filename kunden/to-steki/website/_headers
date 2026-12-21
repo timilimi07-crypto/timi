@@ -1,0 +1,17 @@
+# Netlify-Header
+# DEMO: Seite nicht in Google aufnehmen (unbestätigte Preise und Zeiten).
+# BEIM LIVEGANG DIESEN BLOCK ENTFERNEN (und das noindex-Meta in allen HTML-Dateien).
+/*
+  X-Robots-Tag: noindex, nofollow
+
+# Ab hier bleibt alles auch nach dem Livegang:
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/screenshots/*
+  X-Robots-Tag: noindex

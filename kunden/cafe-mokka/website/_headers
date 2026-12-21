@@ -1,0 +1,12 @@
+# Schriften-Preload steht hier (Link-Header) statt im HTML: so bleibt die Konsole beim Öffnen per Doppelklick (file://) sauber.
+# DEMO: Seite soll nicht in Suchmaschinen landen. Vor dem Livegang den X-Robots-Tag entfernen!
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Link: </fonts/fraunces-normal-sub.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/fraunces-italic-sub.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/bricolage-sub.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/nanum-pen-sub.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; form-action 'self' mailto:; base-uri 'self'; frame-ancestors 'none'
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

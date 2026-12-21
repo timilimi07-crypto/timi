@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Livegang (cafe-mokka-hro.de): Sitemap-Zeile aktivieren
+# Sitemap: https://cafe-mokka-hro.de/sitemap.xml

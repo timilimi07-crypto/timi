@@ -1,0 +1,145 @@
+{
+  "url": "http://localhost:36739/",
+  "analysiertAm": "2026-12-21",
+  "seitenGefunden": 6,
+  "seiten": [
+    {
+      "url": "http://localhost:36739/",
+      "title": "Café Mokka Rostock – pflanzlicher Mittagstisch Südstadt",
+      "words": 769,
+      "sections": 7,
+      "images": 15,
+      "forms": 1,
+      "hoehePx": 8904
+    },
+    {
+      "url": "http://localhost:36739",
+      "title": "Café Mokka Rostock – pflanzlicher Mittagstisch Südstadt",
+      "words": 769,
+      "sections": 7,
+      "images": 15,
+      "forms": 1,
+      "hoehePx": 8904
+    },
+    {
+      "url": "http://localhost:36739/catering",
+      "title": "Catering Rostock pflanzlich – Café Mokka, Südstadt",
+      "words": 459,
+      "sections": 4,
+      "images": 10,
+      "forms": 1,
+      "hoehePx": 5308
+    },
+    {
+      "url": "http://localhost:36739/events",
+      "title": "Feiern im Café Mokka – Events in der Südstadt Rostock",
+      "words": 431,
+      "sections": 4,
+      "images": 10,
+      "forms": 1,
+      "hoehePx": 4798
+    },
+    {
+      "url": "http://localhost:36739/datenschutz",
+      "title": "Datenschutz – Café Mokka Rostock",
+      "words": 586,
+      "sections": 1,
+      "images": 10,
+      "forms": 0,
+      "hoehePx": 3344
+    },
+    {
+      "url": "http://localhost:36739/impressum",
+      "title": "Impressum – Café Mokka Rostock",
+      "words": 264,
+      "sections": 1,
+      "images": 10,
+      "forms": 0,
+      "hoehePx": 2565
+    }
+  ],
+  "gesamt": {
+    "woerter": 3278,
+    "bilder": 70,
+    "formulare": 4,
+    "abschnitteStartseite": 7,
+    "startseiteHoehePx": 8904
+  },
+  "features": {
+    "threejs": false,
+    "gsap": false,
+    "lenisOderSmoothScroll": false,
+    "scrollAnimationen": true,
+    "stickyScroll": true,
+    "slider": false,
+    "karte": true,
+    "oeffnungszeitenLive": true,
+    "telLinks": 8,
+    "mailLinks": 3,
+    "shop": false,
+    "buchung": true,
+    "speisekarte": false,
+    "karriere": false,
+    "bewertungen": false,
+    "cookieBanner": false,
+    "mehrsprachig": false,
+    "impressum": true,
+    "datenschutz": true,
+    "eigeneSchriften": true,
+    "googleFontsExtern": false
+  },
+  "design": {
+    "farbenHaeufig": [
+      "#33241b",
+      "#fffcf6",
+      "#f6efe2",
+      "#6b5646"
+    ],
+    "vorschlag": {
+      "akzentfarbe": "#33241b",
+      "zweitfarbe": null,
+      "dunkel": "#33241b",
+      "hell": "#fffcf6"
+    },
+    "schriftUeberschrift": "Fraunces",
+    "schriftText": "Bricolage, system-ui, sans-serif",
+    "logo": null,
+    "fontFaceCss": "@font-face { font-family: Fraunces; src: url(\"http://localhost:36739/fonts/fraunces-latin-full-normal.woff2\") format(\"woff2\"); font-weight: 100 900; font-style: normal; font-display: swap; }\n@font-face { font-family: Fraunces; src: url(\"http://localhost:36739/fonts/fraunces-latin-full-italic.woff2\") format(\"woff2\"); font-weight: 100 900; font-style: italic; font-display: swap; }\n@font-face { font-family: Pen; src: url(\"http://localhost:36739/fonts/nanum-pen-script-latin-400-normal.woff2\") format(\"woff2\"); font-display: swap; }\n@font-face { font-family: Bricolage; src: url(\"http://localhost:36739/fonts/bricolage-grotesque-latin-standard-normal.woff2\") format(\"woff2\"); font-weight: 200 800; font-display: swap; }",
+    "googleFonts": []
+  },
+  "handy": {
+    "scrollWidth": 390,
+    "viewport": 390,
+    "hoehe": 11131,
+    "ueberbreite": false
+  },
+  "startseite": {
+    "title": "Café Mokka Rostock – pflanzlicher Mittagstisch Südstadt",
+    "headings": [
+      "Mittagstisch im Beginenhof · Südstadt Rostock\nPflanzlich\ngekocht.",
+      "Gemüse mit Herkunft.",
+      "Diese Woche im Topf.",
+      "Wochenkarte\nKW 52",
+      "Zeit für Mokka.",
+      "Kaffee & Mokka",
+      "Hausgemachter Kuchen",
+      "Frische Crêpes",
+      "Waffeln",
+      "Kommen Sie zum",
+      "Feiern Sie bei uns – oder wir kommen zu Ihnen.",
+      "Events im Café",
+      "Catering außer Haus",
+      "Ihr Anfragezettel",
+      "Im Beginenhof.",
+      "Adresse",
+      "Kontakt",
+      "Geöffnet"
+    ],
+    "text": "Zum Inhalt springen Entwurf zur Ansicht – nicht veröffentlicht, Formular sendet nichts. Gelb markiert = Textvorschlag, braucht Ihre Freigabe [FEHLT] / [PRÜFEN] = Angabe fehlt oder ist unsicher Café Mokka Bistro · Events · Catering Wochenkarte Café Catering Events Besuch Geschlossen · morgen ab 11:30 Anrufen Mittagstisch im Beginenhof · Südstadt Rostock Pflanzlich gekocht. ÜBERSCHRIFT = TEXTVORSCHLAG Seit Mai 2026 kocht Café Mokka im Beginenhof in der Rostocker Südstadt pflanzlich: jede Woche ein neues warmes Mittagsgericht, dazu Kaffee, hausgemachter Kuchen, Crêpes und Waffeln. Kleine Events feiern Sie bei uns, mit dem Catering kommen wir zu Ihnen. Wochenkarte ansehen Event oder Catering anfragen frische Kräuter ↘ vom Feld nebenan Gemüse mit Herkunft. Gemüse und Kräuter für unsere Küche kommen von einer Bäuerin aus der Umgebung. Gekocht wird hier im Café, von Hand. [PRÜFEN] Und weil das Mittagessen jede Woche wechselt, lohnt sich der zweite Besuch. Pflanzlich, regional und so lecker, dass niemand etwas vermisst. Mittagstisch · Di bis Fr ab 11:30 [PRÜFEN: Nordkurier nennt Di–Sa] Diese Woche im Topf. Wochenkarte KW 52 warm [FEHLT: Gericht der Woche] [FEHLT: kurze Beschreibung, Allergene] [FEHLT: Preis] dazu Sandwiches, Salate oder Wraps je nach Woche [FEHLT: Preis] süß Kuchen, Crêpes & Waffeln hausgemacht [FEHLT: Preis] Alles pflanzlich zubereitet. Tisch reservieren: 0178 4080619 Für Sie, Frau Wunderlich: Diese Karte ändern Sie montags in zwei Minuten, nur drei Zeilen. Später geht das auch per Formular oder Google-Tabelle. Kaffee & Kuchen · Di bis Sa Zeit für Mokka. Nach dem Mittag noch sitzen bleiben? Gern. Es gibt duftenden Kaffee, Mokka, hausgemachten Kuchen und frische Crêpes und Waffeln. Kaffee & Mokka [FEHLT: Preis] Hausgemachter Kuchen wechselnd [PRÜFEN: wechselt die Auswahl?] [FEHLT: Preis] Frische Crêpes [FEHLT: Preis] Waffeln [FEHLT: Preis] [FEHLT: Foto vom Kuchentresen] unser Tresen ein Wohnzimmer fürs Viertel Kommen Sie zum Genießen Austauschen Arbeiten Feiern Ob Mittagspause, Laptop-Nachmittag oder Kaffee mit der Nachbarin: Im Mokka ist Platz für alles davon. 70 m² Gastraum 50 m² Sonnenterrasse „Seit der Eröffnung rennen mir die Leute die Bude ein.“ Julia Wunderlich, Inhaberin, im Nordkurier (2026) [PRÜFEN: genaues Artikeldatum; Inhaberin fragen, ob sie das Zitat auf ihrer Seite möchte] 50 m² Sonne Bistro · Events · Catering Feiern Sie bei uns – oder wir kommen zu Ihnen. Events im Café Kleine Veranstaltungen im Café sind auf Anfrage möglich. Sie erzählen uns, was Sie feiern, wir kümmern uns um das pflanzliche Essen. Beispiele: Geburtstag, Teamessen, Familienfeier Termine früh anfragen, die Nachfrage ist groß. Terrasse mitnutzen [PRÜFEN: für Events buchbar?] Platz für [FEHLT: max. Personen drinnen / mit Terrasse] · Kosten [FEHLT: Raummiete oder Pauschale?] Mehr zu Events Catering außer Haus Pflanzliches Catering mit Speisen nach Ihrer Wahl, zum Beispiel als Buffet oder mit Grillgemüse. Sie sagen, was Sie vorhaben, wir machen Ihnen ein Angebot. Beispiele: Firmenfeier, Familienfest, Seminar Abholung oder Lieferung [PRÜFEN] · Liefergebiet [FEHLT] Mindestmenge, Vorlaufzeit, Preise [FEHLT] Mehr zum Catering Ihr Anfragezettel Ein paar Angaben genügen. Wir melden uns, sobald der Mittagstisch durch ist, und Ihr Telefon bleibt ruhig. [PRÜFEN: Antwortweg/-zeit mit Inhaberin klären] Demo: In dieser Vorschau wird nichts verschickt. Wo soll es stattfinden? Pflicht Feier bei Ihnen im Café Catering – das Essen kommt zu mir Was ist der Anlass? Pflicht Geburtstag Familienfeier Firmenfeier / Teamessen Seminar / Tagung Sonstiges Auswahl der Anlässe ist ein Vorschlag Wie viele Gäste ungefähr? Pflicht – Gäste Eine Schätzung reicht, genau wird's später. An welchem Tag? Pflicht Noch unsicher? Tragen Sie Ihren Wunschtermin ein, den Rest klären wir. Was schwebt Ihnen vor? Ihr Name Pflicht Telefon oder E-Mail Pflicht Wie sollen wir Sie erreichen? Ich bin einverstanden, dass Café Mokka meine Angaben nutzt, um meine Anfrage zu bearbeiten. Mehr ",
+    "iframes": [],
+    "scripts": [
+      "http://localhost:36739/js/main.js"
+    ]
+  },
+  "fehlerseiten": []
+}

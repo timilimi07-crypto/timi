@@ -1,0 +1,144 @@
+{
+  "absender": {
+    "name": "Tim",
+    "untertitel": "Webdesign für Betriebe in der Region Rostock",
+    "email": "timmartens07@outlook.de"
+  },
+  "empfaenger": {
+    "firma": "Diyar Grill House",
+    "ansprechpartner": "z. Hd. Herrn Bahri Oktan",
+    "adresse": [
+      "Barnstorfer Weg 29",
+      "18057 Rostock"
+    ]
+  },
+  "angebotsnummer": "2026-002",
+  "datum": "12.01.2027",
+  "gueltigBis": "09.02.2027",
+  "design": "analyse/analyse.json",
+  "designAnpassung": {
+    "akzentfarbe": "#C8400E",
+    "zweitfarbe": "#FF5B1F",
+    "dunkel": "#16130F",
+    "bandfarbe": "#16130F",
+    "schriftUeberschrift": "Archivo, Impact, \"Arial Narrow\", sans-serif",
+    "schriftText": "Archivo, system-ui, \"Segoe UI\", sans-serif",
+    "fontFaceCss": "@font-face{font-family:\"Archivo\";src:url(\"../website/fonts/archivo-latin-standard-normal.woff2\") format(\"woff2\");font-weight:100 900;font-stretch:62% 125%}\n@font-face{font-family:\"Archivo\";src:url(\"../website/fonts/archivo-latin-ext-standard-normal.woff2\") format(\"woff2\");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-024F,U+1E00-1EFF}\n@font-face{font-family:\"Space Mono\";src:url(\"../website/fonts/space-mono-latin-400-normal.woff2\") format(\"woff2\");font-weight:400}\n@font-face{font-family:\"Space Mono\";src:url(\"../website/fonts/space-mono-latin-700-normal.woff2\") format(\"woff2\");font-weight:700}\n\nbody{color:#16130F}\nhtml body h1,html body h2,html body .paket h3,html body .preis,html body .band-rechts .gross{font-stretch:62%;font-weight:900;text-transform:uppercase;letter-spacing:.005em}\nhtml body h1{font-size:21pt;line-height:1.02;margin:18px 0 8px}\nhtml body h2{font-size:14.5pt;color:#2E3FD1;margin:9px 0 3px}\nhtml body .seite2 > h2:first-child{margin-top:0}\nhtml body .paket h3{font-size:15pt}\nhtml body .preis{font-size:24pt;color:#C8400E;margin-top:2px}\nhtml body .band{border-radius:0;border-bottom:5px solid #FF5B1F;box-shadow:4px 4px 0 #2E3FD1;padding:12px 18px}\nhtml body .band-rechts .gross{color:#F8F4EA;font-size:26pt}\nhtml body .band-rechts .klein,html body .kopfzeile,html body .meta td:first-child,html body .einmalig,html body ol.ablauf span,html body .vorschau-unter{font-family:\"Space Mono\",ui-monospace,monospace}\nhtml body .kopfzeile,html body .meta td:first-child,html body ol.ablauf span,html body table.opt td span{color:#4a4440}\nhtml body .adressblock{margin-top:18px}\nhtml body .paket{border:1.5px solid #16130F;border-radius:0}\nhtml body .paket.empfohlen{border:2px solid #16130F;background:#F8F4EA;box-shadow:4px 4px 0 #FF5B1F}\nhtml body .badge{background:#FFD93B;color:#16130F;border-radius:0;font-family:\"Space Mono\",monospace;font-weight:700;text-transform:uppercase;letter-spacing:.06em;rotate:-3deg;font-size:7pt}\nhtml body .demo{background:#F8F4EA;border-left:4px solid #FF5B1F}\nhtml body .vorschau{border:1.5px solid #16130F;border-radius:0;box-shadow:4px 4px 0 #2E3FD1;margin:10px 4px 4px 0}\nhtml body .vorschau img{height:74mm}\nhtml body ol.ablauf li::before{background:#FF5B1F;color:#16130F;border-radius:0;font-family:\"Space Mono\",monospace;font-weight:700}\nhtml body table.opt td{border-bottom:1px solid #d9d0bd;padding:3px 0}\nhtml body table.opt td span{font-size:8pt}\nhtml body .r{font-family:\"Space Mono\",monospace}\nhtml body .annahme{margin-top:14px}\nhtml body .schluss{margin-top:8px}\nhtml body .paket ul{line-height:1.33}\nhtml body table.opt td{padding:2px 0}\nhtml body .annahme{margin-top:10px}\nhtml body .annahme-titel{margin-top:4px}\nhtml body .paket{padding:10px 10px 6px}\nhtml body .einmalig{margin-bottom:4px}\n",
+    "logo": {
+      "typ": "bild",
+      "src": "logo-wortmarke.png"
+    }
+  },
+  "kleinunternehmer": true,
+  "betreff": "Angebot: Ihre eigene Website für das Diyar Grill House",
+  "anrede": "Moin Herr Oktan,",
+  "einleitung": [
+    "ich bin Tim und baue Websites für Betriebe in der Region Rostock. Ihre Gäste mögen Sie – 4,6 Sterne bei über 400 Google-Stimmen (laut Wanderlog). Eine eigene Website haben Sie aber nicht, und viele Portale führen Sie noch als „Diyar Bistro“, mit drei verschiedenen Öffnungszeiten.",
+    "Deshalb habe ich Ihnen unverbindlich eine Vorschau im Look einer KTV-Plakatwand gebaut (Link in meiner E-Mail). Schriftzug und Farben sind ein Vorschlag, gelb markierte Angaben klären wir gemeinsam."
+  ],
+  "vorschauBild": "analyse/desktop.png",
+  "nutzenTitel": "Was Ihnen die eigene Website bringt",
+  "nutzen": [
+    "Eine Adresse, auf der alles stimmt: neuer Name, echte Öffnungszeiten, aktuelle Karte – statt alter „Diyar Bistro“-Einträge auf Portalen.",
+    "Direkter Draht zu Ihnen: „Jetzt anrufen“ und „Route planen“ sind auf dem Handy immer im Daumenbereich – Uber Eats ist nur noch einer von drei Knöpfen.",
+    "Der Umbau wird sichtbar: Holzkohlegrill, Lammspieße und Grillplatte für 2 – nicht nur „Döner-Bistro“.",
+    "Gefunden werden bei „Döner KTV Rostock“: In der KTV hat fast kein Döner eine eigene Seite, die Karte steht als Text drin, den Google lesen kann."
+  ],
+  "pakete": [
+    {
+      "name": "Start",
+      "preis": 590,
+      "beschreibung": "Das Wichtigste, in ca. 1 Woche online.",
+      "leistungen": [
+        "Eine Seite im Diyar-Look",
+        "Speisekarte mit Preisen",
+        "Öffnungszeiten",
+        "„Jetzt anrufen“ und „Route planen“",
+        "Link zu Uber Eats",
+        "Für Handy optimiert",
+        "Impressum/Datenschutz eingebaut",
+        "Online unter eigener Domain"
+      ]
+    },
+    {
+      "name": "Komplett",
+      "preis": 1190,
+      "empfohlen": true,
+      "beschreibung": "Genau die Vorschau-Seite, fertig.",
+      "leistungen": [
+        "Alles aus Start, plus:",
+        "Plakatwand: Plakate reißen beim Scrollen ab",
+        "Live-Anzeige „Jetzt offen“",
+        "Handy-Leiste: Anrufen, Route, Liefern",
+        "Presse-Plakat (nur mit Ihrer Freigabe)",
+        "Bewertungs-Siegel mit Quelle",
+        "„früher Diyar Bistro“ für Google"
+      ]
+    },
+    {
+      "name": "Premium",
+      "preis": 1790,
+      "beschreibung": "Komplett plus Fotos, Google, Betreuung.",
+      "leistungen": [
+        "Alles aus Komplett, plus:",
+        "Fotos vor Ort: Grill, Döner, Laden",
+        "Google-Profil eingerichtet und verknüpft",
+        "Portale auf „Diyar Grill House“ umgestellt",
+        "QR-Aufkleber für die Theke",
+        "3 Monate Betreuung inklusive"
+      ]
+    }
+  ],
+  "optionen": [
+    {
+      "name": "Fotos vor Ort",
+      "preis": 250,
+      "beschreibung": "Im Laden: Holzkohlegrill, Döner, Laden außen – bearbeitet, auch für Google."
+    },
+    {
+      "name": "Google-Unternehmensprofil",
+      "preis": 129,
+      "beschreibung": "Name, Kategorie, Zeiten, Website-Link und Fotos einrichten bzw. auffrischen."
+    },
+    {
+      "name": "Verzeichnisse auf den neuen Namen",
+      "preis": 149,
+      "beschreibung": "Tripadvisor, speisekarte.de, Das Örtliche, meinestadt u. a. auf „Diyar Grill House“ ändern lassen."
+    },
+    {
+      "name": "QR-Aufkleber für die Theke",
+      "preis": 59,
+      "beschreibung": "Zwei Motive im Plakat-Look (Speisekarte, Google-Bewertung), druckfertig; Druck extra."
+    },
+    {
+      "name": "Betreuung",
+      "preis": "49 € / Monat",
+      "beschreibung": "Karte, Preise, Zeiten ändern, Updates, Hosting; monatlich kündbar. Domain ca. 1–2 €/Monat."
+    }
+  ],
+  "ablauf": [
+    {
+      "schritt": "Auftrag, Karte & Zeiten",
+      "dauer": "Woche 1"
+    },
+    {
+      "schritt": "Echte Inhalte einbauen",
+      "dauer": "Woche 2"
+    },
+    {
+      "schritt": "Ihre Korrekturen",
+      "dauer": "2 Runden inklusive"
+    },
+    {
+      "schritt": "Online unter eigener Domain",
+      "dauer": "Woche 3"
+    }
+  ],
+  "konditionen": [
+    "50 % Anzahlung bei Auftrag, 50 % bei Veröffentlichung. Zwei Korrekturrunden inklusive, weitere nach Aufwand (40 €/Std.).",
+    "Speisekarte mit Ladenpreisen, Angaben für Impressum/Datenschutz und Fotos liefern Sie (Fotos im Premium-Paket inklusive).",
+    "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
+  ],
+  "schluss": "Fragen? Schreiben Sie mir gern – ich komme auch auf einen Döner vorbei.",
+  "gruss": "Viele Grüße\nTim"
+}

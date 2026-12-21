@@ -42,3 +42,13 @@
 - Einverständnis, den alten Namen „Diyar Bistro“ in Verzeichnissen (Tripadvisor, speisekarte.de, meinestadt, Das Örtliche) auf „Diyar Grill House“ ändern zu lassen
 - Ist der Eintrag „King Kebab, Kröpeliner Str. 54“ (meinestadt) noch Ihrer? Sonst Löschung beantragen
 - Beschreiben Sie Ihre Küche selbst als „türkisch“? (für Google-Kategorie und Website)
+
+## Von Webentwicklung (2026-12-21)
+- Wunsch-Adresse/Domain – bis dahin fehlt die Link-Vorschau beim Teilen (Platzhalter DOMAIN in der Demo)
+- Liefert Uber Eats aktuell? (Button „Liefern lassen“ und Bestell-Hinweis für Google hängen daran)
+
+## Von Vertrieb (2026-12-21)
+- Kontaktweg für das Angebot: E-Mail-Adresse oder Handynummer (WhatsApp) des Inhabers. Bekannt ist nur das Festnetz 0381 4582854.
+- Gute Zeit für einen 15-Minuten-Termin (Preise/Zeiten) und für Fotos im Laden, wenn wenig los ist.
+- Entscheidet Herr Oktan allein, oder soll jemand aus der Familie die Seite mit ansehen bzw. später pflegen?
+- An Feiertagen (Heiligabend, Weihnachten, Silvester, Neujahr, Ostern …) geöffnet? Wenn ja, wann? (Website zeigt bis dahin „Feiertag – bitte anrufen“)

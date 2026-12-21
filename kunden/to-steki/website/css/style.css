@@ -1,0 +1,512 @@
+/* =========================================================
+   To Steki – Demo-Website (Design RETRO: Rolltor · Neon · Stecktafel)
+   Schriften lokal (DSGVO), keine externen Requests.
+   Farben/Wortmarke sind ein VORSCHLAG (kein Kundenlogo geliefert).
+   ========================================================= */
+
+/* ---------- Schriften ---------- */
+@font-face{font-family:"Bungee";src:url(../fonts/bungee-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2013,U+2014,U+20AC,U+2605}
+@font-face{font-family:"Bungee";src:url(../fonts/bungee-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:"Bungee Hairline";src:url(../fonts/bungee-hairline-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Archivo";src:url(../fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+2013,U+2014,U+20AC,U+2605,U+2022,U+201E,U+201C}
+@font-face{font-family:"Archivo";src:url(../fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:"Marker";src:url(../fonts/permanent-marker-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Comfortaa";src:url(../fonts/comfortaa-greek-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+
+/* ---------- Tokens ---------- */
+:root{
+  --nacht:#120D0B; --asphalt:#1E1714; --filz:#1A1817; --rille:#0C0B0B;
+  --buchstabe:#F3EEE4; --papier:#F1E6D2; --papier-2:#E7D8BE;
+  --neon:#FF2E3B; --neon-glow:rgba(255,46,59,.55);
+  --neon-btn:#D91E2B;                 /* Button-Fläche: weiße Schrift erreicht 5:1 */
+  --oliv:#C9F24E; --oliv-glow:rgba(201,242,78,.5);
+  --pita:#F2B13A;
+  --ketchup:#C41F19;                  /* Abholen-Fläche: helle Schrift 5,6:1 */
+  --ketchup-tinte:#B81D17;            /* Rot als Schrift auf Papier 5,3:1 */
+  --ink:#1B1310; --text-hell:#d8cfc2; --text-mittel:#b5a998;
+  --f-schild:"Bungee",Impact,"Arial Black",sans-serif;
+  --f-neon:"Bungee Hairline","Bungee",sans-serif;
+  --f-text:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-hand:"Marker","Comic Sans MS",cursive;
+  --f-gr:"Comfortaa",system-ui,sans-serif;
+  --ease-klack:cubic-bezier(.2,1.4,.4,1);
+  --ease-raus:cubic-bezier(.16,1,.3,1);
+  --r:14px;
+  --thumb-h:0px;
+}
+@media (max-width:899px){:root{--thumb-h:calc(74px + env(safe-area-inset-bottom))}}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px;scroll-padding-bottom:var(--thumb-h);background:var(--nacht)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{background:var(--nacht);color:var(--buchstabe);font-family:var(--f-text);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--neon);color:#fff}
+:focus-visible{outline:3px solid var(--oliv);outline-offset:3px;border-radius:6px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+@media (min-width:900px){.wrap{width:min(1200px,100% - 80px)}}
+
+/* Platzhalter-Marker (Demo: sichtbar, vor Livegang entfernen) */
+.ph{display:inline-block;font-family:var(--f-text);font-weight:800;font-size:.68rem;line-height:1.3;letter-spacing:.06em;text-transform:uppercase;background:var(--pita);color:var(--ink);padding:.15em .5em;border-radius:4px;vertical-align:.12em;white-space:normal;text-shadow:none}
+
+/* Skip-Link */
+.skip{position:fixed;left:12px;top:-80px;z-index:200;background:var(--oliv);color:var(--ink);font-weight:800;padding:12px 16px;border-radius:10px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- Kicker ---------- */
+.kicker{font-family:var(--f-text);font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:.7em;margin-bottom:14px}
+.kicker::before{content:"";width:26px;height:2px;background:currentColor;flex:none}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.8em 1.35em;border-radius:999px;font-family:var(--f-schild);font-size:.95rem;line-height:1.1;letter-spacing:.02em;text-decoration:none;text-align:center;border:2px solid currentColor;transition:transform .35s var(--ease-klack),background-color .2s,color .2s,box-shadow .3s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.96)}
+.btn--neon{background:var(--neon-btn);border-color:var(--neon-btn);color:#fff;box-shadow:0 0 26px var(--neon-glow)}
+.btn--ghost{color:var(--buchstabe)}
+.btn--dark{background:var(--ink);border-color:var(--ink);color:var(--papier)}
+.btn--line{color:var(--ink)}
+.btn--hell{color:#FFF8EC}
+.btn--tinte{background:var(--ink);border-color:var(--ink);color:#FFF8EC}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{transform:translateY(-3px) rotate(-1.5deg)}
+  .btn--neon:hover{box-shadow:0 0 0 4px rgba(255,46,59,.18),0 0 38px var(--neon-glow)}
+  .btn--ghost:hover{background:rgba(243,238,228,.08)}
+  .btn--line:hover{background:rgba(27,19,16,.06)}
+}
+.btn .kurz{display:none}
+@media (max-width:420px){.btn .lang{display:none}.btn .kurz{display:inline}}
+
+/* =========================================================
+   Kopfleiste
+   ========================================================= */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:8px;padding:10px 12px;pointer-events:none}
+@media (min-width:600px){.top{padding:12px 16px}}
+.top > *{pointer-events:auto}
+.pille{min-height:44px;background:rgba(18,13,11,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(243,238,228,.2);border-radius:999px;display:flex;align-items:center;text-decoration:none;color:var(--buchstabe)}
+.mark{padding:0 .9em;font-family:var(--f-schild);font-size:1rem;gap:.4em;text-shadow:0 1px 0 #000;margin-right:auto;white-space:nowrap}
+.mark small{font-family:var(--f-gr);font-weight:700;font-size:.78rem;color:var(--oliv)}
+.live{padding:0 .9em;gap:.5em;font-weight:800;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#6b5f58;flex:none}
+.is-open .dot{background:var(--oliv);box-shadow:0 0 10px var(--oliv)}
+.is-closing .dot{background:var(--pita);box-shadow:0 0 10px var(--pita)}
+.is-closed .dot{background:var(--neon);box-shadow:0 0 10px var(--neon)}
+.pause{width:44px;justify-content:center;flex:none}
+.pause svg{width:16px;height:16px}
+.pause .ic-play{display:none}
+.pause[aria-pressed="true"] .ic-pause{display:none}
+.pause[aria-pressed="true"] .ic-play{display:block}
+.pause[aria-pressed="true"]{border-color:var(--pita);color:var(--pita)}
+html:not(.js) .pause{display:none}
+@media (max-width:379px){.top{gap:6px;padding-inline:8px}.mark{font-size:.88rem;padding:0 .7em}.live{padding:0 .7em;font-size:.66rem;letter-spacing:.05em}}
+@media (max-width:359px){.mark small{display:none}}
+
+/* ---------- Daumen-Leiste (Handy) ---------- */
+.thumb{position:fixed;z-index:60;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:6px;background:rgba(18,13,11,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(243,238,228,.16);border-radius:20px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.thumb a{min-height:50px;display:flex;align-items:center;justify-content:center;gap:.45em;border-radius:14px;text-decoration:none;font-family:var(--f-schild);font-size:.82rem;-webkit-tap-highlight-color:transparent}
+.thumb a:active{background:rgba(243,238,228,.08)}
+.thumb a:last-child{background:var(--neon-btn);color:#fff}
+.thumb svg{width:18px;height:18px;flex:none}
+@media (min-width:900px){.thumb{display:none}}
+/* Querformat (niedrig): kompakte Leiste rechts unten, verdeckt weniger */
+@media (max-width:899px) and (max-height:500px){
+  :root{--thumb-h:calc(64px + env(safe-area-inset-bottom))}
+  .thumb{left:auto;right:calc(10px + env(safe-area-inset-right));grid-template-columns:auto auto auto;padding:5px}
+  .thumb a{min-height:44px;padding:0 14px;font-size:.78rem}
+}
+
+/* =========================================================
+   1 HERO – Rolltor hoch, Leuchtreklame an
+   ========================================================= */
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:84px 16px 40px;overflow:hidden;
+  background:radial-gradient(120% 60% at 50% 0%,#2a1a14 0%,transparent 60%),linear-gradient(#120D0B,#1b1310 60%,#120D0B)}
+@media (max-width:899px){.hero{padding-bottom:calc(var(--thumb-h) + 18px)}}
+@media (min-width:900px){.hero{padding:88px 40px 48px}}
+/* Bürgersteig-Licht unter der Fassade */
+.hero::after{content:"";position:absolute;left:50%;top:58%;width:120%;height:60%;transform:translateX(-50%);background:radial-gradient(50% 40% at 50% 0%,rgba(255,46,59,.16),transparent 70%);opacity:0;transition:opacity 1.4s ease .3s;pointer-events:none}
+.hero.leuchtet::after{opacity:1}
+html:not(.js) .hero::after{opacity:1}
+
+.fassade{position:relative;width:min(1100px,100%);margin:0 auto;aspect-ratio:4/3.3;max-height:60svh;border-radius:10px;
+  background:radial-gradient(70% 70% at 50% 45%,#1d1310,#0d0907 70%);
+  box-shadow:inset 0 0 0 10px #2b211c,inset 0 0 0 12px #0a0706,0 30px 80px rgba(0,0,0,.6)}
+@media (min-width:700px){.fassade{aspect-ratio:16/8.2}}
+@media (min-width:900px){.fassade{max-height:54svh}}
+@media (max-height:500px){.fassade{max-height:70svh}}
+.markise{position:absolute;left:-8px;right:-8px;top:-22px;height:34px;border-radius:6px 6px 14px 14px;z-index:4;
+  background:linear-gradient(rgba(255,255,255,.12),transparent 40%,rgba(0,0,0,.15)),repeating-linear-gradient(90deg,var(--ketchup) 0 34px,var(--papier) 34px 68px);
+  filter:drop-shadow(0 10px 10px rgba(0,0,0,.45));
+  -webkit-mask:radial-gradient(18px 10px at 17px 100%,transparent 98%,#000) 0 0/34px 100%;
+          mask:radial-gradient(18px 10px at 17px 100%,transparent 98%,#000) 0 0/34px 100%}
+.schild{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15em;text-align:center;padding:24px;will-change:transform}
+.neon{font-family:var(--f-neon);font-weight:400;font-size:clamp(3.4rem,15.5vw,13rem);line-height:.9;color:#ffe9ea;letter-spacing:.02em;
+  text-shadow:0 0 2px #fff,0 0 8px var(--neon),0 0 18px var(--neon),0 0 42px var(--neon),0 0 80px var(--neon-glow);
+  -webkit-text-stroke:.6px #ff8a92;white-space:nowrap}
+@media (max-height:500px){.neon{font-size:clamp(3rem,10vw,13rem)}}
+.neon .z{display:inline-block}
+.neon-gr{font-family:var(--f-gr);font-weight:700;font-size:clamp(1.3rem,4.6vw,3.2rem);color:#f4ffd8;letter-spacing:.08em;
+  text-shadow:0 0 3px #fff,0 0 10px var(--oliv),0 0 26px var(--oliv),0 0 54px var(--oliv-glow)}
+.neon-unter{font-family:var(--f-schild);font-size:clamp(.66rem,2.1vw,1rem);color:var(--pita);letter-spacing:.18em;margin-top:.8em;text-shadow:0 0 14px rgba(242,177,58,.6)}
+
+/* Rolltor (nur mit JS sichtbar – ohne JS steht das Schild frei) */
+.fenster{position:absolute;inset:12px;z-index:3;overflow:hidden;border-radius:4px;pointer-events:none}
+.tor-hub{position:absolute;inset:0;will-change:transform}
+.tor{display:none;position:absolute;inset:0;border-radius:4px;overflow:hidden;will-change:transform;
+  background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 6%,transparent 94%,rgba(0,0,0,.35)),
+    repeating-linear-gradient(180deg,#a5a9ae 0 3px,#7d8187 3px 15px,#5d6166 15px 17px,#b9bdc2 17px 18px);
+  box-shadow:inset 0 -6px 0 #3c3f43,0 10px 18px rgba(0,0,0,.55)}
+.js .tor{display:block}
+.tor::after{content:"";position:absolute;left:50%;bottom:16px;width:90px;height:14px;transform:translateX(-50%);border-radius:7px;background:linear-gradient(#55595e,#2f3236);box-shadow:0 2px 0 #1d1f22}
+.tor-zettel{position:absolute;left:50%;top:64%;transform:translate(-50%,-50%) rotate(-3deg);background:var(--papier);color:var(--ink);padding:14px 18px;border-radius:3px;box-shadow:0 8px 20px rgba(0,0,0,.4);text-align:center;font-family:var(--f-hand);font-size:clamp(1rem,3.4vw,1.6rem);line-height:1.15;max-width:80%}
+.tor-zettel::before,.tor-zettel::after{content:"";position:absolute;top:-8px;width:44px;height:16px;background:rgba(242,177,58,.75)}
+.tor-zettel::before{left:-10px;transform:rotate(-20deg)}.tor-zettel::after{right:-10px;transform:rotate(18deg)}
+.tor-sticker{position:absolute;right:6%;bottom:20%;width:clamp(78px,15vw,130px);aspect-ratio:1;border-radius:50%;background:var(--pita);color:var(--ink);display:grid;place-content:center;text-align:center;font-family:var(--f-schild);font-size:clamp(.55rem,1.4vw,.8rem);line-height:1.05;transform:rotate(12deg);box-shadow:0 4px 0 rgba(0,0,0,.25),inset 0 0 0 3px rgba(27,19,16,.15)}
+.tor-sticker b{font-size:1.7em;display:block;font-weight:400}
+
+/* Text unter der Fassade */
+.tresen{position:relative;z-index:2;width:min(1100px,100%);margin:28px auto 0;display:grid;gap:18px}
+@media (min-width:900px){.tresen{grid-template-columns:1.35fr 1fr;align-items:end;gap:32px}}
+.tresen .kicker{color:var(--pita)}
+.tresen h1{font-family:var(--f-schild);font-weight:400;font-size:clamp(1.5rem,5vw,2.75rem);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.tresen h1 em{font-style:normal;color:var(--neon);text-shadow:0 0 18px var(--neon-glow)}
+.tresen p.text{color:var(--text-hell);max-width:48ch;margin-top:12px}
+.tresen .btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:900px){.tresen .btns{justify-content:flex-end}}
+
+/* Neon-Flackern (nur opacity). Wenige, weiche Wechsel – keine harten Blitze (WCAG 2.3.1). */
+@keyframes zuenden{0%,8%{opacity:.18}10%{opacity:.95}16%{opacity:.3}24%,100%{opacity:1}}
+@keyframes brumm{0%,90%,100%{opacity:1}93%{opacity:.62}96%{opacity:.95}}
+.js .neon .z,.js .neon-gr{opacity:.18}
+.neon.an .z{animation:zuenden 1.4s steps(1,end) both}
+.neon.an .z.kaputt{animation:zuenden 1.4s steps(1,end) both,brumm 5.2s 2.4s infinite}
+.neon-gr.an{animation:zuenden 1.2s steps(1,end) both}
+/* Pause-Knopf (WCAG 2.2.2): Daueranimationen stoppen */
+.ruhe .neon.an .z.kaputt{animation:zuenden 1.4s steps(1,end) both}
+
+/* =========================================================
+   2 LED-Laufband
+   ========================================================= */
+.band{background:#070505;border-block:3px solid #241b17;overflow:hidden;padding:14px 0;position:relative}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,transparent 1.2px,#070505 1.6px) 0 0/5px 5px;opacity:.55}
+.band-track{display:flex;width:max-content;will-change:transform}
+.band-track span{font-family:var(--f-schild);font-size:clamp(1.05rem,3.2vw,1.9rem);color:#ffb13b;text-shadow:0 0 8px rgba(255,177,59,.8);padding-right:2.2em;white-space:nowrap}
+.band-track span i{font-style:normal;color:var(--neon);text-shadow:0 0 8px var(--neon)}
+
+/* =========================================================
+   3 Steki = Treffpunkt (Papier)
+   ========================================================= */
+.steki{background:var(--papier);color:var(--ink);padding:clamp(72px,10vw,112px) 0;position:relative;overflow:hidden}
+.steki::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(27,19,16,.04) 46px 48px);pointer-events:none}
+.steki .wrap{position:relative}
+.lexikon{font-weight:600;font-size:.95rem;display:flex;flex-wrap:wrap;gap:.3em .8em;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:30px}
+.lexikon b{font-family:var(--f-gr);font-size:1.5rem}
+.gross{font-family:var(--f-schild);font-weight:400;font-size:clamp(2.5rem,10.5vw,8.2rem);line-height:.92;letter-spacing:-.02em}
+.gross .w{display:inline-block}
+.gross .rot{color:var(--ketchup-tinte)}
+.steki .unter{max-width:56ch;font-size:1.08rem;margin-top:26px}
+.fakten{display:grid;gap:12px;margin-top:44px}
+@media (min-width:640px){.fakten{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.fakten{grid-template-columns:repeat(4,1fr)}}
+.fakt{border:2px solid var(--ink);border-radius:var(--r);padding:16px 16px 18px;background:var(--papier);font-size:.98rem}
+.fakt b{display:block;font-family:var(--f-schild);font-weight:400;font-size:1.3rem;line-height:1.05;margin-bottom:8px}
+.fakt small{display:block;margin-top:6px;font-size:.8rem;opacity:.78}
+.fakt--rot{background:var(--ketchup);color:#FFF8EC;border-color:var(--ketchup)}
+
+/* =========================================================
+   4 SIGNATURE – Die Stecktafel
+   ========================================================= */
+.tafel-sec{background:var(--asphalt);position:relative}
+.tafel-pin{min-height:100svh;display:grid;align-content:center;gap:22px;padding:88px 10px calc(var(--thumb-h) + 36px)}
+@media (min-width:600px){.tafel-pin{padding-inline:24px}}
+@media (min-width:900px){.tafel-pin{padding:84px 40px 60px}}
+@media (min-width:1180px){
+  .tafel-pin{grid-template-columns:minmax(260px,330px) minmax(0,820px);justify-content:center;align-items:center;column-gap:48px;padding-block:72px}
+  .tafel-kopf{grid-column:1;grid-row:1}
+  .rahmen{grid-column:2;grid-row:1 / span 2}
+  .tafel-fuss{grid-column:1;grid-row:2;align-self:start}
+}
+.tafel-kopf{width:min(980px,100%);margin-inline:auto}
+.tafel-kopf .kicker{color:var(--pita)}
+.tafel-kopf h2{font-family:var(--f-schild);font-weight:400;font-size:clamp(1.9rem,6vw,3.4rem);line-height:.95}
+.tafel-kopf .seo-unter{font-weight:700;color:var(--buchstabe);margin-top:12px;max-width:40ch}
+.tafel-kopf .anleitung{font-size:.92rem;color:var(--text-mittel);max-width:38ch;margin-top:8px}
+.anleitung .ruhig{display:none}
+@media (prefers-reduced-motion:reduce){.anleitung .bewegt{display:none}.anleitung .ruhig{display:inline}}
+.ruhe .anleitung .bewegt{display:none}.ruhe .anleitung .ruhig{display:inline}
+html:not(.js) .anleitung .bewegt{display:none}
+html:not(.js) .anleitung .ruhig{display:inline}
+
+.rahmen{position:relative;width:min(980px,100%);margin-inline:auto;padding:12px;border-radius:12px;
+  background:linear-gradient(135deg,#6b4a2c,#3f2a18 40%,#7a5634 70%,#46301c);box-shadow:0 30px 70px rgba(0,0,0,.55),inset 0 0 0 2px rgba(255,255,255,.08)}
+@media (min-width:700px){.rahmen{padding:14px}}
+.tafel{position:relative;container-type:inline-size;border-radius:4px;padding:16px 12px 118px;
+  background:repeating-linear-gradient(180deg,var(--filz) 0 7px,var(--rille) 7px 8px);
+  box-shadow:inset 0 0 40px rgba(0,0,0,.8)}
+@media (min-width:700px){.tafel{padding:22px 30px 118px}}
+.zeile{font-family:var(--f-text);font-stretch:75%;font-weight:640;text-transform:uppercase;letter-spacing:.02em;line-height:1.18}
+.zeile.kopf,.zeile.trenn{text-align:center}
+.zeile.kopf{color:#ff5a63;font-size:clamp(16px,6.4cqi,34px);margin-bottom:.35em}
+.zeile.trenn{font-size:clamp(12px,4cqi,22px);opacity:.88;margin-top:.45em}
+.zeilen{position:relative;z-index:2;list-style:none;display:grid}
+
+/* Gericht – Grundzustand (ohne JS lesbar, auch für Google) */
+.gericht{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;row-gap:0;min-height:44px;padding:4px 0}
+.gericht + .gericht{border-top:1px dashed rgba(243,238,228,.08)}
+.g-name{font-size:clamp(15px,5.2cqi,29px);line-height:1.1}
+.g-preis{font-size:clamp(15px,5.2cqi,29px);line-height:1.1;text-align:right;grid-column:2;grid-row:1}
+.g-besch{grid-column:1 / -1;font-family:var(--f-text);font-stretch:100%;text-transform:none;font-weight:500;font-size:.82rem;letter-spacing:0;color:var(--text-mittel);line-height:1.3}
+.lasche{grid-column:1 / -1;justify-self:start;margin:6px 0 4px;display:inline-flex;align-items:center;gap:.45em;min-height:44px;padding:0 14px;border-radius:6px 6px 6px 6px;background:var(--papier);color:var(--ink);font-family:var(--f-schild);font-stretch:100%;font-size:.72rem;letter-spacing:.04em;text-transform:none;text-decoration:none;box-shadow:0 3px 0 rgba(0,0,0,.35);transition:transform .3s var(--ease-klack),opacity .35s,background-color .2s}
+.lasche svg{width:17px;height:17px;flex:none}
+
+/* Mit JS: Buchstaben-Tafel ersetzt die Optik, der echte Text bleibt für Screenreader im DOM */
+.gebaut .gericht{grid-template-columns:1fr auto;padding:0;border:0}
+.gebaut .g-name,.gebaut .g-besch,.gebaut .g-preis{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.steck{display:flex;justify-content:space-between;align-items:center;gap:.5em;font-size:clamp(13px,5.6cqi,29px);min-width:0;pointer-events:none}
+.steck .t-preis{flex:none}
+.kopf .steck,.trenn .steck{justify-content:center;gap:0}
+.l{display:inline-block;color:var(--buchstabe);text-shadow:0 1px 0 #b9b2a6,0 2px 2px rgba(0,0,0,.7);transform:rotate(var(--r,0deg));will-change:transform}
+.kopf .l{color:#ff5a63}
+.sp{display:inline-block;width:.32em}
+.lasche-bon{display:inline-flex;align-items:center;gap:.45em}
+.gebaut .lasche{grid-column:2;grid-row:1;justify-self:end;margin:0;min-height:44px;padding:0;background:none;box-shadow:none;position:static;border-radius:0}
+.gebaut .lasche-bon{width:44px;height:38px;justify-content:center;background:var(--papier);color:var(--ink);border-radius:4px 4px 0 0;box-shadow:0 3px 0 rgba(0,0,0,.3);transition:transform .3s var(--ease-klack),background-color .2s;
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 5px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/8px 5px repeat-x;
+          mask:linear-gradient(#000,#000) top/100% calc(100% - 5px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/8px 5px repeat-x}
+.gebaut .lasche .lasche-text{display:none}
+/* Ganze Zeile antippbar (Tippfläche ≥ 44 px), Lasche ist der sichtbare Griff */
+.gebaut .lasche::after{content:"";position:absolute;inset:0;border-radius:6px}
+.gebaut .gericht:has(.lasche:hover)::before,.gebaut .gericht:has(.lasche:focus-visible)::before{content:"";position:absolute;inset:2px -8px;border-radius:6px;background:rgba(243,238,228,.06);box-shadow:inset 0 0 0 1px rgba(242,177,58,.35)}
+.gebaut .lasche:focus-visible{outline:none}
+.gebaut .lasche:focus-visible .lasche-bon{outline:3px solid var(--oliv);outline-offset:2px}
+@container (min-width:600px){
+  .steck{font-size:clamp(13px,3.9cqi,29px)}
+  .gebaut .lasche-bon{width:auto;padding:0 12px 4px 10px;height:36px}
+  .gebaut .lasche .lasche-text{display:inline}
+}
+/* Laschen erscheinen erst, wenn die Tafel fertig gesteckt ist */
+.js .tafel.steckt .lasche{opacity:0;transform:translateX(10px) rotate(4deg);pointer-events:none}
+.js .tafel.steckt.fertig .lasche{pointer-events:auto}
+.js .tafel.steckt.fertig .lasche{opacity:1;transform:none;transition-delay:calc(var(--i,0) * 55ms)}
+.js .tafel.steckt .lasche:focus-visible{opacity:1;transform:none}
+@media (hover:hover) and (pointer:fine){
+  .gebaut .gericht:hover .lasche-bon{transform:translateY(-2px) rotate(-3deg);background:#fff6e4}
+  .gebaut .gericht:hover .l{animation:wackel .5s var(--ease-klack)}
+}
+@keyframes wackel{0%{translate:0 0}40%{translate:0 -4px}100%{translate:0 0}}
+
+.kiste{z-index:1;position:absolute;left:12px;right:12px;bottom:12px;height:92px;border-radius:6px;background:linear-gradient(#2a201b,#17110e);box-shadow:inset 0 6px 14px rgba(0,0,0,.7);display:flex;align-items:flex-end;justify-content:flex-end;padding:8px 12px}
+@media (min-width:700px){.kiste{left:30px;right:30px}}
+.kiste span{font-family:var(--f-hand);font-size:.85rem;color:#8d7f70;transform:rotate(-2deg)}
+.zettel{position:absolute;left:24px;bottom:26px;z-index:5;background:var(--pita);color:var(--ink);font-family:var(--f-hand);font-size:clamp(.8rem,2.4vw,1.02rem);line-height:1.2;padding:10px 14px;transform:rotate(4deg);box-shadow:0 8px 18px rgba(0,0,0,.45);max-width:min(250px,70%)}
+.zettel .ph{font-size:.6rem;vertical-align:.1em}
+@media (min-width:700px){.zettel{left:46px;bottom:24px}}
+.tafel-fuss{width:min(980px,100%);margin-inline:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tafel-fuss .klein{font-size:.82rem;color:var(--text-mittel);flex-basis:100%;margin-top:4px}
+@media (min-width:1180px){.tafel-fuss .btn{width:100%}}
+
+/* ---------- Abhol-Bon (Dialog) ---------- */
+.bon{border:0;padding:0;background:transparent;color:var(--ink);width:min(380px,calc(100% - 28px));max-height:calc(100svh - 28px);margin:auto;overflow:visible}
+.bon::backdrop{background:rgba(12,8,7,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.bon-drucker{position:relative;z-index:2;height:22px;border-radius:12px;background:linear-gradient(#3a302b,#1d1714);box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 -3px 0 #0b0807}
+.bon-drucker::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:3px;border-radius:2px;background:#050303}
+.bon-schacht{margin:-8px 12px 0;overflow:hidden;padding-bottom:16px}
+.bon-papier{position:relative;background:#fbf6ec;font-family:"Courier New",ui-monospace,monospace;font-size:15px;line-height:1.45;padding:26px 20px 26px;box-shadow:0 18px 40px rgba(0,0,0,.35);
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 9px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/14px 9px repeat-x;
+          mask:linear-gradient(#000,#000) top/100% calc(100% - 9px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/14px 9px repeat-x;
+  max-height:calc(100svh - 70px);overflow:auto}
+.bon[open] .bon-papier{animation:drucken .9s steps(9,end) both}
+@keyframes drucken{from{transform:translateY(-100%)}to{transform:none}}
+.bon-kopf{text-align:center;border-bottom:1.5px dashed var(--ink);padding-bottom:12px;margin-bottom:12px}
+.bon-kopf strong{display:block;font-family:var(--f-schild);font-weight:400;font-size:1.7rem;line-height:1;margin-bottom:6px;letter-spacing:.01em}
+.bon-zeile{display:flex;align-items:baseline;gap:6px;font-weight:700;font-size:16px}
+.bon-zeile .punkte{flex:1;border-bottom:2px dotted var(--ink);transform:translateY(-4px);min-width:12px}
+.bon-zeile .g{flex:0 1 auto}
+.bon-text{margin-top:12px}
+.bon-zu{margin-top:12px;padding:8px 10px;border:1.5px solid var(--ketchup-tinte);color:var(--ketchup-tinte);font-weight:700}
+.bon-fuss{margin-top:12px;padding-top:10px;border-top:1.5px dashed var(--ink);font-size:12.5px;line-height:1.45}
+.bon .btn{width:100%;margin-top:16px}
+.bon-zurueck{display:flex;width:100%;min-height:44px;align-items:center;justify-content:center;margin-top:6px;font-family:var(--f-text);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.bon-barcode{height:34px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px);opacity:.85}
+
+/* =========================================================
+   5 Leuchtkästen
+   ========================================================= */
+.kasten-sec{background:var(--nacht);padding:clamp(72px,10vw,104px) 0}
+.kasten-sec .kicker{color:var(--pita)}
+.kasten-sec h2{font-family:var(--f-schild);font-weight:400;font-size:clamp(2rem,7vw,4.4rem);line-height:.95;margin-bottom:14px}
+.kasten-sec h2 span{color:var(--pita)}
+.kasten-sec .lead{color:var(--text-hell);max-width:52ch;margin-bottom:34px}
+.kaesten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:900px){.kaesten{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.kasten{position:relative;border-radius:8px;padding:8px;background:#2a2421;box-shadow:inset 0 0 0 2px #3a322e;transition:box-shadow .4s}
+.kasten .bild{position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;color:var(--ink);padding:10px;
+  background:radial-gradient(90% 70% at 50% 40%,rgba(255,255,255,.55),transparent 70%),repeating-linear-gradient(-45deg,var(--papier) 0 14px,var(--papier-2) 14px 28px)}
+.kasten .bild svg{width:58%;height:auto;color:var(--ink);opacity:.82}
+.kasten .bild::after{content:"";position:absolute;inset:0;background:#0b0807;opacity:.84}
+.js .kasten .bild::after{transition:opacity .08s}
+.kasten.an .bild::after{opacity:0}
+.kasten.an.halb .bild::after{opacity:.45}
+html:not(.js) .kasten .bild::after{opacity:0}
+.kasten.an{box-shadow:inset 0 0 0 2px #3a322e,0 0 46px rgba(255,236,200,.16)}
+.kasten .nr{position:absolute;left:8px;top:8px;z-index:2;width:38px;height:38px;border-radius:50%;background:var(--neon-btn);color:#fff;display:grid;place-content:center;font-family:var(--f-schild);font-size:1rem}
+.kasten .bild b{font-family:var(--f-schild);font-weight:400;font-size:clamp(.95rem,3.2vw,1.3rem);line-height:1}
+.kasten .bild small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.kasten .preis{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 6px;padding:10px 4px 2px;font-family:var(--f-schild);font-size:clamp(.78rem,2.5vw,1rem);line-height:1.2}
+.kasten .preis span:last-child{color:var(--pita);white-space:nowrap}
+.lob{margin-top:40px;display:grid;gap:12px}
+@media (min-width:900px){.lob{grid-template-columns:1.1fr 1fr 1fr}}
+.lob > div{border:1px solid rgba(243,238,228,.2);border-radius:var(--r);padding:18px}
+.lob b{font-family:var(--f-schild);font-weight:400;font-size:2.3rem;line-height:1;display:block;color:var(--pita);margin-bottom:6px}
+.lob small{display:block;color:var(--text-mittel);font-size:.8rem;margin-top:4px}
+.kasten-sec .klein{font-size:.82rem;color:var(--text-mittel);margin-top:18px}
+
+/* =========================================================
+   6 Abholen (LED-Abholnummer)
+   ========================================================= */
+.abhol{background:var(--ketchup);color:#FFF8EC;padding:clamp(72px,10vw,96px) 0;position:relative;overflow:hidden}
+.abhol::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(0,0,0,.05) 46px 48px);pointer-events:none}
+.abhol .wrap{position:relative;display:grid;gap:34px;align-items:center}
+@media (min-width:900px){.abhol .wrap{grid-template-columns:1fr 1.1fr;gap:56px}}
+.led{background:#0a0606;border-radius:14px;padding:20px 22px 18px;box-shadow:inset 0 0 0 6px #241515,0 20px 50px rgba(0,0,0,.35);text-align:center}
+.led small{display:block;font-weight:800;letter-spacing:.2em;font-size:.72rem;color:#c77a66;text-transform:uppercase}
+.led-zahl{font-family:var(--f-schild);font-size:clamp(4.4rem,21vw,10rem);line-height:1.05;color:#ff3b2b;text-shadow:0 0 10px rgba(255,59,43,.9),0 0 30px rgba(255,59,43,.5);
+  -webkit-mask:radial-gradient(circle,#000 1.4px,transparent 1.8px) 0 0/5px 5px;mask:radial-gradient(circle,#000 1.4px,transparent 1.8px) 0 0/5px 5px;font-variant-numeric:tabular-nums;overflow:hidden;display:flex;justify-content:center}
+.led-zahl .d{display:inline-block}
+.abhol .kicker{color:#FFF8EC}
+.abhol h2{font-family:var(--f-schild);font-weight:400;font-size:clamp(2rem,7vw,4.3rem);line-height:.95;margin-bottom:12px}
+.abhol .seo-unter{font-weight:700;margin-bottom:12px;max-width:46ch}
+.abhol p{max-width:46ch;margin-bottom:22px}
+.abhol .btns{display:flex;flex-wrap:wrap;gap:10px}
+.abhol .klein{font-size:.85rem;margin:16px 0 0;opacity:.92}
+
+/* =========================================================
+   7 Laden-Karte mit OFFEN-Neon
+   ========================================================= */
+.laden{background:var(--papier);color:var(--ink);padding:clamp(72px,10vw,104px) 0}
+.laden .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+@media (min-width:900px){.laden .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:56px}}
+.offen-schild{background:#120d0b;border-radius:16px;padding:26px;display:grid;place-items:center;align-content:center;gap:10px;min-height:240px;box-shadow:inset 0 0 0 8px #2b211c,0 24px 50px rgba(27,19,16,.25);position:relative;overflow:hidden}
+@media (min-width:900px){.offen-schild{position:sticky;top:90px;min-height:320px}}
+.offen-schild::before{content:"";position:absolute;width:6px;height:40px;top:0;left:50%;background:#2b211c}
+.offen-wort{font-family:var(--f-neon);font-size:clamp(2.8rem,14vw,7rem);line-height:1;color:#3a2e2a;-webkit-text-stroke:1px #4a3c37;position:relative}
+.offen-wort .glut{position:absolute;inset:0;opacity:0}
+.is-open .offen-wort .glut{color:#f4ffd8;-webkit-text-stroke:.6px #e6ffb0;text-shadow:0 0 3px #fff,0 0 10px var(--oliv),0 0 26px var(--oliv),0 0 60px var(--oliv-glow)}
+.is-closing .offen-wort .glut{color:#fff4dc;-webkit-text-stroke:.6px #ffd68a;text-shadow:0 0 3px #fff,0 0 10px var(--pita),0 0 26px var(--pita),0 0 60px rgba(242,177,58,.5)}
+.is-closed .offen-wort .glut{color:#ffe9ea;-webkit-text-stroke:.6px #ff8a92;text-shadow:0 0 3px #fff,0 0 10px var(--neon),0 0 26px var(--neon),0 0 60px var(--neon-glow)}
+.offen-schild.an .glut{opacity:1}
+html:not(.js) .offen-wort .glut{opacity:0}
+.offen-info{font-family:var(--f-schild);font-size:1rem;color:var(--papier);text-align:center;line-height:1.3}
+.laden .kicker{color:var(--ketchup-tinte)}
+.laden h2{font-family:var(--f-schild);font-weight:400;font-size:clamp(1.8rem,8.4vw,4rem);line-height:.95;margin-bottom:18px}
+.laden h2 small{display:block;font-size:.42em;line-height:1.15;margin-top:.45em;color:var(--ketchup-tinte)}
+.adresse{font-style:normal;font-size:1.12rem;font-weight:700;margin-bottom:10px}
+.zeiten{width:100%;border-collapse:collapse;margin:14px 0 10px;font-size:1rem}
+.zeiten th,.zeiten td{padding:10px 0;border-bottom:1px dashed rgba(27,19,16,.3);text-align:left;font-weight:500}
+.zeiten td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.zeiten tr.heute th,.zeiten tr.heute td{color:var(--ketchup-tinte);font-weight:800}
+.zeiten .heute-mark{display:none;margin-left:.5em;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;background:var(--ketchup-tinte);color:#FFF8EC;padding:.1em .45em;border-radius:4px;vertical-align:.15em}
+.zeiten tr.heute .heute-mark{display:inline-block}
+.laden .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hinweis{font-size:.86rem;opacity:.85}
+
+/* =========================================================
+   8 Footer
+   ========================================================= */
+.fuss{background:var(--nacht);padding:72px 0 calc(var(--thumb-h) + 36px);overflow:hidden}
+@media (min-width:900px){.fuss{padding-bottom:44px}}
+.riesen{position:relative;font-family:var(--f-schild);font-size:clamp(4.2rem,21vw,19rem);line-height:.82;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:2px #3a2e2a;margin:0 0 40px -4px;width:max-content}
+.riesen::after{content:attr(data-text);position:absolute;inset:0;-webkit-text-stroke:2px var(--neon);filter:drop-shadow(0 0 10px var(--neon-glow));opacity:0}
+.riesen.an::after{opacity:.9;transition:opacity 1.2s steps(5,end)}
+html:not(.js) .riesen::after{display:none}
+.fuss-grid{display:grid;gap:26px;font-size:.95rem;color:var(--text-hell)}
+@media (min-width:800px){.fuss-grid{grid-template-columns:repeat(3,1fr)}}
+.fuss h2{font-family:var(--f-schild);font-weight:400;font-size:1rem;color:var(--buchstabe);margin-bottom:8px}
+.fuss a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+.fuss address{font-style:normal}
+.fuss-zeile{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238,228,.12);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:.86rem;color:var(--text-mittel)}
+.fuss-zeile .gr{font-family:var(--f-gr);font-weight:700}
+
+/* Cursor (nur Maus) */
+.cursor{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--neon);box-shadow:0 0 12px var(--neon),0 0 30px var(--neon-glow);pointer-events:none;z-index:99;opacity:0;transition:opacity .3s,scale .25s var(--ease-klack),background-color .2s;mix-blend-mode:screen}
+.cursor.ring{scale:3.1;background:transparent;box-shadow:inset 0 0 0 1px var(--neon),0 0 10px var(--neon-glow)}
+@media (hover:hover) and (pointer:fine){.cursor.da{opacity:1}}
+
+/* Einblenden (Startzustand nur mit JS) */
+.js .rein{opacity:0;transform:translateY(26px)}
+.rein.da{opacity:1;transform:none;transition:opacity .6s var(--ease-raus),transform .8s var(--ease-klack);transition-delay:calc(var(--i,0) * 90ms)}
+
+/* Ruhige Variante */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .neon .z,.js .neon-gr{opacity:1!important;animation:none!important}
+  .js .tor{display:none}
+  .band-track{transform:none!important;flex-wrap:wrap;width:auto;justify-content:center;row-gap:4px}
+  .band-track span + span{display:none}
+  .band-track span{white-space:normal;text-align:center;padding:0 16px}
+  .js .rein{opacity:1;transform:none}
+  .kasten .bild::after{opacity:0!important}
+  .offen-schild .glut{opacity:1!important}
+  .cursor{display:none}
+  .js .tafel.steckt .lasche{opacity:1;transform:none}
+  .bon[open] .bon-papier{animation:none}
+  .riesen::after{display:none}
+  .pause{display:none!important}
+}
+
+/* =========================================================
+   Rechtsseiten (Impressum / Datenschutz)
+   ========================================================= */
+.recht-seite{background:var(--papier);color:var(--ink)}
+.recht-kopf{background:var(--nacht);padding:16px 0}
+.recht-kopf .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.recht-kopf .mark{margin:0}
+.recht-kopf .zurueck{color:var(--buchstabe);font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:3px}
+.recht{padding:56px 0 80px}
+.recht .wrap{max-width:760px}
+.recht h1{font-family:var(--f-schild);font-weight:400;font-size:clamp(2.2rem,8vw,3.6rem);line-height:1;margin-bottom:10px}
+.recht h2{font-family:var(--f-schild);font-weight:400;font-size:1.25rem;margin:34px 0 8px}
+.recht p,.recht address{font-style:normal;margin-bottom:10px}
+.recht .hinweis-box{border:2px dashed var(--ink);border-radius:var(--r);padding:14px 16px;margin:18px 0 8px;font-size:.95rem;background:rgba(242,177,58,.18)}
+.recht a{text-underline-offset:3px}
+.recht-fuss{background:var(--nacht);color:var(--text-hell);padding:28px 0;font-size:.88rem}
+.recht-fuss .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:center}
+.recht-fuss a{display:inline-flex;align-items:center;min-height:44px}
+
+/* =========================================================
+   Fix-Runde 1 (Testbericht 06-test.md)
+   ========================================================= */
+/* W3: Quelle/Stand und Prüfmarker im LED-Laufband */
+.band-track small{font-family:var(--f-text);font-weight:800;font-size:.5em;letter-spacing:.06em;vertical-align:.25em;color:#ffcf80}
+.band-track .ph{font-size:.45em;vertical-align:.45em;margin-left:.2em}
+/* W1: Abholen zweispaltig ohne Überlauf (900–999 px) */
+@media (min-width:900px){
+  .abhol .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+  .abhol h2{font-size:clamp(2rem,5vw,4.3rem)}
+}
+.abhol h2,.tafel-kopf h2,.kasten-sec h2,.laden h2{overflow-wrap:break-word}
+/* W2: Rechtsseiten auf dem Handy */
+.recht h1,.recht h2{overflow-wrap:anywhere;hyphens:auto}
+.recht h1{font-size:clamp(1.6rem,7vw,3.6rem)}
+/* K5: Tippflächen auf den Rechtsseiten */
+.recht a{display:inline-flex;align-items:center;min-height:44px}
+/* K1: Leuchtschrift auf 320 px */
+@media (max-width:359px){.neon{font-size:14.5vw;letter-spacing:0}}
+/* K3: Querformat – Daumenleiste weicht der Speisekarte aus */
+@media (max-width:899px) and (max-height:500px){
+  .thumb{transition:transform .35s var(--ease-raus),opacity .25s}
+  .karte-sichtbar .thumb{transform:translateY(140%);opacity:0;pointer-events:none}
+}
+/* W6: Feiertag */
+.is-holiday .dot{background:var(--pita);box-shadow:0 0 10px var(--pita)}
+.is-holiday .offen-wort .glut{color:#fff4dc;-webkit-text-stroke:.6px #ffd68a;text-shadow:0 0 3px #fff,0 0 10px var(--pita),0 0 26px var(--pita),0 0 60px rgba(242,177,58,.5)}
+.is-holiday .offen-wort{font-size:clamp(2.2rem,10vw,5rem)}
+.offen-info .ph{font-family:var(--f-text);margin-left:.4em}
+/* K7: Neon auf dem Handy günstiger (weniger Schatten-Ebenen, eigene Ebene fürs Flackern) */
+@media (max-width:699px){
+  .neon{text-shadow:0 0 2px #fff,0 0 7px var(--neon),0 0 22px var(--neon);-webkit-text-stroke:.5px #ff8a92}
+  .neon-gr{text-shadow:0 0 3px #fff,0 0 10px var(--oliv),0 0 26px var(--oliv-glow)}
+  .neon .z{will-change:opacity}
+  .riesen.an::after{filter:none}
+}

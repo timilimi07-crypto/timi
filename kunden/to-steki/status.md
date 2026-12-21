@@ -7,3 +7,8 @@
 - 2026-12-21: Chef wählt RETRO (+ Abhol-Bon aus Spielerisch). SEO + Texter gestartet.
 - 2026-12-21: Texte fertig → 04-texte.md (SEO-Abgleich offen, 04-seo.md fehlte beim Schreiben).
 - 2026-12-21: SEO fertig → 04-seo.md (Keywords, Title/Meta, H-Struktur, JSON-LD, OG, robots/sitemap, Domain-Umzug).
+- 2026-12-21: Website fertig → website/ (index, impressum, datenschutz, noindex-Demo) + 05-website.md. Getestet 1440/390/375/320/844 quer: keine Fehler, keine Überbreite, 0 externe Requests.
+- 2026-12-21: Vertrieb fertig → 08-vertrieb.md (Besuchs-Leitfaden, Mail an info@, Kurznachricht, Nachfassen 3/10 Tage, Einwände, Begleittext Angebot). Preise als [PREIS], 07-angebot fehlt.
+- 2026-12-21: Angebot fertig → 07-angebot.md, angebot/Angebot_To-Steki_2026-003.pdf (790 / 1.490 / 2.090 €; Optionen Fotos 249, Google 149, Domain-Umzug 129, Betreuung 49/Monat).
+- 2026-12-21: Test fertig → 06-test.md: mit Fehlern, 0 kritisch, 6 wichtig (Abholen-Abschnitt 900–999 px abgeschnitten, Datenschutz-H1 auf Handy überbreit, 4,8 im Laufband unmarkiert, Label-in-Name, „Landessieger MV“, keine Feiertage), 7 Kleinigkeiten. Screenshots website/_test/ (vor Upload löschen).
+- 2026-12-21: Fix-Runde 1 nach 06-test.md erledigt (W1–W6, K1–K7 teilw.), _test/ gelöscht → Nachtest durch Tester möglich.

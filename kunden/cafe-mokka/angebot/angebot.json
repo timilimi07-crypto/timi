@@ -1,0 +1,152 @@
+{
+  "absender": {
+    "name": "Tim",
+    "untertitel": "Webdesign für Betriebe in der Region Rostock",
+    "email": "timmartens07@outlook.de"
+  },
+  "empfaenger": {
+    "firma": "Café Mokka – Bistro | Events | Catering",
+    "ansprechpartner": "z. Hd. Frau Julia Wunderlich",
+    "adresse": [
+      "Beginenhof, Ernst-Haeckel-Straße 1",
+      "18059 Rostock"
+    ]
+  },
+  "angebotsnummer": "2026-004",
+  "datum": "12.01.2027",
+  "gueltigBis": "09.02.2027",
+  "design": "analyse/analyse.json",
+  "designAnpassung": {
+    "akzentfarbe": "#A8365A",
+    "zweitfarbe": "#A8365A",
+    "dunkel": "#33241B",
+    "bandfarbe": "#33241B",
+    "schriftUeberschrift": "Fraunces, Georgia, serif",
+    "schriftText": "Bricolage, system-ui, \"Segoe UI\", sans-serif",
+    "fontFaceCss": "@font-face{font-family:\"Fraunces\";src:url(\"../website/fonts/fraunces-latin-full-normal.woff2\") format(\"woff2\");font-weight:100 900;font-style:normal}\n@font-face{font-family:\"Fraunces\";src:url(\"../website/fonts/fraunces-latin-full-italic.woff2\") format(\"woff2\");font-weight:100 900;font-style:italic}\n@font-face{font-family:\"Pen\";src:url(\"../website/fonts/nanum-pen-script-latin-400-normal.woff2\") format(\"woff2\")}\n@font-face{font-family:\"Bricolage\";src:url(\"../website/fonts/bricolage-grotesque-latin-standard-normal.woff2\") format(\"woff2\");font-weight:200 800}\n\nhtml body{color:#33241B}\nhtml body h1,html body h2,html body .paket h3,html body .band-rechts .gross{font-style:italic;font-weight:600;font-variation-settings:\"SOFT\" 100,\"WONK\" 1,\"opsz\" 72}\nhtml body h1{font-size:16pt;line-height:1.15;margin:16px 0 8px}\nhtml body h2{font-size:12.5pt;margin:11px 0 4px}\nhtml body .preis{font-weight:700;font-size:19pt;color:#A8365A;font-variation-settings:\"SOFT\" 100,\"opsz\" 72}\nhtml body .band{background:#33241B;border-radius:255px 14px 225px 14px/14px 225px 14px 255px;border-bottom:none;padding:12px 26px;position:relative}\nhtml body .band-rechts .gross{color:#E9B949;font-size:22pt}\nhtml body .band-rechts .klein{color:#F6EFE2;font-family:Pen,cursive;font-size:12pt;opacity:1;letter-spacing:.02em}\nhtml body .kopfzeile,html body .meta td:first-child,html body ol.ablauf span,html body table.opt td span,html body .einmalig,html body .vorschau-unter,html body .annahme{color:#6B5646}\nhtml body .einmalig{font-family:Pen,cursive;font-size:10.5pt}\nhtml body .paket{border:1.6px solid #33241B;border-radius:255px 12px 225px 12px/12px 225px 12px 255px;background:#FFFCF6}\nhtml body .paket.empfohlen{background:#F6EFE2;border:2.4px solid #A8365A;transform:rotate(-.4deg)}\nhtml body .paket h3{font-size:13pt;color:#33241B}\nhtml body .badge{background:#A8365A;font-family:Pen,cursive;font-weight:400;font-size:11pt;padding:0 10px;border-radius:255px 8px 225px 8px/8px 225px 8px 255px;top:-11px;transform:rotate(-2deg)}\nhtml body .demo{background:#F6EFE2;border-left-color:#A8365A}\nhtml body .vorschau{border:1.6px solid #33241B;border-radius:255px 10px 225px 10px/10px 225px 10px 255px;margin:10px 0 3px}\nhtml body .vorschau img{height:78mm;object-position:center top}\nhtml body .vorschau-unter{font-family:Pen,cursive;font-size:11pt}\nhtml body p{margin:0 0 6px}\nhtml body ul.nutzen li{margin-bottom:2px}\nhtml body ul.nutzen li::marker{color:#4F6B3E}\nhtml body .paket ul{font-size:8pt}\nhtml body .paket li::marker{color:#A8365A}\nhtml body table.opt td{padding:2px 0;border-bottom:1px dashed #C9BBA6}\nhtml body .seite2 h2{margin:9px 0 4px}\nhtml body .seite2 > h2:first-child{margin-top:0}\nhtml body ul.kond li{margin-bottom:0}\nhtml body .schluss{margin-top:6px}\nhtml body .schluss p{margin:0 0 3px}\nhtml body .annahme{margin-top:14px}\nhtml body .annahme div{border-top:1.4px solid #33241B}\nhtml body ol.ablauf li::before{background:#4F6B3E;font-family:Pen,cursive;font-weight:400;font-size:11pt;line-height:17px;border-radius:50%}\nhtml body .an div:not(.klein){line-height:1.45}\nhtml body{font-size:9.4pt;line-height:1.42}\nhtml body .adressblock{margin-top:16px}\n",
+    "logo": {
+      "typ": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 64\" role=\"img\" aria-label=\"Café Mokka\">\n<text x=\"4\" y=\"32\" style=\"font-family:Fraunces;font-style:italic;font-weight:600;font-variation-settings:'SOFT' 100,'WONK' 1,'opsz' 72\" font-size=\"33\" fill=\"#F6EFE2\">Café Mokka</text>\n<path d=\"M5 41 C 50 37, 95 44, 140 39 S 190 36, 200 40\" fill=\"none\" stroke=\"#A8365A\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n<path d=\"M200 40 c 6 -6 10 -12 9 -20 M 205 31 c -6 -3 -9 -8 -8 -13 M 207 25 c 5 -2 8 -6 9 -11\" fill=\"none\" stroke=\"#7E9A6A\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>\n<text x=\"6\" y=\"59\" font-family=\"Pen\" font-size=\"17\" fill=\"#E9B949\">Bistro · Events · Catering</text>\n</svg>"
+    }
+  },
+  "kleinunternehmer": true,
+  "betreff": "Angebot: Ihre neue Website für Café Mokka",
+  "anrede": "Moin Frau Wunderlich,",
+  "einleitung": [
+    "ich bin Tim und baue Websites für Betriebe in Rostock. Im Nordkurier habe ich gelesen, dass Ihr Mokka schon nach einer Woche volle Tische hatte – Glückwunsch! Ihre Seite cafe-mokka-hro.de zeigt Zeiten und Kontakt; eine Wochenkarte und einen Weg für Event- und Catering-Anfragen habe ich dort (soweit ich es über die Suche sehen konnte) nicht gefunden.",
+    "Deshalb habe ich Ihnen unverbindlich eine Vorschau gebaut (Link in meiner E-Mail). Gericht, Preise und Fotos sind dort noch Platzhalter, Farben und Schriften ein Vorschlag – haben Sie ein Logo, nehmen wir Ihres."
+  ],
+  "demoUrl": "",
+  "vorschauBild": "vorschau-hero.png",
+  "nutzenTitel": "Was Ihnen die neue Website bringt",
+  "nutzen": [
+    "Ihr Handy bleibt mittags ruhig: Der Anfragezettel fragt Anlass, Gäste, Datum und Wünsche ab. Sie antworten, wenn der Mittagstisch durch ist.",
+    "Die Wochenkarte steht online. Auf Wunsch schicken Sie mir montags ein Foto Ihrer Tafel, und ich trage sie ein.",
+    "Eigene Seiten für Catering und Events: gefunden werden, wenn jemand in Rostock pflanzliches Catering oder einen Raum für eine kleine Feier sucht.",
+    "Gäste sehen sofort, ob geöffnet ist, und rufen an oder starten die Route mit einem Tipp."
+  ],
+  "pakete": [
+    {
+      "name": "Start",
+      "preis": 590,
+      "beschreibung": "Ihre Seite bleibt, dazu kommt eine Catering-Seite.",
+      "leistungen": [
+        "Catering-Seite im Mokka-Look",
+        "Speisen, Ablauf, gut zu wissen",
+        "Anfragezettel als fertige E-Mail",
+        "Anrufen und Route mit einem Tipp",
+        "Für Handy optimiert",
+        "Google: „Catering Rostock“",
+        "Verlinkt von Ihrer jetzigen Seite"
+      ]
+    },
+    {
+      "name": "Komplett",
+      "preis": 1490,
+      "empfohlen": true,
+      "beschreibung": "Genau die Vorschau, fertig mit Ihren Angaben.",
+      "leistungen": [
+        "Alles aus Start, plus:",
+        "Neue Startseite mit Wochenkarte",
+        "Eigene Seite Events",
+        "Tintenlinie vom Feld bis zum Teller",
+        "Wochenkarte, die sich selbst schreibt",
+        "Live-Anzeige „Geöffnet“",
+        "Anfragen direkt ins Postfach",
+        "Handy-Leiste mit Anfragen-Knopf",
+        "Google: „Mittagstisch Südstadt“",
+        "Online unter cafe-mokka-hro.de"
+      ]
+    },
+    {
+      "name": "Premium",
+      "preis": 2090,
+      "beschreibung": "Komplett plus Fotos, Google und Betreuung.",
+      "leistungen": [
+        "Alles aus Komplett, plus:",
+        "Fotos im Café",
+        "Google-Profil eingerichtet",
+        "Domain-Umzug inkl. Weiterleitungen",
+        "3 Monate Betreuung inkl. Wochenkarten-Pflege"
+      ]
+    }
+  ],
+  "optionen": [
+    {
+      "name": "Fotos im Café",
+      "preis": 249,
+      "beschreibung": "Gericht, Kuchen, Raum und Terrasse – bearbeitet und eingebaut."
+    },
+    {
+      "name": "Google-Unternehmensprofil",
+      "preis": 149,
+      "beschreibung": "Einrichten oder auffrischen: Google zeigt dieselben Zeiten wie Ihre Seite."
+    },
+    {
+      "name": "Anfragezettel direkt ins Postfach",
+      "preis": 79,
+      "beschreibung": "Zum Start-Paket: Netlify Forms mit Spam-Schutz (in Komplett/Premium enthalten)."
+    },
+    {
+      "name": "Umzug der bestehenden Domain inkl. Weiterleitungen",
+      "preis": 129,
+      "beschreibung": "Alte Adressen leiten weiter – Links und Google-Treffer bleiben gültig."
+    },
+    {
+      "name": "Betreuung & Wochenkarten-Pflege",
+      "preis": "49 € / Monat",
+      "beschreibung": "Montags ein Foto Ihrer Tafel an mich, ich trage ein. Plus Änderungen; monatlich kündbar."
+    },
+    {
+      "name": "Pflege-Zugang zur Wochenkarte",
+      "preis": 149,
+      "beschreibung": "Wer lieber selbst einträgt: ein einfacher Zugang fürs Handy, nur Gericht und Preis."
+    }
+  ],
+  "ablauf": [
+    {
+      "schritt": "Auftrag, Karte & Zeiten",
+      "dauer": "Woche 1"
+    },
+    {
+      "schritt": "Echte Inhalte einbauen",
+      "dauer": "Woche 2"
+    },
+    {
+      "schritt": "Ihre Korrekturen",
+      "dauer": "2 Runden inklusive"
+    },
+    {
+      "schritt": "Online unter cafe-mokka-hro.de",
+      "dauer": "Woche 3"
+    }
+  ],
+  "konditionen": [
+    "50 % Anzahlung bei Auftrag, 50 % bei Veröffentlichung.",
+    "Zwei Korrekturrunden inklusive, weitere nach Aufwand (40 €/Std.).",
+    "Rechtstexte, Gericht, Preise und Fotos liefern Sie (Fotos in Premium inkl.). Hosting kostet nichts, die Domain zahlen Sie wie bisher.",
+    "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
+  ],
+  "schluss": "Fragen? Schreiben Sie mir gern – ich komme auch auf einen Mokka vorbei.",
+  "gruss": "Viele Grüße, Tim"
+}

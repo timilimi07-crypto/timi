@@ -1,0 +1,9 @@
+# DEMO-Hinweis: Die Demo wird über <meta name="robots" content="noindex, nofollow">
+# und den X-Robots-Tag in _headers aus Google herausgehalten.
+# Hier bewusst KEIN "Disallow: /", sonst kann Google das noindex nicht lesen.
+# Beim Livegang: noindex-Meta und _headers entfernen, diese Datei kann so bleiben.
+User-agent: *
+Allow: /
+
+# Platzhalter-Domain [PRÜFEN: www oder ohne www, wie die alte Seite]
+Sitemap: https://www.tosteki-rostock.de/sitemap.xml

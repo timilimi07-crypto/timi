@@ -5,3 +5,8 @@
 - 2026-12-21: Chef wählt STREET. SEO + Texter gestartet.
 - 2026-12-21: SEO fertig (04-seo.md): Keywords, Title/Meta, H2-Unterzeilen, JSON-LD Restaurant, OG, robots/sitemap, NAP-Plan Namenswechsel.
 - 21.12.: Chef: 'vegan' in 01-recherche.md → 'fleischlos' (vegan unbestätigt).
+- 2026-12-21: Website-Demo fertig (website/, 05-website.md): Plakat-Abriss aus Prototyp, FLEISCHLOS statt vegan, Title 57 Z., JSON-LD, Impressum/Datenschutz-Gerüst, Pause/Menü/RM; geprüft 1440/390/375/320/quer/reduced ohne Fehler. Offen: DOMAIN ersetzen, Zeiten/Telefon bestätigen.
+- 2026-12-21: Angebot fertig (07-angebot.md, angebot/Angebot_Diyar-Grill-House_2026-002.pdf): Start 590 / Komplett 1.190 / Premium 1.790 €, Optionen Fotos, Google-Profil, Verzeichnisse, QR-Aufkleber, Betreuung 49 €/Monat.
+- 2026-12-21: Test fertig (06-test.md): MIT FEHLERN – K1 kritisch: Buttons Plakat 5 + Nordkurier-Link im Abriss nicht antippbar (Plakat-1-Rahmen fängt Klicks); W1 Menü-Fokusfalle leckt; W2 Datenschutz-H1 bricht auf 320/360. Sonst sauber (kein Überlauf, 0 Konsolenfehler, LH 90/100 mobil). Kein Safari-Test (WebKit gesperrt).
+- 2026-12-21: Fix-Runde 1 nach 06-test.md erledigt (K1 Klicks Plakat 4/5, W1 Menü-Fokus, W2 Datenschutz-H1, L1–L9), Nachtest ok; website/_test gelöscht.
+- 2026-12-21: Fix-Runde 2: Feiertage MV (+24./31.12.) im Live-Status, Ausnahmen-Liste im JS; diyar-demo-netlify.zip gebaut.
