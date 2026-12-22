@@ -19,7 +19,7 @@ Stand: 2026-12-21 · von: Angebot (Skill website-angebot)
 - Untergrenze für Verhandlungen: Komplett 1.290 €. Wenn er weniger zahlen will, lieber auf Start ausweichen, als Komplett weiter zu senken.
 
 ## Quellen
-- 00-briefing, 01-recherche (City Winner/Landessieger MV 2026, Finale 2024, alte Preise laut Suchauszug, widersprüchliche Zeiten, „Gyros Rostock“ → Portale), 03-design (Tokens, Schriften), 05-website (Leistungen), brauche-vom-kunden, Skill `references/preise.md`, Pastow-Angebot als Vergleich.
+- 00-briefing, 01-recherche (City Winner/alte Preise laut Suchauszug, widersprüchliche Zeiten, „Gyros Rostock“ → Portale), 03-design (Tokens, Schriften), 05-website (Leistungen), brauche-vom-kunden, Skill `references/preise.md`, Pastow-Angebot als Vergleich.
 
 ## Unsicher / Platzhalter
 - Ob die alte Website wirklich alte Preise zeigt und die Auszeichnung fehlt, stammt nur aus Suchauszügen. Im PDF steht deshalb „soweit ich es über die Suche sehen konnte“. Tim sollte die Seite vor dem Versand selbst öffnen.

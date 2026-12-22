@@ -2,7 +2,7 @@
 <!-- Platzhalter-Domain https://www.tosteki-rostock.de [PRÜFEN: www oder ohne].
      lastmod beim Livegang auf das echte Datum setzen und bei jeder Preisänderung aktualisieren. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.tosteki-rostock.de/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.tosteki-rostock.de/impressum.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.tosteki-rostock.de/datenschutz.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://to-steki-demo.netlify.app/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://to-steki-demo.netlify.app/impressum.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://to-steki-demo.netlify.app/datenschutz.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

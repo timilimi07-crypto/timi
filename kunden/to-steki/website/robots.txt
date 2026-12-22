@@ -6,4 +6,4 @@ User-agent: *
 Allow: /
 
 # Platzhalter-Domain [PRÜFEN: www oder ohne www, wie die alte Seite]
-Sitemap: https://www.tosteki-rostock.de/sitemap.xml
+Sitemap: https://to-steki-demo.netlify.app/sitemap.xml

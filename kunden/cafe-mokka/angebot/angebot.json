@@ -34,9 +34,9 @@
   "anrede": "Moin Frau Wunderlich,",
   "einleitung": [
     "ich bin Tim und baue Websites für Betriebe in Rostock. Im Nordkurier habe ich gelesen, dass Ihr Mokka schon nach einer Woche volle Tische hatte – Glückwunsch! Ihre Seite cafe-mokka-hro.de zeigt Zeiten und Kontakt; eine Wochenkarte und einen Weg für Event- und Catering-Anfragen habe ich dort (soweit ich es über die Suche sehen konnte) nicht gefunden.",
-    "Deshalb habe ich Ihnen unverbindlich eine Vorschau gebaut (Link in meiner E-Mail). Gericht, Preise und Fotos sind dort noch Platzhalter, Farben und Schriften ein Vorschlag – haben Sie ein Logo, nehmen wir Ihres."
+    "Deshalb habe ich Ihnen unverbindlich eine Vorschau gebaut. Gericht, Preise und Fotos sind dort noch Platzhalter, Farben und Schriften ein Vorschlag – haben Sie ein Logo, nehmen wir Ihres."
   ],
-  "demoUrl": "",
+  "demoUrl": "https://cafe-mokka-demo.netlify.app",
   "vorschauBild": "vorschau-hero.png",
   "nutzenTitel": "Was Ihnen die neue Website bringt",
   "nutzen": [

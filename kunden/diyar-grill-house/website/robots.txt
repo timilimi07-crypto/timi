@@ -2,6 +2,6 @@
 # Beim Livegang ersetzen durch:
 #   User-agent: *
 #   Allow: /
-#   Sitemap: https://DOMAIN/sitemap.xml
+#   Sitemap: https://diyar-grill-house-demo.netlify.app/sitemap.xml
 User-agent: *
 Disallow: /

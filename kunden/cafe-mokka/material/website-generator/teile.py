@@ -69,7 +69,7 @@ def head(r, title, desc, og_title, og_desc, jsonld="", noindex=True, abs_assets=
 <meta property="og:title" content="{og_title}">
 <meta property="og:description" content="{og_desc}">
 <!-- Livegang: og:url + og:image als absolute URL https://cafe-mokka-hro.de/bilder/og-cafe-mokka-rostock.jpg -->
-<meta property="og:image" content="{a}bilder/og-cafe-mokka-rostock.jpg">
+<meta property="og:image" content="https://cafe-mokka-demo.netlify.app/bilder/og-cafe-mokka-rostock.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Café Mokka im Beginenhof, Südstadt Rostock">

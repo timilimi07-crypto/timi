@@ -34,7 +34,7 @@
   "anrede": "Moin Herr Oktan,",
   "einleitung": [
     "ich bin Tim und baue Websites für Betriebe in der Region Rostock. Ihre Gäste mögen Sie – 4,6 Sterne bei über 400 Google-Stimmen (laut Wanderlog). Eine eigene Website haben Sie aber nicht, und viele Portale führen Sie noch als „Diyar Bistro“, mit drei verschiedenen Öffnungszeiten.",
-    "Deshalb habe ich Ihnen unverbindlich eine Vorschau im Look einer KTV-Plakatwand gebaut (Link in meiner E-Mail). Schriftzug und Farben sind ein Vorschlag, gelb markierte Angaben klären wir gemeinsam."
+    "Deshalb habe ich Ihnen unverbindlich eine Vorschau im Look einer KTV-Plakatwand gebaut. Schriftzug und Farben sind ein Vorschlag, gelb markierte Angaben klären wir gemeinsam."
   ],
   "vorschauBild": "analyse/desktop.png",
   "nutzenTitel": "Was Ihnen die eigene Website bringt",
@@ -140,5 +140,6 @@
     "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
   ],
   "schluss": "Fragen? Schreiben Sie mir gern – ich komme auch auf einen Döner vorbei.",
-  "gruss": "Viele Grüße\nTim"
+  "gruss": "Viele Grüße\nTim",
+  "demoUrl": "https://diyar-grill-house-demo.netlify.app"
 }
