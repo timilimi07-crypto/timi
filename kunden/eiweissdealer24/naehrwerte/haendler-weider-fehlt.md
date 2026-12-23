@@ -1,0 +1,39 @@
+# Weider Germany – Runde 2 (Händler): nicht eingetragen
+Stand: 23.12.2026 · von: recherche (Gruppe G1)
+
+**37 von 45 Sorten** bleiben offen. Eingetragen sind 8 Sorten in `haendler-weider.json`.
+
+Erreichbar waren nur: Shop Apotheke (.com/.at, zählt als eine Quelle), DocMorris/medpex (eine Quelle), VitalAbo.
+Blockiert (HTTP 403, teils Cloudflare-Prüfung, nicht umgangen): at.weider.de, be.weider.de, www.decathlon.de, www.kaufland.de, www.galaxus.ch, gymbeam.com, www.rewe.de. Aponeo führt kein Weider.
+
+## A) Werte gefunden, aber widersprüchlich → nicht eingetragen
+
+| Handle | Geschmack (Shop) | Was gefunden wurde |
+|---|---|---|
+| `weider-60-protein-bar` | Cookies & Cream | Shop Apotheke ([8105929](https://www.shop-apotheke.com/fitness/8105929/weider-60-protein-bar-cookies-cream.htm)): 1565 kJ / 372 kcal, Fett 9,8 g, ges. 5,1 g, KH 16 g, Zucker 0,8 g, mehrw. Alk. 15 g, Eiweiß 60 g, Salz 0,65 g. VitalAbo: gleiche Makros, aber **1557 kJ** / 372 kcal. DocMorris ([VVN10K1L](https://www.docmorris.de/weider-60-protein-bar-verschiedene-geschmacksrichtungen-kokos/VVN10K1L)): **1603 kJ / 381 kcal, Fett 11 g, ges. 6,8 g**, Zucker 0,8 g, mehrw. Alk. 14 g, **Salz 0,43 g**. Vermutlich alte und neue Rezeptur. |
+| `weider-60-protein-bar` | salzige Erdnuss-Karamell | Shop Apotheke: 1566 kJ / 372 kcal (zweite Tabelle derselben Seite: 374,28 kcal), Fett 10,2 g, ges. 6 g, KH 16 g, Zucker 0,5 g, mehrw. Alk. 15 g, Eiweiß 60 g, **Salz 1,18 g bzw. 1,8 g** (zwei Tabellen auf derselben Seite). VitalAbo: 1557 kJ / 372 kcal, sonst wie Shop Apotheke, Salz 1,18 g. DocMorris („Peanut - Caramel“): 1602 kJ / 380 kcal, Fett 11 g, ges. 7 g, KH 15 g, Zucker 0,7 g, mehrw. Alk. 13 g, Salz 0,71 g. |
+| `weider-isolate-whey-100-cfm` | Cookies & Cream | Shop Apotheke ([8113151](https://www.shop-apotheke.com/fitness/8113151/weider-isolate-whey-100-cfm-cookies-cream.htm)): „1504 kJ / 451 kcal“ – kJ und kcal passen nicht zusammen (1504 kJ ≈ 359 kcal). Keine zweite Quelle erreichbar. Bekannter Widerspruch aus der Quellensuche (451 vs. 348 kcal). |
+| `weider-premium-amino-powder` | Tropische Früchte | DocMorris („Tropical Punch“): 1558 kJ / 366 kcal, Calcium 347 mg, Magnesium 161 mg. Shop Apotheke ([upmMCY2ET](https://www.shop-apotheke.com/fitness/upmMCY2ET/weider-premium-amino-powder.htm)): 1559 kJ / 367 kcal, Calcium 348 mg, **Magnesium 156 mg**. Restliche Makros gleich (Fett 0, KH 60 g, Zucker 1,9 g, Eiweiß 26 g, Salz 0,5 g). Kleine, aber echte Abweichung. |
+| `weider-premium-eaa-zero` | Pink Lemonade (Zitrone) | Shop Apotheke ([upmUGUWDR](https://www.shop-apotheke.com/fitness/upmUGUWDR/weider-premium-eaa-powder.htm)): 1251,85 kJ / 299 kcal, KH 2,80 g, Eiweiß 62 g, Salz 0,20 g. DocMorris ([004VCRYR](https://www.docmorris.de/weider-premium-eaa-powder-pink-lemonade/004VCRYR)): „1272 kJ / 1272 kcal“ (offensichtlich fehlerhaft), KH 2,3 g, Eiweiß 62 g, Salz 0,13 g. |
+| `weider-premium-eaa-zero` | Tropical | Shop Apotheke ([upmGUF2M7](https://www.shop-apotheke.com/fitness/upmGUF2M7/weider-premium-eaa-powder.htm)): wie Pink Lemonade (Tabelle identisch). DocMorris ([MM1P1MR3](https://www.docmorris.de/weider-premium-eaa-powder-tropical/MM1P1MR3)): zwei Tabellen auf derselben Seite – eine wie Shop Apotheke, eine mit 1272 kJ / 1272 kcal, KH 2,3 g, Salz 0,13 g. |
+| `weider-protein-80` | Vanille | Nur Shop Apotheke, vier Seiten mit drei verschiedenen Tabellen: 1584 kJ / 373 kcal, KH 7 g, Zucker 5,8 g ([2235747](https://www.shop-apotheke.com/fitness/2235747/weider-protein-80-plus-vanille-pulver.htm)); 1586 kJ / 374 kcal, KH 7,5 g, Zucker 6,5 g ([2237367](https://www.shop-apotheke.com/fitness/2237367/weider-protein-80-plus-vanille.htm)); 1586 kJ / 379,06 kcal ([8101391](https://www.shop-apotheke.com/fitness/8101391/weider-protein-80-plus-vanille-pulver.htm)). Dazu DocMorris (nur pro 30-g-Portion, Sorte unklar): 476 kJ / 113 kcal, Fett 1,5 g, Eiweiß 24 g. |
+| `weider-protein-80` | Schokolade, Erdbeere, Banane | Nur Shop Apotheke. Schokolade ([2236534](https://www.shop-apotheke.com/fitness/2236534/weider-protein-80-plus-schokolade-pulver.htm), [2237539](https://www.shop-apotheke.com/fitness/2237539/weider-protein-80-plus-schokolade.htm)) und Erdbeere ([2238088](https://www.shop-apotheke.com/fitness/2238088/weider-protein-80-plus-erbeere-pulver.htm)) haben **exakt dieselbe Tabelle** wie Vanille 2 kg (1584 kJ / 373 kcal, Fett 1,6, KH 7, Zucker 5,8, Eiweiß 82, Salz 0,28). Banane ([2237048](https://www.shop-apotheke.com/fitness/2237048/weider-protein-80-plus-banane-pulver.htm)) = Vanille 500 g (1586 kJ / 374 kcal). Sieht nach kopierten Tabellen aus, Vanille selbst ist widersprüchlich → nicht übernommen. |
+| `weider-protein-80` | Cookies & Cream | Nur Shop Apotheke ([8101401](https://www.shop-apotheke.com/fitness/8101401/weider-protein-80-plus-cookies-cream.htm)): 1552 kJ / 366 kcal, Eiweiß 80 g, **„Calcium 0,28 g“** (offensichtlich Salz-Wert kopiert). Gleiche Tabelle steht auf der allgemeinen Seite „Protein 80 Plus 500 g“ ohne Sorte (8122994). Nicht verlässlich. |
+| `weider-protein-80` | Zitrone-Quark, Toffee Karamell, Waldfrucht-Joghurt | Nur Shop Apotheke: Citrus-Quark ([8101394](https://www.shop-apotheke.com/fitness/8101394/weider-protein-80-plus-citrus-quark.htm)) 1577 kJ, Fett 1,5, KH 5,1, Zucker 3,1, Ballaststoffe 2,5, Eiweiß 83, „Salz –“; Caramel-Toffee ([8101395](https://www.shop-apotheke.com/fitness/8101395/weider-protein-80-plus-caramel-toffee.htm)) 1567 kJ, Eiweiß 80, „Salz –“; Waldfrucht-Joghurt ([8101399](https://www.shop-apotheke.com/fitness/8101399/weider-protein-80-plus-waldfrucht-joghurt-pulver.htm)) 1613 kJ, Eiweiß 82, „Salz –“. Zutatenlisten dort enthalten Aspartam, die aktuelle Rezeptur (Shop-Apotheke-Marktplatzseite upmRAP2XZ) nicht → **alte Rezeptur**, dazu fehlt Salz. Nicht übernommen. |
+
+## B) Keine Tabelle bei erreichbaren Händlern
+
+| Handle | Geschmack (Shop) | Gesucht / Ergebnis |
+|---|---|---|
+| `weider-protein-80` | Stracciatella, Himbeer-Sahne, Haselnuss-Nougat, Brownie-Double Choc | Shop Apotheke: Marktplatzseite [upmRAP2XZ](https://www.shop-apotheke.com/artikel/upmRAP2XZ/weider-protein-80-plus.htm) nennt die Sorten, Nährwerte dort „k.A.“. DocMorris/VitalAbo: nicht gelistet. Galaxus/Decathlon/Kaufland (Stracciatella) blockiert. |
+| `weider-giant-mega-mass-4000` | Vanille, Erdbeere, Schokolade | Shop Apotheke (upm4XCMR4, upm72L27K u. a.): Nährwerte „k.A.“. Kaufland blockiert. T-Fitness-PDF nur Vanille, **Stand 04.08.2014**, mit Kreatin und als „diätetisches Lebensmittel“ – veraltete Rezeptur, nicht übernommen. |
+| `weider-premium-eaa-zero` | Pfirsich-Eistee | Shop Apotheke (upmK4XHAD, upmWFH23D): „k.A.“. DocMorris nennt bei „PEACH“ eine Zutatenliste von Glucosamin-Kapseln (falsch). |
+| `weider-premium-hydration` | Orange, Wildbeere | Bei keinem erreichbaren Händler gelistet. |
+| `weider-protein-cookie` | Caramel Choco Fudge, Double Choc | VitalAbo führt nur American Cookie Dough. REWE, GymBeam, Decathlon blockiert. |
+| `weider-whey-wafer` | Vanille, Schokolade, Stracciatella | Bei keinem erreichbaren Händler gelistet; Hersteller be.weider.de blockiert. |
+| `weider-yippie-bar` | Brownie-Vanille, Cookies-Double Chocolate, Erdnuss-Karamell, Chocolate-Lava, Salziges Karamell, Triple Chocolate | Shop Apotheke führt nur „Yippie Fruits Bar“ (anderes Produkt). Decathlon/REWE blockiert. |
+| `weider-whey-coffee` | Kaffee | Bei keinem erreichbaren Händler gelistet. |
+| `weider-premium-collagen` | neutral | Shop Apotheke ([upmEEFTDE](https://www.shop-apotheke.com/artikel/upmEEFTDE/weider-premium-collagen-kollagenpulver.htm)): nur „rechnerische Zusammensetzung, ca.“ (Kollagenpeptide ca. 83,33 g, Glycin, Taurin, Vitamin C, Mangan, Kupfer), **keine Energie- und Makro-Werte**. Nicht übernommen. |
+
+## Zählung
+A) widersprüchlich oder unplausibel: 14 Sorten (60 % Bar 2, Isolate 1, Amino 1, EAA 2, Protein 80 8) · B) nichts gefunden: 23 Sorten · zusammen 37.

@@ -1,0 +1,1300 @@
+{
+  "optimum-nutrition-micronised-creatine-powder": {
+    "neutral": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Kreatin-Monohydrat",
+          "pro100": "100 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke und DocMorris), übereinstimmend: Zutat nur Kreatin-Monohydrat, keine Angaben zu Energie und Makronährstoffen. Die Portionsgröße unterscheidet sich zwischen den Händlern (5 g bzw. 3,4 g), daher ohne Portionsspalte.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8101730/optimum-nutrition-creatin.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-iso-whey-zero-clear": {
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1493 kJ / 351 kcal",
+          "portion": "373 kJ / 88 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,7 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (medpex und Shop Apotheke Österreich), übereinstimmend. Werte für die 1-kg-Dose; für die 500-g-Dose nennt Shop Apotheke leicht abweichend 1496 kJ / 352 kcal und 2,8 g Kohlenhydrate.",
+      "quelle": "https://www.medpex.de/biotech-iso-whey-zero-clear-pfirsich-eistee/0C3VWPF5",
+      "stand": "2026-12-23"
+    },
+    "Tropische Früchte": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1493 kJ / 351 kcal",
+          "portion": "373 kJ / 88 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,7 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (medpex und Shop Apotheke Österreich), übereinstimmend. Werte für die 1-kg-Dose; für die 500-g-Dose nennt Shop Apotheke leicht abweichend 1496 kJ / 352 kcal und 2,8 g Kohlenhydrate.",
+      "quelle": "https://www.medpex.de/biotech-iso-whey-zero-clear-tropische-fruechte/PMXL0VY6",
+      "stand": "2026-12-23"
+    }
+  },
+  "lenny-larry-s-the-complete-cookie": {
+    "Apple Pie": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1630 kJ / 389 kcal",
+          "portion": "921 kJ / 220 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "5,3 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "43 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "23 g",
+          "portion": "13 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,58 g",
+          "portion": "0,33 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112244/lenny-larry-s-the-complete-cookie-apfelkuchen.htm",
+      "stand": "2026-12-23"
+    },
+    "Choc-o-Mint": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1630 kJ / 389 kcal",
+          "portion": "921 kJ / 220 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,2 g",
+          "portion": "3,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "40 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "25 g",
+          "portion": "14 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,6 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112246/lenny-larry-s-the-complete-cookie-choc-o-mint.htm",
+      "stand": "2026-12-23"
+    },
+    "Lemon Poppy Seed": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1630 kJ / 389 kcal",
+          "portion": "921 kJ / 220 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,4 g",
+          "portion": "2,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "41 g",
+          "portion": "23 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "18 g",
+          "portion": "10 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,75 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112250/lenny-larry-s-the-complete-cookie-lemon-poppy-seed.htm",
+      "stand": "2026-12-23"
+    },
+    "Oatmeal Raisin": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1556 kJ / 372 kcal",
+          "portion": "879 kJ / 210 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4 g",
+          "portion": "2,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "43 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "23 g",
+          "portion": "13 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,84 g",
+          "portion": "0,48 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112251/lenny-larry-s-the-complete-cookie-hafer-rosine.htm",
+      "stand": "2026-12-23"
+    },
+    "Pumpkin Spice": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1630 kJ / 389 kcal",
+          "portion": "921 kJ / 220 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "5,3 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "42 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "24 g",
+          "portion": "13 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,73 g",
+          "portion": "0,41 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112254/lenny-larry-s-the-complete-cookie-pumpkin-spice.htm",
+      "stand": "2026-12-23"
+    },
+    "Snickerdoodle": {
+      "bezug": "100 g",
+      "portion": "56,5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1704 kJ / 407 kcal",
+          "portion": "963 kJ / 230 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "15 g",
+          "portion": "8,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,2 g",
+          "portion": "3,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "42 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "25 g",
+          "portion": "14 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,8 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,63 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Portion = halber Cookie (56,5 g); ein Cookie wiegt 113 g.",
+      "quelle": "https://www.shop-apotheke.com/fitness/8112255/lenny-larry-s-the-complete-cookie-snickerdoodle.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "nano-supps-whey-protein": {
+    "Popcorn": {
+      "bezug": "100 g",
+      "portion": "35 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1598 kJ / 377 kcal",
+          "portion": "559 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,0 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "0,49 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,5 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke und DocMorris), übereinstimmend. Beim Händler heißt die Sorte „Caramel Popcorn“. Shop Apotheke zeigt für alle Nano-Supps-Whey-Sorten dieselbe Tabelle.",
+      "quelle": "https://www.shop-apotheke.com/artikel/upm9AAKRY/nanosupps-whey-protein-caramel-popcorn.htm",
+      "stand": "2026-12-23"
+    },
+    "Cereal Milk": {
+      "bezug": "100 g",
+      "portion": "35 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1598 kJ / 377 kcal",
+          "portion": "559 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,0 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "0,49 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,5 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Shop Apotheke zeigt für alle Nano-Supps-Whey-Sorten dieselbe Tabelle.",
+      "quelle": "https://www.shop-apotheke.com/artikel/upmLFH74F/nanosupps-whey-protein-cereal-milk.htm",
+      "stand": "2026-12-23"
+    },
+    "Chocolate Milkshake": {
+      "bezug": "100 g",
+      "portion": "35 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1598 kJ / 377 kcal",
+          "portion": "559 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,0 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "0,49 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,5 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Shop Apotheke zeigt für alle Nano-Supps-Whey-Sorten dieselbe Tabelle.",
+      "quelle": "https://www.shop-apotheke.com/artikel/upm2FTRPT/nanosupps-whey-protein-chocolate-milkshake.htm",
+      "stand": "2026-12-23"
+    },
+    "glazed Cinnamonroll": {
+      "bezug": "100 g",
+      "portion": "35 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1598 kJ / 377 kcal",
+          "portion": "559 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,0 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "0,49 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,5 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Shop Apotheke zeigt für alle Nano-Supps-Whey-Sorten dieselbe Tabelle.",
+      "quelle": "https://www.shop-apotheke.com/artikel/upm3PETH3/nanosupps-whey-protein-glazed-cinnamon-roll.htm",
+      "stand": "2026-12-23"
+    },
+    "Ice Cream Sandwich": {
+      "bezug": "100 g",
+      "portion": "35 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1598 kJ / 377 kcal",
+          "portion": "559 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,0 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "0,49 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,5 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Shop Apotheke zeigt für alle Nano-Supps-Whey-Sorten dieselbe Tabelle.",
+      "quelle": "https://www.shop-apotheke.com/artikel/upmEKG3UA/nanosupps-whey-protein-ice-cream-sandwich.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "vast-rice-pudding": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "36,1 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1527 kJ / 365 kcal",
+          "portion": "552 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,36 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "83 g",
+          "portion": "30 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6 g",
+          "portion": "2,16 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Sorte „Double Vanilla“), nicht vom Hersteller bestätigt. Portion = 2 Messlöffel.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmY2HLRZ/vast-rice-pudding-double-vanilla.htm",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "36,1 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1527 kJ / 365 kcal",
+          "portion": "552 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,36 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "83 g",
+          "portion": "30 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6 g",
+          "portion": "2,16 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Sorte „Triple Chocolate“), nicht vom Hersteller bestätigt. Portion = 2 Messlöffel.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmPDKM99/vast-rice-pudding-tripple-chocolate.htm",
+      "stand": "2026-12-23"
+    },
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "36,1 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1527 kJ / 365 kcal",
+          "portion": "552 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,36 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "83 g",
+          "portion": "30 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6 g",
+          "portion": "2,16 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,4 g",
+          "portion": "0,14 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Sorte „Geschmacksneutral“), nicht vom Hersteller bestätigt. Portion = 2 Messlöffel.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmDWFCMR/vast-rice-pudding-natural.htm",
+      "stand": "2026-12-23"
+    },
+    "Kokos": {
+      "bezug": "100 g",
+      "portion": "36,1 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1527 kJ / 365 kcal",
+          "portion": "552 kJ / 132 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,36 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "83 g",
+          "portion": "30 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6 g",
+          "portion": "2,16 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Sorte „Coconut Cream“), nicht vom Hersteller bestätigt. Portion = 2 Messlöffel.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmZMGZ4X/vast-rice-pudding-coconut-cream.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "vast-preworkout": {
+    "Orange-Mango": {
+      "bezug": "1 Portion (26 g)",
+      "zeilen": [
+        {
+          "name": "Koffein",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Creatin-Monohydrat",
+          "pro100": "5 g"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "Citrullin",
+          "pro100": "8 g"
+        },
+        {
+          "name": "BioPerine® (Schwarzer-Pfeffer-Extrakt)",
+          "pro100": "5 mg"
+        },
+        {
+          "name": "Natural Betaine",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "Peak ATP® (Adenosin-5'-triphosphat)",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "3 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Nur Wirkstoffe je Portion (2 Messlöffel); keine Nährwerte zu Energie und Makronährstoffen angegeben. Enthält Koffein, für Kinder und Schwangere nicht empfohlen.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmGE7XLM/vast-preworkout-orange-mango.htm",
+      "stand": "2026-12-23"
+    },
+    "Erdbeerlimonade": {
+      "bezug": "1 Portion (24,5 g)",
+      "zeilen": [
+        {
+          "name": "Koffein",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Creatin-Monohydrat",
+          "pro100": "5 g"
+        },
+        {
+          "name": "Alanin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Citrullin-DL-Malat 1:1",
+          "pro100": "8 g"
+        },
+        {
+          "name": "BioPerine® (Schwarzer-Pfeffer-Extrakt)",
+          "pro100": "5 mg"
+        },
+        {
+          "name": "BetaPower® Natural Betaine",
+          "pro100": "2,5 g"
+        },
+        {
+          "name": "Peak ATP® (Adenosin-5'-triphosphat)",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "3 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Sorte „Strawberry Lemonade“), nicht vom Hersteller bestätigt. Nur Wirkstoffe je Portion (2 Messlöffel); die 100-g-Spalte des Händlers ist offensichtlich fehlerhaft und wurde nicht übernommen. Enthält Koffein, für Kinder und Schwangere nicht empfohlen.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upmA3ZL2D/vast-preworkout-strawberry-lemonade.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "davina-oatsnack": {
+    "Johannisbeere": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1634 kJ / 386 kcal",
+          "portion": "1056 kJ / 251 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "10,1 g",
+          "portion": "6,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,9 g",
+          "portion": "1,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "65,8 g",
+          "portion": "42,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "32,2 g",
+          "portion": "20,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,0 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "5,4 g",
+          "portion": "3,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,2 g",
+          "portion": "0,13 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Zweirad Stadler und APONEO), übereinstimmend (APONEO nur pro 100 g). Portion = 1 Riegel (65 g).",
+      "quelle": "https://shop.zweirad-stadler.de/sportnahrung/vegetarisch/riegel/energy-oatsnack-energieriegel-65-g-johannisbeere.html",
+      "stand": "2026-12-23"
+    },
+    "Joghurt Erdbeere": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1729 kJ / 411 kcal",
+          "portion": "1124 kJ / 267 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "13,9 g",
+          "portion": "9,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "8,6 g",
+          "portion": "5,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "64,0 g",
+          "portion": "41,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "35,7 g",
+          "portion": "23,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,5 g",
+          "portion": "3,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "4,9 g",
+          "portion": "3,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,4 g",
+          "portion": "0,26 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (APONEO und Zweirad Stadler), übereinstimmend. Portion = 1 Riegel (65 g).",
+      "quelle": "https://www.aponeo.de/03720226-oatsnack-energy-joghurt-erdbeere.html",
+      "stand": "2026-12-23"
+    }
+  },
+  "warrior-crunch-protein-bar": {
+    "weiße Schokolade Crisp": {
+      "bezug": "100 g",
+      "portion": "64 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1575 kJ / 377 kcal",
+          "portion": "1008 kJ / 241 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "17 g",
+          "portion": "11 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "11 g",
+          "portion": "7,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "39 g",
+          "portion": "25 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,4 g",
+          "portion": "2,1 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "33 g",
+          "portion": "21 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,51 g",
+          "portion": "0,33 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Morrisons, UK-Etikett „White Choc Crisp“), nicht vom Hersteller bestätigt. Portion = 1 Riegel (64 g).",
+      "quelle": "https://groceries.morrisons.com/products/warrior-crunch-white-choc-crisp-bar/114154657",
+      "stand": "2026-12-23"
+    }
+  },
+  "sinob-flasty": {
+    "Schoko Minze": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "957 kJ / 229 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "19,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "58,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,64 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke und DocMorris, Sorte „Schoko-Minze (Vegan)“), übereinstimmend. Die Portionsspalte (3 g) der Händler enthält rechnerisch unstimmige Werte und wurde nicht übernommen.",
+      "quelle": "https://www.docmorris.de/sinob-flasty-geschmackspulver-schoko-minze/Z7FV085K",
+      "stand": "2026-12-23"
+    }
+  },
+  "olimp-bcaa-xplode-powder": {
+    "Mango": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (DocMorris, Seite „Mango“), nicht vom Hersteller bestätigt. Die Tabelle ist Wert für Wert identisch mit der Herstellertabelle der übrigen BCAA-Xplode-Sorten (olimpsport.de).",
+      "quelle": "https://www.docmorris.de/olimp-bcaa-xplode-powder-mango/4Z58WWY4",
+      "stand": "2026-12-23"
+    }
+  },
+  "gn-base-powder": {
+    "Orange": {
+      "bezug": "1 Portion (10 g)",
+      "zeilen": [
+        {
+          "name": "Calcium",
+          "pro100": "800 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "1000 mg",
+          "nrv": "50 %"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "375 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Beta-Carotin",
+          "pro100": "500 µg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "5 mg",
+          "nrv": "50 %"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "5 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt. Nur Wirkstoffe je Portion; keine Angaben zu Energie und Makronährstoffen.",
+      "quelle": "https://www.shop-apotheke.com/arzneimittel/upmGETUGF/gn-base-powder.htm",
+      "stand": "2026-12-23"
+    }
+  },
+  "gn-magnesium-complex-5-in-1": {
+    "Orange": {
+      "bezug": "1 Portion (6 g)",
+      "zeilen": [
+        {
+          "name": "Magnesium",
+          "pro100": "570 mg",
+          "nrv": "152 %"
+        }
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke, Seite „GN Magnesium Complex 5 in 1 Orange“), nicht vom Hersteller bestätigt. Der Händler nennt je Portion (1 Messlöffel) nur den Magnesiumgehalt.",
+      "quelle": "https://www.shop-apotheke.com/fitness/upm7CWDA7/gn-magnesium-complex-5-in-1-orange.htm",
+      "stand": "2026-12-23"
+    }
+  }
+}

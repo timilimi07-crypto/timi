@@ -91,3 +91,19 @@ Online nicht abrufbar (Bot-Prüfung bzw. Umleitung), Liste je Sorte in `naehrwer
 - [ ] **Scitec Hot Blood Hardcore** (rote Früchte, Guarana): Bitte den Wert für **Ingwerextrakt je Portion** vom Etikett ablesen. Beim Hersteller steht „50 g je 25-g-Portion“, das kann nicht stimmen. Die Zeile ist bis dahin weggelassen.
 - [ ] **Body Attack Power Weight Gainer 4750 g:** Bitte die Nährwerttabelle der großen Dose fotografieren. Eingetragen ist nur die 1500-g-Dose, die Werte der großen Dose weichen ab.
 - [ ] **Body Attack Iso Whey Drink:** Das Produkt hat keine Beschreibung. Deshalb zeigt die Seite die Nährwerte nicht an, obwohl sie hinterlegt sind. Bitte ein bis zwei Sätze zum Produkt liefern oder Tim entscheidet, dass das Theme angepasst wird.
+
+## Nährwerte Weider – Runde 2 Händler (angelegt von recherche, Bericht G1, 23.12.2026)
+- [ ] **Weider: 37 Sorten weiter offen** (Liste mit allen Gründen: `naehrwerte/haendler-weider-fehlt.md`). Die Weider-Länder-Shops blockieren ebenfalls, Händlerwerte waren oft widersprüchlich. Bitte Etikettenfotos (Nährwerttabelle) von: Protein 80+ (alle 12 Sorten), Yippie! Bar (6), Giant Mega Mass 4000 (3), Whey Wafer (3), Premium EAA Zero (3), Premium Hydration (2), Protein Cookie Caramel Choco Fudge + Double Choc, 60 % Protein Bar Cookies & Cream + salzige Erdnuss-Karamell, Isolate Whey Cookies & Cream, Premium Amino Tropische Früchte, Whey Coffee, Premium Collagen.
+- [ ] **Weider 60 % Protein Bar Kokos und Erdbeere-Joghurt:** Eingetragen nach DocMorris (vermutlich neue Rezeptur). Bitte kurz am Etikett prüfen, ob Fett 10,5 g (Kokos) bzw. 11 g (Erdbeere-Joghurt) pro 100 g stimmt.
+
+## Nährwerte übrige Marken – Runde 2 Händler (angelegt von recherche, Bericht G3, 23.12.2026)
+- [ ] **152 Sorten weiter offen** (alle Marken außer Weider, Best Body, Classic). Liste mit Gründen: `naehrwerte/haendler-rest-fehlt.md`. Bitte Etikettenfotos (EU-Tabelle pro 100 g). Größte Blöcke: Nano Supps 30, Vast 19, GN 15, Atlas 12, Warrior 12, Optimum Nutrition 9, Body Attack 9, Lenny & Larry's 7.
+- [ ] Mario kurz bestätigen:
+  - ON Gold Standard „dunkle Schokolade“ = Double Rich Chocolate?
+  - Vast Rice Pudding „Erdbeere“ = Strawberry Joghurt? „Apfelstrudel“ = Apple Pie?
+  - Nano Supps Whey „Popcorn“ = Caramel Popcorn? (eingetragen, so heißt die Sorte bei den Händlern)
+- [ ] **Händlerwerte mit nur einer Quelle** (eingetragen mit Hinweis „nicht vom Hersteller bestätigt“): Lenny & Larry's 6 Sorten, Nano Supps Whey 4, Vast Rice Pudding 4, Vast Preworkout 2, Warrior weiße Schokolade Crisp, Olimp BCAA Xplode Mango, GN Base Powder Orange, GN Magnesium Complex Orange. Stichprobe am Etikett wäre gut.
+
+## Nährwerte Best Body – Runde 2 Händler (angelegt von recherche, Bericht G2, 23.12.2026)
+- [ ] **Best Body: 38 Sorten weiter offen** (Liste mit Gründen: `naehrwerte/haendler-bestbody-fehlt.md`). Bitte Etikettenfotos (Nährwerttabelle) vor allem von: Vital Drink Zerop grüner Apfel, Waldfrucht, weißer Tee-Pfirsich, Kräuterlimonade, Cola Orange, Cola, Blutorange, Ananas, Eistee-Pfirsich; Gourmet Premium Pro Protein Eiskaffee, Chocolatius, Milchschokolade, Stracciatella, Cookies, Banane mit Schokostückchen, Brombeere Joghurt; Clear Water Whey Eistee-Pfirsich und Limette Minze; Collagen Orange.
+- [ ] **Mario kurz fragen:** Ist das **Classic Mineral Liquid** ein umetikettierter Best Body Vital Drink Zerop? 18 von 22 Sorten heißen gleich. Aber Best Body Kirsche-Banane enthält laut Zutaten kein Koffein, Classic „Kirsch-Banane (mit Koffein)“ schon. Am besten ein Foto vom Classic-Etikett (Nährwerte + Zutaten).

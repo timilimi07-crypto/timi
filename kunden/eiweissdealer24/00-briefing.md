@@ -49,3 +49,12 @@ Varianten-Metafeld **`custom.naehrwerte`**, Typ **json**, eine Definition für P
 - Sorte beim Hersteller nicht (mehr) zu finden → nicht eintragen, sondern in `naehrwerte/<marke>-fehlt.md` auflisten (Handle, Geschmack, was gesucht wurde).
 - Pflichtzeilen soweit vorhanden: Energie, Fett, davon gesättigte Fettsäuren, Kohlenhydrate, davon Zucker, Ballaststoffe, Eiweiß, Salz. Weitere Zeilen (Vitamine, Aminosäuren, Koffein) übernehmen, wenn sie in der Herstellertabelle stehen.
 - Nichts in Shopify schreiben – das macht danach der Shopify-Spezialist.
+
+## Runde 2: Händler als Quelle (Tim, 23.12.)
+Tim will Mario Arbeit abnehmen: Für die 312 noch fehlenden Sorten (`naehrwerte/fehlt-stand-23-12.json`) dürfen jetzt auch **Händler-Shops** als Quelle dienen (Amazon, große Sportnahrungs-Shops usw.).
+- Bevorzugt: Händler, die die Herstellertabelle vollständig abbilden (am besten Foto der Packungsrückseite oder vollständige Tabelle je Sorte). Keine Nährwert-Datenbanken (fddb, FatSecret, Yazio).
+- Möglichst **zwei Quellen** pro Sorte; stimmen sie überein → `"hinweis": "Angaben laut Händler (… und …), übereinstimmend"`. Nur eine Quelle → `"hinweis": "Angaben laut Händler …, nicht vom Hersteller bestätigt"`.
+- Abweichende Werte zwischen Quellen → nicht eintragen, in fehlt.md mit beiden Werten.
+- Keine US-Nutrition-Facts umrechnen. Nur EU-Tabellen (pro 100 g).
+- Keine Bot-Prüfungen umgehen (keine Stealth-Flags o. ä.). Seite blockt → nächste Quelle.
+- Ausgabe: `naehrwerte/haendler-<gruppe>.json`, gleiches Format wie bisher.
