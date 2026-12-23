@@ -1,0 +1,701 @@
+{
+  "olimp-bcaa-xplode-powder": {
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Ananas": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Cola": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Orange": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Zitrone": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Mojito": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-500-g-4/",
+      "stand": "2026-12-23"
+    },
+    "Fruit Punch": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1584 kJ/ 377 kcal",
+          "portion": "158 kJ/ 38 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,18 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,18 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "51 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "6,0 g",
+          "portion": "0,60 g"
+        },
+        {
+          "name": "Vit. B6",
+          "pro100": "20 mg (1429%*)",
+          "portion": "2 mg (143%*)"
+        },
+        {
+          "name": "Verzweigtkettige Aminosäuren BCAA",
+          "pro100": "60 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "30 g",
+          "portion": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "15 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "10 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "*NRV – Nährstoffbezugswert nach LMIV. 1 Portion = 10 g (1 Messlöffel) in 200 ml Wasser. Der Hersteller gibt zusätzlich Werte für 2 Portionen (20 g) an.",
+      "quelle": "https://olimpsport.de/produkte/bcaa-xplode-powder-1000-g/",
+      "stand": "2026-12-23"
+    }
+  },
+  "olimp-creatine-xplode-powder": {
+    "Ananas": {
+      "bezug": "1 Portion (5,8 g)",
+      "zeilen": [
+        {
+          "name": "MATRIX 6 STRONG BLEND: Kreatincitrat, Kreatinmalat, Kreatinetylester HCl, patentierter Komplex aus Mineralien und Kreatin, Kreatin Alpha-Ketoglutarat, Kreatinpyruvat",
+          "pro100": "4524 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "580 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://olimpsport.de/produkte/creatine-xplode-powder-500-g/",
+      "stand": "2026-12-23"
+    },
+    "Orange": {
+      "bezug": "1 Portion (5,8 g)",
+      "zeilen": [
+        {
+          "name": "MATRIX 6 STRONG BLEND: Kreatincitrat, Kreatinmalat, Kreatinetylester HCl, patentierter Komplex aus Mineralien und Kreatin, Kreatin Alpha-Ketoglutarat, Kreatinpyruvat",
+          "pro100": "4524 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "580 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://olimpsport.de/produkte/creatine-xplode-powder-500-g/",
+      "stand": "2026-12-23"
+    },
+    "Grapefruit": {
+      "bezug": "1 Portion (5,8 g)",
+      "zeilen": [
+        {
+          "name": "MATRIX 6 STRONG BLEND: Kreatincitrat, Kreatinmalat, Kreatinetylester HCl, patentierter Komplex aus Mineralien und Kreatin, Kreatin Alpha-Ketoglutarat, Kreatinpyruvat",
+          "pro100": "4524 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "580 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://olimpsport.de/produkte/creatine-xplode-powder-500-g/",
+      "stand": "2026-12-23"
+    }
+  }
+}

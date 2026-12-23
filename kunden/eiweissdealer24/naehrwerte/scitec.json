@@ -1,0 +1,7040 @@
+{
+  "scitec-nutrition-100-whey-isolate": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Haselnuss": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere-weiße Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    },
+    "Pistazie": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1582 kJ / 373 kcal",
+          "portion": "395 kJ / 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5280 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "992 mg",
+          "portion": "248 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,4 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,1 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,0 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,8 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,9 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "18,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,2 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-100-whey-isolate-0-7-kg-p2278",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-100-whey-protein-professional": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Erdnussbutter": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Schokolade-Kokos": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Kokos": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Vanille-Waldfrucht": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Zitrone Käsekuchen": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Haselnuss": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere-weiße Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Kiwi Banane": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Pistazie-weiße Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    },
+    "Eiskaffee": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1614 kJ / 382 kcal",
+          "portion": "484 kJ / 114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,90 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,40 g",
+          "portion": "2,50 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3300 mg",
+          "portion": "990 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1667 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1378 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "333 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Papain",
+          "pro100": "43 mg",
+          "portion": "13 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "267 mg",
+          "portion": "80 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,6 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,2 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,2 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,7 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,2 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,3 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "15,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-protein-concentrate/scitec-nutrition-100-whey-protein-professional-0-78-kg-p17602",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-ami-no-xpress": {
+    "Pfirsich-Eistee": {
+      "bezug": "1 Portion (22 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2,8 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "33,0 μg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "2450 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "1531 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Äpfelsäure",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "668 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "460 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "364 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "57,5 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "0,40 μg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-ami-no-xpress-440-gr-p12914",
+      "stand": "2026-12-23"
+    },
+    "Orange-Mango": {
+      "bezug": "1 Portion (22 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2,8 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "33,0 μg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "2450 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "1531 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Äpfelsäure",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "668 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "460 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "364 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "57,5 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "0,40 μg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-ami-no-xpress-440-gr-p12914",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-amino-charge": {
+    "Blue Raspberry": {
+      "bezug": "1 Portion (19 g)",
+      "zeilen": [
+        {
+          "name": "L-Glutamin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "BCAAs",
+          "pro100": "6000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "L-Arginin-HCl",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "827 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon L-Lysin",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "15 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "7 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein",
+          "pro100": "93 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-amino-charge-570-gr-p13841",
+      "stand": "2026-12-23"
+    },
+    "Apfel": {
+      "bezug": "1 Portion (19 g)",
+      "zeilen": [
+        {
+          "name": "L-Glutamin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "BCAAs",
+          "pro100": "6000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "L-Arginin-HCl",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "827 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon L-Lysin",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "15 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "7 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein",
+          "pro100": "93 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-amino-charge-570-gr-p13841",
+      "stand": "2026-12-23"
+    },
+    "Aprikose": {
+      "bezug": "1 Portion (19 g)",
+      "zeilen": [
+        {
+          "name": "L-Glutamin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "BCAAs",
+          "pro100": "6000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1500 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "L-Arginin-HCl",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "827 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon L-Lysin",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "15 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "7 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein",
+          "pro100": "93 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-amino-charge-570-gr-p13841",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-arthroxon-plus": {
+    "Wassermelone Hibiskus": {
+      "bezug": "100 g",
+      "portion": "16 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1026 kJ / 242 kcal",
+          "portion": "164 kJ / 39 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,10 g",
+          "portion": "0,10 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "44 g",
+          "portion": "7,10 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1263 mg",
+          "portion": "202 mg"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "13 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "UC-II® Knorpelpulver",
+          "pro100": "250 mg",
+          "portion": "40 mg"
+        },
+        {
+          "name": "davon Kollagen",
+          "pro100": "62,5 mg",
+          "portion": "10 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kollagen",
+          "pro100": "42438 mg",
+          "portion": "6790 mg"
+        },
+        {
+          "name": "aus hydrolysiertem Kollagen",
+          "pro100": "39000 mg",
+          "portion": "6240 mg",
+          "einzug": true
+        },
+        {
+          "name": "aus hydrolysiertem Knorpelpulver",
+          "pro100": "3438 mg",
+          "portion": "550 mg",
+          "einzug": true
+        },
+        {
+          "name": "Glucosaminsulfat",
+          "pro100": "9375 mg",
+          "portion": "1500 mg"
+        },
+        {
+          "name": "Methylsulfonylmethan (MSM)",
+          "pro100": "12500 mg",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Chondroitinsulfat",
+          "pro100": "8250 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "431 mg",
+          "portion": "69 mg"
+        },
+        {
+          "name": "Eierschalenmembranpulver",
+          "pro100": "2813 mg",
+          "portion": "450 mg"
+        },
+        {
+          "name": "Curcuminoide (aus Kurkumawurzelextrakt)",
+          "pro100": "1250 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Hyaluronsäure",
+          "pro100": "163 mg",
+          "portion": "26 mg"
+        },
+        {
+          "name": "Piperin (aus BioPerine® Schwarzer-Pfeffer-Fruchtextrakt)",
+          "pro100": "9 mg",
+          "portion": "1,5 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/joint-support/scitec-nutrition-arthroxon-plus-320-gr-p15860",
+      "stand": "2026-12-23"
+    },
+    "Zitrone Orange": {
+      "bezug": "100 g",
+      "portion": "16 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1026 kJ / 242 kcal",
+          "portion": "164 kJ / 39 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,10 g",
+          "portion": "0,10 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "44 g",
+          "portion": "7,10 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1263 mg",
+          "portion": "202 mg"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "13 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "UC-II® Knorpelpulver",
+          "pro100": "250 mg",
+          "portion": "40 mg"
+        },
+        {
+          "name": "davon Kollagen",
+          "pro100": "62,5 mg",
+          "portion": "10 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kollagen",
+          "pro100": "42438 mg",
+          "portion": "6790 mg"
+        },
+        {
+          "name": "aus hydrolysiertem Kollagen",
+          "pro100": "39000 mg",
+          "portion": "6240 mg",
+          "einzug": true
+        },
+        {
+          "name": "aus hydrolysiertem Knorpelpulver",
+          "pro100": "3438 mg",
+          "portion": "550 mg",
+          "einzug": true
+        },
+        {
+          "name": "Glucosaminsulfat",
+          "pro100": "9375 mg",
+          "portion": "1500 mg"
+        },
+        {
+          "name": "Methylsulfonylmethan (MSM)",
+          "pro100": "12500 mg",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Chondroitinsulfat",
+          "pro100": "8250 mg",
+          "portion": "1320 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "431 mg",
+          "portion": "69 mg"
+        },
+        {
+          "name": "Eierschalenmembranpulver",
+          "pro100": "2813 mg",
+          "portion": "450 mg"
+        },
+        {
+          "name": "Curcuminoide (aus Kurkumawurzelextrakt)",
+          "pro100": "1250 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Hyaluronsäure",
+          "pro100": "163 mg",
+          "portion": "26 mg"
+        },
+        {
+          "name": "Piperin (aus BioPerine® Schwarzer-Pfeffer-Fruchtextrakt)",
+          "pro100": "9 mg",
+          "portion": "1,5 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/joint-support/scitec-nutrition-arthroxon-plus-320-gr-p15860",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-bcaa-glutamin-xpress": {
+    "Apfel": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "Wassermelone": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "Limette": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "Mojito": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "fruchtiger Kaugummi": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "Long Island Eistee": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    },
+    "Zitrus Mix": {
+      "bezug": "1 Portion (12 g)",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "2500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1250 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "5000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/amino-powders/scitec-nutrition-bcaa-glutamine-xpress-600-gr-p13026",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-bcaa-xpress": {
+    "Melone": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Birne": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Apfel": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Mango": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Cola-Limette": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Pink Lemonade (Zitrone)": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    },
+    "Blutorange": {
+      "bezug": "1 Portion (7 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1250 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1250 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/bcaas/scitec-nutrition-bcaa-xpress-280-gr-p12472",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-eaa-xpress": {
+    "Pfirsich-Eistee": {
+      "bezug": "1 Portion (10 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "1560 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1040 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "800 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "160 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/eaa-s/scitec-nutrition-eaa-xpress-400-gr-p16046",
+      "stand": "2026-12-23"
+    },
+    "Pink Lemonade (Zitrone)": {
+      "bezug": "1 Portion (10 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "1560 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1040 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "800 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "160 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/eaa-s/scitec-nutrition-eaa-xpress-400-gr-p16046",
+      "stand": "2026-12-23"
+    },
+    "Wassermelone-Erdbeere": {
+      "bezug": "1 Portion (10 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "1560 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1040 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "800 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "160 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/eaa-s/scitec-nutrition-eaa-xpress-400-gr-p16046",
+      "stand": "2026-12-23"
+    },
+    "Kiwi-Limette": {
+      "bezug": "1 Portion (10 g)",
+      "zeilen": [
+        {
+          "name": "L-Leucin",
+          "pro100": "1560 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1040 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "800 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "160 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/eaa-s/scitec-nutrition-eaa-xpress-400-gr-p16046",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-hot-blood-hardcore": {
+    "rote Früchte": {
+      "bezug": "1 Portion (25 g)",
+      "zeilen": [
+        {
+          "name": "„Hot Blood” Multi Complex",
+          "pro100": "11533 mg"
+        },
+        {
+          "name": "Kohlenhydratkomplex (Maltodextrin, Dextrose)",
+          "pro100": "8061 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "1400 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "Malat (Äpfelsäure)",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "Acetyl-L-Carnitin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "Carnipure® L-Carnitin-L-Tartrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "davon L-Carnitin gesamt",
+          "pro100": "202 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium-β-Hydroxy-β-Methylbutyrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "davon Hydroxymethylbutyrat (HMB)",
+          "pro100": "42 mg",
+          "einzug": true
+        },
+        {
+          "name": "Betain",
+          "pro100": "12,6 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "9,9 mg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "8,2 μg"
+        },
+        {
+          "name": "Kreatinmonohydrat",
+          "pro100": "3411 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Improved Amino Acid Matrix",
+          "pro100": "4354 mg"
+        },
+        {
+          "name": "L-Argininhydrochlorid",
+          "pro100": "2902 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "2400 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "L-Ornithin",
+          "pro100": "40 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "25 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "25 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Antioxidant Complex",
+          "pro100": "291 mg"
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "30 mg",
+          "einzug": true
+        },
+        {
+          "name": "Traubenkernextrakt",
+          "pro100": "20 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "60 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "9,0 mg"
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "1,75 mg"
+        },
+        {
+          "name": "Electrolyte Matrix",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "120 mg"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "80,0 mg"
+        },
+        {
+          "name": "Cognitive function",
+          "pro100": "101 mg"
+        },
+        {
+          "name": "Ginkgo-biloba-Blattextrakt",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,0 mg"
+        },
+        {
+          "name": "Niacin (Nicotinamid)",
+          "pro100": "36 mg"
+        },
+        {
+          "name": "Niacin (Nicotinsäure)",
+          "pro100": "6,0 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "7,5 mg"
+        },
+        {
+          "name": "Immune Complex",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Guarana-Samenextrakt",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Ingwerwurzelextrakt",
+          "pro100": "50 g"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "300 μg"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "30 μg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "1,9 μg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "33,0 μg"
+        },
+        {
+          "name": "Koffein gesamt (aus wasserfreiem Koffein, Guarana-Samenextrakt-Zubereitung, Grüntee-Blattextrakt)",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-hot-blood-hardcore-375-gr-p15456",
+      "stand": "2026-12-23"
+    },
+    "Guarana": {
+      "bezug": "1 Portion (25 g)",
+      "zeilen": [
+        {
+          "name": "„Hot Blood” Multi Complex",
+          "pro100": "11533 mg"
+        },
+        {
+          "name": "Kohlenhydratkomplex (Maltodextrin, Dextrose)",
+          "pro100": "8061 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "1400 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "1200 mg"
+        },
+        {
+          "name": "Malat (Äpfelsäure)",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "Acetyl-L-Carnitin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "Carnipure® L-Carnitin-L-Tartrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "davon L-Carnitin gesamt",
+          "pro100": "202 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium-β-Hydroxy-β-Methylbutyrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "davon Hydroxymethylbutyrat (HMB)",
+          "pro100": "42 mg",
+          "einzug": true
+        },
+        {
+          "name": "Betain",
+          "pro100": "12,6 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "9,9 mg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "8,2 μg"
+        },
+        {
+          "name": "Kreatinmonohydrat",
+          "pro100": "3411 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Improved Amino Acid Matrix",
+          "pro100": "4354 mg"
+        },
+        {
+          "name": "L-Argininhydrochlorid",
+          "pro100": "2902 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "2400 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "L-Ornithin",
+          "pro100": "40 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "25 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "25 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Antioxidant Complex",
+          "pro100": "291 mg"
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "200 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "30 mg",
+          "einzug": true
+        },
+        {
+          "name": "Traubenkernextrakt",
+          "pro100": "20 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "60 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "9,0 mg"
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "1,75 mg"
+        },
+        {
+          "name": "Electrolyte Matrix",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "120 mg"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "80,0 mg"
+        },
+        {
+          "name": "Cognitive function",
+          "pro100": "101 mg"
+        },
+        {
+          "name": "Ginkgo-biloba-Blattextrakt",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,0 mg"
+        },
+        {
+          "name": "Niacin (Nicotinamid)",
+          "pro100": "36 mg"
+        },
+        {
+          "name": "Niacin (Nicotinsäure)",
+          "pro100": "6,0 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "7,5 mg"
+        },
+        {
+          "name": "Immune Complex",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Guarana-Samenextrakt",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Ingwerwurzelextrakt",
+          "pro100": "50 g"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "300 μg"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "30 μg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "1,9 μg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "33,0 μg"
+        },
+        {
+          "name": "Koffein gesamt (aus wasserfreiem Koffein, Guarana-Samenextrakt-Zubereitung, Grüntee-Blattextrakt)",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-hot-blood-hardcore-375-gr-p15456",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-iso-clear-protein": {
+    "Blaubeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1474 kJ / 347 kcal",
+          "portion": "368 kJ / 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,50 g",
+          "portion": "0,50 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,30 g",
+          "portion": "0,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,5 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5,2 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "Summe essentielle Aminosäuren",
+          "pro100": "37,6 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "2,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "14,0 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "Summe bedingt essentielle Aminosäuren",
+          "pro100": "25,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,7 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "Summe nicht-essentielle Aminosäuren",
+          "pro100": "17,9 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "17,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt. „davon Zucker“ pro 100 g beim Hersteller nicht angegeben.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-iso-whey-clear-1-025-kg-p15532",
+      "stand": "2026-12-23"
+    },
+    "Mango-Pfirsich": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1474 kJ / 347 kcal",
+          "portion": "368 kJ / 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,50 g",
+          "portion": "0,50 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,30 g",
+          "portion": "0,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,5 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5,2 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "Summe essentielle Aminosäuren",
+          "pro100": "37,6 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "2,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "14,0 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "Summe bedingt essentielle Aminosäuren",
+          "pro100": "25,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,7 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "Summe nicht-essentielle Aminosäuren",
+          "pro100": "17,9 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "17,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt. „davon Zucker“ pro 100 g beim Hersteller nicht angegeben.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-iso-whey-clear-1-025-kg-p15532",
+      "stand": "2026-12-23"
+    },
+    "Grüner Tee-Kiwi": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1474 kJ / 347 kcal",
+          "portion": "368 kJ / 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,50 g",
+          "portion": "0,50 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,30 g",
+          "portion": "0,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,5 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7,4 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5,2 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "Summe essentielle Aminosäuren",
+          "pro100": "37,6 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "2,0 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2,6 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "14,0 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,4 g"
+        },
+        {
+          "name": "Summe bedingt essentielle Aminosäuren",
+          "pro100": "25,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3,9 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "8,7 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,5 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "Summe nicht-essentielle Aminosäuren",
+          "pro100": "17,9 g"
+        },
+        {
+          "name": "BCAA gesamt",
+          "pro100": "17,6 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt. „davon Zucker“ pro 100 g beim Hersteller nicht angegeben.",
+      "quelle": "https://scitecnutrition.com/whey-protein-isolate/scitec-nutrition-iso-whey-clear-1-025-kg-p15532",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-jumbo": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "220 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1636 kJ / 386 kcal",
+          "portion": "3598 kJ / 849 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "3,4 g",
+          "portion": "7,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "2,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "64 g",
+          "portion": "140 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "26 g",
+          "portion": "58 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,9 g",
+          "portion": "4,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "24 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,14 g",
+          "portion": "0,31 g"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "7-CARB MATRIX",
+          "pro100": "65 g",
+          "portion": "142 g"
+        },
+        {
+          "name": "Maltodextrin",
+          "pro100": "25 g",
+          "portion": "55 g"
+        },
+        {
+          "name": "Cyclodextrin",
+          "pro100": "1 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "Hafermehl",
+          "pro100": "14 g",
+          "portion": "31 g"
+        },
+        {
+          "name": "Dextrose",
+          "pro100": "12 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Isomaltulose",
+          "pro100": "10 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Fructose",
+          "pro100": "4 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Maisstärke",
+          "pro100": "2 g",
+          "portion": "4 g"
+        },
+        {
+          "name": "MUSCLE FUNCTION MATRIX",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "Kreatinmonohydrat und mikronisiertes Kreatinmonohydrat",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "1364 mg",
+          "portion": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "ENERGY COMPLEX",
+          "pro100": "476 mg",
+          "portion": "1048 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "400 mg",
+          "portion": "880 mg"
+        },
+        {
+          "name": "L-Ornithin-HCl",
+          "pro100": "40 mg",
+          "portion": "88 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "MULTI-METABOLISM MATRIX",
+          "pro100": "1061 mg",
+          "portion": "2335 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "60 mg",
+          "portion": "132 mg"
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "0,8 mg",
+          "portion": "1,75 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Mandelmehl",
+          "pro100": "1000 mg",
+          "portion": "2200 mg"
+        },
+        {
+          "name": "AMINO ACID MATRIX",
+          "pro100": "924 mg",
+          "portion": "2032 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "430 mg",
+          "portion": "946 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "5 mg",
+          "portion": "11 mg"
+        },
+        {
+          "name": "BCAA 2:1:1",
+          "pro100": "455 mg",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "227 mg",
+          "portion": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "SUPERFOOD MATRIX",
+          "pro100": "820 mg",
+          "portion": "1804 mg"
+        },
+        {
+          "name": "Goji-Beerenpulver",
+          "pro100": "550 mg",
+          "portion": "1210 mg"
+        },
+        {
+          "name": "Açaí-Beerenpulver",
+          "pro100": "270 mg",
+          "portion": "594 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/weight-gainers-for-intermediates/scitec-nutrition-jumbo-1-32-kg-p5941",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "220 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1636 kJ / 386 kcal",
+          "portion": "3598 kJ / 849 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "3,4 g",
+          "portion": "7,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "2,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "64 g",
+          "portion": "140 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "26 g",
+          "portion": "58 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,9 g",
+          "portion": "4,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "24 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,14 g",
+          "portion": "0,31 g"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "7-CARB MATRIX",
+          "pro100": "65 g",
+          "portion": "142 g"
+        },
+        {
+          "name": "Maltodextrin",
+          "pro100": "25 g",
+          "portion": "55 g"
+        },
+        {
+          "name": "Cyclodextrin",
+          "pro100": "1 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "Hafermehl",
+          "pro100": "14 g",
+          "portion": "31 g"
+        },
+        {
+          "name": "Dextrose",
+          "pro100": "12 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Isomaltulose",
+          "pro100": "10 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Fructose",
+          "pro100": "4 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Maisstärke",
+          "pro100": "2 g",
+          "portion": "4 g"
+        },
+        {
+          "name": "MUSCLE FUNCTION MATRIX",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "Kreatinmonohydrat und mikronisiertes Kreatinmonohydrat",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "1364 mg",
+          "portion": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "ENERGY COMPLEX",
+          "pro100": "476 mg",
+          "portion": "1048 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "400 mg",
+          "portion": "880 mg"
+        },
+        {
+          "name": "L-Ornithin-HCl",
+          "pro100": "40 mg",
+          "portion": "88 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "MULTI-METABOLISM MATRIX",
+          "pro100": "1061 mg",
+          "portion": "2335 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "60 mg",
+          "portion": "132 mg"
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "0,8 mg",
+          "portion": "1,75 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Mandelmehl",
+          "pro100": "1000 mg",
+          "portion": "2200 mg"
+        },
+        {
+          "name": "AMINO ACID MATRIX",
+          "pro100": "924 mg",
+          "portion": "2032 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "430 mg",
+          "portion": "946 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "5 mg",
+          "portion": "11 mg"
+        },
+        {
+          "name": "BCAA 2:1:1",
+          "pro100": "455 mg",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "227 mg",
+          "portion": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "SUPERFOOD MATRIX",
+          "pro100": "820 mg",
+          "portion": "1804 mg"
+        },
+        {
+          "name": "Goji-Beerenpulver",
+          "pro100": "550 mg",
+          "portion": "1210 mg"
+        },
+        {
+          "name": "Açaí-Beerenpulver",
+          "pro100": "270 mg",
+          "portion": "594 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/weight-gainers-for-intermediates/scitec-nutrition-jumbo-1-32-kg-p5941",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "220 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1636 kJ / 386 kcal",
+          "portion": "3598 kJ / 849 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "3,4 g",
+          "portion": "7,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "2,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "64 g",
+          "portion": "140 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "26 g",
+          "portion": "58 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,9 g",
+          "portion": "4,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "24 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,14 g",
+          "portion": "0,31 g"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "7-CARB MATRIX",
+          "pro100": "65 g",
+          "portion": "142 g"
+        },
+        {
+          "name": "Maltodextrin",
+          "pro100": "25 g",
+          "portion": "55 g"
+        },
+        {
+          "name": "Cyclodextrin",
+          "pro100": "1 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "Hafermehl",
+          "pro100": "14 g",
+          "portion": "31 g"
+        },
+        {
+          "name": "Dextrose",
+          "pro100": "12 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Isomaltulose",
+          "pro100": "10 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Fructose",
+          "pro100": "4 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Maisstärke",
+          "pro100": "2 g",
+          "portion": "4 g"
+        },
+        {
+          "name": "MUSCLE FUNCTION MATRIX",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "Kreatinmonohydrat und mikronisiertes Kreatinmonohydrat",
+          "pro100": "1546 mg",
+          "portion": "3400 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "1364 mg",
+          "portion": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "1,7 µg",
+          "portion": "3,8 µg"
+        },
+        {
+          "name": "ENERGY COMPLEX",
+          "pro100": "476 mg",
+          "portion": "1048 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "2,2 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "400 mg",
+          "portion": "880 mg"
+        },
+        {
+          "name": "L-Ornithin-HCl",
+          "pro100": "40 mg",
+          "portion": "88 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "MULTI-METABOLISM MATRIX",
+          "pro100": "1061 mg",
+          "portion": "2335 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,48 mg",
+          "portion": "1,1 mg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "60 mg",
+          "portion": "132 mg"
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "0,8 mg",
+          "portion": "1,75 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "45,5 µg",
+          "portion": "100 µg"
+        },
+        {
+          "name": "Mandelmehl",
+          "pro100": "1000 mg",
+          "portion": "2200 mg"
+        },
+        {
+          "name": "AMINO ACID MATRIX",
+          "pro100": "924 mg",
+          "portion": "2032 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "430 mg",
+          "portion": "946 mg"
+        },
+        {
+          "name": "L-Lysin-HCl",
+          "pro100": "34 mg",
+          "portion": "75 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "5 mg",
+          "portion": "11 mg"
+        },
+        {
+          "name": "BCAA 2:1:1",
+          "pro100": "455 mg",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "227 mg",
+          "portion": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "114 mg",
+          "portion": "250 mg",
+          "einzug": true
+        },
+        {
+          "name": "SUPERFOOD MATRIX",
+          "pro100": "820 mg",
+          "portion": "1804 mg"
+        },
+        {
+          "name": "Goji-Beerenpulver",
+          "pro100": "550 mg",
+          "portion": "1210 mg"
+        },
+        {
+          "name": "Açaí-Beerenpulver",
+          "pro100": "270 mg",
+          "portion": "594 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/weight-gainers-for-intermediates/scitec-nutrition-jumbo-1-32-kg-p5941",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-oat-n-whey": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "92 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1663 kJ / 396 kcal",
+          "portion": "1537 kJ / 366 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,50 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,3 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "43 g",
+          "portion": "40 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,3 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "6,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "38 g",
+          "portion": "35 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,92 g"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "397 mg",
+          "portion": "365 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "326 mg",
+          "portion": "300 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/meal-replacements/scitec-nutrition-oat-n-whey-1-38-kg-p6516",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "92 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1663 kJ / 396 kcal",
+          "portion": "1537 kJ / 366 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,50 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,3 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "43 g",
+          "portion": "40 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,3 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "6,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "38 g",
+          "portion": "35 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,92 g"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "397 mg",
+          "portion": "365 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "326 mg",
+          "portion": "300 mg"
+        }
+      ],
+      "quelle": "https://scitecnutrition.com/meal-replacements/scitec-nutrition-oat-n-whey-1-38-kg-p6516",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-whey-infusion": {
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1504 kJ / 356 kcal",
+          "portion": "376 kJ / 89 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,40 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "6,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,7 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,8 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "17,8 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "5,8 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,1 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,1 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-and-milk-proteins/scitec-nutrition-whey-infusion-2-kg-p17513",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1504 kJ / 356 kcal",
+          "portion": "376 kJ / 89 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,40 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "6,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,7 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,8 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "17,8 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "5,8 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,1 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,1 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-and-milk-proteins/scitec-nutrition-whey-infusion-2-kg-p17513",
+      "stand": "2026-12-23"
+    },
+    "Vanilla Ice Cream": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1504 kJ / 356 kcal",
+          "portion": "376 kJ / 89 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,40 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "6,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,7 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,8 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "17,8 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "5,8 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,1 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,1 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-and-milk-proteins/scitec-nutrition-whey-infusion-2-kg-p17513",
+      "stand": "2026-12-23"
+    },
+    "Chocolate Ice Cream": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1504 kJ / 356 kcal",
+          "portion": "376 kJ / 89 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,40 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,3 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "6,7 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,4 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,7 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,8 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3,8 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,9 g"
+        },
+        {
+          "name": "L-Glutamin und L-Glutaminsäure",
+          "pro100": "17,8 g"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4,6 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,1 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2,3 g"
+        },
+        {
+          "name": "L-Asparagin und L-Asparaginsäure",
+          "pro100": "5,8 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,1 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3,1 g"
+        }
+      ],
+      "hinweis": "Zeilen ohne Portionswert gehören zum Aminosäureprofil, das der Hersteller nur pro 100 g angibt.",
+      "quelle": "https://scitecnutrition.com/whey-and-milk-proteins/scitec-nutrition-whey-infusion-2-kg-p17513",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-hot-blood-infinity": {
+    "Pfirsich Mango": {
+      "bezug": "1 Portion (2x12,5 g)",
+      "zeilen": [
+        {
+          "name": "L-Citrullin",
+          "pro100": "8000 mg"
+        },
+        {
+          "name": "AAKG (L-Arginin-Alpha-Ketoglutarat)",
+          "pro100": "2974 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "1400 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Cognizin® Citicolin",
+          "pro100": "250 mg"
+        },
+        {
+          "name": "Creapure® Kreatinmonohydrat",
+          "pro100": "3411 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Grüntee-Blattextrakt",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "75 mg",
+          "einzug": true
+        },
+        {
+          "name": "BioPerine® Schwarzer-Pfeffer-Fruchtextrakt",
+          "pro100": "2.0 mg"
+        },
+        {
+          "name": "Calcium (aus organischer Quelle)",
+          "pro100": "120 mg"
+        },
+        {
+          "name": "Magnesium (aus organischer Quelle)",
+          "pro100": "56.3 mg"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "64 mg"
+        },
+        {
+          "name": "Koffein gesamt (aus wasserfreiem Koffein und Grüntee-Blattextrakt)",
+          "pro100": "300 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/preworkout-supplements/scitec-nutrition-hot-blood-infinity-350-gr-p17324",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-egg-pro": {
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1327 kJ / 316 kcal",
+          "portion": "399 kJ / 95 kcal"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6 g",
+          "portion": "1,80 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,0 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,5 g",
+          "portion": "0,74 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "167 mg",
+          "portion": "50 mg"
+        }
+      ],
+      "hinweis": "Die Zeile „Fett“ fehlt in der Herstellertabelle.",
+      "quelle": "https://scitecnutrition.com/egg-proteins/scitec-nutrition-egg-pro-0-9-kg-p6763",
+      "stand": "2026-12-23"
+    }
+  },
+  "scitec-nutrition-vita-greens-fruits": {
+    "Birne-Zitronengras": {
+      "bezug": "1 Portion (20 g)",
+      "zeilen": [
+        {
+          "name": "Vitamin A",
+          "pro100": "800 μg"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "9,0 µg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin K",
+          "pro100": "15 µg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Thiamin",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Riboflavin",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin (als Nicotinamid)",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6,0 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "120 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "56,3 mg"
+        },
+        {
+          "name": "Eisen",
+          "pro100": "14 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "10 mg"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "0,50 mg"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "1,8 mg"
+        },
+        {
+          "name": "Selen",
+          "pro100": "28 µg"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "20 µg"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "50 µg"
+        },
+        {
+          "name": "Jod",
+          "pro100": "75,2 µg"
+        },
+        {
+          "name": "HiFiber VitaVeggie® Gemüse",
+          "pro100": "2200 mg"
+        },
+        {
+          "name": "Spirulinapulver",
+          "pro100": "2000 mg"
+        },
+        {
+          "name": "Grünalgenpulver",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "Weizengraspulver",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "Gerstengraspulver",
+          "pro100": "400 mg"
+        },
+        {
+          "name": "HiFiber VitaBerry® Früchte",
+          "pro100": "2200 mg"
+        },
+        {
+          "name": "Bromelain aus Ananas (1200 GDU/g)",
+          "pro100": "67 mg"
+        },
+        {
+          "name": "Papain aus Papaya (1,5 FIP U/mg)",
+          "pro100": "67 mg"
+        },
+        {
+          "name": "Apfelfaser",
+          "pro100": "1988 mg"
+        },
+        {
+          "name": "Inulin",
+          "pro100": "1590 mg"
+        }
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://scitecnutrition.com/special-vitamin-formulas/scitec-nutrition-greens-fruits-600-gr-p13073",
+      "stand": "2026-12-23"
+    }
+  }
+}
