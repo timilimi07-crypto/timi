@@ -78,3 +78,16 @@ Online nicht abrufbar (Bot-Prüfung bzw. Umleitung), Liste je Sorte in `naehrwer
   - Sinob Honest Whey „Schokolade“ = „Schokolade Sahne“?
   - Callowfit „American Mayo Style“ = „Mayo Style“ und „Garlic Style“ = „Fancy Garlic“?
 - [ ] **Davina:** Reicht die Tabelle aus dem Body-Attack-Shop (Vertrieb, nicht Hersteller) als Quelle? Eingetragen sind 4 Sorten mit Warnhinweis.
+
+## Nährwerte Teil F – SRS, Warrior, All Stars (angelegt von recherche, Bericht F, 23.12.2026)
+- [x] Freigabe `teamwarrior.com`, `all-stars.de` und `srs-nutrition.de` ist erledigt. All Stars ist komplett, bei SRS fehlen nur noch die Sorten unten.
+- [ ] **SRS Muscle Blaster (Orange-Maracuja):** Foto der Nährwerttabelle. Der Hersteller führt das Produkt nicht mehr.
+- [ ] **Warrior Crunch:** Bitte bestätigen oder die Rückseite fotografieren. Nur Werte pro 100 g und pro Riegel helfen, keine US-„Nutrition Facts“.
+  - Kurz bestätigen: „Banane Toffee“ = Banoffee Pie? „Toffee Brownie“ = Fudge Brownie? „dunkle Schokolade Erdnussbutter“ = Dark Chocolate Peanut? „weiße Schokolade Crisp“ = White Chocolate?
+  - Foto nötig (beim Hersteller nicht mehr gelistet): Cookies & Cream, Birthday Cake, Limettenkuchen, Himbeere Zitrone Käsekuchen, Milchschokolade Kokos, Himbeere dunkle Schokolade, weiße Schokolade Moccha, Milchschokolade Kokosnuss, Erdnussbutter Marmelade
+- [ ] **All Stars Hy-Pro:** Steht im Laden der 400-g-Beutel oder auch die 2000-g-Dose? Die eingetragenen Werte gelten für den Beutel.
+
+## Nährwerte eintragen (angelegt von shopify-spezialist, 23.12.2026)
+- [ ] **Scitec Hot Blood Hardcore** (rote Früchte, Guarana): Bitte den Wert für **Ingwerextrakt je Portion** vom Etikett ablesen. Beim Hersteller steht „50 g je 25-g-Portion“, das kann nicht stimmen. Die Zeile ist bis dahin weggelassen.
+- [ ] **Body Attack Power Weight Gainer 4750 g:** Bitte die Nährwerttabelle der großen Dose fotografieren. Eingetragen ist nur die 1500-g-Dose, die Werte der großen Dose weichen ab.
+- [ ] **Body Attack Iso Whey Drink:** Das Produkt hat keine Beschreibung. Deshalb zeigt die Seite die Nährwerte nicht an, obwohl sie hinterlegt sind. Bitte ein bis zwei Sätze zum Produkt liefern oder Tim entscheidet, dass das Theme angepasst wird.

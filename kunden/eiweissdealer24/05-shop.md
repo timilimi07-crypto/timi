@@ -84,3 +84,79 @@ Wert entfernen: `metafieldsDelete(metafields:[{ownerId:"…", namespace:"custom"
 
 ### Tester
 - Produktseite öffnen, Akkordeon „Nährwerte“ aufklappen und Geschmäcker durchklicken: Die Tabelle muss ohne Neuladen wechseln, und die Zeile „Geschmack: …“ muss zum gewählten Geschmack passen.
+
+## Datenpflege 23.12.
+
+### Ergebnis
+Alle Werte aus `naehrwerte/*.json` stehen im Varianten-Metafeld `custom.naehrwerte`. Beschreibungen, Preise und alle anderen Felder sind unverändert.
+
+- **359 Varianten** befüllt. Das ist je Geschmack eine Variante, und zwar die kleinste Größe. Andere Größen übernehmen die Werte über das Theme.
+- **0 fehlerhafte Einträge**: Struktur, `quelle` mit https, `zeilen` nicht leer, alle Werte als Text.
+- **0 Nicht-Treffer**: Jeder Geschmack in den JSON-Dateien passt genau auf einen Shop-Geschmack.
+- **0 userErrors**: geschrieben in Blöcken à max. 25 mit `metafieldsSet`.
+
+| Marke | Produkte | Geschmäcker | Varianten |
+|---|---|---|---|
+| All Stars | 2 | 4 | 4 |
+| Applied | 1 | 3 | 3 |
+| Barebells | 1 | 3 | 3 |
+| Bigzone | 11 | 28 | 28 |
+| BioTech USA | 15 | 55 | 55 |
+| Body Attack | 11 | 42 | 42 |
+| Callowfit | 1 | 8 | 8 |
+| Davina | 1 | 4 | 4 |
+| Gods Rage | 3 | 6 | 6 |
+| Grenade | 1 | 3 | 3 |
+| Nutrend | 8 | 33 | 33 |
+| Olimp | 2 | 11 | 11 |
+| QNT | 2 | 9 | 9 |
+| Scitec | 16 | 65 | 65 |
+| Sinob | 9 | 57 | 57 |
+| SRS | 11 | 22 | 22 |
+| Warrior | 1 | 3 | 3 |
+| Yava Labs | 1 | 3 | 3 |
+| **Summe** | **97** | **359** | **359** |
+
+**Sonderregeln:**
+- **Scitec Hot Blood Hardcore** (Sorten rote Früchte und Guarana): Die Zeile „Ingwerextrakt 50 g je 25-g-Portion“ ist weggelassen. Das ist beim Hersteller offensichtlich ein Tippfehler. Mario soll den Wert vom Etikett liefern (steht in brauche-vom-kunden.md).
+- **Body Attack Power Weight Gainer**: Nur die 1500-g-Variante ist befüllt (laut bericht-c weichen die Werte der 4750-g-Dose ab). Die 4750-g-Variante zeigt deshalb die alte Tabelle aus der Beschreibung, solange sie leer ist.
+- **SRS**: Laut bericht-f gelten die Werte für alle Größen. **All Stars Hy-Pro**: Die Werte stammen vom Etikett des 400-g-Beutels, für 2000 g gibt es keine Tabelle (offene Frage an Mario).
+
+### Gegenprobe
+- **GraphQL-Zählung:** Alle 359 Varianten aus dem Plan haben das Metafeld (`nodes(ids:…)`, 2 × 180).
+- **Stichproben, Wert für Wert gegen den Plan:** alle identisch.
+  - Scitec 100% Whey Professional, 500 g Vanille: 32 Zeilen
+  - Sinob Honest Whey, 820 g Erdbeere: 12 Zeilen
+  - BioTech Iso Whey Zero, 908 g Cookies & Cream: 8 Zeilen
+- **Storefront, alle Seiten abgerufen und jede Tabelle mit dem Plan verglichen:**
+  - Rot (live): 357 identisch, 0 Abweichungen, 2 fehlen
+  - Gold (Vorschau): 357 identisch, 0 Abweichungen, 2 fehlen; dort wird auch die NRV-Spalte mitgeprüft
+- **Die 2 fehlenden** sind beide **Body Attack Iso Whey Drink** (Wildbeere, Tropical):
+  - Das Metafeld ist korrekt gesetzt.
+  - Ursache: Die Produktbeschreibung ist leer (`<p></p>`). Der Text-Block der Produktseite wird dann gar nicht ausgegeben, und mit ihm fällt auch das Nährwert-Akkordeon weg.
+  - Lösung: entweder eine kurze Beschreibung vom Kunden eintragen (Tim entscheidet) oder im Theme das Akkordeon unabhängig von der Beschreibung ausgeben (offene Theme-Aufgabe).
+- **Handy 390 px (Playwright)**, je 2 Geschmäcker angeklickt, Akkordeon offen, kein waagerechtes Scrollen, Schrift mindestens 12 px. Screenshots unter `/tmp/claude-0/-home-user-timi/88a0120a-9d8e-5d0b-827a-86d3df59d3b0/scratchpad/naehrwerte/`:
+  - `live-sinob-flasty-cookies-cream.png`, `live-sinob-flasty-banana-joe.png`
+  - `live-biotech-usa-iso-whey-zero-cookies-cream.png`, `live-biotech-usa-iso-whey-zero-vanille.png`
+  - `live-body-attack-carb-control-blueberry-yoghurt.png`, `live-body-attack-carb-control-crispy-caramel.png`
+  - `live-srs-muscle-mega-blast-pfirsich-eistee.png`: 65 Zeilen, gut lesbar
+
+### Spalte „% NRV“ (Theme)
+- Das Snippet `snippets/ed24-naehrwerte.liquid` zeigt jetzt das Feld `nrv` an:
+  - Eine schmale Spalte „% NRV“ mit Erklärung (abbr) erscheint nur, wenn mindestens eine Zeile ein `nrv` hat.
+  - Darunter steht die Fußnote „% NRV = Anteil an der Referenzmenge … (laut Hersteller)“.
+- Weitere Änderungen: Werte brechen nicht mehr zwischen Zahl und Einheit um. Auf dem Handy werden NRV-Tabellen etwas kompakter (12 px, Kopfzeile 10 px), damit die Spalte in 328 px passt, ohne seitlich zu scrollen.
+- **Gold:** eingespielt per `themeFilesUpsert` (md5 48ff5fb2…). Geprüft mit SRS Mega Blast (65 Zeilen), Supreme Whey, Cell Blast, Pregator und Geistesblitz. Screenshots `gold-nrv-*.png` im selben Ordner.
+- **Rot (live): noch NICHT eingespielt.**
+  - Die Theme-Werkzeuge des Shopify-Connectors melden „requires additional permissions – reconnect from connector settings“, und Schreiben per GraphQL auf das veröffentlichte Theme ist gesperrt.
+  - **Tim muss den Shopify-Connector neu verbinden.** Danach die Gold-Datei 1:1 nach Rot kopieren und committen.
+  - Bis dahin zeigt Rot die Nährwerte korrekt, nur ohne NRV-Spalte.
+- **Veröffentlicht wurde nichts.** Ein Publish braucht Tims ausdrückliches Ja.
+
+### Skript (wiederholbar)
+Die Skripte liegen im Scratchpad: `/tmp/claude-0/-home-user-timi/88a0120a-9d8e-5d0b-827a-86d3df59d3b0/scratchpad/naehrwerte/`. Bei Bedarf ins Repo übernehmen.
+- `node eintragen.mjs --schon ausgabe/geschrieben.json`: prüft alle JSON-Dateien und erzeugt den Plan sowie die Blöcke `ausgabe/neu-XX` mit nur neuen oder geänderten Werten. Ein zweiter Lauf ergibt aktuell **0 zu schreiben**.
+- Jeden Block als Variablen an die `metafieldsSet`-Mutation geben und danach `node merke.mjs ausgabe/neu-XX` ausführen. Bulk-Mutationen sind im Shopify-MCP gesperrt.
+- `SFPW=… node pruefen-storefront.mjs [--nur h1,h2] [--theme <id>]`: vergleicht jede Storefront-Tabelle mit dem Plan. Login-Cookie in `cj.txt`, das Passwort kommt nur aus der Umgebung.
+  - Achtung: Ein Lauf mit `--theme` setzt das Vorschau-Cookie. Für Live danach neu einloggen.
+- `SFPW=… node pw/live.js <präfix> <themeId|-> handle:anzahl …`: Screenshots bei 390 px.

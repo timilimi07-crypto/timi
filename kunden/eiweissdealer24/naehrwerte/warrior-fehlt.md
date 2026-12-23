@@ -1,13 +1,20 @@
 # Fehlt – Warrior Crunch
-Stand: 23.12.2026 · von: recherche (Nährwerte, Teil E)
+Stand: 23.12.2026 · von: recherche (Nährwerte, Teil F)
 
-## Warum nichts eingetragen ist
-`warriorsupplements.co.uk` ist freigegeben, leitet aber jede Seite per HTTP 301 auf **`teamwarrior.com`** weiter (z. B. `/products/warrior-crunch` → `https://teamwarrior.com/products/warrior-crunch`). `teamwarrior.com` ist nicht freigegeben, deshalb konnte ich keine Herstellerseite lesen. Werte von Händlern (Morrisons, well.co.uk, MuscleFood u. a. aus der Websuche) habe ich bewusst **nicht** übernommen.
+Nach der Freigabe von `teamwarrior.com` sind 3 von 16 Geschmäckern in `naehrwerte/warrior.json` eingetragen. Der Hersteller führt Warrior Crunch (64-g-Riegel) heute nur noch in 7 Sorten: Banoffee Pie, Choc Chip Cookie Dough, Dark Chocolate Peanut, Fudge Brownie, Peanut Butter Cup, Salted Caramel und White Chocolate (Quelle: https://teamwarrior.com/products/warrior-crunch-protein-bars-12s, Abschnitt „Ingredients“, sowie der Katalog `/products.json`). Eingetragen sind nur Sorten, deren Name eindeutig passt.
 
-## Was helfen würde
-Tim gibt `teamwarrior.com` frei (Bilder liegen dort vermutlich auf `cdn.shopify.com`, das ist schon erlaubt). Danach lässt sich jede Sorte nachtragen. Alternativ fotografiert Mario die Riegel-Rückseiten.
+## A) Mögliche Zuordnung, aber nicht eindeutig (bitte Mario bestätigen lassen, dann kann ich nachtragen)
+| Handle | Shop-Geschmack | mögliche Herstellersorte | warum unsicher |
+|---|---|---|---|
+| `warrior-crunch-protein-bar` | Banane Toffee | Banoffee Pie | „Banoffee“ = Banane + Toffee, aber anderer Name |
+| `warrior-crunch-protein-bar` | Toffee Brownie | Fudge Brownie | Fudge ist nicht Toffee |
+| `warrior-crunch-protein-bar` | dunkle Schokolade Erdnussbutter | Dark Chocolate Peanut | Erdnuss, nicht Erdnussbutter |
+| `warrior-crunch-protein-bar` | weiße Schokolade Crisp | White Chocolate | „Crisp“ fehlt beim Hersteller |
 
-## Offene Sorten (Handle · Geschmack exakt wie im Shop)
-- `warrior-crunch-protein-bar`: Cookies & Cream · Birthday Cake · Salziges Karamell · Chocolate Chip Cookie Dough · Toffee Brownie · Limettenkuchen · Himbeere Zitrone Käsekuchen · Banane Toffee · Milchschokolade Kokos · weiße Schokolade Crisp · Himbeere dunkle Schokolade · dunkle Schokolade Erdnussbutter · weiße Schokolade Moccha · Milchschokolade Kokosnuss · Erdnussbutter Cup · Erdnussbutter Marmelade
+## B) Beim Hersteller nicht (mehr) zu finden
+Gesucht: Produktseite (alle Sorten im Abschnitt „Ingredients“), Restposten-Seite `warrior-crunch-protein-bars-12-x-64g-clearance`, Mini-Riegel und Katalog `teamwarrior.com/products.json`.
+- `warrior-crunch-protein-bar`: Cookies & Cream · Birthday Cake · Limettenkuchen · Himbeere Zitrone Käsekuchen · Milchschokolade Kokos · Himbeere dunkle Schokolade · weiße Schokolade Moccha · Milchschokolade Kokosnuss · Erdnussbutter Marmelade
 
-**Summe: 1 Produkt, 16 Geschmäcker.**
+Lösung für A und B: Mario fotografiert die Rückseite der Riegel. Es sind nur EU/UK-Angaben (pro 100 g und pro Riegel) brauchbar, keine US-„Nutrition Facts“.
+
+**Summe: 1 Produkt, 13 Geschmäcker (4 davon mit möglicher Zuordnung).**

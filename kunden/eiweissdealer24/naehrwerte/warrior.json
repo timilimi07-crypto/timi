@@ -1,1 +1,170 @@
-{}
+{
+  "warrior-crunch-protein-bar": {
+    "Salziges Karamell": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1387 kJ / 332 kcal",
+          "portion": "888 kJ / 212 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "7,2 g",
+          "portion": "4,6 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "33 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "3,0 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "einzug": true,
+          "pro100": "27,3 g",
+          "portion": "17,5 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "4,3 g",
+          "portion": "2,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,69 g",
+          "portion": "0,44 g"
+        }
+      ],
+      "hinweis": "Herstellerangaben auf Englisch (UK/EU-Format), Sorte beim Hersteller: „Salted Caramel“. Mit Süßungsmittel (Maltit); übermäßiger Verzehr kann abführend wirken.",
+      "quelle": "https://teamwarrior.com/products/warrior-crunch-protein-bars-12s",
+      "stand": "2026-12-23"
+    },
+    "Chocolate Chip Cookie Dough": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1368 kJ / 327 kcal",
+          "portion": "875 kJ / 209 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "7,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "7,2 g",
+          "portion": "4,6 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "34 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "2,9 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "einzug": true,
+          "pro100": "27,3 g",
+          "portion": "17,5 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "4,3 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,54 g",
+          "portion": "0,34 g"
+        }
+      ],
+      "hinweis": "Herstellerangaben auf Englisch (UK/EU-Format), Sorte beim Hersteller: „Choc Chip Cookie Dough“. Mit Süßungsmittel (Maltit); übermäßiger Verzehr kann abführend wirken.",
+      "quelle": "https://teamwarrior.com/products/warrior-crunch-protein-bars-12s",
+      "stand": "2026-12-23"
+    },
+    "Erdnussbutter Cup": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1551 kJ / 371 kcal",
+          "portion": "993 kJ / 237 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "17 g",
+          "portion": "11 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "9,8 g",
+          "portion": "6,3 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "36 g",
+          "portion": "23 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "3,4 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "einzug": true,
+          "pro100": "29 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,63 g",
+          "portion": "0,41 g"
+        }
+      ],
+      "hinweis": "Herstellerangaben auf Englisch (UK/EU-Format), Sorte beim Hersteller: „Peanut Butter Cup“. Mit Süßungsmittel (Maltit); übermäßiger Verzehr kann abführend wirken.",
+      "quelle": "https://teamwarrior.com/products/warrior-crunch-protein-bars-12s",
+      "stand": "2026-12-23"
+    }
+  }
+}

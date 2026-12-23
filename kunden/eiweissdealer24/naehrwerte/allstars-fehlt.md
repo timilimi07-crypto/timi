@@ -1,14 +1,9 @@
 # Fehlt – All Stars
-Stand: 23.12.2026 · von: recherche (Nährwerte, Teil E)
+Stand: 23.12.2026 · von: recherche (Nährwerte, Teil F)
 
-## Warum nichts eingetragen ist
-`www.all-stars.de` ist freigegeben, leitet aber auf **`all-stars.de`** (ohne www) weiter. Dieser Host ist nicht freigegeben (Proxy: „connect_rejected“). Deshalb konnte ich keine Herstellerseite lesen.
+Nach der Freigabe von `all-stars.de` sind alle 4 Geschmäcker in `naehrwerte/allstars.json` eingetragen. Es ist keine Sorte mehr offen.
 
-## Was helfen würde
-Tim gibt zusätzlich `all-stars.de` frei. Dann lassen sich alle 4 Tabellen nachtragen.
+## Restfrage (kein Blocker)
+- `all-stars-hy-pro-protein-shake`: Die Werte stammen von den Etiketten des **400-g-Beutels** (nur dort gibt es „Cinnamon Oatmeal“). Falls im Laden auch die **2000-g-Dose** steht: Für die Dose bietet All Stars online keine eigene Tabelle je Sorte an. Mario sollte kurz bestätigen, welche Größe(n) im Laden stehen.
 
-## Offene Sorten (Handle · Geschmack exakt wie im Shop)
-- `all-stars-hy-pro-protein-shake`: Vanille · Schokolade · Cinnamon Oatmeal (mit Haferstückchen)
-- `all-stars-protein-coffee`: Kaffee
-
-**Summe: 2 Produkte, 4 Geschmäcker.**
+**Summe: 0 offen.**

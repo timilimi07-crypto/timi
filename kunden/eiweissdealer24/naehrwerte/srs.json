@@ -1,1 +1,2497 @@
-{}
+{
+  "srs-supreme-whey": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.641 kJ / 386 kcal",
+          "portion": "1.641 kJ / 386 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "2,3 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,6 g",
+          "portion": "7,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,5 g",
+          "portion": "5,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,2 g",
+          "portion": "74,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "74,2 g",
+          "portion": "74,2 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "288,8 mg",
+          "portion": "288,8 mg",
+          "nrv": "77 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "783,5 mg",
+          "portion": "783,5 mg",
+          "nrv": "98 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,2 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 273,5 kJ (64,3 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/302",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.647 kJ / 388 kcal",
+          "portion": "1.647 kJ / 388 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,1 g",
+          "portion": "6,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "2,4 g",
+          "portion": "2,4 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,9 g",
+          "portion": "5,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,4 g",
+          "portion": "5,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "76 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,58 g",
+          "portion": "0,58 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "76 g",
+          "portion": "76 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "286,7 mg",
+          "portion": "286,7 mg",
+          "nrv": "76 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "797,3 mg",
+          "portion": "797,3 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,23 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 274,5 kJ (64,7 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/355",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.632 kJ / 385 kcal",
+          "portion": "1.632 kJ / 385 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,2 g",
+          "portion": "6,2 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "2,5 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,5 g",
+          "portion": "6,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,1 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "73 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,2 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "73 g",
+          "portion": "73 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "307,2 mg",
+          "portion": "307,2 mg",
+          "nrv": "82 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "777,2 mg",
+          "portion": "777,2 mg",
+          "nrv": "97 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,48 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 272 kJ (64,2 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/357",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.622 kJ / 384 kcal",
+          "portion": "1.622 kJ / 384 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,8 g",
+          "portion": "6,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "3,8 g",
+          "portion": "3,8 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,8 g",
+          "portion": "5,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,3 g",
+          "portion": "5,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,7 g",
+          "portion": "74,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,73 g",
+          "portion": "0,73 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "74,7 g",
+          "portion": "74,7 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "291 mg",
+          "portion": "291 mg",
+          "nrv": "78 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "755,5 mg",
+          "portion": "755,5 mg",
+          "nrv": "94 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,29 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 270,3 kJ (64 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/325",
+      "stand": "2026-12-23"
+    },
+    "Kirsche-Joghurt": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.639 kJ / 386 kcal",
+          "portion": "1.639 kJ / 386 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,9 g",
+          "portion": "5,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "2,3 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "8,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,2 g",
+          "portion": "5,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73,3 g",
+          "portion": "73,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "73,3 g",
+          "portion": "73,3 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "284,5 mg",
+          "portion": "284,5 mg",
+          "nrv": "76 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "777,3 mg",
+          "portion": "777,3 mg",
+          "nrv": "98 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,2 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 273,1 kJ (64,3 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/356",
+      "stand": "2026-12-23"
+    },
+    "Double Chocolate": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.579 kJ / 374 kcal",
+          "portion": "1.579 kJ / 374 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "3,9 g",
+          "portion": "3,9 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,2 g",
+          "portion": "6,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,2 g",
+          "portion": "5,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70,4 g",
+          "portion": "70,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,5 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "70,4 g",
+          "portion": "70,4 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "2,6 mg",
+          "portion": "2,6 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "512,1 mg",
+          "portion": "512,1 mg",
+          "nrv": "137 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "732,1 mg",
+          "portion": "732,1 mg",
+          "nrv": "92 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,6 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 263,2 kJ (62,3 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/360",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere Joghurt": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.619 kJ / 383 kcal",
+          "portion": "1.619 kJ / 383 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,6 g",
+          "portion": "6,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "3,7 g",
+          "portion": "3,7 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,3 g",
+          "portion": "7,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,8 g",
+          "portion": "5,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "72,7 g",
+          "portion": "72,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,71 g",
+          "portion": "0,71 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "72,7 g",
+          "portion": "72,7 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "650 mcg",
+          "portion": "650 mcg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "289,3 mg",
+          "portion": "289,3 mg",
+          "nrv": "77 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "743 mg",
+          "portion": "743 mg",
+          "nrv": "93 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,28 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 269,83 kJ (63,83 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/320",
+      "stand": "2026-12-23"
+    },
+    "Kaffee (ohne Koffein)": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 50 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.622 kJ / 384 kcal",
+          "portion": "1.622 kJ / 384 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,6 g",
+          "portion": "6,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "3,7 g",
+          "portion": "3,7 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,0 g",
+          "portion": "8,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "5,2 g",
+          "portion": "5,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "72,8 g",
+          "portion": "72,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,71 g",
+          "portion": "0,71 g"
+        },
+        {
+          "name": "Wheyproteinfraktion",
+          "pro100": "72,8 g",
+          "portion": "72,8 g"
+        },
+        {
+          "name": "Lactase",
+          "pro100": "650 mcg",
+          "portion": "650 mcg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "289,1 mg",
+          "portion": "289,1 mg",
+          "nrv": "77 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "741 mg",
+          "portion": "741 mg",
+          "nrv": "93 %"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "800 µg",
+          "portion": "800 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,2 mg",
+          "portion": "80,2 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "12 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 50 g Pulver. Natrium nur 0,28 g pro 100 g. Das angerichtete Getränk (50 g in 250 ml Wasser) enthält pro 100 ml 270,33 kJ (64 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Supreme-Whey/366",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-eaa-complete": {
+    "Wassermelone": {
+      "bezug": "100 g",
+      "portion": "22 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.682 kJ / 395 kcal",
+          "portion": "370 kJ / 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,04 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,1 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,2 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "1,1 g",
+          "portion": "0,24 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84,4 g",
+          "portion": "18,57 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "< 0,01 g",
+          "portion": "< 0,01 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "11,3 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "5,7 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "5,7 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "4,5 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,1 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1,1 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,3 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "3,4 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "13,6 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "4,5 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,6 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "6,8 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6,8 g",
+          "portion": "1,5 g"
+        }
+      ],
+      "hinweis": "Eine Portion entspricht 22 g Pulver. Natrium weniger als 4 mg pro 100 g. BCAAs ca. 2:1:1. Das angerichtete Getränk (22 g in 500 ml Wasser) enthält pro 100 ml 70,89 kJ (16,65 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/EAA-Complete/1000",
+      "stand": "2026-12-23"
+    },
+    "Exotic": {
+      "bezug": "100 g",
+      "portion": "22 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.686 kJ / 396 kcal",
+          "portion": "371 kJ / 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,04 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,1 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,8 g",
+          "portion": "0,84 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "1,7 g",
+          "portion": "0,37 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84,4 g",
+          "portion": "18,57 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "< 0,01 g",
+          "portion": "< 0,01 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "11,3 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "5,7 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "5,7 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "4,5 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,1 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "1,1 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "2,3 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "3,4 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "13,6 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "4,5 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "13,6 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "6,8 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6,8 g",
+          "portion": "1,5 g"
+        }
+      ],
+      "hinweis": "Eine Portion entspricht 22 g Pulver. Natrium weniger als 4 mg pro 100 g. BCAAs ca. 2:1:1. Das angerichtete Getränk (22 g in 500 ml Wasser) enthält pro 100 ml 71,06 kJ (16,69 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/EAA-Complete/1001",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-muslce-aqua-clear-whey": {
+    "Apfel": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 30 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.460 kJ / 343 kcal",
+          "portion": "876 kJ / 205,8 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,12 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,06 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,84 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "0,6 g",
+          "portion": "0,36 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83,5 g",
+          "portion": "50,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,04 g"
+        },
+        {
+          "name": "Wheyproteinisolat (als gefiltertes Clear Whey Isolat)",
+          "pro100": "97,7 g",
+          "portion": "58,62 g"
+        }
+      ],
+      "hinweis": "Tagesportion = 2 Einzelportionen zu je 30 g Pulver. Natrium nur 0,03 g pro 100 g. Eiweißgehalt berechnet nach der gesetzlichen Formel: Stickstoff x Faktor 6,25 – der tatsächliche Eiweißgehalt i. Tr. beträgt knapp unter 88%. Zuckergehalt unter 0,5 g pro 100 ml verzehrfertiges Getränk. Lactosegehalt (Milchzucker) unter 0,1 g pro 100 ml verzehrfertiges Getränk. Fettgehalt unter 0,5 g pro 100 ml verzehrfertiges Getränk. Das angerichtete Getränk (30 g in 500 ml Wasser) enthält pro 100 ml 82,64 kJ (19,42 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Aqua-Clear-Whey/1300",
+      "stand": "2026-12-23"
+    },
+    "Kirsche": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 30 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.455 kJ / 342 kcal",
+          "portion": "873 kJ / 205,2 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,12 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,06 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,8 g",
+          "portion": "1,08 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "0,7 g",
+          "portion": "0,42 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "82,8 g",
+          "portion": "49,68 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,04 g"
+        },
+        {
+          "name": "Wheyproteinisolat (als gefiltertes Clear Whey Isolat)",
+          "pro100": "96,8 g",
+          "portion": "58,08 g"
+        }
+      ],
+      "hinweis": "Tagesportion = 2 Einzelportionen zu je 30 g Pulver. Natrium nur 0,03 g pro 100 g. Eiweißgehalt berechnet nach der gesetzlichen Formel: Stickstoff x Faktor 6,25 – der tatsächliche Eiweißgehalt i. Tr. beträgt knapp unter 88%. Zuckergehalt unter 0,5 g pro 100 ml verzehrfertiges Getränk. Lactosegehalt (Milchzucker) unter 0,1 g pro 100 ml verzehrfertiges Getränk. Fettgehalt unter 0,5 g pro 100 ml verzehrfertiges Getränk. Das angerichtete Getränk (30 g in 500 ml Wasser) enthält pro 100 ml 82,36 kJ (19,36 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Aqua-Clear-Whey/1303",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-pregator": {
+    "Fresh Orange Drift": {
+      "bezug": "100 g",
+      "portion": "max. Tagesportion (2 × 14 g = 28 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.468 kJ / 344 kcal",
+          "portion": "411,04 kJ / 96,32 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,28 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,03 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,3 g",
+          "portion": "1,76 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,03 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "62,1 g",
+          "portion": "17,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,33 g",
+          "portion": "0,09 g"
+        },
+        {
+          "name": "Coffein",
+          "pro100": "2,1 g",
+          "portion": "600 mg"
+        },
+        {
+          "name": "BCAAs",
+          "pro100": "17,6 g",
+          "portion": "4.800 mg"
+        },
+        {
+          "name": "Double Arginine",
+          "pro100": "31,2 g",
+          "portion": "8.800 mg"
+        },
+        {
+          "name": "davon Arginin",
+          "einzug": true,
+          "pro100": "23,1 g",
+          "portion": "6.400 mg"
+        },
+        {
+          "name": "Beta Plus Complex",
+          "pro100": "20,1 g",
+          "portion": "5.600 mg"
+        },
+        {
+          "name": "davon Beta Alanin",
+          "einzug": true,
+          "pro100": "17,9 g",
+          "portion": "5.000 mg"
+        },
+        {
+          "name": "davon L-Histidin",
+          "einzug": true,
+          "pro100": "2,2 g",
+          "portion": "600 mg"
+        },
+        {
+          "name": "Emblic Myrobalan",
+          "pro100": "3,6 g",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "0,17 g",
+          "portion": "48 mg",
+          "nrv": "300,00 %"
+        }
+      ],
+      "hinweis": "Die max. Tagesportion entspricht 2 Einzelportionen zu je 14 g (ergibt 28 g). Bitte Verzehrempfehlung beachten! Natrium nur 0,1 g pro 100 g. L-Leucin, L-Isoleucin und L-Valin im Verhältnis 2:1:1. Arginin HCL und AAKG im Verhältnis 5:2. Beta Alanin und L-Histidin im Verhältnis ca. 8:1. Phyllanthus emblica.",
+      "quelle": "https://srs-nutrition.de/Pregator/111",
+      "stand": "2026-12-23"
+    },
+    "Green Apple Shock": {
+      "bezug": "100 g",
+      "portion": "max. Tagesportion (2 × 14 g = 28 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.441 kJ / 338 kcal",
+          "portion": "403,48 kJ / 94,64 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,5 g",
+          "portion": "0,14 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,03 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,7 g",
+          "portion": "1,04 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "< 0,1 g",
+          "portion": "< 0,03 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "62,1 g",
+          "portion": "17,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,29 g",
+          "portion": "0,08 g"
+        },
+        {
+          "name": "Coffein",
+          "pro100": "2,1 g",
+          "portion": "600 mg"
+        },
+        {
+          "name": "BCAAs",
+          "pro100": "17,6 g",
+          "portion": "4.800 mg"
+        },
+        {
+          "name": "Double Arginine",
+          "pro100": "31,2 g",
+          "portion": "8.800 mg"
+        },
+        {
+          "name": "davon Arginin",
+          "einzug": true,
+          "pro100": "23,1 g",
+          "portion": "6.400 mg"
+        },
+        {
+          "name": "Beta Plus Complex",
+          "pro100": "20,1 g",
+          "portion": "5.600 mg"
+        },
+        {
+          "name": "davon Beta Alanin",
+          "einzug": true,
+          "pro100": "17,9 g",
+          "portion": "5.000 mg"
+        },
+        {
+          "name": "davon L-Histidin",
+          "einzug": true,
+          "pro100": "2,2 g",
+          "portion": "600 mg"
+        },
+        {
+          "name": "Emblic Myrobalan",
+          "pro100": "3,6 g",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "0,17 g",
+          "portion": "48 mg",
+          "nrv": "300 %"
+        }
+      ],
+      "hinweis": "Die max. Tagesportion entspricht 2 Einzelportionen zu je 14 g (ergibt 28 g). Bitte Verzehrempfehlung beachten! Natrium nur 0,1 g pro 100 g. L-Leucin, L-Isoleucin und L-Valin im Verhältnis 2:1:1. Arginin HCL und AAKG im Verhältnis 5:2. Beta Alanin und L-Histidin im Verhältnis ca. 8:1. Phyllanthus emblica.",
+      "quelle": "https://srs-nutrition.de/Pregator/110",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-vegan-protein": {
+    "Vanille-Karamell": {
+      "bezug": "100 g",
+      "portion": "25 g (Einzelportion)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.515 kJ / 357 kcal",
+          "portion": "378,75 kJ / 89,25 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,7 g",
+          "portion": "0,43 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "0,2 g",
+          "portion": "0,05 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,2 g",
+          "portion": "1,05 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "2,2 g",
+          "portion": "0,55 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,5 g",
+          "portion": "20,13 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "3,03 g",
+          "portion": "0,76 g"
+        }
+      ],
+      "hinweis": "Eine Einzelportion entspricht 25 g Pulver. Die Tagesportion entspricht 2 x 25 g Pulver (50 g). Natrium nur 1,21 g pro 100 g.",
+      "quelle": "https://srs-nutrition.de/Vegan-Protein/902",
+      "stand": "2026-12-23"
+    },
+    "Schoko-Nuss": {
+      "bezug": "100 g",
+      "portion": "25 g (Einzelportion)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.485 kJ / 350 kcal",
+          "portion": "371,25 kJ / 87,5 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,3 g",
+          "portion": "0,58 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "0,6 g",
+          "portion": "0,15 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,38 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "2,3 g",
+          "portion": "0,58 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75,1 g",
+          "portion": "18,78 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "3,36 g",
+          "portion": "0,84 g"
+        }
+      ],
+      "hinweis": "Eine Einzelportion entspricht 25 g Pulver. Die Tagesportion entspricht 2 x 25 g Pulver (50 g). Natrium nur 1,34 g pro 100 g.",
+      "quelle": "https://srs-nutrition.de/Vegan-Protein/900",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-muscle-mega-blast": {
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "67 g (Einzelportion)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1386 kJ / 327 kcal",
+          "portion": "928,6 kJ / 219,1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,5 g",
+          "portion": "1,67 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "1,4 g",
+          "portion": "0,93 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "23,3 g",
+          "portion": "15,61 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "2,2 g",
+          "portion": "1,47 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "50,3 g",
+          "portion": "33,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,65 g",
+          "portion": "0,43 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,8 g",
+          "portion": "0,53 g"
+        },
+        {
+          "name": "Wheyproteinisolat",
+          "pro100": "18,7 g",
+          "portion": "12,52 g"
+        },
+        {
+          "name": "Wheyproteinhydrolysat",
+          "pro100": "7,5 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "Kreatin Monoh. (Creapure®)",
+          "pro100": "3,7 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "9 g",
+          "portion": "6 g"
+        },
+        {
+          "name": "L-Arginin HCL",
+          "pro100": "3,7 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon L-Arginin",
+          "einzug": true,
+          "pro100": "3,1 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "Arginin AKG",
+          "pro100": "3,7 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon L-Arginin",
+          "einzug": true,
+          "pro100": "2 g",
+          "portion": "1,34 g"
+        },
+        {
+          "name": "Beta Alanin",
+          "pro100": "2,2 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "280 mg",
+          "portion": "187,6 mg"
+        },
+        {
+          "name": "BCAAs (2:1:1)",
+          "pro100": "7,5 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "einzug": true,
+          "pro100": "3,75 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "einzug": true,
+          "pro100": "1,85 g",
+          "portion": "1,25 g"
+        },
+        {
+          "name": "davon L-Valin",
+          "einzug": true,
+          "pro100": "1,85 g",
+          "portion": "1,25 g"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "2,2 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,2 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "Premium-Wachsmaisstärke",
+          "pro100": "18,5 g",
+          "portion": "12,4 g"
+        },
+        {
+          "name": "davon Amylopektin",
+          "einzug": true,
+          "pro100": "18,31 g",
+          "portion": "12,27 g"
+        },
+        {
+          "name": "Tribulus Terrestris Extrakt",
+          "pro100": "1,1 g",
+          "portion": "0,73 g"
+        },
+        {
+          "name": "Sibirischer Ginseng Extrakt",
+          "pro100": "149,3 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "Glucosaminsulfat",
+          "pro100": "895,5 mg",
+          "portion": "600 mg"
+        },
+        {
+          "name": "Chondroitinsulfat",
+          "pro100": "895,5 mg",
+          "portion": "600 mg"
+        },
+        {
+          "name": "Grüner Tee Extrakt",
+          "pro100": "373,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Inositol",
+          "pro100": "373,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "153,2 mg",
+          "portion": "102,64 mg"
+        },
+        {
+          "name": "L-Carnitin",
+          "pro100": "507,5 mg",
+          "portion": "340 mg"
+        },
+        {
+          "name": "Forskolin",
+          "pro100": "14,9 mg",
+          "portion": "10 mg"
+        },
+        {
+          "name": "Omega-3-Fettsäuren",
+          "pro100": "200 mg",
+          "portion": "130 mg"
+        },
+        {
+          "name": "Rote Beete Extrakt",
+          "pro100": "373,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Alpha Liponsäure (ALA)",
+          "pro100": "59,7 mg",
+          "portion": "40 mg"
+        },
+        {
+          "name": "Chilipulver",
+          "pro100": "14,9 mg",
+          "portion": "10 mg"
+        },
+        {
+          "name": "Bromelain",
+          "pro100": "373,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Vitamin A",
+          "pro100": "868,4 µg",
+          "portion": "581,82 µg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,2 mg",
+          "portion": "0,8 mg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,5 mg",
+          "portion": "1 mg",
+          "nrv": "72 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,5 mg",
+          "portion": "1 mg",
+          "nrv": "72 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,7 µg",
+          "portion": "1,8 µg",
+          "nrv": "72 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "81,3 mg",
+          "portion": "54,47 mg",
+          "nrv": "68 %"
+        },
+        {
+          "name": "Vitamin D",
+          "pro100": "0,7 µg",
+          "portion": "0,47 µg",
+          "nrv": "9 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "13 mg",
+          "portion": "8,71 mg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Vitamin K",
+          "pro100": "44,8 µg",
+          "portion": "30 µg",
+          "nrv": "40 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "17,4 mg",
+          "portion": "11,65 mg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6,5 mg",
+          "portion": "4,35 mg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "54,3 µg",
+          "portion": "36,38 µg",
+          "nrv": "73 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "236,4 µg",
+          "portion": "158,38 µg",
+          "nrv": "79 %"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "391,4 mg",
+          "portion": "262,23 mg",
+          "nrv": "70 %"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "655 mg",
+          "portion": "438,85 mg",
+          "nrv": "63 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "851,3 mg",
+          "portion": "570,37 mg",
+          "nrv": "71 %"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "261,7 mg",
+          "portion": "175,33 mg",
+          "nrv": "9 %"
+        },
+        {
+          "name": "Eisen",
+          "pro100": "14,4 mg",
+          "portion": "9,64 mg",
+          "nrv": "69 %"
+        },
+        {
+          "name": "Zink",
+          "pro100": "10,1 mg",
+          "portion": "6,76 mg",
+          "nrv": "68 %"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "2 mg",
+          "portion": "1,34 mg",
+          "nrv": "67 %"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "1027,8 µg",
+          "portion": "688,62 µg",
+          "nrv": "69 %"
+        },
+        {
+          "name": "Jod",
+          "pro100": "156,8 µg",
+          "portion": "105 µg",
+          "nrv": "70 %"
+        },
+        {
+          "name": "Selen",
+          "pro100": "59,4 µg",
+          "portion": "39,8 µg",
+          "nrv": "72 %"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "52,5 µg",
+          "portion": "35,17 µg",
+          "nrv": "70 %"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "40,7 µg",
+          "portion": "27,26 µg",
+          "nrv": "68 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht je nach Verwendung 1 bis 2 Portionen zu je 67 g Pulver. Natrium nur 260 mg pro 100 g. Das angerichtete Getränk (67 g in 500 ml Wasser) enthält pro 100 ml 163,77 kJ (38,64 kcal).",
+      "quelle": "https://srs-nutrition.de/Mega-Blast/114",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-whey-isolat": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "30 g (Einzelportion)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.561 kJ / 368 kcal",
+          "portion": "468,3 kJ / 110,4 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,8 g",
+          "portion": "0,24 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "0,3 g",
+          "portion": "0,09 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,42 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "1,1 g",
+          "portion": "0,33 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85,8 g",
+          "portion": "25,74 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,75 g",
+          "portion": "0,225 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Wheyproteinisolat",
+          "pro100": "99,6 g",
+          "portion": "29,88 g"
+        }
+      ],
+      "hinweis": "Eine Einzelportion entspricht 30 g Pulver. Eine Tagesportion entspricht 2 Einzelportionen zu je 30 g Pulver. Natrium nur 0,3 g pro 100 g. Eiweißgehalt berechnet nach gesetzlicher Formel: Stickstoff x Faktor 6,25 – der tatsächliche Eiweißgehalt in der Trockenmasse beträgt ca. 90% Das angerichtete Getränk (30 g in 300 ml Wasser) enthält pro 100 ml 141,9 kJ (33,45 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Whey-Isolat/330",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-whey-isolat-fruit-punch": {
+    "Fruit Punch": {
+      "bezug": "100 g",
+      "portion": "30 g (Einzelportion)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.495 kJ / 352 kcal",
+          "portion": "448,5 kJ / 105,6 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,8 g",
+          "portion": "0,24 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "0,3 g",
+          "portion": "0,09 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,3 g",
+          "portion": "0,99 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "1,9 g",
+          "portion": "0,57 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,6 g",
+          "portion": "24,18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,72 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "Wheyproteinisolat",
+          "pro100": "93,5 g",
+          "portion": "28,05 g"
+        }
+      ],
+      "hinweis": "Eine Einzelportion entspricht 30 g Pulver. Eine Tagesportion entspricht 2 Einzelportionen zu je 30 g Pulver. Eiweißgehalt berechnet nach gesetzlicher Formel: Stickstoff x Faktor 6,25 – der tatsächliche Eiweißgehalt in der Trockenmasse beträgt ca. 85,3%. Natrium nur 0,28 g pro 100 g Das angerichtete Getränk (30 g in 300 ml Wasser) enthält pro 100 ml 135,9 kJ (32 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Whey-Isolat/331",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-cell-blast": {
+    "Orange": {
+      "bezug": "100 g",
+      "portion": "Tagesportion (2 × 17 g)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "878 kJ / 207 kcal",
+          "portion": "298,5 kJ / 70,4 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,06 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2 g",
+          "portion": "0,68 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "41,1 g",
+          "portion": "13,97 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,15 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Kreatin Monohydrat",
+          "pro100": "23,53 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "23,53 g",
+          "portion": "8 g"
+        },
+        {
+          "name": "Magnesiumglycerophosphat",
+          "pro100": "2,35 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "davon Magnesium",
+          "einzug": true,
+          "pro100": "282,4 mg",
+          "portion": "96 mg",
+          "nrv": "26 %"
+        },
+        {
+          "name": "L-Arginin HCL",
+          "pro100": "8,82 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "davon Arginin",
+          "einzug": true,
+          "pro100": "7,35 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "Arginin AKG",
+          "pro100": "3,14 g",
+          "portion": "1,06 g"
+        },
+        {
+          "name": "davon Arginin",
+          "einzug": true,
+          "pro100": "1,71 g",
+          "portion": "0,58 g"
+        },
+        {
+          "name": "Beta Alanin",
+          "pro100": "8,82 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "0,8 g",
+          "portion": "0,27 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "7,94 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "Orotsäure",
+          "pro100": "2,62 g",
+          "portion": "0,89 g"
+        },
+        {
+          "name": "Zink",
+          "pro100": "44,1 mg",
+          "portion": "15 mg",
+          "nrv": "150 %"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "105,8 mg",
+          "portion": "36 mg",
+          "nrv": "300 %"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "884,1 mg",
+          "portion": "300 mg",
+          "nrv": "15 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "141,2 mg",
+          "portion": "48 mg",
+          "nrv": "300 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "352,9 mg",
+          "portion": "120 mg",
+          "nrv": "150 %"
+        }
+      ],
+      "hinweis": "Eine Tagesportion entspricht 2 Einzelportionen zu je 17 g Pulver. Natrium nur 0,2 g pro 100 g. Das angerichtete Getränk (17 g in 250 ml Wasser) enthält pro 100 ml 55,9 kJ (13,18 kcal). Werden statt Wasser andere Flüssigkeiten verwendet, ändern sich die Nähr- und Brennwerte entsprechend.",
+      "quelle": "https://srs-nutrition.de/Cell-Blast/103",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-geistesblitz": {
+    "Multivitamin": {
+      "bezug": "100 g",
+      "portion": "7 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.675 kJ / 402 kcal",
+          "portion": "117,25 kJ / 28,14 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "25,2 g",
+          "portion": "1,76 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "25 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "17,4 g",
+          "portion": "1,22 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "2,7 g",
+          "portion": "0,19 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14,8 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,33 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "MCT (mittelkett. Triglyc.)",
+          "pro100": "35.220 mg",
+          "portion": "2.465 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "28.570 mg",
+          "portion": "2.000 mg"
+        },
+        {
+          "name": "Guarana Extrakt",
+          "pro100": "6.500 mg",
+          "portion": "455 mg"
+        },
+        {
+          "name": "Indische Stachelbeere",
+          "pro100": "3.571 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Sibirischer Ginseng Extr.",
+          "pro100": "3.571 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "15,7 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "20 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "20 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "36 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "714 µg",
+          "portion": "50 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "85 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "228,4 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "2.860 µg",
+          "portion": "200 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Zink",
+          "pro100": "28,5 mg",
+          "portion": "2 mg",
+          "nrv": "20 %"
+        }
+      ],
+      "hinweis": "1 Portion entspricht 7 g Pulver.",
+      "quelle": "https://srs-nutrition.de/Geistesblitz/840",
+      "stand": "2026-12-23"
+    }
+  },
+  "srs-pfannkuchen-proteinangereichert": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1508 kJ / 356 kcal",
+          "portion": "754 kJ / 178 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4 g",
+          "portion": "2 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "einzug": true,
+          "pro100": "1 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "59,2 g",
+          "portion": "29,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "einzug": true,
+          "pro100": "3,5 g",
+          "portion": "1,75 g"
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "1,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "19,1 g",
+          "portion": "9,55 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,8 g"
+        }
+      ],
+      "hinweis": "Eine Portion entspricht 50 g Pulver. Natrium nur 0,64 g pro 100 g.",
+      "quelle": "https://srs-nutrition.de/Pfannkuchen-proteinangereichert/880",
+      "stand": "2026-12-23"
+    }
+  }
+}
