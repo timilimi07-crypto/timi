@@ -1,0 +1,3490 @@
+{
+  "nutrend-100-whey-protein": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.623 kJ/384 kcal",
+          "portion": "487 kJ/115 kcal"
+        },
+        {
+          "name": "Fette",
+          "pro100": "5 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,9 g",
+          "portion": "2,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,5 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "22,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.792 mg",
+          "portion": "1.138 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.757 mg",
+          "portion": "527 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.171 mg",
+          "portion": "2.451 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.771 mg",
+          "portion": "531 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.493 mg",
+          "portion": "4.048 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.380 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.420 mg",
+          "portion": "426 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.660 mg",
+          "portion": "1.398 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.947 mg",
+          "portion": "2.384 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7.019 mg",
+          "portion": "2.106 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.657 mg",
+          "portion": "497 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.389 mg",
+          "portion": "717 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4.427 mg",
+          "portion": "1.328 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.625 mg",
+          "portion": "1.087 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.155 mg",
+          "portion": "1.546 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.165 mg",
+          "portion": "649 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.323 mg",
+          "portion": "397 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.423 mg",
+          "portion": "1.327 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-cookies-cream",
+      "stand": "2026-12-23"
+    },
+    "Schokolade-Kokos": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.607 kJ/380 kcal",
+          "portion": "482 kJ/114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,8 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,6 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.700 mg",
+          "portion": "1.110 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.726 mg",
+          "portion": "518 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.011 mg",
+          "portion": "2.403 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.709 mg",
+          "portion": "513 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.239 mg",
+          "portion": "3.972 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.325 mg",
+          "portion": "398 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.367 mg",
+          "portion": "410 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.556 mg",
+          "portion": "1.367 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.743 mg",
+          "portion": "2.323 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6.837 mg",
+          "portion": "2.051 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.624 mg",
+          "portion": "487 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.334 mg",
+          "portion": "700 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4.274 mg",
+          "portion": "1.282 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.527 mg",
+          "portion": "1.058 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.006 mg",
+          "portion": "1.502 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.103 mg",
+          "portion": "631 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.278 mg",
+          "portion": "383 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.324 mg",
+          "portion": "1.297 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-schokolade-kokos",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Haselnuss": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.607 kJ/380 kcal",
+          "portion": "482 kJ/114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,8 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,6 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.700 mg",
+          "portion": "1.110 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.726 mg",
+          "portion": "518 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.011 mg",
+          "portion": "2.403 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.709 mg",
+          "portion": "513 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.239 mg",
+          "portion": "3.972 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.325 mg",
+          "portion": "398 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.367 mg",
+          "portion": "410 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.556 mg",
+          "portion": "1.367 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.743 mg",
+          "portion": "2.323 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6.837 mg",
+          "portion": "2.051 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.624 mg",
+          "portion": "487 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.334 mg",
+          "portion": "700 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4.274 mg",
+          "portion": "1.282 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.527 mg",
+          "portion": "1.058 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.006 mg",
+          "portion": "1.502 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.103 mg",
+          "portion": "631 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.278 mg",
+          "portion": "383 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.324 mg",
+          "portion": "1.297 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-schokolade-haselnuss",
+      "stand": "2026-12-23"
+    },
+    "weiße Schokolade - Kokos": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.634 kJ/386 kcal",
+          "portion": "490 kJ/116 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,5 g",
+          "portion": "2,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,5 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "22,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.792 mg",
+          "portion": "1.138 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.757 mg",
+          "portion": "527 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.171 mg",
+          "portion": "2.451 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.771 mg",
+          "portion": "531 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.493 mg",
+          "portion": "4.048 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.380 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.420 mg",
+          "portion": "426 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.660 mg",
+          "portion": "1.398 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.947 mg",
+          "portion": "2.384 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7.019 mg",
+          "portion": "2.106 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.657 mg",
+          "portion": "497 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.389 mg",
+          "portion": "717 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4 427 mg",
+          "portion": "1.328 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3 625 mg",
+          "portion": "1.087 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.155 mg",
+          "portion": "1.546 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.165 mg",
+          "portion": "649 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.323 mg",
+          "portion": "397 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.423 mg",
+          "portion": "1.327 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-weisse-schokolade-kokos",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Brownie": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.613 kJ/381 kcal",
+          "portion": "484 kJ/114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,9 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,1 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,2 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "2,2 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.648 mg",
+          "portion": "1.094 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "2.032 mg",
+          "portion": "610 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.321 mg",
+          "portion": "2.496 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.870 mg",
+          "portion": "561 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.166 mg",
+          "portion": "3.950 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.278 mg",
+          "portion": "384 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.468 mg",
+          "portion": "440 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.247 mg",
+          "portion": "1.274 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8.722 mg",
+          "portion": "2.617 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7.394 mg",
+          "portion": "2.218 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.687 mg",
+          "portion": "506 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.618 mg",
+          "portion": "785 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3.759 mg",
+          "portion": "1.128 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.371 mg",
+          "portion": "1.011 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4.180 mg",
+          "portion": "1.254 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.427 mg",
+          "portion": "728 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.375 mg",
+          "portion": "413 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3.957 mg",
+          "portion": "1.187 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-schoko-brownies",
+      "stand": "2026-12-23"
+    },
+    "Eiskaffee": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.632 kJ/386 kcal",
+          "portion": "490 kJ/116 kcal"
+        },
+        {
+          "name": "Fette",
+          "pro100": "5 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,2 g",
+          "portion": "1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,4 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,6 g",
+          "portion": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,5 g",
+          "portion": "0,45 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "22,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.792 mg",
+          "portion": "1.138 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.757 mg",
+          "portion": "527 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.171 mg",
+          "portion": "2.451 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.771 mg",
+          "portion": "531 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.493 mg",
+          "portion": "4.048 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.380 mg",
+          "portion": "414 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.420 mg",
+          "portion": "426 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.660 mg",
+          "portion": "1.398 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.947 mg",
+          "portion": "2.384 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7.019 mg",
+          "portion": "2.106 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.657 mg",
+          "portion": "497 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.389 mg",
+          "portion": "717 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4.427 mg",
+          "portion": "1.328 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.625 mg",
+          "portion": "1.087 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.155 mg",
+          "portion": "1.546 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.165 mg",
+          "portion": "649 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.323 mg",
+          "portion": "397 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.423 mg",
+          "portion": "1.327 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-eiskaffee",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Kakao": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.607 kJ/380 kcal",
+          "portion": "482 kJ/114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,9 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,1 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,2 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,5 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "40 mg",
+          "portion": "12 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.700 mg",
+          "portion": "1.110 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1.726 mg",
+          "portion": "518 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.011 mg",
+          "portion": "2 403 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1.709 mg",
+          "portion": "513 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.239 mg",
+          "portion": "3 972 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.325 mg",
+          "portion": "398 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.367 mg",
+          "portion": "410 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.556 mg",
+          "portion": "1.367 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7.743 mg",
+          "portion": "2.323 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6.837 mg",
+          "portion": "2.051 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.624 mg",
+          "portion": "487 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.334 mg",
+          "portion": "700 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "4.274 mg",
+          "portion": "1.282 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.527 mg",
+          "portion": "1.058 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "5.006 mg",
+          "portion": "1.502 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.103 mg",
+          "portion": "631 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.278 mg",
+          "portion": "383 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4.324 mg",
+          "portion": "1.297 mg"
+        }
+      ],
+      "hinweis": "Verdünnungsverhältnis: 30 g/250 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/100-whey-protein-333/800-g-schokolade-kakao",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-bcaa-2-1-1-powder": {
+    "Johannisbeere": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.436 kJ/338 kcal",
+          "portion": "144 kJ/34 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,5 g",
+          "portion": "0,15 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,2 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,2 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,5 g",
+          "portion": "8,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "30.000 mg",
+          "portion": "3.000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "32.307 mg",
+          "portion": "3.231 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20 mg = 200 %",
+          "portion": "2 mg = 20 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "80 mg = 500 %",
+          "portion": "8 mg = 50 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "11 mg = 1.000 %",
+          "portion": "1,1 mg = 100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "40 mg = 2.857 %",
+          "portion": "4 mg = 286 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzmenge für die tägliche Zufuhr",
+      "quelle": "https://www.nutrend.de/produkt/bcaa-211-powder-769/400-g-schwarze-johannisbeere",
+      "stand": "2026-12-23"
+    },
+    "Ice Blue Raspberry": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1.433 kJ/337 kcal",
+          "portion": "143 kJ/34 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,9 g",
+          "portion": "0,19 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,1 g",
+          "portion": "0,01 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,0 g",
+          "portion": "8,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "30.000 mg",
+          "portion": "3.000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "31.957 mg",
+          "portion": "3.196 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20 mg = 200%",
+          "portion": "2 mg = 20%"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "80 mg = 500 %",
+          "portion": "8 mg = 50 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "11 mg = 1.000 %",
+          "portion": "1,1 mg = 100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "40 mg = 2.857 %",
+          "portion": "4 mg = 286 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzmenge für die tägliche Zufuhr",
+      "quelle": "https://www.nutrend.de/produkt/bcaa-211-powder-769/400-g-blaue-himbeere",
+      "stand": "2026-12-23"
+    },
+    "Fresh Orange": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1 427 kJ/336 kcal",
+          "portion": "143 kJ/34 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,5 g",
+          "portion": "0,25 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,3 g",
+          "portion": "0,03 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,1 g",
+          "portion": "0,01 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "79,0 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "30.000 mg",
+          "portion": "3.000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "31.297 mg",
+          "portion": "3.130 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20 mg = 200 %",
+          "portion": "2 mg = 20 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "80 mg = 500 %",
+          "portion": "8 mg = 50 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "11 mg = 1.000 %",
+          "portion": "1,1 mg = 100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "40 mg = 2.857 %",
+          "portion": "4 mg = 286 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzmenge für die tägliche Zufuhr",
+      "quelle": "https://www.nutrend.de/produkt/bcaa-211-powder-769/400-g-orange",
+      "stand": "2026-12-23"
+    },
+    "Mango Sorbet": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1 433 kJ/337 kcal",
+          "portion": "143 kJ/34 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,2 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,2 g",
+          "portion": "0,02 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "79,7 g",
+          "portion": "8,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "30.000 mg",
+          "portion": "3.000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "15.000 mg",
+          "portion": "1.500 mg"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "31.687 mg",
+          "portion": "3.169 mg"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20 mg = 200 %",
+          "portion": "2 mg = 20 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "80 mg = 500 %",
+          "portion": "8 mg = 50 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "11 mg = 1.000 %",
+          "portion": "1,1 mg = 100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "40 mg = 2.857 %",
+          "portion": "4 mg = 286 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzmenge für die tägliche Zufuhr",
+      "quelle": "https://www.nutrend.de/produkt/bcaa-211-powder-769/400-g-mango",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-delicious-vegan-protein": {
+    "Schokolade Haselnuss": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1 593 kJ/379 kcal",
+          "portion": "478 kJ/114 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,7 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,5 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "9 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "60 g",
+          "portion": "18,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "47 mg",
+          "portion": "14 mg"
+        },
+        {
+          "name": "α-Linolensäure (Omega-3)",
+          "pro100": "1 283 mg",
+          "portion": "385 mg"
+        },
+        {
+          "name": "Jod",
+          "pro100": "253 µg = 169 %",
+          "portion": "76 µg = 51 %"
+        },
+        {
+          "name": "Eisen",
+          "pro100": "33,3 mg = 238 %",
+          "portion": "10 mg = 71 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "2,3 mg = 164 %",
+          "portion": "0,7 mg = 50 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "8,3 µg = 332 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "< 0,01 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzzufuhrwert · Dosis: 30 g = ca. 2 Messlöffel · Verdünnungsverhältnis: 30 g / 250–300 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/delicious-vegan-protein-643/450-g-schokolade-haselnuss",
+      "stand": "2026-12-23"
+    },
+    "Latte Macchiato": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1644 kJ/391 kcal",
+          "portion": "493 kJ/117 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11,0 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon gesättigt",
+          "pro100": "1,1 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,0 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,0 g",
+          "portion": "2,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "60,0 g",
+          "portion": "18,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "47 mg",
+          "portion": "14 mg"
+        },
+        {
+          "name": "α-Linolensäure (Omega-3)",
+          "pro100": "1 283 mg",
+          "portion": "385 mg"
+        },
+        {
+          "name": "Jod",
+          "pro100": "253 µg = 169 %",
+          "portion": "76 µg = 51 %"
+        },
+        {
+          "name": "Eisen",
+          "pro100": "33,3 mg = 238 %",
+          "portion": "10 mg = 71 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "2,3 mg = 164 %",
+          "portion": "0,7 mg = 50 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "8,3 µg = 332 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "< 0,01 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzzufuhrwert · Dosis: 30 g = ca. 2 Messlöffel · Verdünnungsverhältnis: 30 g / 250–300 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/delicious-vegan-protein-643/450-g-latte-macchiato",
+      "stand": "2026-12-23"
+    },
+    "Pistazie Marzipan": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1644 kJ/391 kcal",
+          "portion": "493 kJ/117 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11,0 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon gesättigt",
+          "pro100": "1,1 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,0 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,0 g",
+          "portion": "2,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "60,0 g",
+          "portion": "18,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "Verdauungsenzyme",
+          "pro100": "47 mg",
+          "portion": "14 mg"
+        },
+        {
+          "name": "α-Linolensäure (Omega-3)",
+          "pro100": "1 283 mg",
+          "portion": "385 mg"
+        },
+        {
+          "name": "Jod",
+          "pro100": "253 µg = 169 %",
+          "portion": "76 µg = 51 %"
+        },
+        {
+          "name": "Eisen",
+          "pro100": "33,3 mg = 238 %",
+          "portion": "10 mg = 71 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "2,3 mg = 164 %",
+          "portion": "0,7 mg = 50 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "8,3 µg = 332 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "< 0,01 %"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzzufuhrwert · Dosis: 30 g = ca. 2 Messlöffel · Verdünnungsverhältnis: 30 g / 250–300 ml Wasser",
+      "quelle": "https://www.nutrend.de/produkt/delicious-vegan-protein-643/450-g-pistazien-marzipan",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-magneslife": {
+    "Orange": {
+      "bezug": "100 g",
+      "portion": "5 g",
+      "zeilen": [
+        {
+          "name": "Magnesium",
+          "pro100": "7 500 mg = 2 000 %",
+          "portion": "375 mg = 100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "480 mg",
+          "portion": "24 mg"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "96 mg",
+          "portion": "4,8 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "72 mg",
+          "portion": "3,6 mg"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "36 mg",
+          "portion": "1,8 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "8,4 mg",
+          "portion": "0,42 mg"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "8,4 mg",
+          "portion": "0,42 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "6,6 mg",
+          "portion": "0,33 mg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "15 µg",
+          "portion": "0,75 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "300 µg",
+          "portion": "15 µg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "1 200 µg",
+          "portion": "60 µg"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzzufuhrwert · Der Vitamingehalt in 100 g entspricht 600 % des Referenzwertes für die Aufnahme · Der Vitamingehalt in 5 g entspricht 30 % des Referenzwertes für die Aufnahme",
+      "quelle": "https://www.nutrend.de/produkt/magneslife-instant-drink-powder-794/300-g-orange",
+      "stand": "2026-12-23"
+    },
+    "Waldfrucht": {
+      "bezug": "100 g",
+      "portion": "5 g",
+      "zeilen": [
+        {
+          "name": "Magnesium",
+          "pro100": "7 500 mg = 2 000 %",
+          "portion": "375 mg = 100 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "480 mg",
+          "portion": "24 mg"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "96 mg",
+          "portion": "4,8 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "72 mg",
+          "portion": "3,6 mg"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "36 mg",
+          "portion": "1,8 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "8,4 mg",
+          "portion": "0,42 mg"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "8,4 mg",
+          "portion": "0,42 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "6,6 mg",
+          "portion": "0,33 mg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "15 µg",
+          "portion": "0,75 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "300 µg",
+          "portion": "15 µg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "1 200 µg",
+          "portion": "60 µg"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzzufuhrwert · Der Vitamingehalt in 100 g entspricht 600 % des Referenzwertes für die Aufnahme · Der Vitamingehalt in 5 g entspricht 30 % des Referenzwertes für die Aufnahme",
+      "quelle": "https://www.nutrend.de/produkt/magneslife-instant-drink-powder-794/300-g-fruchte-des-waldes",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-n1-pre-workout": {
+    "schwarze Johannisbeere": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-schwarze-johannisbeere",
+      "stand": "2026-12-23"
+    },
+    "Blue Raspberry": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-blaue-himbeere",
+      "stand": "2026-12-23"
+    },
+    "Grapefruit": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-grapefruit",
+      "stand": "2026-12-23"
+    },
+    "Red Orange": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-rot-orange",
+      "stand": "2026-12-23"
+    },
+    "Magic Citrus": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-magische-zitrusfruchte",
+      "stand": "2026-12-23"
+    },
+    "Tropical Candy": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-alpha-Ketoglutarat",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 588 mg",
+          "portion": "3 500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "15 647 mg",
+          "portion": "2 660 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "2 941 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "12,4 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "Ginseng-Extrakt",
+          "pro100": "1 177 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "2 941 mg = 3 676 %",
+          "portion": "500 mg = 625 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "16 mg = 1 455 %",
+          "portion": "2,8 mg = 255 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "16 mg = 1 143 %",
+          "portion": "2,8 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "282 mg = 1 763 %",
+          "portion": "48 mg = 300 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "106 mg = 1 767 %",
+          "portion": "18 mg = 300 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1 859 mg = 232 %",
+          "portion": "316 mg = 40 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "2 059 mg",
+          "portion": "350 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "˂ 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Wird die empfohlene Verdünnung eingehalten (8,5 g/150 ml, 17 g/300 ml), ist das Getränk zuckerfrei (<0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/n1-421/510-g-tropische-sussigkeiten",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-n1-shot": {
+    "Orange": {
+      "bezug": "100 ml",
+      "portion": "60 ml",
+      "zeilen": [
+        {
+          "name": "Beta-Alanin",
+          "pro100": "4.167 mg",
+          "portion": "2.500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3.333 mg",
+          "portion": "2.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Glucuronolacton",
+          "pro100": "833 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Guarana-Extrakt",
+          "pro100": "833 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "417 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "2,1 mg",
+          "portion": "1,3 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cholin",
+          "pro100": "333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://www.nutrend.de/produkt/n1-shot-454/60-ml-orange-fire",
+      "stand": "2026-12-23"
+    },
+    "Kirsche": {
+      "bezug": "100 ml",
+      "portion": "60 ml",
+      "zeilen": [
+        {
+          "name": "Beta-Alanin",
+          "pro100": "4.167 mg",
+          "portion": "2.500 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "3.333 mg",
+          "portion": "2.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Glucuronolacton",
+          "pro100": "833 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Guarana-Extrakt",
+          "pro100": "833 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "417 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "2,1 mg",
+          "portion": "1,3 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cholin",
+          "pro100": "333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://www.nutrend.de/produkt/n1-shot-454/60-ml-cherry-crush",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-pump": {
+    "Tropische Früchte": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {
+          "name": "L-Citrullin Malat",
+          "pro100": "33 333 mg",
+          "portion": "5 000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 000 mg",
+          "portion": "3 000 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1 896 mg",
+          "portion": "284 mg"
+        },
+        {
+          "name": "Schwarzer Pfefferextrakt",
+          "pro100": "13,3 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "Bacopa monieri Extrakt",
+          "pro100": "2 000 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "Withania somnifera Extrakt",
+          "pro100": "3 333 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "14,7 mg = 1 333 %",
+          "portion": "2,2 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "213,3 mg = 1 333 %",
+          "portion": "32 mg = 200 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "80 mg = 1 333 %",
+          "portion": "12 mg = 200 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "16,7 µg = 667 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "< 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Bei Einhaltung der empfohlenen Verdünnung (15 g/250 ml) ist das Getränk zuckerfrei (0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/pump-798/225-g-tropical-blend",
+      "stand": "2026-12-23"
+    },
+    "Bubblegum (Kaugummi)": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {
+          "name": "L-Citrullinmalat",
+          "pro100": "33 333 mg",
+          "portion": "5 000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 000 mg",
+          "portion": "3 000 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "5 455 mg",
+          "portion": "818 mg"
+        },
+        {
+          "name": "Schwarzer Pfefferextrakt",
+          "pro100": "13,3 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "Bacopa monieri Extrakt",
+          "pro100": "2 000 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "Withania somnifera Extrakt",
+          "pro100": "3 333 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "14,7 mg = 1 333 %",
+          "portion": "2,2 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "213,3 mg = 1 333 %",
+          "portion": "32 mg = 200 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "80 mg = 1 333 %",
+          "portion": "12 mg = 200 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "16,7 µg = 667 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "< 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Bei Einhaltung der empfohlenen Verdünnung (15 g/250 ml) ist das Getränk zuckerfrei (0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/pump-798/225-g-kaugummi",
+      "stand": "2026-12-23"
+    },
+    "Berry Splash": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {
+          "name": "L-Citrullin Malat",
+          "pro100": "33 333 mg",
+          "portion": "5 000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20.000 mg",
+          "portion": "3.000 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1 703 mg",
+          "portion": "256 mg"
+        },
+        {
+          "name": "Schwarzer Pfefferextrakt",
+          "pro100": "13,3 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "Bacopa monieri Extrakt",
+          "pro100": "2 000 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "Withania somnifera Extrakt",
+          "pro100": "3 333 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "14,7 mg = 1 333 %",
+          "portion": "2,2 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "213,3 mg = 1 333 %",
+          "portion": "32 mg = 200 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "80 mg = 1 333 %",
+          "portion": "12 mg = 200 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "16,7 µg = 667 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "< 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Bei Einhaltung der empfohlenen Verdünnung (15 g/250 ml) ist das Getränk zuckerfrei (0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/pump-798/225-g-beerenspritzer",
+      "stand": "2026-12-23"
+    },
+    "Rainbow": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {
+          "name": "L-Citrullin Malat",
+          "pro100": "33 333 mg",
+          "portion": "5 000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "20 000 mg",
+          "portion": "3 000 mg"
+        },
+        {
+          "name": "Cholin",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "6.667 mg",
+          "portion": "1.000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3 607 mg",
+          "portion": "541 mg"
+        },
+        {
+          "name": "Schwarzer Pfefferextrakt",
+          "pro100": "13,3 mg",
+          "portion": "2 mg"
+        },
+        {
+          "name": "Bacopa monieri Extrakt",
+          "pro100": "2 000 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "Withania somnifera Extrakt",
+          "pro100": "3 333 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "14,7 mg = 1 333 %",
+          "portion": "2,2 mg = 200 %"
+        },
+        {
+          "name": "Niacin (Vitamin B3)",
+          "pro100": "213,3 mg = 1 333 %",
+          "portion": "32 mg = 200 %"
+        },
+        {
+          "name": "Pantothensäure (Vitamin B5)",
+          "pro100": "80 mg = 1 333 %",
+          "portion": "12 mg = 200 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "16,7 µg = 667 %",
+          "portion": "2,5 µg = 100 %"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1 333 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "Zucker",
+          "pro100": "< 1 g",
+          "portion": "< 0,2 g"
+        }
+      ],
+      "hinweis": "%-Angaben: Referenzwert für die Aufnahme · Bei Einhaltung der empfohlenen Verdünnung (15 g/250 ml) ist das Getränk zuckerfrei (0,5 g/100 ml Getränk).",
+      "quelle": "https://www.nutrend.de/produkt/pump-798/225-g-rainbow",
+      "stand": "2026-12-23"
+    }
+  },
+  "nutrend-whey-core": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "32 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1 650 kJ/391 kcal",
+          "portion": "528 kJ/125 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,5 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,6 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8 g",
+          "portion": "2,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "23,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 975 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1 806 mg",
+          "portion": "578 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "6 888 mg",
+          "portion": "2 204 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1 631 mg",
+          "portion": "522 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "10 679 mg",
+          "portion": "3 417 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "10 484 mg",
+          "portion": "3 355 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1 284 mg",
+          "portion": "411 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3 326 mg",
+          "portion": "1 064 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7 528 mg",
+          "portion": "2 409 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6 244 mg",
+          "portion": "1 988 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1 401 mg",
+          "portion": "448 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2 276 mg",
+          "portion": "728 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "2 976 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "2 743 mg",
+          "portion": "878 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "3 151 mg",
+          "portion": "1 008 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 159 mg",
+          "portion": "691 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1 225 mg",
+          "portion": "392 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3 093 mg",
+          "portion": "990 mg"
+        }
+      ],
+      "hinweis": "In der empfohlenen Verdünnung ist das Getränk zuckerarm (< 2,5 g/100 ml).",
+      "quelle": "https://www.nutrend.de/produkt/whey-core-799/900-g-cookies",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "32 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1 650 kJ/391 kcal",
+          "portion": "528 kJ/125 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,5 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,6 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8 g",
+          "portion": "2,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "23,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 975 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1 806 mg",
+          "portion": "578 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "6 888 mg",
+          "portion": "2 204 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1 631 mg",
+          "portion": "522 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "10 679 mg",
+          "portion": "3 417 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "10 484 mg",
+          "portion": "3 355 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1 284 mg",
+          "portion": "411 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3 326 mg",
+          "portion": "1 064 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7 528 mg",
+          "portion": "2 409 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6 244 mg",
+          "portion": "1 988 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1 401 mg",
+          "portion": "448 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2 276 mg",
+          "portion": "728 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "2 976 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "2 743 mg",
+          "portion": "878 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "3 151 mg",
+          "portion": "1 008 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 159 mg",
+          "portion": "691 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1 225 mg",
+          "portion": "392 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3 093 mg",
+          "portion": "990 mg"
+        }
+      ],
+      "hinweis": "In der empfohlenen Verdünnung ist das Getränk zuckerarm (< 2,5 g/100 ml).",
+      "quelle": "https://www.nutrend.de/produkt/whey-core-799/900-g-vanille",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "32 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1 659 kJ/393 kcal",
+          "portion": "531 kJ/126 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,5 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigt",
+          "pro100": "3,6 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9 g",
+          "portion": "2,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,5 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "23,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "2 975 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1 806 mg",
+          "portion": "578 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "6 888 mg",
+          "portion": "2 204 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1 631 mg",
+          "portion": "521 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "10 679 mg",
+          "portion": "3 417 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "10 484 mg",
+          "portion": "3 355 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1 284 mg",
+          "portion": "411 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3 362 mg",
+          "portion": "1 064 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7 528 mg",
+          "portion": "2 409 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6 244 mg",
+          "portion": "1 998 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1 401 mg",
+          "portion": "448 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2 276 mg",
+          "portion": "728 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "2 976 mg",
+          "portion": "952 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "2 743 mg",
+          "portion": "878 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "3 151 mg",
+          "portion": "1 008 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 159 mg",
+          "portion": "691 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1 225 mg",
+          "portion": "392 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3 093 mg",
+          "portion": "990 mg"
+        }
+      ],
+      "hinweis": "In der empfohlenen Verdünnung ist das Getränk zuckerarm (< 2,5 g/100 ml).",
+      "quelle": "https://www.nutrend.de/produkt/whey-core-799/900-g-erdbeere",
+      "stand": "2026-12-23"
+    },
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "32 g",
+      "zeilen": [
+        {
+          "name": "Energiewert",
+          "pro100": "1.608 kJ/380 kcal",
+          "portion": "514 kJ/122 kcal"
+        },
+        {
+          "name": "Fette",
+          "pro100": "6g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4g",
+          "portion": "1,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,5 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,5 g",
+          "portion": "2,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Faser",
+          "pro100": "0g",
+          "portion": "0g"
+        },
+        {
+          "name": "Proteine ​​",
+          "pro100": "75g",
+          "portion": "24g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,8 g",
+          "portion": "0,6g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3.793 mg",
+          "portion": "1.214 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "2.303 mg",
+          "portion": "737 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "8.781 mg",
+          "portion": "2.810 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "2.080 mg",
+          "portion": "665 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "13.615 mg",
+          "portion": "4.357 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1.414 mg",
+          "portion": "452 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1.637 mg",
+          "portion": "524 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "4.241 mg",
+          "portion": "1.357 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "9.597 mg",
+          "portion": "3.071 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "7.961 mg",
+          "portion": "2.547 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1.786 mg",
+          "portion": "571 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2.902 mg",
+          "portion": "928 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3.794 mg",
+          "portion": "1.214 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "3.497 mg",
+          "portion": "1.119 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "4.017 mg",
+          "portion": "1.286 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2.753 mg",
+          "portion": "881 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1.562 mg",
+          "portion": "500mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3.943 mg",
+          "portion": "1.262 mg"
+        }
+      ],
+      "hinweis": "In der empfohlenen Verdünnung ist das Getränk zuckerarm (< 2,5 g/100 ml).",
+      "quelle": "https://www.nutrend.de/produkt/whey-core-799/900-g-geschmacksneutral",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Kakao": {
+      "bezug": "100 g",
+      "portion": "32 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1 641 kJ/388 kcal",
+          "portion": "525 kJ/124 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4 g",
+          "portion": "1,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,1 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,5 g",
+          "portion": "2,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5 g",
+          "portion": "1,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "23,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "3 009 mg",
+          "portion": "963 mg"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1 854 mg",
+          "portion": "593 mg"
+        },
+        {
+          "name": "L-Asparaginsäure",
+          "pro100": "6 973 mg",
+          "portion": "2 231 mg"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1 643 mg",
+          "portion": "526 mg"
+        },
+        {
+          "name": "L-Glutaminsäure",
+          "pro100": "10 836 mg",
+          "portion": "3 467 mg"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "10 518 mg",
+          "portion": "3 366 mg"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1 296 mg",
+          "portion": "415 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "3 351 mg",
+          "portion": "1 072 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "7 577 mg",
+          "portion": "2 245 mg"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "6 263 mg",
+          "portion": "2 004 mg"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1 421 mg",
+          "portion": "455 mg"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2 315 mg",
+          "portion": "741 mg"
+        },
+        {
+          "name": "L-Prolin",
+          "pro100": "3 008 mg",
+          "portion": "963 mg"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "2 784 mg",
+          "portion": "891 mg"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "3 186 mg",
+          "portion": "1 019 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2 195 mg",
+          "portion": "702 mg"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1 259 mg",
+          "portion": "403 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "3 133 mg",
+          "portion": "1 003 mg"
+        }
+      ],
+      "hinweis": "In der empfohlenen Verdünnung ist das Getränk zuckerarm (< 2,5 g/100 ml).",
+      "quelle": "https://www.nutrend.de/produkt/whey-core-799/900-g-schokolade-kakao",
+      "stand": "2026-12-23"
+    }
+  }
+}

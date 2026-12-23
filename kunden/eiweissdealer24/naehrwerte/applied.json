@@ -1,0 +1,415 @@
+{
+  "applied-hydration-elektrolyte-vitamin-powder": {
+    "Blue Raspberry": {
+      "bezug": "100 g",
+      "portion": "8 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "513 kJ / 125 kcal",
+          "portion": "41 kJ / 10 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "17,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,5 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "15,1 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "3,7 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1912 mg",
+          "portion": "153 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "5038 mg",
+          "portion": "403 mg",
+          "nrv": "20 %"
+        },
+        {
+          "name": "Chlorid",
+          "pro100": "1500 mg",
+          "portion": "120 mg",
+          "nrv": "15 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "4750 mg",
+          "portion": "380 mg",
+          "nrv": "48 %"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "1662 mg",
+          "portion": "133 mg",
+          "nrv": "35 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1000 mg",
+          "portion": "80 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "13,75 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "200 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "75 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "31,25 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Kokoswasserpulver",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Aquamin™",
+          "pro100": "12,5 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Irish-Sea-Moss-Extrakt",
+          "pro100": "2,5 g",
+          "portion": "200 mg"
+        }
+      ],
+      "hinweis": "Zubereitung laut Hersteller: 1 Messlöffel (8 g) mit 250–500 ml Wasser. nrv = % Nährstoffbezugswert pro Portion. Der Hersteller zeigt für alle Sorten dieselbe Tabelle.",
+      "quelle": "https://appliednutrition.uk/products/hydration-complete-electrolyte-vitamin-powder?variant=46519932125416",
+      "stand": "2026-12-23"
+    },
+    "Tropische Früchte": {
+      "bezug": "100 g",
+      "portion": "8 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "513 kJ / 125 kcal",
+          "portion": "41 kJ / 10 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "17,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,5 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "15,1 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "3,7 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1912 mg",
+          "portion": "153 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "5038 mg",
+          "portion": "403 mg",
+          "nrv": "20 %"
+        },
+        {
+          "name": "Chlorid",
+          "pro100": "1500 mg",
+          "portion": "120 mg",
+          "nrv": "15 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "4750 mg",
+          "portion": "380 mg",
+          "nrv": "48 %"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "1662 mg",
+          "portion": "133 mg",
+          "nrv": "35 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1000 mg",
+          "portion": "80 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "13,75 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "200 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "75 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "31,25 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Kokoswasserpulver",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Aquamin™",
+          "pro100": "12,5 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Irish-Sea-Moss-Extrakt",
+          "pro100": "2,5 g",
+          "portion": "200 mg"
+        }
+      ],
+      "hinweis": "Zubereitung laut Hersteller: 1 Messlöffel (8 g) mit 250–500 ml Wasser. nrv = % Nährstoffbezugswert pro Portion. Der Hersteller zeigt für alle Sorten dieselbe Tabelle.",
+      "quelle": "https://appliednutrition.uk/products/hydration-complete-electrolyte-vitamin-powder?variant=46519932059880",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere-Himbeere": {
+      "bezug": "100 g",
+      "portion": "8 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "513 kJ / 125 kcal",
+          "portion": "41 kJ / 10 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "17,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,5 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "15,1 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "3,7 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1912 mg",
+          "portion": "153 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "5038 mg",
+          "portion": "403 mg",
+          "nrv": "20 %"
+        },
+        {
+          "name": "Chlorid",
+          "pro100": "1500 mg",
+          "portion": "120 mg",
+          "nrv": "15 %"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "4750 mg",
+          "portion": "380 mg",
+          "nrv": "48 %"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "1662 mg",
+          "portion": "133 mg",
+          "nrv": "35 %"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1000 mg",
+          "portion": "80 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Thiamin (Vitamin B1)",
+          "pro100": "13,75 mg",
+          "portion": "1,1 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Riboflavin (Vitamin B2)",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "200 mg",
+          "portion": "16 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "75 mg",
+          "portion": "6 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "17,5 mg",
+          "portion": "1,4 mg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "31,25 µg",
+          "portion": "2,5 µg",
+          "nrv": "100 %"
+        },
+        {
+          "name": "Kokoswasserpulver",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Aquamin™",
+          "pro100": "12,5 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Irish-Sea-Moss-Extrakt",
+          "pro100": "2,5 g",
+          "portion": "200 mg"
+        }
+      ],
+      "hinweis": "Zubereitung laut Hersteller: 1 Messlöffel (8 g) mit 250–500 ml Wasser. nrv = % Nährstoffbezugswert pro Portion. Der Hersteller zeigt für alle Sorten dieselbe Tabelle.",
+      "quelle": "https://appliednutrition.uk/products/hydration-complete-electrolyte-vitamin-powder?variant=46519932092648",
+      "stand": "2026-12-23"
+    }
+  }
+}

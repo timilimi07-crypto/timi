@@ -36,3 +36,45 @@ Grund: Die Herstellerseiten von Weider und Optimum Nutrition lassen unseren Abru
   - Scitec BCAA Xpress: neutral
   - Scitec EAA Xpress: Tropical
   - Olimp BCAA Xplode Powder: Mango
+
+## Nährwerte Teil D (angelegt von recherche, 23.12.2026)
+Online nicht abrufbar (Bot-Prüfung bzw. Umleitung), Liste je Sorte in `naehrwerte/*-fehlt.md`:
+- [ ] **Nano Supps**, 35 Sorten (`naehrwerte/nanosupps-fehlt.md`)
+- [ ] **Vast**, 25 Sorten (`naehrwerte/vast-fehlt.md`)
+- [ ] **GN Genetic Nutrition**, 18 Sorten (`naehrwerte/gn-fehlt.md`), erst klären, ob Gigas als Quelle reicht
+- [ ] **SRS**, 23 Sorten: Statt Fotos reicht es, wenn Tim `srs-nutrition.de` freigibt
+- [ ] Mario kurz bestätigen lassen: Big Zone Vitafuse „Kirsche“ = Hersteller-Sorte „Kirschlolli“? Shelter „rote Früchte“ = „Red Berrys“?
+
+## Nährwerte BioTech USA, Nutrend, Best Body (angelegt von recherche, Bericht B, 23.12.2026)
+- [ ] **Best Body – alle 45 Sorten** (Gourmet Premium Pro Protein 10, Vital Drink Zerop 27, Protein Block 5, Clear Water Whey 2, Collagen Orange 1): Der Best-Body-Shop ist nur für Händler und zeigt Nährwerte erst nach dem Login. **Mario fragen, ob er dort einen Händlerzugang hat.** Sonst Etiketten fotografieren. Details: `naehrwerte/bestbody-fehlt.md`
+- [ ] **Beim Hersteller nicht (mehr) zu finden** (Etikett fotografieren):
+  - BioTech 100 % Pure Whey: Black Biscuit (Sorte ohne Tabelle beim Hersteller)
+  - BioTech Iso Whey Zero Clear: Pfirsich-Eistee, Tropische Früchte (im deutschen Shop nicht mehr geführt)
+  - BioTech L-Carnitine 100.000 Liquid: Orange
+  - BioTech Supernova: Blue Raspberry, Wassermelone, Zuckermelone
+  - Nutrend 100 % Whey Protein: Erdbeere
+  - Nutrend High Protein Chips: Sweet Paprika, Juicy Steak (Produkt nicht mehr auf nutrend.de)
+- [ ] Mario/Manu kurz bestätigen: Ist „Nutrend Magneslife“ im Laden das **Pulver** (300 g Dose) oder sind es die **Shots** (25 ml)? Und ist „BioTech 100 % Pure Whey neutral“ das Produkt „100% Pure Whey Natural“?
+
+## Nährwerte Teil E (angelegt von recherche, 23.12.2026)
+- [ ] **Barebells „Salziges Karamell“:** Welcher Riegel ist das genau (Caramel Cashew, Salty Caramel Crunch …)? Bitte die Packung fotografieren.
+- [ ] **Yava Labs Pure Iso Whey Vanille und Erdbeere:** Foto der Nährwerttabelle. Online gibt es nur US-Etiketten.
+- [ ] **Gods Rage Valhalla Eistee-Pfirsich und Eistee Mango:** Foto der Tabelle. Die Sorten sind beim Hersteller nicht mehr gelistet.
+- [ ] **HBN Bacillus Subtilis Biotic Gut Care Drink** (neutral, Rote Beere, Passionsfrucht-Mango): Foto der Tabelle. Bei PEAK/HBN ist das Produkt online nicht zu finden.
+- [ ] Tim: Freigabe für `teamwarrior.com` (Warrior Crunch, 16 Sorten) und `all-stars.de` (All Stars, 4 Sorten). Ohne Freigabe braucht es Fotos.
+
+## Nährwerte Teil C – Body Attack, Davina, Sinob, Callowfit (angelegt von recherche, Bericht C, 23.12.2026)
+- [ ] **Body Attack Pre Attack:** Steht im Regal noch **3.0** oder schon **3.1**? Bitte ein Foto vom Etikett (alle 3 Sorten). Online gibt es nur 3.1.
+- [ ] **Body Attack Power Weight Gainer:** Welche Dosengröße (1500 g oder 4750 g)? Die Werte unterscheiden sich leicht.
+- [ ] **Etikett fotografieren** (beim Hersteller nicht zu finden):
+  - Body Attack Protein Nut Choc: Haselnuss Crunch, Haselnuss cremig, Milky Vanilla
+  - Body Attack Low Sugar Cookies: Mandel
+  - Body Attack Soßen: Joghurt
+  - YamBam Nuts: Cookie'n Chocolate (oder bestätigen: = „Peanut Cookie n Cream“?)
+  - Davina Oatsnack: Vanille, Johannisbeere, Joghurt Erdbeere
+  - Sinob Flasty: Schoko Minze
+  - Callowfit: Vanille, Zimt, Cheddar-Cheese Style, Ketchup Sriracha Honig
+- [ ] Mario kurz bestätigen:
+  - Sinob Honest Whey „Schokolade“ = „Schokolade Sahne“?
+  - Callowfit „American Mayo Style“ = „Mayo Style“ und „Garlic Style“ = „Fancy Garlic“?
+- [ ] **Davina:** Reicht die Tabelle aus dem Body-Attack-Shop (Vertrieb, nicht Hersteller) als Quelle? Eingetragen sind 4 Sorten mit Warnhinweis.

@@ -1,0 +1,2479 @@
+{
+  "big-zone-battle-whey": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1645 kJ / 389 kcal",
+          "portion": "494 kJ / 117 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,9 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,4 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75,1 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,74 g",
+          "portion": "0,22 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/81-DK5P-K89H",
+      "stand": "2026-12-23"
+    },
+    "Milchschokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1586 kJ / 375 kcal",
+          "portion": "476 kJ / 113 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,3 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,2 g",
+          "portion": "1,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,7 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,6 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "4,6 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/KB-JN30-2BA1",
+      "stand": "2026-12-23"
+    },
+    "Schokolade Brownie": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1621 kJ / 384 kcal",
+          "portion": "492 kJ / 116 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,8 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,8 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,0 g",
+          "portion": "2,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,6 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70,4 g",
+          "portion": "21,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,83 g",
+          "portion": "0,25 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/BigZoneBattleWhey-3234",
+      "stand": "2026-12-23"
+    },
+    "Milch Kakao": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1638 kJ / 387 kcal",
+          "portion": "491 kJ / 116 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,0 g",
+          "portion": "2,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,9 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,5 g",
+          "portion": "1,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,4 g",
+          "portion": "1,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,8 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,2 g",
+          "portion": "22,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,81 g",
+          "portion": "0,24 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/ALT-KB-JN30-2BA1",
+      "stand": "2026-12-23"
+    },
+    "Erdbeer-Milch": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1643 kJ / 389 kcal",
+          "portion": "493 kJ / 117 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,6 g",
+          "portion": "1,98 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,7 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,8 g",
+          "portion": "2,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,0 g",
+          "portion": "2,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74,9 g",
+          "portion": "22,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,82 g",
+          "portion": "0,25 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/3231",
+      "stand": "2026-12-23"
+    },
+    "Bananen Milch": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1642 kJ / 388 kcal",
+          "portion": "493 kJ / 117 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,6 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,7 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,8 g",
+          "portion": "2,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,3 g",
+          "portion": "1,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73,1 g",
+          "portion": "21,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,73 g",
+          "portion": "0,22 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmitteln. Portion laut Hersteller: 30 g Pulver in 150 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Battle-Whey-1kg/BigZoneBattleWhey-3232",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-bulletproof-eaa-s": {
+    "Waldmeister": {
+      "bezug": "100 g",
+      "portion": "18 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1201 kJ / 283 kcal",
+          "portion": "216 kJ / 51 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,3 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,5 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "7,9 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "47,1 g",
+          "portion": "8,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,71 g",
+          "portion": "0,49 g"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "631 mg (32 % NRV)",
+          "portion": "113,6 mg (6 % NRV)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "434,6 mg (116 % NRV)",
+          "portion": "78,2 mg (21 % NRV)"
+        },
+        {
+          "name": "Essentielle Aminosäuren",
+          "pro100": "51,2 g",
+          "portion": "10,2 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "16,8 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g",
+          "portion": "0,35 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "3,6 g",
+          "portion": "0,65 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,1 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,6 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kokosnusswasserpulver",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Rosa Kristallsalz",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 18 g Pulver. Salz berechnet als Natriumgehalt x 2,5. NRV = Nährstoffbezugswert.",
+      "quelle": "https://www.big-zone.de/Bulletproof-EAAs/BulletproofEAANEU.3",
+      "stand": "2026-12-23"
+    },
+    "Eistee-Zitrone": {
+      "bezug": "100 g",
+      "portion": "18 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1232 kJ / 290 kcal",
+          "portion": "222 kJ / 52 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,4 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,6 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "9,4 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "47,1 g",
+          "portion": "8,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,74 g",
+          "portion": "0,49 g"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "630,9 mg (32 % NRV)",
+          "portion": "113,6 mg (6 % NRV)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "431,2 mg (115 % NRV)",
+          "portion": "77,6 mg (21 % NRV)"
+        },
+        {
+          "name": "Essentielle Aminosäuren",
+          "pro100": "51,2 g",
+          "portion": "10,2 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "16,8 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g",
+          "portion": "0,35 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "3,6 g",
+          "portion": "0,65 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,1 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,6 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kokosnusswasserpulver",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Rosa Kristallsalz",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 18 g Pulver. Salz berechnet als Natriumgehalt x 2,5. NRV = Nährstoffbezugswert.",
+      "quelle": "https://www.big-zone.de/Bulletproof-EAAs/BulletproofEAANEU-3",
+      "stand": "2026-12-23"
+    },
+    "Apfelringe": {
+      "bezug": "100 g",
+      "portion": "18 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1244 kJ / 293 kcal",
+          "portion": "224 kJ / 53 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,2 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,4 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "9,3 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "47,2 g",
+          "portion": "8,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,72 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "Essentielle Aminosäuren",
+          "pro100": "56,8 g",
+          "portion": "10,2 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "16,8 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,9 g",
+          "portion": "0,35 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "3,6 g",
+          "portion": "0,65 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,1 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "0,6 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "8,3 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "5,6 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kokosnusswasserpulver",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Rosa Kristallsalz",
+          "pro100": "2778 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "630,9 mg",
+          "portion": "113,6 mg (6 % NRV)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "431,2 mg",
+          "portion": "77,6 mg (21 % NRV)"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 18 g Pulver. NRV = Nährstoffbezugswert.",
+      "quelle": "https://www.big-zone.de/Bulletproof-EAAs/BZ-EAA-18",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-heat-up": {
+    "Eistee-Zitrone": {
+      "bezug": "100 g",
+      "portion": "8 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1071 kJ / 254 kcal",
+          "portion": "86 kJ / 20 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "22 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,9 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "27 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "15 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,04 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Guaranaextrakt",
+          "pro100": "3750 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "828 mg",
+          "portion": "66 mg",
+          "einzug": true
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "3125 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon Polyphenole",
+          "pro100": "3060 mg",
+          "portion": "245 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Catechine",
+          "pro100": "2500 mg",
+          "portion": "200 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "1562,5 mg",
+          "portion": "125 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "250 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Coleus Forskohlii Wurzelextrakt",
+          "pro100": "3125 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon Forskolin",
+          "pro100": "312 mg",
+          "portion": "25,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Bitterorangen-Extrakt",
+          "pro100": "2187 mg",
+          "portion": "150 mg"
+        },
+        {
+          "name": "davon Hesperidin",
+          "pro100": "1500 mg",
+          "portion": "120 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Synephrin",
+          "pro100": "262 mg",
+          "portion": "21,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "CapsiMax® (Chiliextrakt)",
+          "pro100": "1250 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "davon Capsaicinoide",
+          "pro100": "25,0 mg",
+          "portion": "2,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kelpalgenextrakt",
+          "pro100": "200 mg",
+          "portion": "16,0 mg"
+        },
+        {
+          "name": "davon Fucoxanthin",
+          "pro100": "100 mg",
+          "portion": "8,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Schwarzer Pfeffer Extrakt",
+          "pro100": "26,3 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "davon Piperin",
+          "pro100": "25,0 mg",
+          "portion": "2,0 mg",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 8 g.",
+      "quelle": "https://www.big-zone.de/Heat-Up/SW10026.2",
+      "stand": "2026-12-23"
+    },
+    "Kaktus-Feige": {
+      "bezug": "100 g",
+      "portion": "8 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1028 kJ / 245 kcal",
+          "portion": "82 kJ / 20 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "17 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "33 g",
+          "portion": "2,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "14 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,05 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "25 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Guaranaextrakt",
+          "pro100": "3750 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "828 mg",
+          "portion": "66 mg",
+          "einzug": true
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "3125 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon Polyphenole",
+          "pro100": "3060 mg",
+          "portion": "245 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Catechine",
+          "pro100": "2500 mg",
+          "portion": "200 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "1562,5 mg",
+          "portion": "125 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "250 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Coleus Forskohlii Wurzelextrakt",
+          "pro100": "3125 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "davon Forskolin",
+          "pro100": "312 mg",
+          "portion": "25,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Bitterorangen-Extrakt",
+          "pro100": "2187 mg",
+          "portion": "150 mg"
+        },
+        {
+          "name": "davon Hesperidin",
+          "pro100": "1500 mg",
+          "portion": "120 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Synephrin",
+          "pro100": "262 mg",
+          "portion": "21,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "CapsiMax® (Chiliextrakt)",
+          "pro100": "1250 mg",
+          "portion": "100 mg"
+        },
+        {
+          "name": "davon Capsaicinoide",
+          "pro100": "25,0 mg",
+          "portion": "2,0",
+          "einzug": true
+        },
+        {
+          "name": "Kelpalgenextrakt",
+          "pro100": "200 mg",
+          "portion": "16,0 mg"
+        },
+        {
+          "name": "davon Fucoxanthin",
+          "pro100": "100 mg",
+          "portion": "8,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Schwarzer Pfeffer Extrakt",
+          "pro100": "26,3 mg",
+          "portion": "2,1 mg"
+        },
+        {
+          "name": "davon Piperin",
+          "pro100": "25,0 mg",
+          "portion": "2,0 mg",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 8 g.",
+      "quelle": "https://www.big-zone.de/Heat-Up/SW10026.1",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-protein-juice": {
+    "Himbeere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1454 kJ / 342 kcal",
+          "portion": "436 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,7 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,5 g",
+          "portion": "24,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,03 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/SW10043.1-1",
+      "stand": "2026-12-23"
+    },
+    "Mango-Maracuja": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1455 kJ / 342 kcal",
+          "portion": "436 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,1 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,0 g",
+          "portion": "24,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/BZ-PJ-01",
+      "stand": "2026-12-23"
+    },
+    "Eistee-Zitrone": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1458 kJ / 342 kcal",
+          "portion": "436 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0,9 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,5 g",
+          "portion": "24,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,03 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/BZ-PJ-02-1",
+      "stand": "2026-12-23"
+    },
+    "Multivitamin": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1451 kJ / 341 kcal",
+          "portion": "435 kJ / 102 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,8 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,9 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,5 g",
+          "portion": "24,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/BZ-PJ-03-1",
+      "stand": "2026-12-23"
+    },
+    "Orangensaft": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1456 kJ / 342 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,1 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,1 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "77,8 g",
+          "portion": "23,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/BZ-PJ-05-1",
+      "stand": "2026-12-23"
+    },
+    "Apfelringe": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1458 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,2 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,8 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,3 g",
+          "portion": "24,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser. Salz berechnet als Natriumgehalt x 2,5.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/SW10043.2-1",
+      "stand": "2026-12-23"
+    },
+    "Kirschlolli": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1456 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83,0 g",
+          "portion": "24,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,08 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Pulver zum Anrühren eines Proteindrinks mit Süßungsmittel. Portion laut Hersteller: 30 g Pulver in 300 ml kaltem Wasser.",
+      "quelle": "https://www.big-zone.de/Clear-Whey-Protein-Juice-1kg/SW10043.6-1",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-vitafuse": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1361 kJ / 323 kcal",
+          "portion": "340 kJ / 81 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,3 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,4 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "21,9 g",
+          "portion": "5,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "58,2 g",
+          "portion": "14,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,42 g",
+          "portion": "0,11 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "42,1 g",
+          "portion": "10534 mg"
+        },
+        {
+          "name": "Akazienfaser (Gummi Arabicum)",
+          "pro100": "17,2 g",
+          "portion": "4300 mg"
+        },
+        {
+          "name": "Spirulina-Pulver",
+          "pro100": "12,0 g",
+          "portion": "3000 mg"
+        },
+        {
+          "name": "Flohsamenschalenpulver",
+          "pro100": "8,0 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Inositol",
+          "pro100": "4,0 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Panax Ginseng-Extrakt",
+          "pro100": "240 mg",
+          "portion": "60 mg"
+        },
+        {
+          "name": "davon Ginsenoside",
+          "pro100": "24 mg",
+          "portion": "6,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Aroniapulver",
+          "pro100": "800 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "davon Anthocyane",
+          "pro100": "80 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1924 mg",
+          "portion": "481 mg (NRV 60 %)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "825,8 mg",
+          "portion": "206,4 mg (NRV 55 %)"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20,1 mg",
+          "portion": "5,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "0,90 mg",
+          "portion": "0,22 mg (NRV 22 %)"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "4,06 mg",
+          "portion": "1,01 mg (NRV 51 %)"
+        },
+        {
+          "name": "Jod",
+          "pro100": "414,4 µg",
+          "portion": "103,6 µg (NRV 69 %)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "200,1 µg",
+          "portion": "50,0 µg (NRV 125 %)"
+        },
+        {
+          "name": "Selen",
+          "pro100": "319,5 µg",
+          "portion": "79,9 µg (NRV 145 %)"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "100 µg",
+          "portion": "25 µg (NRV 50 %)"
+        },
+        {
+          "name": "Vitamin B1 (Thiamin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 182 %)"
+        },
+        {
+          "name": "Vitamin B2 (Riboflavin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 143 %)"
+        },
+        {
+          "name": "Vitamin B3 (Niacin)",
+          "pro100": "80 mg",
+          "portion": "20 mg (NRV 127 %)"
+        },
+        {
+          "name": "Vitamin B5 (Pantothensäure)",
+          "pro100": "24 mg",
+          "portion": "6 mg (NRV 101 %)"
+        },
+        {
+          "name": "Vitamin B6 (Pyridoxin)",
+          "pro100": "40 mg",
+          "portion": "10 mg (NRV 715 %)"
+        },
+        {
+          "name": "Vitamin B7 (Biotin)",
+          "pro100": "200 µg",
+          "portion": "50 µg (NRV 100 %)"
+        },
+        {
+          "name": "Vitamin B9 (Folsäure)",
+          "pro100": "2000 µg",
+          "portion": "500 µg (NRV 250 %)"
+        },
+        {
+          "name": "Vitamin B12 (Cobalamin)",
+          "pro100": "80 µg",
+          "portion": "20 µg (NRV 800 %)"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1600 mg",
+          "portion": "400 mg (NRV 500 %)"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 25 g. NRV = Nährstoffbezugswert (bezogen auf 25 g).",
+      "quelle": "https://www.big-zone.de/Vitafuse/SW10027.00.3",
+      "stand": "2026-12-23"
+    },
+    "Kirsche": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1200 kJ / 284 kcal",
+          "portion": "300 kJ / 71 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11,0 g",
+          "portion": "2,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "4,1 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "21,9 g",
+          "portion": "5,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31,6 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,45 g",
+          "portion": "0,11 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "20,0 g",
+          "portion": "5000 mg"
+        },
+        {
+          "name": "Akazienfaser (Gummi Arabicum)",
+          "pro100": "17,2 g",
+          "portion": "4300 mg"
+        },
+        {
+          "name": "Spirulina-Pulver",
+          "pro100": "12,0 g",
+          "portion": "3000 mg"
+        },
+        {
+          "name": "Flohsamenschalenpulver",
+          "pro100": "8,0 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Inositol",
+          "pro100": "4,0 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Panax Ginseng-Extrakt",
+          "pro100": "240 mg",
+          "portion": "60 mg"
+        },
+        {
+          "name": "davon Ginsenoside",
+          "pro100": "24 mg",
+          "portion": "6,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Aroniapulver",
+          "pro100": "800 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "davon Anthocyane",
+          "pro100": "80 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1928 mg",
+          "portion": "482 mg (NRV 60 %)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "825 mg",
+          "portion": "206 mg (NRV 55 %)"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20,1 mg",
+          "portion": "5,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "0,90 mg",
+          "portion": "0,22 mg (NRV 22 %)"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "4,0 mg",
+          "portion": "1,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Jod",
+          "pro100": "408 µg",
+          "portion": "102 µg (NRV 68 %)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "200,0 µg",
+          "portion": "50,0 µg (NRV 125 %)"
+        },
+        {
+          "name": "Selen",
+          "pro100": "400 µg",
+          "portion": "100 µg (NRV 182 %)"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "100 µg",
+          "portion": "25 µg (NRV 51 %)"
+        },
+        {
+          "name": "Vitamin B1 (Thiamin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 182 %)"
+        },
+        {
+          "name": "Vitamin B2 (Riboflavin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 143 %)"
+        },
+        {
+          "name": "Vitamin B3 (Niacin)",
+          "pro100": "80 mg",
+          "portion": "20 mg (NRV 127 %)"
+        },
+        {
+          "name": "Vitamin B5 (Pantothensäure)",
+          "pro100": "24 mg",
+          "portion": "6 mg (NRV 101 %)"
+        },
+        {
+          "name": "Vitamin B6 (Pyridoxin)",
+          "pro100": "40 mg",
+          "portion": "10 mg (NRV 715 %)"
+        },
+        {
+          "name": "Vitamin B7 (Biotin)",
+          "pro100": "200 µg",
+          "portion": "50 µg (NRV 100 %)"
+        },
+        {
+          "name": "Vitamin B9 (Folsäure)",
+          "pro100": "2010 µg",
+          "portion": "500 µg (NRV 250 %)"
+        },
+        {
+          "name": "Vitamin B12 (Cobalamin)",
+          "pro100": "80 µg",
+          "portion": "20 µg (NRV 800 %)"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1600 mg",
+          "portion": "400 mg (NRV 500 %)"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 25 g. NRV = Nährstoffbezugswert (bezogen auf 25 g).",
+      "quelle": "https://www.big-zone.de/Vitafuse/SW10027.00.1",
+      "stand": "2026-12-23"
+    },
+    "Heidelbeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "947 kJ / 220 kcal",
+          "portion": "236 kJ / 55 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,4 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "21 g",
+          "portion": "5,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "28 g",
+          "portion": "7,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,20 g",
+          "portion": "0,07 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "20,0 g",
+          "portion": "5000 mg"
+        },
+        {
+          "name": "Akazienfaser (Gummi Arabicum)",
+          "pro100": "17,2 g",
+          "portion": "4300 mg"
+        },
+        {
+          "name": "Spirulina-Pulver",
+          "pro100": "12,0 g",
+          "portion": "3000 mg"
+        },
+        {
+          "name": "Flohsamenschalenpulver",
+          "pro100": "8,0 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Inositol",
+          "pro100": "4,0 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Panax Ginseng-Extrakt",
+          "pro100": "800 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "davon Ginsenoside",
+          "pro100": "24 mg",
+          "portion": "6,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Aroniapulver",
+          "pro100": "800 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "davon Anthocyane",
+          "pro100": "91 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1750 mg",
+          "portion": "462 mg (NRV 58 %)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "787 mg",
+          "portion": "201 mg (NRV 54 %)"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20,0 mg",
+          "portion": "5,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "0,8 mg",
+          "portion": "0,21 mg (NRV 21 %)"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "4,0 mg",
+          "portion": "1,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Jod",
+          "pro100": "408 µg",
+          "portion": "102 µg (NRV 68 %)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "450 µg",
+          "portion": "112,5 µg (NRV 281 %)"
+        },
+        {
+          "name": "Selen",
+          "pro100": "400 µg",
+          "portion": "100 µg (NRV 182 %)"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "100 µg",
+          "portion": "25 µg (NRV 68 %)"
+        },
+        {
+          "name": "Vitamin B1 (Thiamin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 182 %)"
+        },
+        {
+          "name": "Vitamin B2 (Riboflavin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 143 %)"
+        },
+        {
+          "name": "Vitamin B3 (Niacin)",
+          "pro100": "79 mg",
+          "portion": "20 mg (NRV 125 %)"
+        },
+        {
+          "name": "Vitamin B5 (Pantothensäure)",
+          "pro100": "24 mg",
+          "portion": "6 mg (NRV 100 %)"
+        },
+        {
+          "name": "Vitamin B6 (Pyridoxin)",
+          "pro100": "40 mg",
+          "portion": "10 mg (NRV 714 %)"
+        },
+        {
+          "name": "Vitamin B7 (Biotin)",
+          "pro100": "200 µg",
+          "portion": "50 µg (NRV 100 %)"
+        },
+        {
+          "name": "Vitamin B9 (Folsäure)",
+          "pro100": "2010 µg",
+          "portion": "500 µg (NRV 250 %)"
+        },
+        {
+          "name": "Vitamin B12 (Cobalamin)",
+          "pro100": "80 µg",
+          "portion": "20 µg (NRV 800 %)"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1600 mg",
+          "portion": "400 mg (NRV 500 %)"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 25 g. NRV = Nährstoffbezugswert (bezogen auf 25 g). Salz berechnet als Natrium x 2,5.",
+      "quelle": "https://www.big-zone.de/Vitafuse/SW10027.1",
+      "stand": "2026-12-23"
+    },
+    "Mango-Maracuja": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1195 kJ / 283 kcal",
+          "portion": "299 kJ / 71 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,6 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11,3 g",
+          "portion": "2,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,6 g",
+          "portion": "0,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "22,5 g",
+          "portion": "5,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31,7 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,43 g",
+          "portion": "0,11 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "20,0 g",
+          "portion": "5000 mg"
+        },
+        {
+          "name": "Akazienfaser (Gummi Arabicum)",
+          "pro100": "17,2 g",
+          "portion": "4300 mg"
+        },
+        {
+          "name": "Spirulina-Pulver",
+          "pro100": "12,0 g",
+          "portion": "3000 mg"
+        },
+        {
+          "name": "Flohsamenschalenpulver",
+          "pro100": "8,0 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Inositol",
+          "pro100": "4,0 g",
+          "portion": "1000 mg"
+        },
+        {
+          "name": "Panax Ginseng-Extrakt",
+          "pro100": "240 mg",
+          "portion": "60 mg"
+        },
+        {
+          "name": "davon Ginsenoside",
+          "pro100": "24 mg",
+          "portion": "6,0 mg",
+          "einzug": true
+        },
+        {
+          "name": "Aroniapulver",
+          "pro100": "800 mg",
+          "portion": "200 mg"
+        },
+        {
+          "name": "davon Anthocyane",
+          "pro100": "80 mg",
+          "portion": "20 mg",
+          "einzug": true
+        },
+        {
+          "name": "Calcium",
+          "pro100": "1924 mg",
+          "portion": "481 mg (NRV 60 %)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "825,8 mg",
+          "portion": "206,4 mg (NRV 55 %)"
+        },
+        {
+          "name": "Zink",
+          "pro100": "20,1 mg",
+          "portion": "5,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Kupfer",
+          "pro100": "0,90 mg",
+          "portion": "0,22 mg (NRV 22 %)"
+        },
+        {
+          "name": "Mangan",
+          "pro100": "4,0 mg",
+          "portion": "1,0 mg (NRV 50 %)"
+        },
+        {
+          "name": "Jod",
+          "pro100": "408 µg",
+          "portion": "102 µg (NRV 68 %)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "200 µg",
+          "portion": "50,0 µg (NRV 125 %)"
+        },
+        {
+          "name": "Selen",
+          "pro100": "320,7 µg",
+          "portion": "80,2 µg (NRV 146 %)"
+        },
+        {
+          "name": "Molybdän",
+          "pro100": "100 µg",
+          "portion": "25 µg (NRV 51 %)"
+        },
+        {
+          "name": "Vitamin B1 (Thiamin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 182 %)"
+        },
+        {
+          "name": "Vitamin B2 (Riboflavin)",
+          "pro100": "8,0 mg",
+          "portion": "2 mg (NRV 143 %)"
+        },
+        {
+          "name": "Vitamin B3 (Niacin)",
+          "pro100": "80 mg",
+          "portion": "20 mg (NRV 127 %)"
+        },
+        {
+          "name": "Vitamin B5 (Pantothensäure)",
+          "pro100": "24 mg",
+          "portion": "6 mg (NRV 101 %)"
+        },
+        {
+          "name": "Vitamin B6 (Pyridoxin)",
+          "pro100": "40 mg",
+          "portion": "10 mg (NRV 715 %)"
+        },
+        {
+          "name": "Vitamin B7 (Biotin)",
+          "pro100": "200 µg",
+          "portion": "50 µg (NRV 100 %)"
+        },
+        {
+          "name": "Vitamin B9 (Folsäure)",
+          "pro100": "2010 µg",
+          "portion": "500 µg (NRV 250 %)"
+        },
+        {
+          "name": "Vitamin B12 (Cobalamin)",
+          "pro100": "80 µg",
+          "portion": "20 µg (NRV 800 %)"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "1600 mg",
+          "portion": "400 mg (NRV 500 %)"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 25 g. NRV = Nährstoffbezugswert (bezogen auf 25 g).",
+      "quelle": "https://www.big-zone.de/Vitafuse/SW10027",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-arginin-hcl": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "3 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin HCL",
+          "pro100": "100 g",
+          "portion": "3 g"
+        }
+      ],
+      "hinweis": "Hersteller gibt keine Nährwerttabelle (Energie usw.) an, nur den Wirkstoff. Verzehrempfehlung: täglich 3 g Pulver in mindestens 100 ml Flüssigkeit.",
+      "quelle": "https://www.big-zone.de/L-Arginin-HCL-500g/JA-E39K-ATZN",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-citrullin-malat": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "5 g",
+      "zeilen": [
+        {
+          "name": "Citrullin Malat",
+          "pro100": "100 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "davon L-Citrullin",
+          "pro100": "70 g",
+          "portion": "3,5 g",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Hersteller gibt keine Nährwerttabelle (Energie usw.) an, nur den Wirkstoff. Verzehrempfehlung: an Trainingstagen 5 g Pulver (ein gestrichener Teelöffel) in mindestens 200 ml Flüssigkeit.",
+      "quelle": "https://www.big-zone.de/L-Citrullin-Malat-500g/VI-3NXK-6PR0",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-coconut-cooking-spray": {
+    "Kokos": {
+      "bezug": "100 g",
+      "portion": "1 Sprühstoß (0,25 ml)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "3500 kJ / 830 kcal",
+          "portion": "9 kJ / 2 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "99,9 g",
+          "portion": "0,25 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "99,8 g",
+          "portion": "0,25 g",
+          "einzug": true
+        },
+        {
+          "name": "davon ungesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,01 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrfach ungesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt zusätzlich Werte pro 100 ml an: Energie 3290 kJ / 780 kcal, Fett 93,9 g, davon gesättigte Fettsäuren 93,8 g, davon ungesättigte Fettsäuren <0,1 g, sonst 0 g. 1 Sprühstoß entspricht 0,25 ml.",
+      "quelle": "https://www.big-zone.de/Coconut-Cooking-Spray/Cookingspray-K2",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-flohsamenschalenpulver": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "5 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "808 kJ / 193 kcal",
+          "portion": "40 kJ / 10 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,20 g",
+          "portion": "0,01 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,2 g",
+          "portion": "0,11 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "88,3 g",
+          "portion": "4,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,5 g",
+          "portion": "0,08 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,3 g",
+          "portion": "0,02 g"
+        }
+      ],
+      "hinweis": "Verzehrempfehlung laut Hersteller: eine Portion (5 g, 1 Messlöffel) mit reichlich Flüssigkeit, bis zu 3-mal täglich.",
+      "quelle": "https://www.big-zone.de/Flohsamenschalenpulver/SW10074",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-intra": {
+    "Mango-Maracuja": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1463 kJ / 344 kcal",
+          "portion": "951 kJ / 224 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "47 g",
+          "portion": "31 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "32 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,8 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "Kalium",
+          "pro100": "171 mg",
+          "portion": "111 mg (NRV 6 %)"
+        },
+        {
+          "name": "Chlorid",
+          "pro100": "692 mg",
+          "portion": "450 mg (NRV 56 %)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "308 mg",
+          "portion": "200 mg (NRV 53 %)"
+        },
+        {
+          "name": "Natrium",
+          "pro100": "1099,1 mg",
+          "portion": "714,4 mg"
+        },
+        {
+          "name": "PeptoPro® (Caseinhydrolysat)",
+          "pro100": "15,36 g",
+          "portion": "10 g"
+        },
+        {
+          "name": "Cluster Dextrin™ (hochverzweigtes zyklisches Dextrin)",
+          "pro100": "46,2 g",
+          "portion": "30,0 g"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "3100 mg",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Betain",
+          "pro100": "2308 mg",
+          "portion": "1500 mg"
+        },
+        {
+          "name": "PeakATP® (Adenosin 5'-Triphosphat Dinatrium)",
+          "pro100": "615 mg",
+          "portion": "400 mg"
+        },
+        {
+          "name": "davon Adenosin 5'-Triphosphat",
+          "pro100": "591 mg",
+          "portion": "384 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cognizin® (Citicolin)",
+          "pro100": "462 mg",
+          "portion": "300 mg"
+        }
+      ],
+      "hinweis": "Portion laut Hersteller: 65 g. NRV = Nährstoffbezugswert. Die Aminosäurenbilanz des Herstellers (pro 100 g Protein / pro Portion) ist nicht übernommen.",
+      "quelle": "https://www.big-zone.de/Intra-1040g/SW10098.1",
+      "stand": "2026-12-23"
+    }
+  },
+  "big-zone-shelter": {
+    "rote Früchte": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {
+          "name": "L-Citrullin DL-Malat 2:1",
+          "pro100": "42,67 g",
+          "portion": "6400 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "13,33 g",
+          "portion": "2000 mg"
+        },
+        {
+          "name": "Guaranaextrakt",
+          "pro100": "4533,3 mg",
+          "portion": "680 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "997,3 mg",
+          "portion": "149,6 mg",
+          "einzug": true
+        },
+        {
+          "name": "Oxystorm®",
+          "pro100": "3333,3 mg",
+          "portion": "500 mg"
+        },
+        {
+          "name": "L-Theanin (aus Grünteeextrakt)",
+          "pro100": "2000 mg",
+          "portion": "300 mg"
+        },
+        {
+          "name": "Koffein",
+          "pro100": "1666,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "Cognizin®",
+          "pro100": "1666,7 mg",
+          "portion": "250 mg"
+        },
+        {
+          "name": "L-Norvalin",
+          "pro100": "1000 mg",
+          "portion": "150 mg"
+        },
+        {
+          "name": "Pinienrindenextrakt",
+          "pro100": "1000 mg",
+          "portion": "150 mg"
+        },
+        {
+          "name": "KannaEase®",
+          "pro100": "167,7 mg",
+          "portion": "25 mg"
+        },
+        {
+          "name": "Schwarzer Pfefferextrakt",
+          "pro100": "70 mg",
+          "portion": "10,5 mg"
+        },
+        {
+          "name": "davon Piperin",
+          "pro100": "66,7 mg",
+          "portion": "10 mg",
+          "einzug": true
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "66,7 mg",
+          "portion": "10 mg (NRV 714 %)"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerte (Energie, Fett usw.) an, nur die Inhaltsstoffe. Portion: 15 g. ** = keine Nährstoffbezugswerte vorhanden.",
+      "quelle": "https://www.big-zone.de/Shelter-2.0/BZ-PWB-01",
+      "stand": "2026-12-23"
+    }
+  }
+}

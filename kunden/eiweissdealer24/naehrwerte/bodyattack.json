@@ -1,0 +1,2721 @@
+{
+  "body-attack-carb-control": {
+    "Blueberry Yoghurt": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1550 kJ / 370 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "13 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "25 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,8 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "22 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/3f/03/de/1777590232/5953_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Crispy Caramel": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1578 kJ / 377 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "15 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "22 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "21 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/c5/6e/dd/1777590243/5954_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Crunchy Chocolate": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1568 kJ / 375 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "15 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "22 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "21 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/0f/4d/75/1777590253/5955_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Lemon": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1571 kJ / 375 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "14 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "23 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,9 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "21 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/04/ef/db/1777590263/5956_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Peanut Butter": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1611 kJ / 385 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "14 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "26 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "22,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,82 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "19,9 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,1 mg"
+        },
+        {
+          "name": "Thiamin",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Riboflavin",
+          "pro100": "1,5 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16,4 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "236 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,9 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "55,9 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6,1 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/89/92/5e/1777586343/11764_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Stracciatella": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1581 kJ / 377 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "13,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "31,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "26,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,56 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "19,4 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80,1 mg"
+        },
+        {
+          "name": "Thiamin",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Riboflavin",
+          "pro100": "1,5 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16,3 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "236 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,3 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "55,4 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/8d/22/59/1777586353/11765_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "white Cookie": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1657 kJ / 396 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "14,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "10 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "27 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,8 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "19,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "45 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,58 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg"
+        }
+      ],
+      "hinweis": "Herstellername: White Cookie-O",
+      "quelle": "https://www.body-attack.de/media/09/80/48/1777591782/9974_5.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-clear-iso-whey": {
+    "Brombeere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1457 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "82,3 g",
+          "portion": "24,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,07 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "18,6 g",
+          "portion": "5,6 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/21/ee/a2/1777587746/12713_8.pdf",
+      "stand": "2026-12-23"
+    },
+    "Kirsche": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1451 kJ / 342 kcal",
+          "portion": "435 kJ / 102 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "24,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,07 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "38,3 g",
+          "portion": "11,5 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/3f/94/43/1777588096/12892_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Exotic": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1453 kJ / 342 kcal",
+          "portion": "436 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,4 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,8 g",
+          "portion": "24,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,07 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "37,5 g",
+          "portion": "11,2 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/07/fa/fb/1777589373/16075_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Eistee-Zitrone": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1458 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0,9 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83,1 g",
+          "portion": "24,9 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,10 g",
+          "portion": "0,03 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "38,6 g",
+          "portion": "11,6 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/f4/3f/7d/1777588076/12890_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1485 kJ / 349 kcal",
+          "portion": "445 kJ / 104 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,6 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,6 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,4 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80,8 g",
+          "portion": "24,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,02 g",
+          "portion": "<0,01 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "18,4 g",
+          "portion": "5,5 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/18/36/da/1777587812/12750_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Orange": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1458 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,5 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,8 g",
+          "portion": "24,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,07 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "37,8 g",
+          "portion": "11,3 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/86/e2/a6/1777588086/12891_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Pineapple Mango (Ananas Mango)": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1482 kJ / 348 kcal",
+          "portion": "444 kJ / 104 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,5 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,5 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,1 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "81,7 g",
+          "portion": "24,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,07 g",
+          "portion": "0,02 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "18,6 g",
+          "portion": "5,6 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/34/48/04/1777587765/12715_7.pdf",
+      "stand": "2026-12-23"
+    },
+    "Rote Beere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1457 kJ / 343 kcal",
+          "portion": "437 kJ / 103 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,2 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "82,5 g",
+          "portion": "24,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,09 g",
+          "portion": "0,03 g"
+        },
+        {
+          "name": "EAA",
+          "pro100": "37,3 g",
+          "portion": "11,3 g"
+        }
+      ],
+      "hinweis": "Portion: 30 g Pulver in 500 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/80/1d/31/1777588835/13313_5.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-erdnussbutter": {
+    "Crunchy (mit Erdnussstückchen)": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2519 kJ / 608 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "47 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "12 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g"
+        }
+      ],
+      "hinweis": "Herstellername: Protein Peanut Butter Crunchy",
+      "quelle": "https://www.body-attack.de/media/f1/ba/fc/1777586119/11483_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Creamy": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2519 kJ / 608 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "47 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "12 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g"
+        }
+      ],
+      "hinweis": "Herstellername: Protein Peanut Butter Creamy",
+      "quelle": "https://www.body-attack.de/media/4b/ed/5e/1777586105/11482_2.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-iso-whey-drink": {
+    "Wildbeere": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "77 kJ / 18 kcal",
+          "portion": "385 kJ / 90 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "4,0 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "0,03 g"
+        }
+      ],
+      "hinweis": "Herstellername: Clear Iso Whey Drink Wildberry; Portion = 1 Flasche (500 ml)",
+      "quelle": "https://www.body-attack.de/media/1b/2c/04/1777587672/12648_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Tropical": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "77 kJ / 18 kcal",
+          "portion": "385 kJ / 90 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "4,0 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "0,03 g"
+        }
+      ],
+      "hinweis": "Herstellername: Clear Iso Whey Drink Tropical; Portion = 1 Flasche (500 ml)",
+      "quelle": "https://www.body-attack.de/media/5d/03/e9/1777587675/12649_2.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-low-sugar-cookies": {
+    "Erdnuss Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2088 kJ / 501 kcal",
+          "portion": "522 kJ / 125 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "30 g",
+          "portion": "7,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "8,8 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "46,0 g",
+          "portion": "11,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,4 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "18 g",
+          "portion": "4,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "12,1 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,4 g",
+          "portion": "0,1 g"
+        }
+      ],
+      "hinweis": "Herstellername: Peanut Chocolate; Portion = 1 Cookie (25 g)",
+      "quelle": "https://www.body-attack.de/media/87/1d/4a/1777586129/11490_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Haselnuss": {
+      "bezug": "100 g",
+      "portion": "21,7 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2009 kJ / 481 kcal",
+          "portion": "436 kJ / 104 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "23,5 g",
+          "portion": "5,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "8,5 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "62,2 g",
+          "portion": "13,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,7 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "18,7 g",
+          "portion": "4,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "8,2 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,50 g",
+          "portion": "0,10 g"
+        }
+      ],
+      "hinweis": "Herstellername: Hazelnut; Portion = 1 Cookie (21,7 g)",
+      "quelle": "https://www.body-attack.de/media/1f/59/6a/1777586169/11494_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Kokos": {
+      "bezug": "100 g",
+      "portion": "21,7 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2036 kJ / 487 kcal",
+          "portion": "442 kJ / 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "26,0 g",
+          "portion": "5,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "11,0 g",
+          "portion": "2,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,0 g",
+          "portion": "12,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "17 g",
+          "portion": "3,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6,8 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,45 g",
+          "portion": "0,10 g"
+        }
+      ],
+      "hinweis": "Herstellername: Coconut; Portion = 1 Cookie (21,7 g)",
+      "quelle": "https://www.body-attack.de/media/77/3e/64/1777586149/11492_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Chocolate Chip": {
+      "bezug": "100 g",
+      "portion": "21,7 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1898 kJ / 455 kcal",
+          "portion": "412 kJ / 99 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "26,0 g",
+          "portion": "5,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "13,0 g",
+          "portion": "2,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "56,0 g",
+          "portion": "12,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,2 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "31 g",
+          "portion": "6,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        }
+      ],
+      "hinweis": "Portion = 1 Cookie (21,7 g)",
+      "quelle": "https://www.body-attack.de/media/cb/dd/1e/1777586139/11491_5.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-nitro-pump-3-0": {
+    "Cranberry": {
+      "bezug": "Tagesportion (25 g)",
+      "zeilen": [
+        {
+          "name": "L-Citrullin-Malat",
+          "pro100": "4000 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "2000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Arginin-Alpha-Ketoglutarat",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1675 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Glucuronolacton",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "Rhodiola-Rosea-Extrakt",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "55 mg (341 % NRV)"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg (100 % NRV)"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "2,5 µg (100 % NRV)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "60 mg (16 % NRV)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "6,3 µg (16 % NRV)"
+        }
+      ],
+      "hinweis": "Etikett nennt keine Brennwert-/Makrotabelle, nur Wirkstoffe pro Tagesportion (25 g Pulver in 200 ml Wasser). Die Werte stehen deshalb in „pro100“, gelten aber pro Tagesportion.",
+      "quelle": "https://www.body-attack.de/media/b4/92/63/1777588192/12958_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Pfirsich Passionsfrucht": {
+      "bezug": "Tagesportion (25 g)",
+      "zeilen": [
+        {
+          "name": "L-Citrullin-Malat",
+          "pro100": "4000 mg"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "2000 mg"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Arginin-Alpha-Ketoglutarat",
+          "pro100": "2500 mg"
+        },
+        {
+          "name": "Kreatin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "3000 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "1675 mg"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1500 mg"
+        },
+        {
+          "name": "Glucuronolacton",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "Rhodiola-Rosea-Extrakt",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "55 mg (341 % NRV)"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg (100 % NRV)"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "5 µg (100 % NRV)"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "60 mg (16 % NRV)"
+        },
+        {
+          "name": "Chrom",
+          "pro100": "6,3 µg (16 % NRV)"
+        }
+      ],
+      "hinweis": "Etikett nennt keine Brennwert-/Makrotabelle, nur Wirkstoffe pro Tagesportion (25 g Pulver in 200 ml Wasser). Die Werte stehen deshalb in „pro100“, gelten aber pro Tagesportion. Herstellername: Peach Passionfruit. Achtung: Vitamin B12 steht hier mit 5 µg, aber ebenfalls „100 % NRV“ (bei Cranberry 2,5 µg) – Widerspruch auf dem Etikett.",
+      "quelle": "https://www.body-attack.de/media/b4/49/0f/1777588203/12959_2.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-power-weight-gainer": {
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1601 kJ / 377 kcal",
+          "portion": "1788 kJ / 423 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,4 g",
+          "portion": "5,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "73,4 g",
+          "portion": "60,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "9 g",
+          "portion": "28,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "18,8 g",
+          "portion": "26,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,64 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,2 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,7 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "8,5 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,9 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "209,6 µg",
+          "portion": "129,8 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4 µg",
+          "portion": "4 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "45 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "4,8 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "468 mg",
+          "portion": "842 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "284 mg",
+          "portion": "597 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "177 mg",
+          "portion": "149 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Werte vom Etikett der 1500-g-Dose; die 4750-g-Dose hat leicht abweichende Werte. Herstellername: Banana.",
+      "quelle": "https://www.body-attack.de/media/10/b0/0a/1777591440/9373_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1601 kJ / 377 kcal",
+          "portion": "1788 kJ / 423 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,4 g",
+          "portion": "5,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "73,4 g",
+          "portion": "60,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "9 g",
+          "portion": "28,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "18,8 g",
+          "portion": "26,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,64 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,2 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "0,6 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "0,8 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "17,6 mg",
+          "portion": "9,3 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "210 µg",
+          "portion": "104,8 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4 µg",
+          "portion": "4 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "25 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6,2 mg",
+          "portion": "3,1 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "514 mg",
+          "portion": "847,2 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "386,5 mg",
+          "portion": "648,2 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "207 mg",
+          "portion": "163,7 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Werte vom Etikett der 1500-g-Dose; die 4750-g-Dose hat leicht abweichende Werte. Herstellername: Chocolate.",
+      "quelle": "https://www.body-attack.de/media/5f/79/3c/1777591451/9374_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1601 kJ / 377 kcal",
+          "portion": "1788 kJ / 423 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,4 g",
+          "portion": "5,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "73,4 g",
+          "portion": "60,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "9 g",
+          "portion": "28,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "18,8 g",
+          "portion": "26,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,64 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,2 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,7 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "8,5 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,9 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "209,6 µg",
+          "portion": "129,8 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4 µg",
+          "portion": "4 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "45 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "4,8 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "504,8 mg",
+          "portion": "842,4 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "341,5 mg",
+          "portion": "625,7 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "173,2 mg",
+          "portion": "146,6 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Werte vom Etikett der 1500-g-Dose; die 4750-g-Dose hat leicht abweichende Werte. Herstellername: Vanilla.",
+      "quelle": "https://www.body-attack.de/media/0f/d3/0c/1777591482/9377_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Milchschokolade": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1601 kJ / 377 kcal",
+          "portion": "1788 kJ / 423 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "7,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,4 g",
+          "portion": "5,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "73,4 g",
+          "portion": "60,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "9 g",
+          "portion": "28,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "18,8 g",
+          "portion": "26,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,64 g"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,2 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,4 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,5 mg",
+          "portion": "1,7 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "8,6 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,9 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "212 µg",
+          "portion": "131 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4,1 µg",
+          "portion": "4 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "45 µg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "4,8 mg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "513 mg",
+          "portion": "846,6 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "381,5 mg",
+          "portion": "645,7 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "203 mg",
+          "portion": "161,5 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Werte vom Etikett der 1500-g-Dose; die 4750-g-Dose hat leicht abweichende Werte. Herstellername: Milk Chocolate.",
+      "quelle": "https://www.body-attack.de/media/7f/20/94/1777586619/12201_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1585 kJ / 373 kcal",
+          "portion": "1781 kJ / 421 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,6 g",
+          "portion": "8,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "4,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "71,1 g",
+          "portion": "59,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,2 g",
+          "portion": "27,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "21 g",
+          "portion": "27 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,2 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,4 g",
+          "portion": "24,2 g"
+        },
+        {
+          "name": "BCAA",
+          "pro100": "4,3 g",
+          "portion": "5,8 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,5 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "8,4 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,9 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,6 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "123 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "42,5 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4,5 µg",
+          "portion": "4,3 µg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "468 mg",
+          "portion": "824 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "284 mg",
+          "portion": "597 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "177 mg",
+          "portion": "149 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Achtung: Das Etikett dieser Sorte ist eine ältere Fassung (andere Makrowerte als Banane/Schoko/Vanille, zusätzlich Laktose und BCAA). Herstellername: Cookies n Cream.",
+      "quelle": "https://www.body-attack.de/media/93/a8/23/1777591462/9375_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "50 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1588 kJ / 373 kcal",
+          "portion": "1782 kJ / 421 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,6 g",
+          "portion": "8,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "4,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "70,5 g",
+          "portion": "59,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "4,9 g",
+          "portion": "26,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "21 g",
+          "portion": "27 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,2 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,4 g",
+          "portion": "24,2 g"
+        },
+        {
+          "name": "BCAA",
+          "pro100": "4,3 g",
+          "portion": "5,8 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "80 mg",
+          "portion": "48,5 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "16 mg",
+          "portion": "8,4 mg"
+        },
+        {
+          "name": "Vitamin E",
+          "pro100": "12 mg",
+          "portion": "6,2 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6 mg",
+          "portion": "4,7 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "1,4 mg",
+          "portion": "0,9 mg"
+        },
+        {
+          "name": "Vitamin B2",
+          "pro100": "1,4 mg",
+          "portion": "1,6 mg"
+        },
+        {
+          "name": "Vitamin B1",
+          "pro100": "1,1 mg",
+          "portion": "0,7 mg"
+        },
+        {
+          "name": "Folsäure",
+          "pro100": "200 µg",
+          "portion": "123 µg"
+        },
+        {
+          "name": "Biotin",
+          "pro100": "50 µg",
+          "portion": "42,5 µg"
+        },
+        {
+          "name": "Vitamin B12",
+          "pro100": "4,5 µg",
+          "portion": "4,3 µg"
+        },
+        {
+          "name": "Calcium",
+          "pro100": "468 mg",
+          "portion": "824 mg"
+        },
+        {
+          "name": "Phosphor",
+          "pro100": "284 mg",
+          "portion": "597 mg"
+        },
+        {
+          "name": "Magnesium",
+          "pro100": "177 mg",
+          "portion": "149 mg"
+        }
+      ],
+      "hinweis": "Portion: 50 g Pulver in 500 ml fettarmer Milch (1,5 % Fett) – Portionswerte inkl. Milch. Achtung: Das Etikett dieser Sorte ist eine ältere Fassung (andere Makrowerte als Banane/Schoko/Vanille, zusätzlich Laktose und BCAA). Herstellername: Strawberry.",
+      "quelle": "https://www.body-attack.de/media/b3/35/02/1777591472/9376_5.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-sossen-versch": {
+    "Dessertsoße Schokolade": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "38 kJ / 9 kcal",
+          "portion": "4 kJ / 1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "10,6 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,60 g",
+          "portion": "0,06 g"
+        }
+      ],
+      "hinweis": "Herstellername: Dessert Sauce Chocolate",
+      "quelle": "https://www.body-attack.de/media/3a/fb/ec/1777591155/8379_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Dessertsoße Erdbeere": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "38 kJ / 9 kcal",
+          "portion": "4 kJ / 1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,40 g",
+          "portion": "0,04 g"
+        }
+      ],
+      "hinweis": "Herstellername: Dessert Sauce Strawberry",
+      "quelle": "https://www.body-attack.de/media/61/60/93/1777591158/8380_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Balsamico": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "35 kJ / 8 kcal",
+          "portion": "4 kJ / 1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,5 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,6 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "<0,5 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,50 g",
+          "portion": "0,05 g"
+        }
+      ],
+      "hinweis": "Herstellername: Balsamico Dressing",
+      "quelle": "https://www.body-attack.de/media/37/7c/b9/1777585875/11147_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "American BBQ": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "32 kJ / 8 kcal",
+          "portion": "3 kJ / 1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,3 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,00 g",
+          "portion": "0,20 g"
+        }
+      ],
+      "quelle": "https://www.body-attack.de/media/a1/22/a2/1777591169/8384_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Hot BBQ": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "32 kJ / 8 kcal",
+          "portion": "3 kJ / 1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,3 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2 g",
+          "portion": "0,20 g"
+        }
+      ],
+      "hinweis": "Etikett ist mit „Barbecue“ beschriftet, die EAN 4250350528457 gehört aber zur Seite „Hot BBQ Sauce“.",
+      "quelle": "https://www.body-attack.de/media/3d/74/3c/1777591689/9788_2.pdf",
+      "stand": "2026-12-23"
+    },
+    "Spicy Chili": {
+      "bezug": "100 ml",
+      "portion": "10 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "13 kJ / 3 kcal",
+          "portion": "1 kJ / <1 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,5 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "<0,5 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "<0,5 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2 g",
+          "portion": "0,2 g"
+        }
+      ],
+      "hinweis": "Herstellername: Spicy Chili Sauce",
+      "quelle": "https://www.body-attack.de/media/8c/65/64/1777585877/11148_2.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "yambam-crunch": {
+    "Schokolade Brownie": {
+      "bezug": "100 g",
+      "portion": "55 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1556 kJ / 373 kcal",
+          "portion": "856 kJ / 205 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "17 g",
+          "portion": "9,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "11 g",
+          "portion": "6,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "28 g",
+          "portion": "15 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,2 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "22 g",
+          "portion": "12 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "7,8 g",
+          "portion": "4,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "32 g",
+          "portion": "17 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,67 g",
+          "portion": "0,37 g"
+        }
+      ],
+      "hinweis": "Herstellername: Chocolate Brownie Crunch; Portion = 1 Riegel (55 g)",
+      "quelle": "https://www.body-attack.de/media/52/f2/1d/1777586889/12276_5.pdf",
+      "stand": "2026-12-23"
+    },
+    "weiße Schokolade-Himbeere-Vanille": {
+      "bezug": "100 g",
+      "portion": "55 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1554 kJ / 372 kcal",
+          "portion": "855 kJ / 205 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "16 g",
+          "portion": "9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "11 g",
+          "portion": "5,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "31 g",
+          "portion": "17 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,7 g",
+          "portion": "2 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "23 g",
+          "portion": "13 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,7 g",
+          "portion": "3,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "31 g",
+          "portion": "17 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,59 g",
+          "portion": "0,33 g"
+        }
+      ],
+      "hinweis": "Herstellername: White Chocolate Raspberry Vanilla Crunch; Portion = 1 Riegel (55 g)",
+      "quelle": "https://www.body-attack.de/media/09/c6/19/1777586896/12277_5.pdf",
+      "stand": "2026-12-23"
+    }
+  },
+  "yambam-nuts": {
+    "Brownie white Chocolate": {
+      "bezug": "100 g",
+      "portion": "55 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1647 kJ / 395 kcal",
+          "portion": "906 kJ / 217 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "18 g",
+          "portion": "9,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "8,4 g",
+          "portion": "4,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "33 g",
+          "portion": "18,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "4 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "27 g",
+          "portion": "14,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "32 g",
+          "portion": "17,6 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,47 g",
+          "portion": "0,26 g"
+        }
+      ],
+      "hinweis": "Herstellername: Brownie White Chocolate Nuts; Portion = 1 Riegel (55 g)",
+      "quelle": "https://www.body-attack.de/media/33/d3/f3/1783582790/yambamnutsbrownie.pdf",
+      "stand": "2026-12-23"
+    },
+    "Erdnussbutter Karamell": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1690 kJ / 405 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "19 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "30 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "34 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,62 g"
+        }
+      ],
+      "hinweis": "Herstellername: Peanut Butter Caramel Nuts. Kein Etikett-PDF vorhanden – Werte aus der Nährwerttabelle der Produktseite (ohne gesättigte Fettsäuren, ohne Portionswerte). Diese Webtabellen enthalten bei Body Attack nachweislich Fehler – bitte mit der Packung abgleichen.",
+      "quelle": "https://www.body-attack.de/body-attack-yambam-nuts-peanut-butter-caramel-nuts-55-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "body-attack-cyclic-dextrin": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1649 kJ / 388 kcal",
+          "portion": "412 kJ / 97 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "97 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "hinweis": "Herstellername: Cyclic Dextrin Cluster; Portion: 25 g Pulver in 300 ml Wasser",
+      "quelle": "https://www.body-attack.de/media/6c/00/85/1777587641/12633_2.pdf",
+      "stand": "2026-12-23"
+    }
+  }
+}

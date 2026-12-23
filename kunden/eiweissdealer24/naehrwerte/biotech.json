@@ -1,0 +1,2643 @@
+{
+  "biotech-hyper-mass": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1656 kJ/ 391 kcal",
+          "portion": "1076 kJ/ 254 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,2 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "0,78 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,5 g",
+          "portion": "38 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,6 g",
+          "portion": "4,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,3 g",
+          "portion": "5,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1 g",
+          "portion": "0,65 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/hyper-mass-2270-g-renewed",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1656 kJ/ 391 kcal",
+          "portion": "1076 kJ/ 254 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,2 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "0,78 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,5 g",
+          "portion": "38 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,6 g",
+          "portion": "4,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,3 g",
+          "portion": "5,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1 g",
+          "portion": "0,65 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/hyper-mass-2270-g-renewed",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1656 kJ/ 391 kcal",
+          "portion": "1076 kJ/ 254 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,2 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "0,78 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,5 g",
+          "portion": "38 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,6 g",
+          "portion": "4,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,3 g",
+          "portion": "5,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1 g",
+          "portion": "0,65 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/hyper-mass-2270-g-renewed",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "65 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1656 kJ/ 391 kcal",
+          "portion": "1076 kJ/ 254 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,2 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "0,78 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,5 g",
+          "portion": "38 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,6 g",
+          "portion": "4,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "8,3 g",
+          "portion": "5,4 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "30 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1 g",
+          "portion": "0,65 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/hyper-mass-2270-g-renewed",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-iso-whey-clear": {
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1507 kJ/ 355 kcal",
+          "portion": "377 kJ/ 89 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,1 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,8 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,01 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    },
+    "Mango": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1485 kJ/ 350 kcal",
+          "portion": "371 kJ/ 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,6 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    },
+    "Tropische Früchte": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1503 kJ/ 354 kcal",
+          "portion": "375 kJ/ 88 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,1 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "82 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,02 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    },
+    "Kaktus-Feige": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1492 kJ/ 351 kcal",
+          "portion": "373 kJ/ 88 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    },
+    "Cherry Candy": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1479 kJ/ 348 kcal",
+          "portion": "370 kJ/ 87 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "<0,01 g",
+          "portion": "<0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    },
+    "Himbeer-Brombeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1436 kJ/ 344 kcal",
+          "portion": "366 kJ/ 86 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,7 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,3 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-clear-400-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-l-carnitine-100-000-liquid": {
+    "Kirsche": {
+      "bezug": "10 ml",
+      "zeilen": [
+        {
+          "name": "L-Carnitin",
+          "pro100": "2000 mg"
+        },
+        {
+          "name": "Grüner Tee ( Camellia sinensis ) Blattextrakt",
+          "pro100": "5 mg"
+        },
+        {
+          "name": "davon EGCG",
+          "pro100": "1,5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Inulin",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Thiamin",
+          "pro100": "1,4 mg"
+        },
+        {
+          "name": "Niacin",
+          "pro100": "18 mg"
+        },
+        {
+          "name": "Pantothensäure",
+          "pro100": "6,5 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "4 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (10 ml).",
+      "quelle": "https://shop.biotechusa.de/products/l-carnitine-100-000-500-ml",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-100-pure-whey-protein": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1639 kJ/ 388 kcal",
+          "portion": "459 kJ/ 109 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,8 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,4 g",
+          "portion": "0,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,6 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,83 g",
+          "portion": "0,23 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1622 kJ/ 384 kcal",
+          "portion": "454 kJ/ 107 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,2 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,0 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,6 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,91 g",
+          "portion": "0,26 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1606 kJ/ 380 kcal",
+          "portion": "450 kJ/ 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,5 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,1 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,5 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "73 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,30 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1625 kJ/ 384 kcal",
+          "portion": "455 kJ/ 108 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,4 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,1 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,2 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,90 g",
+          "portion": "0,25 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "Bourbon Vanille": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1625 kJ/ 384 kcal",
+          "portion": "455 kJ/ 108 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,4 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,1 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,9 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "76 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,83 g",
+          "portion": "0,23 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "Rich Chocolate": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1537 kJ/ 364 kcal",
+          "portion": "430 kJ/ 102 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,8 g",
+          "portion": "1,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "4,0 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,1 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "6,6 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "67 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,37 g",
+          "portion": "0,38 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-900-g",
+      "stand": "2026-12-23"
+    },
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "28 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1718 kJ/384 kcal",
+          "portion": "481 kJ/108 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "6,0 g",
+          "portion": "1,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,8 g",
+          "portion": "1,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "8 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80 g",
+          "portion": "22 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,45 g",
+          "portion": "0,13 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/100-pure-whey-natural-molkenprotein-konzentrat-getrankepulver-900-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-arthro-forte": {
+    "schwarze Johannisbeere": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "880 kJ/ 207 kcal",
+          "portion": "150 kJ/ 35 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "35 g",
+          "portion": "6,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,5 g",
+          "portion": "0,43 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "471 mg",
+          "portion": "80 mg"
+        },
+        {
+          "name": "Kalcium",
+          "pro100": "2847 mg",
+          "portion": "484 mg"
+        },
+        {
+          "name": "Vitamin K2",
+          "pro100": "220,6 ug",
+          "portion": "37,5 ug"
+        },
+        {
+          "name": "Vitamin D3",
+          "pro100": "14,7 ug",
+          "portion": "2,5 ug"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/arthro-forte-getrankepulver-340-g-pulver",
+      "stand": "2026-12-23"
+    },
+    "Tropische Früchte": {
+      "bezug": "100 g",
+      "portion": "17 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "880 kJ/ 207 kcal",
+          "portion": "150 kJ/ 35 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "1,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "35 g",
+          "portion": "6,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,5 g",
+          "portion": "0,43 g"
+        },
+        {
+          "name": "Vitamin C",
+          "pro100": "471 mg",
+          "portion": "80 mg"
+        },
+        {
+          "name": "Kalcium",
+          "pro100": "2847 mg",
+          "portion": "484 mg"
+        },
+        {
+          "name": "Vitamin K2",
+          "pro100": "220,6 ug",
+          "portion": "37,5 ug"
+        },
+        {
+          "name": "Vitamin D3",
+          "pro100": "14,7 ug",
+          "portion": "2,5 ug"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/arthro-forte-getrankepulver-340-g-pulver",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-bcaa-glutamine-zero": {
+    "Orange": {
+      "bezug": "100 g",
+      "portion": "12 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1556 kJ/366 kcal",
+          "portion": "187 kJ/44 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,8 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "9,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,97 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/bcaa-glutamine-zero-480-g",
+      "stand": "2026-12-23"
+    },
+    "Pfirsich-Eistee": {
+      "bezug": "100 g",
+      "portion": "12 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1556 kJ/366 kcal",
+          "portion": "187 kJ/44 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "<0,1 g",
+          "portion": "<0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,8 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "9,4 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,97 g",
+          "portion": "<0,01 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/bcaa-glutamine-zero-480-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-bcaa-zero": {
+    "Orange": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    },
+    "Pfirsich-Eistee": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    },
+    "Apfel": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    },
+    "Blaue Weinbeere": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    },
+    "Ananas-Mango": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    },
+    "Zitrone-Eistee": {
+      "bezug": "9 g",
+      "zeilen": [
+        {
+          "name": "BCAAs",
+          "pro100": "6 g"
+        },
+        {
+          "name": "davon L-Leucin",
+          "pro100": "3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Isoleucin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "davon L-Valin",
+          "pro100": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "0,7 g"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "2 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (9 g).",
+      "quelle": "https://shop.biotechusa.de/products/bcaa-zero-360-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-beef-protein": {
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1682 kJ/ 396 kcal",
+          "portion": "505 kJ/ 119 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,9 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,7 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "87 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/beef-protein-500-g",
+      "stand": "2026-12-23"
+    },
+    "Schokolade-Kokos": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1682 kJ/ 396 kcal",
+          "portion": "505 kJ/ 119 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,9 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,7 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "87 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/beef-protein-500-g",
+      "stand": "2026-12-23"
+    },
+    "Vanille-Zimt": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1682 kJ/ 396 kcal",
+          "portion": "505 kJ/ 119 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,0 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,9 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,7 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "87 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/beef-protein-500-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-iso-whey-zero": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1565 kJ/ 369 kcal",
+          "portion": "391 kJ/ 92 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,4 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,1 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,89 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,83 g",
+          "portion": "0,21 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1582 kJ/ 373 kcal",
+          "portion": "396 kJ/ 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,9 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,6 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,9 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "86 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,93 g",
+          "portion": "0,23 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,96 g",
+          "portion": "0,24 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1572 kJ/370 kcal",
+          "portion": "393 kJ/93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,4 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,1 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,3 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,3 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,77 g",
+          "portion": "0,19 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,86 g",
+          "portion": "0,22 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1548 kJ/ 365 kcal",
+          "portion": "387 kJ/ 91 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,6 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,2 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,2 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,0 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,28 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,80 g",
+          "portion": "0,20 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Zitrone Käsekuchen": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1568 kJ/ 369 kcal",
+          "portion": "392 kJ/ 92 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,9 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,3 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,2 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,88 g",
+          "portion": "0,22 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,83 g",
+          "portion": "0,21 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1561 kJ/ 368 kcal",
+          "portion": "390 kJ/ 92 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,8 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,5 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,9 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,4 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,91 g",
+          "portion": "0,23 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,96 g",
+          "portion": "0,24 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Haselnuss": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1574 kJ/ 371 kcal",
+          "portion": "393 kJ/ 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,7 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,1 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,7 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,84 g",
+          "portion": "0,21 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,99 g",
+          "portion": "0,25 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Pistazie": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1604 kJ/ 378 kcal",
+          "portion": "401 kJ/ 95 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "3,0 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,6 g",
+          "portion": "0,7 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,9 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,8 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,99 g",
+          "portion": "0,25 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "1,1 g",
+          "portion": "0,28 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "dunkle Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1556 kJ/ 368 kcal",
+          "portion": "389 kJ/ 92 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,2 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "3,1 g",
+          "portion": "0,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,7 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,3 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,4 g",
+          "portion": "0,35 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,70 g",
+          "portion": "0,18 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Black Biscuit": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1585 kJ/ 374 kcal",
+          "portion": "396 kJ/ 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,0 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,6 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,4 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,0 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,94 g",
+          "portion": "0,24 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "0,87 g",
+          "portion": "0,22 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g",
+      "stand": "2026-12-23"
+    },
+    "Caffé Latte (mit echtem Kaffee)": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1592 kJ/ 375 kcal",
+          "portion": "398 kJ/ 94 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,4 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,9 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,6 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "83 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,79 g",
+          "portion": "0,20 g"
+        },
+        {
+          "name": "Laktose",
+          "pro100": "1 g",
+          "portion": "0,25 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/iso-whey-zero-908-g-caffe-latte",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-supernova": {
+    "Pfirsich": {
+      "bezug": "3,1 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-hydrochlorid",
+          "pro100": "750 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "620 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "467 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "442 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "393 mg"
+        },
+        {
+          "name": "Malat (Apfelsäure)",
+          "pro100": "341 mg"
+        },
+        {
+          "name": "Mikronisiertes Kreatin-Monohydrat",
+          "pro100": "338 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "297 mg",
+          "einzug": true
+        },
+        {
+          "name": "Wasserfreies Koffein",
+          "pro100": "67 mg"
+        },
+        {
+          "name": "Niacin (Nicotinsäure)",
+          "pro100": "3,3 mg"
+        },
+        {
+          "name": "Zinc",
+          "pro100": "2,0 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,27 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (3,1 g).",
+      "quelle": "https://shop.biotechusa.de/products/supernova-282-g",
+      "stand": "2026-12-23"
+    },
+    "Orange-Mango": {
+      "bezug": "3,1 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-hydrochlorid",
+          "pro100": "750 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "620 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "467 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "442 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "393 mg"
+        },
+        {
+          "name": "Malat (Apfelsäure)",
+          "pro100": "341 mg"
+        },
+        {
+          "name": "Mikronisiertes Kreatin-Monohydrat",
+          "pro100": "338 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "297 mg",
+          "einzug": true
+        },
+        {
+          "name": "Wasserfreies Koffein",
+          "pro100": "67 mg"
+        },
+        {
+          "name": "Niacin (Nicotinsäure)",
+          "pro100": "3,3 mg"
+        },
+        {
+          "name": "Zinc",
+          "pro100": "2,0 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,27 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (3,1 g).",
+      "quelle": "https://shop.biotechusa.de/products/supernova-282-g",
+      "stand": "2026-12-23"
+    },
+    "Apfel-Birne": {
+      "bezug": "3,1 g",
+      "zeilen": [
+        {
+          "name": "L-Arginin-hydrochlorid",
+          "pro100": "750 mg"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "620 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta-Alanin",
+          "pro100": "467 mg"
+        },
+        {
+          "name": "L-Citrullin",
+          "pro100": "442 mg"
+        },
+        {
+          "name": "Taurin",
+          "pro100": "393 mg"
+        },
+        {
+          "name": "Malat (Apfelsäure)",
+          "pro100": "341 mg"
+        },
+        {
+          "name": "Mikronisiertes Kreatin-Monohydrat",
+          "pro100": "338 mg"
+        },
+        {
+          "name": "davon Kreatin",
+          "pro100": "297 mg",
+          "einzug": true
+        },
+        {
+          "name": "Wasserfreies Koffein",
+          "pro100": "67 mg"
+        },
+        {
+          "name": "Niacin (Nicotinsäure)",
+          "pro100": "3,3 mg"
+        },
+        {
+          "name": "Zinc",
+          "pro100": "2,0 mg"
+        },
+        {
+          "name": "Vitamin B6",
+          "pro100": "0,27 mg"
+        }
+      ],
+      "hinweis": "Der Hersteller gibt keine Nährwerttabelle an, nur die Wirkstoffe je Tagesdosis (3,1 g).",
+      "quelle": "https://shop.biotechusa.de/products/supernova-282-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-vegan-protein": {
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1797 kJ/ 425 kcal",
+          "portion": "449 kJ/ 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,8 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,0 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,2 g",
+          "portion": "0,55 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/vegan-protein",
+      "stand": "2026-12-23"
+    },
+    "Waldfrucht": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1797 kJ/ 425 kcal",
+          "portion": "449 kJ/ 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,8 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,0 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,2 g",
+          "portion": "0,55 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/vegan-protein",
+      "stand": "2026-12-23"
+    },
+    "Vanille Keks": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1797 kJ/ 425 kcal",
+          "portion": "449 kJ/ 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,8 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,0 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,2 g",
+          "portion": "0,55 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/vegan-protein",
+      "stand": "2026-12-23"
+    },
+    "Schokolade-Zimt": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1797 kJ/ 425 kcal",
+          "portion": "449 kJ/ 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,8 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,0 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "13 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "19 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,2 g",
+          "portion": "0,55 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/vegan-protein",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-whey-shake": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1552 kJ/ 368 kcal",
+          "portion": "388 kJ/ 92 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,9 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,7 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,4 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,9 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "15 g",
+          "portion": "3,7 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/whey-shake-1000-g",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1568 kJ/ 371 kcal",
+          "portion": "392 kJ/ 93 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,9 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,7 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,5 g",
+          "portion": "2,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,7 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "13 g",
+          "portion": "3,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,39 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/whey-shake-1000-g",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1525 kJ/ 361 kcal",
+          "portion": "381 kJ/ 90 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "3,6 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,3 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "7,0 g",
+          "portion": "1,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,6 g",
+          "portion": "1,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "10 g",
+          "portion": "2,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "70 g",
+          "portion": "18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,6 g",
+          "portion": "0,41 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/whey-shake-1000-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-hot-chocolate": {
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1556 kJ / 370 kcal",
+          "portion": "467 kJ / 111 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "10 g",
+          "portion": "3,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,3 g",
+          "portion": "1,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "14 g",
+          "portion": "4,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "7,2 g",
+          "portion": "2,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "54 g",
+          "portion": "16 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,31 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/hot-chocolate-450-g",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-citrulline-malate": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "3 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1493 kJ/ 348 kcal",
+          "portion": "45 kJ/ 10 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrat",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "50 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/citrulline-malate-300-g-unaromatisiert",
+      "stand": "2026-12-23"
+    }
+  },
+  "biotech-usa-l-arginine": {
+    "neutral": {
+      "bezug": "100 g",
+      "portion": "4 g",
+      "zeilen": [
+        {
+          "name": "Brennwert",
+          "pro100": "1359 kJ/ 321 kcal",
+          "portion": "54 kJ/ 12 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "1,5 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<0,5 g",
+          "portion": "<0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "3,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "L-Arginin-Hydrochlorid",
+          "pro100": "91 g",
+          "portion": "3,6 g"
+        },
+        {
+          "name": "davon L-Arginin",
+          "pro100": "75 g",
+          "portion": "3 g",
+          "einzug": true
+        }
+      ],
+      "quelle": "https://shop.biotechusa.de/products/l-arginine-300-g",
+      "stand": "2026-12-23"
+    }
+  }
+}

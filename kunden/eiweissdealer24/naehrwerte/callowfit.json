@@ -1,0 +1,411 @@
+{
+  "callowfit-0-sossen-und-dressing": {
+    "Smoky BBQ Sauce": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "218 kJ / 52 kcal",
+          "portion": "33 kJ / 8 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,3 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,7 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,5 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,94 g",
+          "portion": "0,14 g"
+        }
+      ],
+      "hinweis": "Herstellername: Smoky BBQ. Portion: 15 ml. Werte von der englischen Herstellerseite.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/smoky-bbq",
+      "stand": "2026-12-23"
+    },
+    "Honey Mustard Sauce (Honig Senf)": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "130 kJ / 31 kcal",
+          "portion": "19 kJ / 5 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,4 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,1 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,0 g",
+          "portion": "0,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,7 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,4 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0,5 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,14 g"
+        }
+      ],
+      "hinweis": "Herstellername: Honey Mustard Style. Portion: 15 ml. Werte von der englischen Herstellerseite.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/honey-mustard-style",
+      "stand": "2026-12-23"
+    },
+    "Sweet Chili Sauce": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "208 kJ / 50 kcal",
+          "portion": "31 kJ / 8 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,1 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,6 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,7 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,4 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "0,4 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,15 g"
+        }
+      ],
+      "hinweis": "Herstellername: Sweety Chili. Portion: 15 ml. Werte von der englischen Herstellerseite. Der Hersteller schreibt in dieser Zeile „Where of unsaturated acids“ (ungesättigte); an dieser Stelle der Pflichttabelle steht sonst die Angabe der gesättigten Fettsäuren – Wert 0 g, hier als „davon gesättigte Fettsäuren“ übernommen.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/sweety-chili",
+      "stand": "2026-12-23"
+    },
+    "Curry Mango": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "242 kJ / 58 kcal",
+          "portion": "36 kJ / 9 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,4 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,2 g",
+          "portion": "1,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,6 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,9 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,0 g",
+          "portion": "0,15 g"
+        }
+      ],
+      "hinweis": "Herstellername: Curry Mango Style. Portion: 15 ml. Werte von der englischen Herstellerseite.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/curry-mango-style",
+      "stand": "2026-12-23"
+    },
+    "Tomatenketchup": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "257 kJ / 61 kcal",
+          "portion": "39 kJ / 9 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,1 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "10,7 g",
+          "portion": "1,6 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,9 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,4 g",
+          "portion": "1,0 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,2 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,88 g",
+          "portion": "0,13 g"
+        }
+      ],
+      "hinweis": "Herstellername: Tomato Ketchup. Portion: 15 ml. Werte von der englischen Herstellerseite.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/tomato-ketchup",
+      "stand": "2026-12-23"
+    },
+    "Schoko Soße": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "134 kJ / 33 kcal",
+          "portion": "20 kJ / 5 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "< 0,3 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "< 0,2 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "4,5 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,1 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "4,2 g",
+          "portion": "0,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,1 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,70 g",
+          "portion": "0,11 g"
+        }
+      ],
+      "hinweis": "Herstellername: Chocolate. Portion: 15 ml. Werte von der englischen Herstellerseite.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/chocolate",
+      "stand": "2026-12-23"
+    },
+    "Spicy Mayo": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "238 kJ / 57 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,1 g",
+          "portion": "0,01 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,8 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,8 g",
+          "portion": "0,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,4 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,9 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,4 g",
+          "portion": "0,2 g"
+        }
+      ],
+      "hinweis": "Herstellername: Spicy Mayo. Portion: 15 ml. Werte von der englischen Herstellerseite. Der Hersteller schreibt in dieser Zeile „Where of unsaturated acids“ (ungesättigte); an dieser Stelle der Pflichttabelle steht sonst die Angabe der gesättigten Fettsäuren – Wert 0 g, hier als „davon gesättigte Fettsäuren“ übernommen. Die Portionsangabe zur Energie ist auf der Herstellerseite offensichtlich falsch (357 kJ / 8,6 kcal pro 15 ml) und wurde weggelassen.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/spicy-mayo",
+      "stand": "2026-12-23"
+    },
+    "Teryaki": {
+      "bezug": "100 ml",
+      "portion": "15 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "218 kJ / 52 kcal",
+          "portion": "32,7 kJ / 7,8 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,1 g",
+          "portion": "0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0 g",
+          "portion": "0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,3 g",
+          "portion": "1,25 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,2 g",
+          "portion": "0,18 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,4 g",
+          "portion": "0,96 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "1,2 g",
+          "portion": "0,18 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,4 g",
+          "portion": "0,21 g"
+        }
+      ],
+      "hinweis": "Herstellername: Teriyaki. Portion: 15 ml. Werte von der englischen Herstellerseite. Der Hersteller schreibt in dieser Zeile „Where of unsaturated acids“ (ungesättigte); an dieser Stelle der Pflichttabelle steht sonst die Angabe der gesättigten Fettsäuren – Wert 0 g, hier als „davon gesättigte Fettsäuren“ übernommen.",
+      "quelle": "https://www.callowfit.com/en/our-flavors/teriyaki",
+      "stand": "2026-12-23"
+    }
+  }
+}

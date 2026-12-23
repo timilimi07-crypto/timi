@@ -1,0 +1,157 @@
+{
+  "barebells-protein-bar": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "55 g (1 Riegel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1475 kJ / 353 kcal",
+          "portion": "811 kJ / 194 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "12 g",
+          "portion": "6,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,1 g",
+          "portion": "3,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "31 g",
+          "portion": "17 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,4 g",
+          "portion": "1,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,0 g",
+          "portion": "2,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "37 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,32 g",
+          "portion": "0,18 g"
+        }
+      ],
+      "hinweis": "Länderauswahl „International“ auf barebells.com (EU-Format). Für „Germany“ verweist Barebells auf barebells.de (nicht freigegeben).",
+      "quelle": "https://barebells.com/product/cookies-cream/",
+      "stand": "2026-12-23"
+    },
+    "Salty Peanut white": {
+      "bezug": "100 g",
+      "portion": "55 g (1 Riegel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1612 kJ / 386 kcal",
+          "portion": "887 kJ / 212 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "17 g",
+          "portion": "9,6 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7,1 g",
+          "portion": "3,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "29 g",
+          "portion": "16 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,7 g",
+          "portion": "1,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,2 g",
+          "portion": "2,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "36 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,57 g",
+          "portion": "0,31 g"
+        }
+      ],
+      "hinweis": "Länderauswahl „International“ auf barebells.com (EU-Format). Für „Germany“ verweist Barebells auf barebells.de (nicht freigegeben).",
+      "quelle": "https://barebells.com/product/white-salty-peanut/",
+      "stand": "2026-12-23"
+    },
+    "Almond White": {
+      "bezug": "100 g",
+      "portion": "55 g (1 Riegel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1518 kJ / 364 kcal",
+          "portion": "835 kJ / 200 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "15 g",
+          "portion": "8,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,5 g",
+          "portion": "3,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "29 g",
+          "portion": "16 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,2 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "7,0 g",
+          "portion": "3,3 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "36 g",
+          "portion": "20 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,46 g",
+          "portion": "0,26 g"
+        }
+      ],
+      "hinweis": "Länderauswahl „International“ auf barebells.com (EU-Format). Für „Germany“ verweist Barebells auf barebells.de (nicht freigegeben).",
+      "quelle": "https://barebells.com/product/white-chocolate-almond/",
+      "stand": "2026-12-23"
+    }
+  }
+}

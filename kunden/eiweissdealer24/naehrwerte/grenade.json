@@ -1,0 +1,175 @@
+{
+  "grenade-protein-spread": {
+    "Milchschokolade": {
+      "bezug": "100 g",
+      "portion": "33 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2154 kJ / 520 kcal",
+          "portion": "711 kJ / 172 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "38,0 g",
+          "portion": "13,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "9,0 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "35,0 g",
+          "portion": "12,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,2 g",
+          "portion": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole (Polyole)",
+          "pro100": "29 g",
+          "portion": "10 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "2,8 g",
+          "portion": "0,9 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "20 g",
+          "portion": "7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,21 g",
+          "portion": "0,07 g"
+        }
+      ],
+      "hinweis": "Werte von der britischen Herstellerseite (grenade.com), Bezeichnungen übersetzt.",
+      "quelle": "https://www.grenade.com/products/protein-spread-milk-chocolate",
+      "stand": "2026-12-23"
+    },
+    "Haselnuss": {
+      "bezug": "100 g",
+      "portion": "33 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2201 kJ / 531 kcal",
+          "portion": "726 kJ / 175 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "40,0 g",
+          "portion": "13,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "8,5 g",
+          "portion": "2,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "33 g",
+          "portion": "11,0 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,2 g",
+          "portion": "1,7 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole (Polyole)",
+          "pro100": "27,0 g",
+          "portion": "9,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "3,2 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "20 g",
+          "portion": "7,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,20 g",
+          "portion": "0,07 g"
+        }
+      ],
+      "hinweis": "Werte von der britischen Herstellerseite (grenade.com), Bezeichnungen übersetzt.",
+      "quelle": "https://www.grenade.com/products/protein-spread-hazel-nutter",
+      "stand": "2026-12-23"
+    },
+    "weiße Schokolade mit Keks": {
+      "bezug": "100 g",
+      "portion": "33 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "2135 kJ / 515 kcal",
+          "portion": "705 kJ / 170 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "36,0 g",
+          "portion": "12,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "9,0 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "40 g",
+          "portion": "13 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "5,5 g",
+          "portion": "1,8 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole (Polyole)",
+          "pro100": "32 g",
+          "portion": "11 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "1,0 g",
+          "portion": "<0,5 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "20 g",
+          "portion": "7,0 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,32 g",
+          "portion": "0,11 g"
+        }
+      ],
+      "hinweis": "Werte von der britischen Herstellerseite (grenade.com), Bezeichnungen übersetzt. Sorte ist beim Hersteller derzeit nur als Restposten („BBE February“) gelistet.",
+      "quelle": "https://www.grenade.com/products/white-chocolate-cookie-protein-spread-bbe",
+      "stand": "2026-12-23"
+    }
+  }
+}

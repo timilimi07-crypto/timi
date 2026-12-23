@@ -1,0 +1,666 @@
+{
+  "gods-rage-stoff-wechsel": {
+    "Orange": {
+      "bezug": "10 g",
+      "zeilen": [
+        {
+          "name": "Calcium",
+          "pro100": "100 mg",
+          "nrv": "13 %"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Carnitin Tartrat",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Citrus-Bioflavonoide",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "davon Hesperidin",
+          "pro100": "300 mg",
+          "einzug": true
+        },
+        {
+          "name": "Bitterorangen-Extrakt",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon Synephrin",
+          "pro100": "30 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cholin-Bitartrat",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Matetee-Extrakt",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "24 mg",
+          "einzug": true
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "270 mg"
+        },
+        {
+          "name": "davon Epigallocatechingallat (EGCG)",
+          "pro100": "135 mg",
+          "einzug": true
+        },
+        {
+          "name": "Guarana-Extrakt",
+          "pro100": "140 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "14 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Gesamtkoffein",
+          "pro100": "138 mg"
+        },
+        {
+          "name": "Naringin",
+          "pro100": "75 mg"
+        },
+        {
+          "name": "Quercetin Dihydrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "5 mg"
+        }
+      ],
+      "hinweis": "Nährwerttabelle des Herstellers nur pro Portion (10 g), keine Angaben pro 100 g und keine Brennwert-/Makronährstoffangaben. nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/stoff-wechsel-300g-outrage-orange",
+      "stand": "2026-12-23"
+    },
+    "saure Würmer (sour Worms)": {
+      "bezug": "10 g",
+      "zeilen": [
+        {
+          "name": "Calcium",
+          "pro100": "100 mg",
+          "nrv": "13 %"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "L-Carnitin Tartrat",
+          "pro100": "1000 mg"
+        },
+        {
+          "name": "Citrus-Bioflavonoide",
+          "pro100": "600 mg"
+        },
+        {
+          "name": "davon Hesperidin",
+          "pro100": "300 mg",
+          "einzug": true
+        },
+        {
+          "name": "Bitterorangen-Extrakt",
+          "pro100": "500 mg"
+        },
+        {
+          "name": "davon Synephrin",
+          "pro100": "30 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cholin-Bitartrat",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "Matetee-Extrakt",
+          "pro100": "300 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "24 mg",
+          "einzug": true
+        },
+        {
+          "name": "Grüntee-Extrakt",
+          "pro100": "270 mg"
+        },
+        {
+          "name": "davon Epigallocatechingallat (EGCG)",
+          "pro100": "135 mg",
+          "einzug": true
+        },
+        {
+          "name": "Guarana-Extrakt",
+          "pro100": "140 mg"
+        },
+        {
+          "name": "davon Koffein",
+          "pro100": "14 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein",
+          "pro100": "100 mg"
+        },
+        {
+          "name": "Gesamtkoffein",
+          "pro100": "138 mg"
+        },
+        {
+          "name": "Naringin",
+          "pro100": "75 mg"
+        },
+        {
+          "name": "Quercetin Dihydrat",
+          "pro100": "50 mg"
+        },
+        {
+          "name": "Schwarzer Pfeffer-Extrakt",
+          "pro100": "5 mg"
+        }
+      ],
+      "hinweis": "Nährwerttabelle des Herstellers nur pro Portion (10 g), keine Angaben pro 100 g und keine Brennwert-/Makronährstoffangaben. nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/stoff-wechsel-300g-sour-worms",
+      "stand": "2026-12-23"
+    }
+  },
+  "gods-rage-valhalla-stimbooster": {
+    "Odins Berries": {
+      "bezug": "30 g",
+      "zeilen": [
+        {
+          "name": "Niacin (als Niacinamid)",
+          "pro100": "48 mg",
+          "nrv": "300 %"
+        },
+        {
+          "name": "Vitamin B12 (als Cyanocobalamin)",
+          "pro100": "6 µg",
+          "nrv": "240 %"
+        },
+        {
+          "name": "Magnesium (als Bisglycinate)",
+          "pro100": "150 mg",
+          "nrv": "40 %"
+        },
+        {
+          "name": "Pump & Endurance Matrix",
+          "pro100": "15500 mg"
+        },
+        {
+          "name": "L-Citrullin-DL-Malat (nanoPure®)",
+          "pro100": "7000 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Arginin-Hydrochlorid (nanoPure®)",
+          "pro100": "5000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta Alanin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rote Beete Pulverextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Energy & Neurosensory Matrix",
+          "pro100": "6900 mg"
+        },
+        {
+          "name": "N-Acetyl-L-Tyrosin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cordyceps Sinensis",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rhodiola Rosea Extrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kakaoextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein (gesamt)",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Schisandra Chinensis-Fruchpulver",
+          "pro100": "300 mg",
+          "einzug": true
+        },
+        {
+          "name": "Ginkgo Biloba Blattextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Guarana-Fruchtextrakt",
+          "pro100": "82 mg",
+          "einzug": true
+        },
+        {
+          "name": "Antioxidant & Hydrate Matrix",
+          "pro100": "2160 mg"
+        },
+        {
+          "name": "Acerolafruchtextrakt",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Vitamin C",
+          "pro100": "180 mg",
+          "einzug": true,
+          "nrv": "225 %"
+        },
+        {
+          "name": "Hesperidin",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Granatapfelextrakt",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Weintraubenkernextrakt",
+          "pro100": "150 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Oligomere Proanthocyanidin",
+          "pro100": "75 mg",
+          "einzug": true
+        },
+        {
+          "name": "Silberweidenwindenextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Astaxanthin",
+          "pro100": "5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Absorption Enhancer",
+          "pro100": "30,5 mg"
+        },
+        {
+          "name": "Piperin",
+          "pro100": "9,5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cayennepfefferextrakt (davon Capsaicin)",
+          "pro100": "21 mg",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Nährwerttabelle des Herstellers nur pro Portion (30 g), keine Angaben pro 100 g und keine Brennwert-/Makronährstoffangaben. Schreibweise „Fruchpulver“ wie beim Hersteller. nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/valhalla-pre-workout-odins-berries-400g",
+      "stand": "2026-12-23"
+    },
+    "Enemys Blood": {
+      "bezug": "30 g",
+      "zeilen": [
+        {
+          "name": "Niacin (als Niacinamid)",
+          "pro100": "48 mg",
+          "nrv": "300 %"
+        },
+        {
+          "name": "Vitamin B12 (als Cyanocobalamin)",
+          "pro100": "6 µg",
+          "nrv": "240 %"
+        },
+        {
+          "name": "Magnesium (als Bisglycinate)",
+          "pro100": "150 mg",
+          "nrv": "40 %"
+        },
+        {
+          "name": "Pump & Endurance Matrix",
+          "pro100": "15500 mg"
+        },
+        {
+          "name": "L-Citrullin-DL-Malat (nanoPure®)",
+          "pro100": "7000 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Arginin-Hydrochlorid (nanoPure®)",
+          "pro100": "5000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta Alanin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rote Beete Pulverextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Energy & Neurosensory Matrix",
+          "pro100": "6900 mg"
+        },
+        {
+          "name": "N-Acetyl-L-Tyrosin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cordyceps Sinensis",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rhodiola Rosea Extrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kakaoextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein (gesamt)",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Schisandra Chinensis-Fruchpulver",
+          "pro100": "300 mg",
+          "einzug": true
+        },
+        {
+          "name": "Ginkgo Biloba Blattextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Guarana-Fruchtextrakt",
+          "pro100": "82 mg",
+          "einzug": true
+        },
+        {
+          "name": "Antioxidant & Hydrate Matrix",
+          "pro100": "2160 mg"
+        },
+        {
+          "name": "Acerolafruchtextrakt",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Vitamin C",
+          "pro100": "180 mg",
+          "einzug": true,
+          "nrv": "225 %"
+        },
+        {
+          "name": "Hesperidin",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Granatapfelextrakt",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Weintraubenkernextrakt",
+          "pro100": "150 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Oligomere Proanthocyanidin",
+          "pro100": "75 mg",
+          "einzug": true
+        },
+        {
+          "name": "Silberweidenwindenextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Astaxanthin",
+          "pro100": "5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Absorption Enhancer",
+          "pro100": "30,5 mg"
+        },
+        {
+          "name": "Piperin",
+          "pro100": "9,5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cayennepfefferextrakt (davon Capsaicin)",
+          "pro100": "21 mg",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Nährwerttabelle des Herstellers nur pro Portion (30 g), keine Angaben pro 100 g und keine Brennwert-/Makronährstoffangaben. Schreibweise „Fruchpulver“ wie beim Hersteller. nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/valhalla-pre-workout-enemys-blood-400g",
+      "stand": "2026-12-23"
+    },
+    "saure Apfelringe": {
+      "bezug": "30 g",
+      "zeilen": [
+        {
+          "name": "Niacin (als Niacinamid)",
+          "pro100": "48 mg",
+          "nrv": "300 %"
+        },
+        {
+          "name": "Vitamin B12 (als Cyanocobalamin)",
+          "pro100": "6 µg",
+          "nrv": "240 %"
+        },
+        {
+          "name": "Magnesium (als Bisglycinate)",
+          "pro100": "150 mg",
+          "nrv": "40 %"
+        },
+        {
+          "name": "Pump & Endurance Matrix",
+          "pro100": "15500 mg"
+        },
+        {
+          "name": "L-Citrullin-DL-Malat (nanoPure®)",
+          "pro100": "7000 mg",
+          "einzug": true
+        },
+        {
+          "name": "L-Arginin-Hydrochlorid (nanoPure®)",
+          "pro100": "5000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Beta Alanin",
+          "pro100": "3000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rote Beete Pulverextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Energy & Neurosensory Matrix",
+          "pro100": "6900 mg"
+        },
+        {
+          "name": "N-Acetyl-L-Tyrosin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Taurin",
+          "pro100": "2000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cordyceps Sinensis",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "Rhodiola Rosea Extrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Kakaoextrakt",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Koffein (gesamt)",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Schisandra Chinensis-Fruchpulver",
+          "pro100": "300 mg",
+          "einzug": true
+        },
+        {
+          "name": "Ginkgo Biloba Blattextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Guarana-Fruchtextrakt",
+          "pro100": "82 mg",
+          "einzug": true
+        },
+        {
+          "name": "Antioxidant & Hydrate Matrix",
+          "pro100": "2160 mg"
+        },
+        {
+          "name": "Acerolafruchtextrakt",
+          "pro100": "1000 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Vitamin C",
+          "pro100": "180 mg",
+          "einzug": true,
+          "nrv": "225 %"
+        },
+        {
+          "name": "Hesperidin",
+          "pro100": "500 mg",
+          "einzug": true
+        },
+        {
+          "name": "Granatapfelextrakt",
+          "pro100": "400 mg",
+          "einzug": true
+        },
+        {
+          "name": "Weintraubenkernextrakt",
+          "pro100": "150 mg",
+          "einzug": true
+        },
+        {
+          "name": "davon Oligomere Proanthocyanidin",
+          "pro100": "75 mg",
+          "einzug": true
+        },
+        {
+          "name": "Silberweidenwindenextrakt",
+          "pro100": "100 mg",
+          "einzug": true
+        },
+        {
+          "name": "Astaxanthin",
+          "pro100": "5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Absorption Enhancer",
+          "pro100": "30,5 mg"
+        },
+        {
+          "name": "Piperin",
+          "pro100": "9,5 mg",
+          "einzug": true
+        },
+        {
+          "name": "Cayennepfefferextrakt (davon Capsaicin)",
+          "pro100": "21 mg",
+          "einzug": true
+        }
+      ],
+      "hinweis": "Nährwerttabelle des Herstellers nur pro Portion (30 g), keine Angaben pro 100 g und keine Brennwert-/Makronährstoffangaben. Schreibweise „Fruchpulver“ wie beim Hersteller. nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/valhalla-pre-workout-sour-apple-rings-400g",
+      "stand": "2026-12-23"
+    }
+  },
+  "gn-magnesium-complex-5-in-1-1392": {
+    "Kirsche": {
+      "bezug": "6 g",
+      "zeilen": [
+        {
+          "name": "Magnesium",
+          "pro100": "570 mg",
+          "nrv": "152 %"
+        }
+      ],
+      "hinweis": "Herstellerprodukt: Gods Rage „Magnesium Complex Powder · 250g · Cherry“ (5 Magnesiumformen). Tabelle nur pro Portion (6 g). nrv = % Nährstoffbezugswert.",
+      "quelle": "https://www.godsrage.com/products/magnesium-complex-powder-250g-cherry",
+      "stand": "2026-12-23"
+    }
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "yava-labs-pure-iso-whey": {
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1569 kJ / 375 kcal",
+          "portion": "471 kJ / 112 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,62 g",
+          "portion": "0,79 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,05 g",
+          "portion": "0,32 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,71 g",
+          "portion": "0,81 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,2 g",
+          "portion": "0,66 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "25,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g",
+          "portion": "0,18 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,94 g",
+          "portion": "1,48 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "5,44 g",
+          "portion": "1,63 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,64 g",
+          "portion": "2,59 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,52 g",
+          "portion": "0,46 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "8,08 g",
+          "portion": "2,42 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,86 g",
+          "portion": "0,56 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,77 g",
+          "portion": "0,83 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,13 g",
+          "portion": "1,84 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,14 g",
+          "portion": "0,34 g"
+        },
+        {
+          "name": "L-Asparagin",
+          "pro100": "7,44 g",
+          "portion": "2,23 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "4,26 g",
+          "portion": "1,28 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "12,20 g",
+          "portion": "3,66 g"
+        },
+        {
+          "name": "Prolin",
+          "pro100": "5,27 g",
+          "portion": "1,58 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,47 g",
+          "portion": "0,44 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "4,10 g",
+          "portion": "1,23 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,78 g",
+          "portion": "0,53 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,51 g",
+          "portion": "0,75 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1,76 g",
+          "portion": "0,53 g"
+        }
+      ],
+      "hinweis": "Ab „L-Valin“: typisches Aminosäureprofil laut Etikett. Werte vom englischsprachigen EU-Etikett (Yava Nutrition Sp. z o.o.) übernommen, Bezeichnungen übersetzt.",
+      "quelle": "https://yava-labs.com/wp-content/uploads/2021/05/yava_pure_iso_banana_02.png",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1569 kJ / 375 kcal",
+          "portion": "471 kJ / 112 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,62 g",
+          "portion": "0,79 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,05 g",
+          "portion": "0,32 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,71 g",
+          "portion": "0,81 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,2 g",
+          "portion": "0,66 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "25,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g",
+          "portion": "0,18 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,94 g",
+          "portion": "1,48 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "5,44 g",
+          "portion": "1,63 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,64 g",
+          "portion": "2,59 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,52 g",
+          "portion": "0,46 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "8,08 g",
+          "portion": "2,42 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,86 g",
+          "portion": "0,56 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,77 g",
+          "portion": "0,83 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,13 g",
+          "portion": "1,84 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,14 g",
+          "portion": "0,34 g"
+        },
+        {
+          "name": "L-Asparagin",
+          "pro100": "7,44 g",
+          "portion": "2,23 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "4,26 g",
+          "portion": "1,28 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "12,20 g",
+          "portion": "3,66 g"
+        },
+        {
+          "name": "Prolin",
+          "pro100": "5,27 g",
+          "portion": "1,58 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,47 g",
+          "portion": "0,44 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "4,10 g",
+          "portion": "1,23 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,78 g",
+          "portion": "0,53 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,51 g",
+          "portion": "0,75 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1,76 g",
+          "portion": "0,53 g"
+        }
+      ],
+      "hinweis": "Ab „L-Valin“: typisches Aminosäureprofil laut Etikett. Werte vom englischsprachigen EU-Etikett (Yava Nutrition Sp. z o.o.) übernommen, Bezeichnungen übersetzt.",
+      "quelle": "https://yava-labs.com/wp-content/uploads/2021/05/pure_iso_protein_600x140mm_eu_chocolate-copy.pdf",
+      "stand": "2026-12-23"
+    },
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1569 kJ / 375 kcal",
+          "portion": "471 kJ / 112 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "2,62 g",
+          "portion": "0,79 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,05 g",
+          "portion": "0,32 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,71 g",
+          "portion": "0,81 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,2 g",
+          "portion": "0,66 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "85 g",
+          "portion": "25,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,6 g",
+          "portion": "0,18 g"
+        },
+        {
+          "name": "L-Valin",
+          "pro100": "4,94 g",
+          "portion": "1,48 g"
+        },
+        {
+          "name": "L-Isoleucin",
+          "pro100": "5,44 g",
+          "portion": "1,63 g"
+        },
+        {
+          "name": "L-Leucin",
+          "pro100": "8,64 g",
+          "portion": "2,59 g"
+        },
+        {
+          "name": "L-Histidin",
+          "pro100": "1,52 g",
+          "portion": "0,46 g"
+        },
+        {
+          "name": "L-Lysin",
+          "pro100": "8,08 g",
+          "portion": "2,42 g"
+        },
+        {
+          "name": "L-Methionin",
+          "pro100": "1,86 g",
+          "portion": "0,56 g"
+        },
+        {
+          "name": "L-Phenylalanin",
+          "pro100": "2,77 g",
+          "portion": "0,83 g"
+        },
+        {
+          "name": "L-Threonin",
+          "pro100": "6,13 g",
+          "portion": "1,84 g"
+        },
+        {
+          "name": "L-Tryptophan",
+          "pro100": "1,14 g",
+          "portion": "0,34 g"
+        },
+        {
+          "name": "L-Asparagin",
+          "pro100": "7,44 g",
+          "portion": "2,23 g"
+        },
+        {
+          "name": "L-Serin",
+          "pro100": "4,26 g",
+          "portion": "1,28 g"
+        },
+        {
+          "name": "L-Glutamin",
+          "pro100": "12,20 g",
+          "portion": "3,66 g"
+        },
+        {
+          "name": "Prolin",
+          "pro100": "5,27 g",
+          "portion": "1,58 g"
+        },
+        {
+          "name": "Glycin",
+          "pro100": "1,47 g",
+          "portion": "0,44 g"
+        },
+        {
+          "name": "L-Alanin",
+          "pro100": "4,10 g",
+          "portion": "1,23 g"
+        },
+        {
+          "name": "L-Cystein",
+          "pro100": "1,78 g",
+          "portion": "0,53 g"
+        },
+        {
+          "name": "L-Tyrosin",
+          "pro100": "2,51 g",
+          "portion": "0,75 g"
+        },
+        {
+          "name": "L-Arginin",
+          "pro100": "1,76 g",
+          "portion": "0,53 g"
+        }
+      ],
+      "hinweis": "Ab „L-Valin“: typisches Aminosäureprofil laut Etikett. Werte vom englischsprachigen EU-Etikett (Yava Nutrition Sp. z o.o.) übernommen, Bezeichnungen übersetzt.",
+      "quelle": "https://yava-labs.com/wp-content/uploads/2021/05/pure_iso_cookies_02.png",
+      "stand": "2026-12-23"
+    }
+  }
+}

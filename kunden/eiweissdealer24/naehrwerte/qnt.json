@@ -1,0 +1,519 @@
+{
+  "qnt-zero-carb-whey-isolate": {
+    "Belgische Schokolade": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "360 kcal",
+          "portion": "90 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,5 g",
+          "portion": "0,38 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "0,05 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8,1 g",
+          "portion": "2,02 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,1 g",
+          "portion": "0,28 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "77,39 g",
+          "portion": "19,35 g"
+        },
+        {
+          "name": "Eiweiß in der Trockenmasse",
+          "pro100": "82,1 g",
+          "portion": "20,52 g",
+          "einzug": true
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,12 g"
+        },
+        {
+          "name": "L-Leucin (BCAA)",
+          "pro100": "9510 mg",
+          "portion": "2377,5 mg"
+        },
+        {
+          "name": "L-Valin (BCAA)",
+          "pro100": "5590 mg",
+          "portion": "1397,5 mg"
+        },
+        {
+          "name": "L-Isoleucin (BCAA)",
+          "pro100": "5880 mg",
+          "portion": "1470 mg"
+        }
+      ],
+      "hinweis": "Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/metapure-whey-isolate-zero-2?variant=51908809720150",
+      "stand": "2026-12-23"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "377 kcal",
+          "portion": "94,3 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,25 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,7 g",
+          "portion": "0,18 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "8 g",
+          "portion": "2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,1 g",
+          "portion": "0,78 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84 g",
+          "portion": "21 g"
+        },
+        {
+          "name": "Eiweiß in der Trockenmasse",
+          "pro100": "87 g",
+          "portion": "21,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,45 g",
+          "portion": "0,11 g"
+        },
+        {
+          "name": "L-Leucin (BCAA)",
+          "pro100": "9510 mg",
+          "portion": "2377,5 mg"
+        },
+        {
+          "name": "L-Valin (BCAA)",
+          "pro100": "5590 mg",
+          "portion": "1397,5 mg"
+        },
+        {
+          "name": "L-Isoleucin (BCAA)",
+          "pro100": "5880 mg",
+          "portion": "1470 mg"
+        }
+      ],
+      "hinweis": "Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/metapure-whey-isolate-zero-2?variant=51908809785686",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "366 kcal",
+          "portion": "91,5 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "0,23 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "0,05 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,4 g",
+          "portion": "0,85 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,5 g",
+          "portion": "0,38 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84,8 g",
+          "portion": "21,2 g"
+        },
+        {
+          "name": "Eiweiß in der Trockenmasse",
+          "pro100": "87,2 g",
+          "portion": "21,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,13 g"
+        },
+        {
+          "name": "L-Leucin (BCAA)",
+          "pro100": "9510 mg",
+          "portion": "2377,5 mg"
+        },
+        {
+          "name": "L-Valin (BCAA)",
+          "pro100": "5590 mg",
+          "portion": "1397,5 mg"
+        },
+        {
+          "name": "L-Isoleucin (BCAA)",
+          "pro100": "5880 mg",
+          "portion": "1470 mg"
+        }
+      ],
+      "hinweis": "Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/metapure-whey-isolate-zero-2?variant=51908809851222",
+      "stand": "2026-12-23"
+    },
+    "Mango": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "355 kcal",
+          "portion": "106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1 g",
+          "portion": "0,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,7 g",
+          "portion": "0,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "2,6 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,3 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "90 g",
+          "portion": "27 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,45 g",
+          "portion": "0,13 g"
+        },
+        {
+          "name": "L-Leucin (BCAA)",
+          "pro100": "9510 mg",
+          "portion": "2853 mg"
+        },
+        {
+          "name": "L-Valin (BCAA)",
+          "pro100": "5590 mg",
+          "portion": "1677 mg"
+        },
+        {
+          "name": "L-Isoleucin (BCAA)",
+          "pro100": "5880 mg",
+          "portion": "1764 mg"
+        }
+      ],
+      "hinweis": "Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/metapure-whey-isolate-zero-2?variant=51908809982294",
+      "stand": "2026-12-23"
+    },
+    "Pistazie": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "366 kcal",
+          "portion": "91,5 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "0,9 g",
+          "portion": "0,23 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,2 g",
+          "portion": "0,05 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,4 g",
+          "portion": "0,85 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,5 g",
+          "portion": "0,38 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "84,8 g",
+          "portion": "21,2 g"
+        },
+        {
+          "name": "Eiweiß in der Trockenmasse",
+          "pro100": "87,2 g",
+          "portion": "21,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,5 g",
+          "portion": "0,13 g"
+        },
+        {
+          "name": "L-Leucin (BCAA)",
+          "pro100": "9510 mg",
+          "portion": "2377,5 mg"
+        },
+        {
+          "name": "L-Valin (BCAA)",
+          "pro100": "5590 mg",
+          "portion": "1397,5 mg"
+        },
+        {
+          "name": "L-Isoleucin (BCAA)",
+          "pro100": "5880 mg",
+          "portion": "1470 mg"
+        }
+      ],
+      "hinweis": "Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/metapure-whey-isolate-zero-2?variant=51908810047830",
+      "stand": "2026-12-23"
+    }
+  },
+  "qnt-protein-shake": {
+    "Vanille": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "87 kcal",
+          "portion": "435 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "< 0,5 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "< 0,1 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "54 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "11 g",
+          "portion": "54 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "11 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,54 g"
+        }
+      ],
+      "hinweis": "Fertigdrink, Glasflasche 500 ml. Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/protein-shake-en-verre-12-x-500-ml?variant=52130782970198",
+      "stand": "2026-12-23"
+    },
+    "Erdbeere": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "87 kcal",
+          "portion": "435 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "< 0,5 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "< 0,1 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "54 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "11 g",
+          "portion": "54 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "11 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,54 g"
+        }
+      ],
+      "hinweis": "Fertigdrink, Glasflasche 500 ml. Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/protein-shake-en-verre-12-x-500-ml?variant=52130783002966",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "88 kcal",
+          "portion": "441 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "< 0,5 g",
+          "portion": "1,4 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "< 0,2 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "10 g",
+          "portion": "52 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "11 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,54 g"
+        }
+      ],
+      "hinweis": "Fertigdrink, Glasflasche 500 ml. Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/protein-shake-en-verre-12-x-500-ml?variant=52130783035734",
+      "stand": "2026-12-23"
+    },
+    "Banane": {
+      "bezug": "100 ml",
+      "portion": "500 ml",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "87 kcal",
+          "portion": "435 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "< 0,5 g",
+          "portion": "0,7 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "< 0,1 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "11 g",
+          "portion": "54 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "11 g",
+          "portion": "54 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "11 g",
+          "portion": "53 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,11 g",
+          "portion": "0,54 g"
+        }
+      ],
+      "hinweis": "Fertigdrink, Glasflasche 500 ml. Hersteller gibt nur kcal an (kein kJ). Werte von der französischen Originalseite, Bezeichnungen übersetzt.",
+      "quelle": "https://www.qntsport.com/products/protein-shake-en-verre-12-x-500-ml?variant=52130782937430",
+      "stand": "2026-12-23"
+    }
+  }
+}

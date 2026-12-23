@@ -1,0 +1,136 @@
+{
+  "davina-oatsnack": {
+    "Apfelstrudel": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1807 kJ / 431 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "19 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "57 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "28 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,18 g"
+        }
+      ],
+      "hinweis": "VERTRIEBSQUELLE, nicht Hersteller: Werte aus der Nährwerttabelle im Body-Attack-Shop (kein Etikett-PDF, keine Herstellerseite gefunden). Nur pro 100 g, ohne gesättigte Fettsäuren und Ballaststoffe. Vor Veröffentlichung von Mario freigeben lassen bzw. mit der Packung abgleichen.",
+      "quelle": "https://www.body-attack.de/davina-energy-oatsnack",
+      "stand": "2026-12-23"
+    },
+    "Banane Schokolade": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1822 kJ / 435 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "20 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "56 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "31 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "5,7 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,19 g"
+        }
+      ],
+      "hinweis": "VERTRIEBSQUELLE, nicht Hersteller: Werte aus der Nährwerttabelle im Body-Attack-Shop (kein Etikett-PDF, keine Herstellerseite gefunden). Nur pro 100 g, ohne gesättigte Fettsäuren und Ballaststoffe. Vor Veröffentlichung von Mario freigeben lassen bzw. mit der Packung abgleichen. Name bei Body Attack: Banane Schoko.",
+      "quelle": "https://www.body-attack.de/davina-energy-oatsnack-banane-schoko-65-g",
+      "stand": "2026-12-23"
+    },
+    "Joghurt": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1817 kJ / 434 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "20 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "56 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "28 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6,3 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,19 g"
+        }
+      ],
+      "hinweis": "VERTRIEBSQUELLE, nicht Hersteller: Werte aus der Nährwerttabelle im Body-Attack-Shop (kein Etikett-PDF, keine Herstellerseite gefunden). Nur pro 100 g, ohne gesättigte Fettsäuren und Ballaststoffe. Vor Veröffentlichung von Mario freigeben lassen bzw. mit der Packung abgleichen.",
+      "quelle": "https://www.body-attack.de/davina-energy-oatsnack-joghurt-65-g",
+      "stand": "2026-12-23"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1820 kJ / 435 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "20 g"
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "55 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "27 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "6,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,17 g"
+        }
+      ],
+      "hinweis": "VERTRIEBSQUELLE, nicht Hersteller: Werte aus der Nährwerttabelle im Body-Attack-Shop (kein Etikett-PDF, keine Herstellerseite gefunden). Nur pro 100 g, ohne gesättigte Fettsäuren und Ballaststoffe. Vor Veröffentlichung von Mario freigeben lassen bzw. mit der Packung abgleichen. Name bei Body Attack: Schoko.",
+      "quelle": "https://www.body-attack.de/detail/7cc17f6732e14da98b86e53cc9695181",
+      "stand": "2026-12-23"
+    }
+  }
+}
