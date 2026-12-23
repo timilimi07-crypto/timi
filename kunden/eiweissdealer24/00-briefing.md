@@ -39,3 +39,13 @@ Varianten-Metafeld **`custom.naehrwerte`**, Typ **json**, eine Definition für P
 - Eigenmarke „Classic" (Vendor Eiweissdealer24): keine Herstellerseite → Werte von Mario.
 - Storefront-Tests mit Playwright: Passwort nur aus Umgebungsvariable `SFPW`, nie in Dateien. Shopify-Botschutz kann headless blocken → Login per curl und Cookies übernehmen (hat beim letzten Mal funktioniert).
 - Herstellerseiten sind im Netz der Sitzung erst nach Freigabe durch Tim erreichbar; WebSearch geht immer.
+
+## Datensammlung Nährwerte (für alle Recherche-Mitarbeiter)
+- Pro Marke eine Datei `naehrwerte/<marke>.json` (kleinbuchstaben, z. B. `scitec.json`).
+- Aufbau: `{ "<produkt-handle>": { "<Geschmack exakt wie im Shop>": { …Metafeld-JSON laut Datenmodell oben… } } }`
+- Der Geschmacksname muss **exakt** dem Wert der Shop-Option „Geschmack" entsprechen (aus `01-inventar-geschmack.md`), damit die Zuordnung zu den Varianten klappt. Beim Hersteller heißt die Sorte oft anders (Englisch) → Zuordnung im Bericht festhalten.
+- `quelle` = die konkrete Seite/PDF, von der die Werte stammen. Nur Herstellerseiten aus `01-hersteller-quellen.md`.
+- Nährwerte hängen in der Regel nicht von der Dosengröße ab: ein Eintrag je Geschmack reicht. Falls der Hersteller je Größe abweicht, im Bericht melden.
+- Sorte beim Hersteller nicht (mehr) zu finden → nicht eintragen, sondern in `naehrwerte/<marke>-fehlt.md` auflisten (Handle, Geschmack, was gesucht wurde).
+- Pflichtzeilen soweit vorhanden: Energie, Fett, davon gesättigte Fettsäuren, Kohlenhydrate, davon Zucker, Ballaststoffe, Eiweiß, Salz. Weitere Zeilen (Vitamine, Aminosäuren, Koffein) übernehmen, wenn sie in der Herstellertabelle stehen.
+- Nichts in Shopify schreiben – das macht danach der Shopify-Spezialist.
