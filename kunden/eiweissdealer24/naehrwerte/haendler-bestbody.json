@@ -1,414 +1,421 @@
 {
-  "best-body-vital-drink-zerop": {
-    "Eistee-Zitrone": {
-      "bezug": "100 ml Konzentrat",
-      "portion": "5 ml Konzentrat mit 400 ml Wasser",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "144 kJ / 33 kcal",
-          "portion": "7 kJ / 1,7 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,1 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "< 0,1 g",
-          "portion": "< 0,1 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,1 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,1 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "< 0,1 g",
-          "portion": "< 0,1 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "0,31 g",
-          "portion": "0,02 g"
-        },
-        {
-          "name": "Vitamin B1 (Thiamin)",
-          "pro100": "6,6 mg",
-          "portion": "0,33 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Niacin",
-          "pro100": "96,0 mg",
-          "portion": "4,8 mg",
-          "nrv": "30 %"
-        }
-      ],
-      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop Eistee Zitrone).",
-      "quelle": "https://www.shop-apotheke.com/ernaehrung/18750670/best-body-nutrition-vital-drink-zerop-eistee-zitrone.htm",
-      "stand": "2026-12-23"
+ "best-body-vital-drink-zerop": {
+  "Eistee-Zitrone": {
+   "bezug": "100 ml Konzentrat",
+   "portion": "5 ml Konzentrat mit 400 ml Wasser",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "144 kJ / 33 kcal",
+     "portion": "7 kJ / 1,7 kcal"
     },
-    "Birne Melisse": {
-      "bezug": "100 ml Konzentrat",
-      "portion": "5 ml Konzentrat mit 400 ml Wasser",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "169 kJ / 40 kcal",
-          "portion": "8 kJ / 2 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "< 0,1 g",
-          "portion": "< 0,1 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "0,7 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "0,7 g",
-          "portion": "< 0,5 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "1,6 g",
-          "portion": "0,08 g"
-        },
-        {
-          "name": "Vitamin B1 (Thiamin)",
-          "pro100": "6,6 mg",
-          "portion": "0,33 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Niacin",
-          "pro100": "96,0 mg",
-          "portion": "4,8 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Vitamin B6",
-          "pro100": "8,4 mg",
-          "portion": "0,42 mg",
-          "nrv": "30 %"
-        }
-      ],
-      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop Birne-Melisse).",
-      "quelle": "https://www.docmorris.de/bbn-vital-drink-birne-melisse/16760902",
-      "stand": "2026-12-23"
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,1 g"
     },
-    "A-C-E": {
-      "bezug": "100 ml Konzentrat",
-      "portion": "5 ml Konzentrat mit 400 ml Wasser",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "213 kJ / 49 kcal",
-          "portion": "11 kJ / 2 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "< 0,1 g",
-          "portion": "< 0,1 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "1,8 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "0,9 g",
-          "portion": "< 0,5 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "< 0,5 g",
-          "portion": "< 0,5 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "1,2 g",
-          "portion": "0,06 g"
-        },
-        {
-          "name": "Vitamin B1 (Thiamin)",
-          "pro100": "6,6 mg",
-          "portion": "0,33 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Niacin",
-          "pro100": "96,0 mg",
-          "portion": "4,8 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Vitamin B6",
-          "pro100": "8,4 mg",
-          "portion": "0,42 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Vitamin A",
-          "pro100": "4,8 mg",
-          "portion": "0,24 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Vitamin C",
-          "pro100": "80,0 mg",
-          "portion": "24,0 mg",
-          "nrv": "30 %"
-        },
-        {
-          "name": "Vitamin E",
-          "pro100": "12,0 mg",
-          "portion": "3,6 mg",
-          "nrv": "30 %"
-        }
-      ],
-      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop mit Vitamin A, C und E).",
-      "quelle": "https://www.shop-apotheke.com/ernaehrung/17161517/best-body-vital-drink-zerop.htm",
-      "stand": "2026-12-23"
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "< 0,1 g",
+     "portion": "< 0,1 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,31 g",
+     "portion": "0,02 g"
+    },
+    {
+     "name": "Vitamin B1 (Thiamin)",
+     "pro100": "6,6 mg",
+     "portion": "0,33 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "96,0 mg",
+     "portion": "4,8 mg",
+     "nrv": "30 %"
     }
+   ],
+   "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop Eistee Zitrone).",
+   "quelle": "https://www.shop-apotheke.com/ernaehrung/18750670/best-body-nutrition-vital-drink-zerop-eistee-zitrone.htm",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
   },
-  "best-body-gourmet-premium-pro-protein": {
-    "Pistazie": {
-      "bezug": "100 g",
-      "portion": "25 g mit 300 ml fettarmer Milch (1,5 %)",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "1617 kJ / 382 kcal",
-          "portion": "997 kJ / 236 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "4,4 g",
-          "portion": "5,6 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "1,4 g",
-          "portion": "3,6 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "4,1 g",
-          "portion": "15 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "1,4 g",
-          "portion": "15 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "81 g",
-          "portion": "31 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "0,40 g",
-          "portion": "0,45 g"
-        }
-      ],
-      "hinweis": "Zubereitung: 25 g Pulver in 300 ml fettarmer Milch. Angaben laut Händler (Shop Apotheke und DocMorris), übereinstimmend (Sorte beim Händler: Pistachio).",
-      "quelle": "https://www.shop-apotheke.com/fitness/16880598/best-body-nutrition-gourmet-premium-pro-protein-pistachio.htm",
-      "stand": "2026-12-23"
+  "Birne Melisse": {
+   "bezug": "100 ml Konzentrat",
+   "portion": "5 ml Konzentrat mit 400 ml Wasser",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "169 kJ / 40 kcal",
+     "portion": "8 kJ / 2 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0,7 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,7 g",
+     "portion": "< 0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,6 g",
+     "portion": "0,08 g"
+    },
+    {
+     "name": "Vitamin B1 (Thiamin)",
+     "pro100": "6,6 mg",
+     "portion": "0,33 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "96,0 mg",
+     "portion": "4,8 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "8,4 mg",
+     "portion": "0,42 mg",
+     "nrv": "30 %"
     }
+   ],
+   "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop Birne-Melisse).",
+   "quelle": "https://www.docmorris.de/bbn-vital-drink-birne-melisse/16760902",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
   },
-  "best-body-protein-block": {
-    "Vanille": {
-      "bezug": "100 g",
-      "portion": "1 Riegel (90 g)",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "1518 kJ / 361 kcal",
-          "portion": "1366 kJ / 325 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "9,6 g",
-          "portion": "8,6 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "5,5 g",
-          "portion": "4,9 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "28 g",
-          "portion": "25 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "1,7 g",
-          "portion": "1,5 g",
-          "einzug": true
-        },
-        {
-          "name": "davon mehrwertige Alkohole",
-          "pro100": "24 g",
-          "portion": "22 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "51 g",
-          "portion": "46 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "0,58 g",
-          "portion": "0,52 g"
-        }
-      ],
-      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Vanilla“).",
-      "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
-      "stand": "2026-12-23"
+  "A-C-E": {
+   "bezug": "100 ml Konzentrat",
+   "portion": "5 ml Konzentrat mit 400 ml Wasser",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "213 kJ / 49 kcal",
+     "portion": "11 kJ / 2 kcal"
     },
-    "Kokos": {
-      "bezug": "100 g",
-      "portion": "1 Riegel (90 g)",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "1585 kJ / 377 kcal",
-          "portion": "1426 kJ / 340 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "11 g",
-          "portion": "10 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "6,5 g",
-          "portion": "5,9 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "27 g",
-          "portion": "25 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "1,9 g",
-          "portion": "1,7 g",
-          "einzug": true
-        },
-        {
-          "name": "davon mehrwertige Alkohole",
-          "pro100": "23 g",
-          "portion": "21 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "51 g",
-          "portion": "46 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "0,53 g",
-          "portion": "0,48 g"
-        }
-      ],
-      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Coconut“).",
-      "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
-      "stand": "2026-12-23"
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
     },
-    "Macadamia Nuss": {
-      "bezug": "100 g",
-      "portion": "1 Riegel (90 g)",
-      "zeilen": [
-        {
-          "name": "Energie",
-          "pro100": "1566 kJ / 373 kcal",
-          "portion": "1410 kJ / 335 kcal"
-        },
-        {
-          "name": "Fett",
-          "pro100": "11 g",
-          "portion": "9,6 g"
-        },
-        {
-          "name": "davon gesättigte Fettsäuren",
-          "pro100": "5,3 g",
-          "portion": "4,80 g",
-          "einzug": true
-        },
-        {
-          "name": "Kohlenhydrate",
-          "pro100": "27 g",
-          "portion": "24 g"
-        },
-        {
-          "name": "davon Zucker",
-          "pro100": "1,9 g",
-          "portion": "1,7 g",
-          "einzug": true
-        },
-        {
-          "name": "davon mehrwertige Alkohole",
-          "pro100": "23 g",
-          "portion": "20 g",
-          "einzug": true
-        },
-        {
-          "name": "Eiweiß",
-          "pro100": "51 g",
-          "portion": "46 g"
-        },
-        {
-          "name": "Salz",
-          "pro100": "0,58 g",
-          "portion": "0,52 g"
-        }
-      ],
-      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Macadamia Nut“).",
-      "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
-      "stand": "2026-12-23"
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "1,8 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,9 g",
+     "portion": "< 0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,2 g",
+     "portion": "0,06 g"
+    },
+    {
+     "name": "Vitamin B1 (Thiamin)",
+     "pro100": "6,6 mg",
+     "portion": "0,33 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "96,0 mg",
+     "portion": "4,8 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "8,4 mg",
+     "portion": "0,42 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Vitamin A",
+     "pro100": "4,8 mg",
+     "portion": "0,24 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80,0 mg",
+     "portion": "24,0 mg",
+     "nrv": "30 %"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12,0 mg",
+     "portion": "3,6 mg",
+     "nrv": "30 %"
     }
+   ],
+   "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt (Sorte beim Händler: Vital Drink Zerop mit Vitamin A, C und E).",
+   "quelle": "https://www.shop-apotheke.com/ernaehrung/17161517/best-body-vital-drink-zerop.htm",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
   }
+ },
+ "best-body-gourmet-premium-pro-protein": {
+  "Pistazie": {
+   "bezug": "100 g",
+   "portion": "25 g mit 300 ml fettarmer Milch (1,5 %)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1617 kJ / 382 kcal",
+     "portion": "997 kJ / 236 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "4,4 g",
+     "portion": "5,6 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "1,4 g",
+     "portion": "3,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "4,1 g",
+     "portion": "15 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,4 g",
+     "portion": "15 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "81 g",
+     "portion": "31 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,40 g",
+     "portion": "0,45 g"
+    }
+   ],
+   "hinweis": "Zubereitung: 25 g Pulver in 300 ml fettarmer Milch. Angaben laut Händler (Shop Apotheke und DocMorris), übereinstimmend (Sorte beim Händler: Pistachio).",
+   "quelle": "https://www.shop-apotheke.com/fitness/16880598/best-body-nutrition-gourmet-premium-pro-protein-pistachio.htm",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
+  }
+ },
+ "best-body-protein-block": {
+  "Vanille": {
+   "bezug": "100 g",
+   "portion": "1 Riegel (90 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1518 kJ / 361 kcal",
+     "portion": "1366 kJ / 325 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "9,6 g",
+     "portion": "8,6 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "5,5 g",
+     "portion": "4,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "28 g",
+     "portion": "25 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,7 g",
+     "portion": "1,5 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "24 g",
+     "portion": "22 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "51 g",
+     "portion": "46 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,58 g",
+     "portion": "0,52 g"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Vanilla“).",
+   "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
+  },
+  "Kokos": {
+   "bezug": "100 g",
+   "portion": "1 Riegel (90 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1585 kJ / 377 kcal",
+     "portion": "1426 kJ / 340 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "11 g",
+     "portion": "10 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "6,5 g",
+     "portion": "5,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "27 g",
+     "portion": "25 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "portion": "1,7 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "23 g",
+     "portion": "21 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "51 g",
+     "portion": "46 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,53 g",
+     "portion": "0,48 g"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Coconut“).",
+   "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
+  },
+  "Macadamia Nuss": {
+   "bezug": "100 g",
+   "portion": "1 Riegel (90 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1566 kJ / 373 kcal",
+     "portion": "1410 kJ / 335 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "11 g",
+     "portion": "9,6 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "5,3 g",
+     "portion": "4,80 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "27 g",
+     "portion": "24 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "portion": "1,7 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "23 g",
+     "portion": "20 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "51 g",
+     "portion": "46 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,58 g",
+     "portion": "0,52 g"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Protein Block Mix Box, Tabelle „Macadamia Nut“).",
+   "quelle": "https://www.docmorris.de/protein-block-mix-box-15-x-90-g-riegel/MH8MP73Z",
+   "stand": "2026-12-23",
+   "quelle_typ": "haendler"
+  }
+ }
 }
