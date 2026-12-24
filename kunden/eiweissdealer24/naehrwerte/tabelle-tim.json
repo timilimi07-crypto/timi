@@ -1,0 +1,2728 @@
+{
+ "bad-ass-pump": {
+  "Orange-Mango": {
+   "bezug": "1 Portion (8,75 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "3000 mg (davon Citrullin 2000 mg)"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "A-AKG",
+     "pro100": "500 mg (Arginin 350 mg)"
+    },
+    {
+     "name": "Glycerylmonostearat",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Betain HCl",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Cholinbitartrat",
+     "pro100": "275 mg (Cholin 113 mg)"
+    },
+    {
+     "name": "Tyrosin",
+     "pro100": "250 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Glucuronolacton",
+     "pro100": "50 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "32 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "9 mg"
+    }
+   ],
+   "quelle": "https://www.metasport.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "bad-ass-pump-stim-free": {
+  "Fruit Massage": {
+   "bezug": "1 Portion (17,5 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg (davon Citrullin 4000 mg)"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3200 mg"
+    },
+    {
+     "name": "A-AKG",
+     "pro100": "1500 mg (Arginin 1050 mg)"
+    },
+    {
+     "name": "Glycerylmonostearat",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Betain HCl",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Cholinbitartrat",
+     "pro100": "550 mg (Cholin 226 mg)"
+    },
+    {
+     "name": "Tyrosin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Glucuronolacton",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "64 mg"
+    }
+   ],
+   "quelle": "https://eiweissdealer24.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "barebells-protein-bar": {
+  "Salziges Karamell": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1640 kJ / 394 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "20 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "8,4 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "29 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "3,8 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "11 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "29 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,95 g"
+    }
+   ],
+   "quelle": "https://barebells.de/products/barebells-peanut-caramel",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 55 g"
+  }
+ },
+ "best-body-clear-water-whey-isolate-hydrolysate": {
+  "Limette Minze": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1450 kJ"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,3 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "1,9 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "78 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,11 g"
+    }
+   ],
+   "quelle": "https://www.best-body-shop.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 30 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "best-body-collagen": {
+  "Orange": {
+   "bezug": "1 Portion (15 g)",
+   "zeilen": [
+    {
+     "name": "Curcuma",
+     "pro100": "350 mg"
+    },
+    {
+     "name": "Acerola",
+     "pro100": "235 mg (Vit. C 40 mg)"
+    },
+    {
+     "name": "Natriumhyaluronat",
+     "pro100": "150 mg"
+    },
+    {
+     "name": "Pfefferextrakt",
+     "pro100": "21 mg (Piperin 20 mg)"
+    },
+    {
+     "name": "Zink",
+     "pro100": "1,7 mg"
+    },
+    {
+     "name": "Kupfer",
+     "pro100": "0,3 mg"
+    },
+    {
+     "name": "Mangan",
+     "pro100": "0,3 mg"
+    }
+   ],
+   "quelle": "https://www.best-body-shop.de",
+   "stand": "2026-12-24",
+   "hinweis": "Kollagenhydrolysat: 12500 mg (FORTIGEL 5000 mg, TENDOFORTE 5000 mg, VERISOL 2500 mg) · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "best-body-gourmet-premium-pro-protein": {
+  "Banane mit Schokostückchen": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1627 kJ / 389 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "4,4 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "1,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "8,3 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,8 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "77 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,17 g"
+    }
+   ],
+   "quelle": "https://www.best-body-shop.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 25 g"
+  }
+ },
+ "best-body-vital-drink-zerop": {
+  "Eistee-Pfirsich": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "134 kJ / 31 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0,8 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "< 0,5 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,1 g"
+    },
+    {
+     "name": "Portion",
+     "pro100": "5 ml Konzentrat (ca. 2 kcal pro Portion)"
+    }
+   ],
+   "quelle": "https://mytech-home.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 5 ml · enthält B-Vitamine · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Cola Orange": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "359 kJ / 85 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "2 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0,5 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "2 g"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "6,6 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "8,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "96 mg"
+    }
+   ],
+   "quelle": "https://www.mueller.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Werte pro 100 ml Konzentrat · Portion: 5 ml Konzentrat auf 400 ml Wasser"
+  }
+ },
+ "best-joy-cooking-spray": {
+  "Kokosöl": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "3609 kJ / 862 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "100 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "87 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0 g"
+    },
+    {
+     "name": "Pro Sprühstoß (0,25 ml)",
+     "pro100": "ca. 2 kcal"
+    }
+   ],
+   "quelle": "https://www.muskelmacher-shop.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 0,25 ml"
+  }
+ },
+ "biotech-usa-100-pure-whey-protein": {
+  "Black Biscuit": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1625 kJ / 384 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "6,4 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "2,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "9,6 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "7,3 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "73 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,9 g"
+    }
+   ],
+   "quelle": "https://shop.biotechusa.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 28 g"
+  }
+ },
+ "biotech-usa-supernova": {
+  "Blue Raspberry": {
+   "bezug": "1 Portion (9,4 g)",
+   "zeilen": [
+    {
+     "name": "L-Arginin-HCl",
+     "pro100": "2289 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "1717 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "1145 mg"
+    },
+    {
+     "name": "L-Citrullin-Malat",
+     "pro100": "1022 mg"
+    },
+    {
+     "name": "Kreatin-Monohydrat",
+     "pro100": "1014 mg"
+    },
+    {
+     "name": "A-AKG",
+     "pro100": "572 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "10 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "0,8 mg"
+    }
+   ],
+   "quelle": "https://www.sportega.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Zink (63 mg/100 g) · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Wassermelone": {
+   "bezug": "1 Portion (9,4 g)",
+   "zeilen": [
+    {
+     "name": "L-Arginin-HCl",
+     "pro100": "2289 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "1717 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "1145 mg"
+    },
+    {
+     "name": "L-Citrullin-Malat",
+     "pro100": "1022 mg"
+    },
+    {
+     "name": "Kreatin-Monohydrat",
+     "pro100": "1014 mg"
+    },
+    {
+     "name": "A-AKG",
+     "pro100": "572 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "10 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "0,8 mg"
+    }
+   ],
+   "quelle": "https://www.sportega.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Zink (63 mg/100 g) · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Zuckermelone": {
+   "bezug": "1 Portion (9,4 g)",
+   "zeilen": [
+    {
+     "name": "L-Arginin-HCl",
+     "pro100": "2289 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "1717 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "1145 mg"
+    },
+    {
+     "name": "L-Citrullin-Malat",
+     "pro100": "1022 mg"
+    },
+    {
+     "name": "Kreatin-Monohydrat",
+     "pro100": "1014 mg"
+    },
+    {
+     "name": "A-AKG",
+     "pro100": "572 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "10 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "0,8 mg"
+    }
+   ],
+   "quelle": "https://www.sportega.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Zink (63 mg/100 g) · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "biotech-l-carnitine-100-000-liquid": {
+  "Orange": {
+   "bezug": "1 Portion (10 ml)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "0,8 kcal"
+    },
+    {
+     "name": "L-Carnitin",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Inulin",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Grüntee-Extrakt",
+     "pro100": "10 mg (Portion: 10 ml)"
+    }
+   ],
+   "quelle": "https://www.180kmh.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "body-attack-protein-nut-choc": {
+  "Haselnuss Crunch": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2204 kJ / 532 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "39 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "11 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "32,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,1 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole (Polyole)",
+     "pro100": "ca. 33 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "21,4 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,1 g"
+    }
+   ],
+   "quelle": "https://www.great-body.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 15 g"
+  }
+ },
+ "callowfit-0-sossen-und-dressing": {
+  "Vanille": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "331 kJ / 79 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "6 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,4 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "4,2 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,41 g"
+    }
+   ],
+   "quelle": "https://www.kaufland.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 15 ml"
+  },
+  "Zimt": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "341 kJ / 82 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "6,7 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,4 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "quelle": "https://www.kaufland.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 15 ml"
+  },
+  "Cheddar-Cheese Style": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "374 kJ / 89 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "7,3 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "5,3 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "1,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1 g"
+    }
+   ],
+   "quelle": "https://www.callowfit.store",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 15 ml"
+  },
+  "American Mayo Style": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "388 kJ / 93 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,4 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "8,9 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "5,3 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0,4 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1 g"
+    }
+   ],
+   "quelle": "https://www.callowfit.store",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 15 ml"
+  },
+  "Garlic Style": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "430 kJ / 103 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "10,6 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "6,4 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0,7 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,2 g"
+    }
+   ],
+   "quelle": "https://www.callowfit.store/de/products/garlic-style",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 15 ml"
+  },
+  "Ketchup Sriracha Honig": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "262 kJ / 63 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "11 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "4,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "6,4 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "1,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,9 g"
+    }
+   ],
+   "quelle": "https://www.callowfit.store",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 15 ml"
+  }
+ },
+ "classic-mineral-liquid": {
+  "Himbeere": {
+   "bezug": "100 ml",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "223 kJ / 51,8 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "< 0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,537 g"
+    },
+    {
+     "name": "Pro fertiger Portion (720 ml)",
+     "pro100": "4,7 kcal, 0,138 g Salz"
+    }
+   ],
+   "quelle": "https://eiweissdealer24.de",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "gn-base-powder": {
+  "Kirsche": {
+   "bezug": "1 Portion (10 g)",
+   "zeilen": [
+    {
+     "name": "Kalium",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "800 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "375 mg"
+    },
+    {
+     "name": "Zink",
+     "pro100": "5 mg"
+    },
+    {
+     "name": "Beta-Carotin",
+     "pro100": "500 µg"
+    },
+    {
+     "name": "Vitamin D",
+     "pro100": "5 µg"
+    }
+   ],
+   "quelle": "https://www.gigasnutrition.com",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "gn-infusion": {
+  "Kirsche": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1464 kJ / 350 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "66,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,3 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "23,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,71 g"
+    },
+    {
+     "name": "Pro Portion (60 g)",
+     "pro100": "35 g Cluster Dextrin, 13,6 g EAAs"
+    }
+   ],
+   "quelle": "https://gnlaboratories.com",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 60 g"
+  },
+  "Eistee-Pfirsich": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1464 kJ / 350 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "66,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,3 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "23,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,71 g"
+    },
+    {
+     "name": "Pro Portion (60 g)",
+     "pro100": "35 g Cluster Dextrin, 13,6 g EAAs"
+    }
+   ],
+   "quelle": "https://gnlaboratories.com",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 60 g"
+  },
+  "Blaubeere": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1464 kJ / 350 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "66,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,3 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "23,3 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,71 g"
+    },
+    {
+     "name": "Pro Portion (60 g)",
+     "pro100": "35 g Cluster Dextrin, 13,6 g EAAs"
+    }
+   ],
+   "quelle": "https://gnlaboratories.com",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 60 g"
+  }
+ },
+ "gn-narc": {
+  "rote Früchte": {
+   "bezug": "1 Portion (26 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg"
+    },
+    {
+     "name": "Arginin HCl",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "Glycopump",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "1500 mg"
+    },
+    {
+     "name": "NALT",
+     "pro100": "1500 mg"
+    },
+    {
+     "name": "Kakao",
+     "pro100": "1500 mg (300 mg Theobromin)"
+    },
+    {
+     "name": "Natriumbicarbonat",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Rote Bete",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Norvalin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Kiefernrinde",
+     "pro100": "450 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "400 mg"
+    },
+    {
+     "name": "Citicolin",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "Bioflavonoide",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Schisandra",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "AstraGin",
+     "pro100": "50 mg"
+    },
+    {
+     "name": "Pfeffer",
+     "pro100": "10 mg"
+    },
+    {
+     "name": "Vit. B6",
+     "pro100": "2 mg"
+    },
+    {
+     "name": "Vit. B12",
+     "pro100": "5 µg"
+    }
+   ],
+   "quelle": "https://www.supplement-support.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "gn-valhalla-fenrir-white-pump": {
+  "Orange": {
+   "bezug": "1 Portion (26 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "8000 mg"
+    },
+    {
+     "name": "Arginin HCl",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "OxySTORM",
+     "pro100": "3000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Glycopump",
+     "pro100": "1500 mg"
+    },
+    {
+     "name": "Natriumbicarbonat",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Kalium",
+     "pro100": "880 mg"
+    },
+    {
+     "name": "Meersalz",
+     "pro100": "600 mg"
+    },
+    {
+     "name": "Citrus-Bioflavonoide",
+     "pro100": "200 mg (100 mg Hesperidin)"
+    },
+    {
+     "name": "Weidenrinde",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "AstraGin",
+     "pro100": "50 mg"
+    },
+    {
+     "name": "Pfeffer",
+     "pro100": "10 mg"
+    }
+   ],
+   "quelle": "https://www.gigasnutrition.com",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "gods-rage-valhalla-stimbooster": {
+  "Eistee-Pfirsich": {
+   "bezug": "1 Portion (30 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "7000 mg"
+    },
+    {
+     "name": "Arginin HCl",
+     "pro100": "5000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3000 mg"
+    },
+    {
+     "name": "NALT",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Cordyceps",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Acerola",
+     "pro100": "1000 mg (180 mg Vit. C)"
+    },
+    {
+     "name": "Rote Beete",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Rhodiola",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Kakao",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Hesperidin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Granatapfel",
+     "pro100": "400 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "400 mg"
+    },
+    {
+     "name": "Schisandra",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "OPC",
+     "pro100": "75 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "150 mg"
+    },
+    {
+     "name": "Ginkgo",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Weidenrinde",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Guarana",
+     "pro100": "82 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "48 mg"
+    },
+    {
+     "name": "Cayenne",
+     "pro100": "21 mg"
+    },
+    {
+     "name": "Piperin",
+     "pro100": "9,5 mg"
+    },
+    {
+     "name": "Astaxanthin",
+     "pro100": "5 mg"
+    },
+    {
+     "name": "Vit. B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://www.gigasnutrition.com",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Eistee Mango": {
+   "bezug": "1 Portion (30 g)",
+   "zeilen": [
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "7000 mg"
+    },
+    {
+     "name": "Arginin HCl",
+     "pro100": "5000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3000 mg"
+    },
+    {
+     "name": "NALT",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Cordyceps",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Acerola",
+     "pro100": "1000 mg (180 mg Vit. C)"
+    },
+    {
+     "name": "Rote Beete",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Rhodiola",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Kakao",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Hesperidin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Granatapfel",
+     "pro100": "400 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "400 mg"
+    },
+    {
+     "name": "Schisandra",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "OPC",
+     "pro100": "75 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "150 mg"
+    },
+    {
+     "name": "Ginkgo",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Weidenrinde",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Guarana",
+     "pro100": "82 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "48 mg"
+    },
+    {
+     "name": "Cayenne",
+     "pro100": "21 mg"
+    },
+    {
+     "name": "Piperin",
+     "pro100": "9,5 mg"
+    },
+    {
+     "name": "Astaxanthin",
+     "pro100": "5 mg"
+    },
+    {
+     "name": "Vit. B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://www.gigasnutrition.com",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "lenny-larry-s-the-complete-cookie": {
+  "Chocolate Chip": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1557 kJ / 372 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "10,6 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "2,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "51,3 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "26,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "8,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "14,2 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,08 g"
+    }
+   ],
+   "quelle": "https://www.muskelmacher-shop.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 56,5 g · 1 Keks = 113 g (2 Portionen à 56,5 g)"
+  }
+ },
+ "nano-supps-epic-juice": {
+  "Mojito": {
+   "bezug": "1 Portion (25 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "91 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,24 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,15 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0,02 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,02 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "22,25 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,39 g"
+    }
+   ],
+   "quelle": "https://greenspotsa.com/en/products/Nano-Supps-Epic-Juice-Whey-Protein-Isolate",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "laktosefrei (<0,1 g/100 ml) · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "nano-supps-protein-brownie": {
+  "Brownie": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1615 kJ / 386 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "12 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "5,4 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "42 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "18 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "3,5 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "25 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,8 g"
+    }
+   ],
+   "quelle": "https://www.nutriland.ro/en/products/protein-brownie-60g-nanosupps-prajitura-proteica",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 60 g"
+  }
+ },
+ "nano-supps-protein-chips": {
+  "Barbecue": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1705 kJ / 404 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "7,5 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "21 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "2,38 g"
+    }
+   ],
+   "quelle": "https://www.muskelmacher-shop.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 40 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "nano-supps-protein-cups": {
+  "Erdnussbutter": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2094 kJ / 505 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "39 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "22 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "23 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "4,4 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole (Polyole)",
+     "pro100": "18 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "5,9 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "26 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,72 g"
+    }
+   ],
+   "quelle": "https://greenspotsa.com/en/products/akoab-alfol-alsodny-21x2-g-nano-sbs-green-spot",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 42 g · 1 Packung = 2 Cups à 21 g (42 g)"
+  }
+ },
+ "nano-supps-protein-pancake-mix": {
+  "Vanille": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1509 kJ / 361 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "3,8 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "2,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "41,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "5,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "1,6 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "40 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,8 g"
+    }
+   ],
+   "quelle": "https://www.fitnessboutique.fr/products/nano-supps-protein-pancake-mix-prod-nanprtpk500v",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler"
+  }
+ },
+ "nutrend-high-protein-chips": {
+  "Sweet Paprika": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1696 kJ / 401 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "6,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "1,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "40 g"
+    }
+   ],
+   "quelle": "https://www.nutrend.eu/product/high-protein-chips-512/6-x-40-g-sweet-paprika",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 40 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Juicy Steak": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1690 kJ / 400 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5,9 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "1,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "44,8 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "2,5 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "40 g"
+    }
+   ],
+   "quelle": "https://www.nutrend.eu/product/high-protein-chips-512/6-x-40-g-sweet-paprika",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 40 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "vast-total-amino-eaa": {
+  "Blutorange": {
+   "bezug": "1 Portion (13,3 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "130 kJ / 31 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,2 g"
+    },
+    {
+     "name": "L-Citrullin",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Kokosnusswasserpulver",
+     "pro100": "500 mg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "EAA: 8000 mg (davon BCAA 6000 mg, L-Leucin 3000 mg) · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "vast-v8-nitro": {
+  "Pumpberry": {
+   "bezug": "1 Portion (16,5 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3200 mg"
+    },
+    {
+     "name": "Betain",
+     "pro100": "2500 mg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Pfirsich Nektarine": {
+   "bezug": "1 Portion (16,5 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3200 mg"
+    },
+    {
+     "name": "Betain",
+     "pro100": "2500 mg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Himbeerlimonade": {
+   "bezug": "1 Portion (16,5 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3200 mg"
+    },
+    {
+     "name": "Betain",
+     "pro100": "2500 mg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Tropical Pump": {
+   "bezug": "1 Portion (16,5 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Citrullin-Malat",
+     "pro100": "6000 mg"
+    },
+    {
+     "name": "Beta-Alanin",
+     "pro100": "3200 mg"
+    },
+    {
+     "name": "Betain",
+     "pro100": "2500 mg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "koffeinfrei · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "vast-v8-total-energy": {
+  "Blue Raspberry": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "saurer Apfel": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Pfirsich Mango": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Kirschlimonade": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Tiger's Blood": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Orange Passionsfrucht": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Brombeere Limette": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Cola Zitrone": {
+   "bezug": "1 Portion (16,8 g)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "201 kJ / 48 kcal"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "< 1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "CarnoSyn Beta-Alanin",
+     "pro100": "4000 mg"
+    },
+    {
+     "name": "BetaPower Betain",
+     "pro100": "2500 mg"
+    },
+    {
+     "name": "Vitacholine",
+     "pro100": "1600 mg"
+    },
+    {
+     "name": "Koffein",
+     "pro100": "280 mg"
+    },
+    {
+     "name": "S7",
+     "pro100": "55 mg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "6 µg"
+    }
+   ],
+   "quelle": "https://vastsports.eu",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "weider-giant-mega-mass-4000": {
+  "Vanille": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1550 kJ / 365 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,8 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "69 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "20 g"
+    }
+   ],
+   "quelle": "https://www.kaufland.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Portionsgröße: 150 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "weider-isolate-whey-100-cfm": {
+  "Cookies & Cream": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1504 kJ"
+    },
+    {
+     "name": "Fett",
+     "pro100": "1,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "87 g"
+    },
+    {
+     "name": "Pro Portion (30 g)",
+     "pro100": "106 kcal"
+    },
+    {
+     "name": "Verdauungsenzyme DigeZyme",
+     "pro100": "167 mg/100 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 30 g · Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "weider-premium-amino-powder": {
+  "Tropische Früchte": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1558 kJ / 366 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "60 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "26 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,5 g"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "347 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "161 mg"
+    },
+    {
+     "name": "pro Portion (40 g)",
+     "pro100": "8,8 g EAAs"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 40 g"
+  }
+ },
+ "weider-premium-hydration": {
+  "Orange": {
+   "bezug": "1 Portion (7 g)",
+   "zeilen": [
+    {
+     "name": "Kokosnusswasserpulver (Covico)",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Glutapep",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "Kalium",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "Chlorid",
+     "pro100": "240 mg"
+    },
+    {
+     "name": "Natrium",
+     "pro100": "160 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "85 mg"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "80 mg"
+    },
+    {
+     "name": "AstraGin",
+     "pro100": "25 mg"
+    }
+   ],
+   "quelle": "https://www.metasport.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  },
+  "Wildbeere": {
+   "bezug": "1 Portion (7 g)",
+   "zeilen": [
+    {
+     "name": "Kokosnusswasserpulver (Covico)",
+     "pro100": "2000 mg"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Glutapep",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "Kalium",
+     "pro100": "300 mg"
+    },
+    {
+     "name": "Chlorid",
+     "pro100": "240 mg"
+    },
+    {
+     "name": "Natrium",
+     "pro100": "160 mg"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "85 mg"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "80 mg"
+    },
+    {
+     "name": "AstraGin",
+     "pro100": "25 mg"
+    }
+   ],
+   "quelle": "https://www.metasport.de",
+   "stand": "2026-12-24",
+   "quelle_typ": "haendler",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ },
+ "weider-protein-cookie": {
+  "Caramel Choco Fudge": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1917 kJ / 458 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "21 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "14 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "44 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "21 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "24 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,69 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 90 g"
+  },
+  "Double Choc": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1917 kJ / 458 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "21 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "14 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "44 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "21 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "24 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,69 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 90 g"
+  }
+ },
+ "weider-whey-wafer": {
+  "Vanille": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2034 kJ / 486 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "29 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "20 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "31 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole (Polyole)",
+     "pro100": "15 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "30 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,19 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 35 g"
+  },
+  "Schokolade": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2034 kJ / 486 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "29 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "20 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "31 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole (Polyole)",
+     "pro100": "15 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "30 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,19 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 35 g"
+  },
+  "Stracciatella": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2034 kJ / 486 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "29 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "20 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "31 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole (Polyole)",
+     "pro100": "15 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "30 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,19 g"
+    }
+   ],
+   "quelle": "https://www.weider.de",
+   "stand": "2026-12-24",
+   "hinweis": "Portionsgröße: 35 g"
+  }
+ },
+ "weider-premium-collagen": {
+  "neutral": {
+   "bezug": "1 Portion (12 g)",
+   "zeilen": [
+    {
+     "name": "Kollagenpeptide (SOLUGEL)",
+     "pro100": "10 g"
+    },
+    {
+     "name": "Glycin",
+     "pro100": "1,65 g"
+    },
+    {
+     "name": "Taurin",
+     "pro100": "250 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg (100% NRV)"
+    },
+    {
+     "name": "Mangan",
+     "pro100": "0,5 mg (25% NRV)"
+    },
+    {
+     "name": "Kupfer",
+     "pro100": "0,25 mg (25% NRV)"
+    }
+   ],
+   "quelle": "https://www.weider.de/products/premium-collagen",
+   "stand": "2026-12-24",
+   "hinweis": "Unvollständig – fehlende Angaben siehe Verpackung"
+  }
+ }
+}

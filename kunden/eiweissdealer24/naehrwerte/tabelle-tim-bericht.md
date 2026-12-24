@@ -1,0 +1,277 @@
+# Import Tabelle von Tim (24.12.2026)
+
+## Plausibilität – NICHT übernommen, bitte prüfen: 3
+- Weider Premium EAA Zero – Pfirsich-Eistee: kcal 298 vs. berechnet 256
+- Weider Premium EAA Zero – Pink Lemonade (Zitrone): kcal 298 vs. berechnet 256
+- Weider Premium EAA Zero – Tropical: kcal 298 vs. berechnet 256
+
+## gelb (offen): 25
+- Body Attack Low Sugar Cookies – Mandel
+- Body Attack Soßen, versch. – Joghurt
+- Classic Amino Liquid – Orange
+- Classic Amino Liquid – Kirsche
+- Eiweissdealer 24 Classic Whey Protein – Cookies & Cream
+- Eiweissdealer 24 Classic Whey Protein – Vanille
+- Eiweissdealer 24 Classic Whey Protein – Schokolade
+- Eiweissdealer24 Classic Premium Protein – Cookies & Cream
+- Eiweissdealer24 Classic Premium Protein – Vanille
+- Eiweissdealer24 Classic Premium Protein – Erdbeere
+- Eiweissdealer24 Classic Premium Protein – Schokolade
+- Eiweissdealer24 Classic Premium Protein – neutral
+- Eiweissdealer24 Classic Premium Protein – Kokos
+- Eiweissdealer24 Classic Premium Protein – Banane
+- Eiweissdealer24 Classic Premium Protein – Zitrone-Joghurt
+- Eiweissdealer24 Classic Premium Protein – Stracciatella
+- Eiweissdealer24 Classic Premium Protein – Wildbeere
+- Eiweissdealer24 Classic Premium Protein – Pistazie
+- Eiweissdealer24 Classic Premium Protein – Kaffee
+- Eiweissdealer24 Classic Premium Protein – Heidelbeere-Quark
+- Eiweissdealer24 Classic Premium Protein – Pistazie-Schoko
+- Nano Supps Protein Bar – Schokolade-Karamell
+- Nano Supps Protein Cream – weiße Schokolade
+- Nano Supps Protein Cream – Belgische Schokolade
+- SRS Muscle Blaster – Orange-Maracuja
+
+## orange: Referenz/Basis/unvollständige Wirkstoffe – nicht übernommen: 157
+- Atlas Handmade Protein Bar – Kokos-weiße Schokolade  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Birthday Cake  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Schokolade Brownie  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Himbeere - weiße Schokolade  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Blaubeere Muffin  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – dunkle Schokolade  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Schokolade Espresso  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Mango Kokos  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Zimt Rosine  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Macadamia - salziges Karamell  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – Apple Crumble  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- Atlas Handmade Protein Bar – C(h)oconut  [Referenzwerte (Peanut Butter Salted Caramel); Sorten weichen leicht ab (ca. 341–376 kcal) ]
+- BAD ASS® WHEY – Cookies & Cream  [Basiswerte laut Shop-Etikett (kJ nicht ausgewiesen; je nach Charge/Sorte teils 71 g Eiweiß]
+- BAD ASS® WHEY – Vanille  [Basiswerte laut Shop-Etikett (kJ nicht ausgewiesen; je nach Charge/Sorte teils 71 g Eiweiß]
+- BAD ASS® WHEY – Schokolade  [Basiswerte laut Shop-Etikett (kJ nicht ausgewiesen; je nach Charge/Sorte teils 71 g Eiweiß]
+- BAD ASS® WHEY – Erdbeereis  [Basiswerte laut Shop-Etikett (kJ nicht ausgewiesen; je nach Charge/Sorte teils 71 g Eiweiß]
+- Best Body Clear Water Whey Isolate + Hydrolysate – Eistee-Pfirsich  [Referenzwerte Limette Minze; Eistee-Pfirsich & kcal-Wert bitte am Etikett prüfen]
+- Best Body Gourmet Premium Pro Protein – Milchschokolade  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Gourmet Premium Pro Protein – Stracciatella  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Gourmet Premium Pro Protein – Cookies  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Gourmet Premium Pro Protein – Eiskaffee  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Gourmet Premium Pro Protein – Brombeere Joghurt  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Gourmet Premium Pro Protein – Chocolatius  [Referenzwerte Banane mit Schokostückchen (andere Sorten teils ~80 g Eiweiß – Einzelsorte p]
+- Best Body Vital Drink Zerop – Ananas  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – schwarze Johannisbeere  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Cola  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Wassermelone  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Blutorange  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Pfirsich-Maracuja  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Multifrucht  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Kirsch-Cola  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – grüner Apfel  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Waldfrucht  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Bitter Lemon  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – weißer Tee-Pfirsich  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Brazilian Sun  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Kräuterlimonade  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Body Vital Drink Zerop – Apfel Holunderblüte  [Referenzwerte (Eistee-Pfirsich, 100 ml Konzentrat); Werte schwanken je Sorte (ca. 31–85 kc]
+- Best Joy Cooking Spray – Olivenöl  [Basiswerte laut Shop-Etikett (gesättigte FS je Öl-Sorte am Etikett ergänzen)]
+- Best Joy Cooking Spray – Rapsöl  [Basiswerte laut Shop-Etikett (gesättigte FS je Öl-Sorte am Etikett ergänzen)]
+- Best Joy Cooking Spray – Knoblauch Öl  [Basiswerte laut Shop-Etikett (gesättigte FS je Öl-Sorte am Etikett ergänzen)]
+- Best Joy Cooking Spray – Chili Öl  [Basiswerte laut Shop-Etikett (gesättigte FS je Öl-Sorte am Etikett ergänzen)]
+- BioTech USA Iso Whey Zero Clear – Pfirsich-Eistee  [Basiswerte (je nach Sorte 84–85 g Eiweiß; exakter Zuckerwert < 0,5 g bitte am Etikett prüf]
+- BioTech USA Iso Whey Zero Clear – Tropische Früchte  [Basiswerte (je nach Sorte 84–85 g Eiweiß; exakter Zuckerwert < 0,5 g bitte am Etikett prüf]
+- Body Attack Pre Attack 3.0 – Orange-Maracuja  [Teilwerte pro Portion; exakte Portionsgröße & vollständige Wirkstoffliste am Etikett prüfe]
+- Body Attack Pre Attack 3.0 – Apfel  [Teilwerte pro Portion; exakte Portionsgröße & vollständige Wirkstoffliste am Etikett prüfe]
+- Body Attack Pre Attack 3.0 – Cassis  [Teilwerte pro Portion; exakte Portionsgröße & vollständige Wirkstoffliste am Etikett prüfe]
+- Body Attack Protein Nut Choc – Haselnuss cremig  [Referenzwerte Haselnuss Crunch – Einzelsorte am Etikett prüfen]
+- Body Attack Protein Nut Choc – Milky Vanilla  [Referenzwerte Haselnuss Crunch – Einzelsorte am Etikett prüfen]
+- YamBam Nuts – Cookie'n Chocolate  [Referenzwerte (Peanut Butter Caramel) – Sorte Cookie'n Chocolate bitte am Etikett prüfen]
+- Davina Oatsnack – Vanille  [Teilwerte (Referenz Vanille-Apfel-Zimt); kJ, kcal, Fett & Salz am Etikett ergänzen]
+- Classic Mineral Liquid – Brombeere  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – schwarze Johannisbeere  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Cola  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Apfel  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Kirsche  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Cola-Limette  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Blutorange  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Pfirsich-Maracuja  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Multifrucht  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Waldmeister  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Erdbeere-Rhabarber  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Lemon Lime  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Kaktus-Feige  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Holunder  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Mango-Grapefruit  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Birne Melisse  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Grüntee Limette  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – weißer Tee-Pfirsich  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Papaya Traube  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Kiwi Stachelbeere  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- Classic Mineral Liquid – Kirsch-Banane (mit Koffein)  [Referenz-Teilwerte Himbeere (100 ml Konzentrat); KH/Zucker/Eiweiß & Einzelsorte am Etikett]
+- GN EAA Xtreme – Pina Colada  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN EAA Xtreme – Eistee-Pfirsich  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN EAA Xtreme – Waldmeister  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN EAA Xtreme – Eistee-Zitrone  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN EAA Xtreme – Orange Apfel  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN EAA Xtreme – Ice Mango  [Basis-Portionswerte (20 g); vollständige 100-g-Tabelle & Sorte am Etikett prüfen]
+- GN Narc Pump – Blutorange  [Teilweise Wirkstoffwerte pro Portion (23 g); vollständige Dosierungen am Etikett prüfen]
+- GN Narcotica Infection – Apfel  [Hauptwirkstoffe pro Portion (30 g); vollständige Tabelle am Etikett prüfen]
+- GN Narcotica Infection – Red Punch  [Hauptwirkstoffe pro Portion (30 g); vollständige Tabelle am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – Birthday Cake  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – Peanut Butter  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – Double Chocolate  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – white Chocolate Macadamia  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – Chocolate Donut  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Lenny & Larry's The Complete Cookie – Peanut Butter Chocolate Chip  [Referenzwerte Chocolate Chip – Einzelsorte am Etikett prüfen]
+- Nano Supps BCAA Nano – Eistee-Pfirsich  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Wassermelone-Zitrone  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Litschi-Limette  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Wildberry Smash  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Gurke-Limette  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Erdbeere-Basilikum  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Bubblegum (Kaugummi)  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps BCAA Nano – Super Birne  [Nur Energie pro 100 g online abrufbar; Makros & Aminosäuren-Tabelle am Etikett ergänzen]
+- Nano Supps Eggwhite – Vanille  [Basiswerte laut eiweissdealer24.de / atombody.com (je Sorte ggf. leicht abweichend)]
+- Nano Supps Eggwhite – Schokolade  [Basiswerte laut eiweissdealer24.de / atombody.com (je Sorte ggf. leicht abweichend)]
+- Nano Supps Eggwhite – Zimtschnecke  [Basiswerte laut eiweissdealer24.de / atombody.com (je Sorte ggf. leicht abweichend)]
+- Nano Supps Epic Juice – Mango  [Referenz-Portionswerte (25 g) Mojito – Einzelsorte & kJ am Etikett prüfen]
+- Nano Supps Epic Juice – Berry Mix  [Referenz-Portionswerte (25 g) Mojito – Einzelsorte & kJ am Etikett prüfen]
+- Nano Supps Hype Pump – Erdbeere  [Hauptwirkstoffe pro Portion (15 g); vollständige Dosierungen am Etikett prüfen]
+- Nano Supps Hype Pump – Mango-Pfirsich  [Hauptwirkstoffe pro Portion (15 g); vollständige Dosierungen am Etikett prüfen]
+- Nano Supps Hype Pump – saure Apfelringe  [Hauptwirkstoffe pro Portion (15 g); vollständige Dosierungen am Etikett prüfen]
+- Nano Supps Protein Chips – Sour Cream  [Referenz-Teilwerte Barbecue (Sorten: 402–417 kcal, 7,6–9,4 g Fett) – Einzelsorte am Etiket]
+- Nano Supps Protein Chips – Sweet Chili Lime  [Referenz-Teilwerte Barbecue (Sorten: 402–417 kcal, 7,6–9,4 g Fett) – Einzelsorte am Etiket]
+- Nano Supps Protein Chips – Käse  [Referenz-Teilwerte Barbecue (Sorten: 402–417 kcal, 7,6–9,4 g Fett) – Einzelsorte am Etiket]
+- Nano Supps Protein Chips – Paprika  [Referenz-Teilwerte Barbecue (Sorten: 402–417 kcal, 7,6–9,4 g Fett) – Einzelsorte am Etiket]
+- Nutrend 100 % Whey Protein – Erdbeere  [Ges. FS, KH, Zucker & Ballaststoffe aus Ref. Schoko – für Erdbeere bitte am Etikett prüfen]
+- Optimum Nutrition Gold Standard 100 % Whey – Cookies & Cream  [Basiswerte laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Gold Standard 100 % Whey – Erdbeere  [Basiswerte laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Gold Standard 100 % Whey – Milchschokolade  [Schokolade-Basiswerte laut Hersteller (Milchschokolade vs. dunkle Schokolade ggf. leicht a]
+- Optimum Nutrition Gold Standard 100 % Whey – Französische Vanille  [Basiswerte laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Gold Standard 100 % Whey – dunkle Schokolade  [Schokolade-Basiswerte laut Hersteller (Milchschokolade vs. dunkle Schokolade ggf. leicht a]
+- Optimum Nutrition Serious Mass – Cookies & Cream  [Basiswerte EU-Version laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Serious Mass – Vanille  [Basiswerte EU-Version laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Serious Mass – Erdbeere  [Basiswerte EU-Version laut Hersteller (je Sorte leicht abweichend)]
+- Optimum Nutrition Serious Mass – Schokolade  [Basiswerte EU-Version laut Hersteller (je Sorte leicht abweichend)]
+- Scitec Nutrition Amino Charge – Pfirsich  [Nur Portionsgröße & Koffein sicher verifiziert – restliche Aminosäuren am Etikett ergänzen]
+- Scitec Nutrition EAA Xpress – Tropical  [Aminosäuren-Profil pro Portion (10 g); restliche EAAs/Makros am Etikett prüfen]
+- Sinob Honest Whey + – Schokolade  [Mittelwerte aus Ref. Apfelstrudel/Eiskaffee (376–385 kcal, 68,8–73,7 g Eiweiß) – exakte We]
+- Vast AWhey Coffee – Original Coffee  [Basiswerte laut Shop-Etikett (je Sorte ggf. minimal abweichend)]
+- Vast AWhey Coffee – Caramel Macchiato (ohne Instantkaffee)  [Basiswerte laut Shop-Etikett (je Sorte ggf. minimal abweichend)]
+- Vast AWhey Coffee – Vanilla Latte  [Basiswerte laut Shop-Etikett (je Sorte ggf. minimal abweichend)]
+- Vast Rice Pudding – Erdbeere  [Basiswerte (ges. FS & Einzelsorte am Etikett prüfen)]
+- Vast Rice Pudding – Apfelstrudel  [Basiswerte (ges. FS & Einzelsorte am Etikett prüfen)]
+- Vast Rice Pudding – Butterkeks Karamell  [Basiswerte (ges. FS & Einzelsorte am Etikett prüfen)]
+- Warrior Crunch Protein Bar – Cookies & Cream  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Birthday Cake  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Toffee Brownie  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Limettenkuchen  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Himbeere Zitrone Käsekuchen  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Banane Toffee  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Milchschokolade Kokos  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Himbeere dunkle Schokolade  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – dunkle Schokolade Erdnussbutter  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – weiße Schokolade Moccha  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Milchschokolade Kokosnuss  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Warrior Crunch Protein Bar – Erdnussbutter Marmelade  [Referenzwerte Salted Caramel – je nach Sorte leicht abweichend]
+- Weider 60 % Protein Bar – Cookies & Cream  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider 60 % Protein Bar – salzige Erdnuss-Karamell  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Giant Mega Mass 4000 – Erdbeere  [Basis-Teilwerte (Zucker & Salz am Etikett ergänzen)]
+- Weider Giant Mega Mass 4000 – Schokolade  [Basis-Teilwerte (Zucker & Salz am Etikett ergänzen)]
+- Weider Protein 80+ – Cookies & Cream  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Vanille  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Erdbeere  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Schokolade  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Banane  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Stracciatella  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Zitrone-Quark  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Toffee Karamell  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Waldfrucht-Joghurt  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Himbeer-Sahne  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Haselnuss-Nougat  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Protein 80+ – Brownie-Double Choc  [Basiswerte laut Herstellerseite (je Sorte leicht abweichend)]
+- Weider Whey Coffee – Kaffee  [Teilwerte (kcal, Fett, ges. FS, KH, Zucker, Salz am Etikett ergänzen)]
+- Yava Labs Pure Iso Whey – Vanille  [Basiswerte laut Hersteller (kJ & kcal am Etikett ergänzen)]
+- Yava Labs Pure Iso Whey – Erdbeere  [Basiswerte laut Hersteller (kJ & kcal am Etikett ergänzen)]
+
+## orange: gleiche Werte für mehrere Sorten – nicht übernommen: 13
+- Classic EAA Pulver – Pfirsich-Eistee  [Werte laut eiweissdealer24.de (Salz & Portionsgröße am Etikett prüfen)]
+- Classic EAA Pulver – Sauerkirsche  [Werte laut eiweissdealer24.de (Salz & Portionsgröße am Etikett prüfen)]
+- HBN Bacillus Subtilis Biotic Gut Care Drink – neutral  [Teilwerte (kJ, ges. FS, KH, Zucker, Salz am Etikett ergänzen)]
+- HBN Bacillus Subtilis Biotic Gut Care Drink – Rote Beere  [Teilwerte (kJ, ges. FS, KH, Zucker, Salz am Etikett ergänzen)]
+- HBN Bacillus Subtilis Biotic Gut Care Drink – Passionsfrucht-Mango  [Teilwerte (kJ, ges. FS, KH, Zucker, Salz am Etikett ergänzen)]
+- Nano Supps Whey Protein – Vanilla Milkshake  [Teilwerte laut eiweissdealer24.de / great-body.de (KH & Zucker am Etikett ergänzen)]
+- Nano Supps Whey Protein – Strawberry Milkshake  [Teilwerte laut eiweissdealer24.de / great-body.de (KH & Zucker am Etikett ergänzen)]
+- Weider Yippie! Bar – Brownie-Vanille  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+- Weider Yippie! Bar – Cookies-Double Chocolate  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+- Weider Yippie! Bar – Erdnuss-Karamell  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+- Weider Yippie! Bar – Chocolate-Lava  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+- Weider Yippie! Bar – Salziges Karamell  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+- Weider Yippie! Bar – Triple Chocolate  [Teilwerte laut eiweissdealer24.de (kJ, kcal, Fett, ges. FS & Portionsgröße am Etikett ergä]
+
+## zu wenige Werte (unter 4 Pflichtangaben) – nicht übernommen: 1
+- Scitec Nutrition BCAA Xpress – neutral  [Geschmacksneutral = 100 % reine BCAAs; Makrotabelle pro 100 g am Etikett prüfen]
+
+## übernommen (gruen): 52
+- Bad Ass Pump – Orange-Mango
+- Bad Ass Pump Stim Free – Fruit Massage
+- Barebells Protein Bar – Salziges Karamell
+- Best Body Collagen – Orange
+- Best Body Gourmet Premium Pro Protein – Banane mit Schokostückchen
+- Best Body Vital Drink Zerop – Cola Orange
+- Best Joy Cooking Spray – Kokosöl
+- BioTech USA 100 % Pure Whey Protein – Black Biscuit
+- BioTech USA Supernova – Blue Raspberry
+- BioTech USA Supernova – Wassermelone
+- BioTech USA Supernova – Zuckermelone
+- Body Attack Protein Nut Choc – Haselnuss Crunch
+- Callowfit 0% Soßen und Dressing – Vanille
+- Callowfit 0% Soßen und Dressing – Zimt
+- Callowfit 0% Soßen und Dressing – Cheddar-Cheese Style
+- Callowfit 0% Soßen und Dressing – American Mayo Style
+- Callowfit 0% Soßen und Dressing – Garlic Style
+- Callowfit 0% Soßen und Dressing – Ketchup Sriracha Honig
+- GN Base Powder – Kirsche
+- GN Infusion – Kirsche
+- GN Infusion – Eistee-Pfirsich
+- GN Infusion – Blaubeere
+- GN Narc – rote Früchte
+- GN Valhalla Fenrir White Pump – Orange
+- Gods Rage Valhalla Stimbooster – Eistee-Pfirsich
+- Gods Rage Valhalla Stimbooster – Eistee Mango
+- Lenny & Larry's The Complete Cookie – Chocolate Chip
+- Nano Supps Protein Brownie – Brownie
+- Nano Supps Protein Cups – Erdnussbutter
+- Nano Supps Protein Pancake Mix – Vanille
+- Vast Total Amino EAA+ – Blutorange
+- Vast V8 Nitro – Pumpberry
+- Vast V8 Nitro – Pfirsich Nektarine
+- Vast V8 Nitro – Himbeerlimonade
+- Vast V8 Nitro – Tropical Pump
+- Vast V8 Total Energy – Blue Raspberry
+- Vast V8 Total Energy – saurer Apfel
+- Vast V8 Total Energy – Pfirsich Mango
+- Vast V8 Total Energy – Kirschlimonade
+- Vast V8 Total Energy – Tiger's Blood
+- Vast V8 Total Energy – Orange Passionsfrucht
+- Vast V8 Total Energy – Brombeere Limette
+- Vast V8 Total Energy – Cola Zitrone
+- Weider Premium Amino Powder – Tropische Früchte
+- Weider Premium Hydration – Orange
+- Weider Premium Hydration – Wildbeere
+- Weider Protein Cookie – Caramel Choco Fudge
+- Weider Protein Cookie – Double Choc
+- Weider Whey Wafer – Vanille
+- Weider Whey Wafer – Schokolade
+- Weider Whey Wafer – Stracciatella
+- Weider® Premium Collagen – neutral
+
+## übernommen (orange): 10
+- Best Body Clear Water Whey Isolate + Hydrolysate – Limette Minze
+- Best Body Vital Drink Zerop – Eistee-Pfirsich
+- Biotech L-Carnitine 100.000 Liquid – Orange
+- Classic Mineral Liquid – Himbeere
+- Nano Supps Epic Juice – Mojito
+- Nano Supps Protein Chips – Barbecue
+- Nutrend High Protein Chips – Sweet Paprika
+- Nutrend High Protein Chips – Juicy Steak
+- Weider Giant Mega Mass 4000 – Vanille
+- Weider Isolate Whey 100 CFM – Cookies & Cream
+
