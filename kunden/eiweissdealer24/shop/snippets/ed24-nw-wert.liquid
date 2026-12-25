@@ -1,0 +1,110 @@
+{%- doc -%}
+  ED24 Nährwert-Zelle: vereinheitlicht einen Wert (Komma statt Punkt, Tausenderpunkt weg, „X kJ / Y kcal“)
+  und rechnet ihn bei f != 1 um (z. B. pro 100 g → pro Portion). Rundung nach EU-Leitfaden:
+  Energie ganzzahlig, ab 10 ganzzahlig, 1–10 eine Nachkommastelle, darunter zwei (gilt auch bei f = 1). mg ≥ 1000 → g, µg ≥ 1000 → mg.
+  Gibt nichts aus, wenn der Wert nicht sicher umgerechnet werden kann (Aufrufer zeigt dann „–“).
+
+  @param {string} v - Wert, z. B. "5.0 g" oder "1598 kJ/377 kcal"
+  @param {number} f - Faktor (1 = nur vereinheitlichen)
+{%- enddoc -%}
+{%- liquid
+  assign t = v | strip | replace: 'kJ/', 'kJ / ' | replace: 'kJ /', 'kJ / ' | replace: ' kJ (', ' kJ / ' | replace: ' kcal)', ' kcal' | replace: '  ', ' ' | replace: '  ', ' '
+  assign rechnen = true
+  if f == 1
+    assign rechnen = false
+  endif
+  assign ok = true
+  if rechnen
+    if t contains '%' or t == ''
+      assign ok = false
+    endif
+  endif
+  assign einheiten = 'g,mg,µg,mcg,kJ,kcal,ml,IE,KBE' | split: ','
+  assign toks = t | split: ' '
+  assign out = ''
+  assign tausch = ''
+  assign zahlen = 0
+  for tk in toks
+    assign pre = ''
+    assign kern = tk
+    assign c0 = tk | slice: 0, 1
+    if c0 == '(' or c0 == '<' or c0 == '>' or c0 == '~'
+      assign pre = c0
+      assign kern = tk | slice: 1, 50
+    endif
+    assign c = kern | slice: 0, 1
+    assign ziffer = false
+    if c != '' and '0123456789' contains c
+      assign ziffer = true
+    endif
+    if ziffer and kern contains ':'
+      assign ziffer = false
+    endif
+    if ziffer
+      assign zahlen = zahlen | plus: 1
+      if kern contains '.'
+        assign tp = kern | split: '.'
+        assign tp1 = tp[1] | size
+        if tp1 == 3 and tp[0] != '0'
+          assign kern = tp[0] | append: tp[1]
+        else
+          assign kern = kern | replace: '.', ','
+        endif
+      endif
+      if rechnen
+        assign ni = forloop.index
+        assign u = toks[ni] | default: '' | remove: ')' | remove: ',' | remove: ';' | remove: '*'
+        unless einheiten contains u
+          assign ok = false
+        endunless
+        assign x = kern | replace: ',', '.' | times: f
+        if u == 'mg' and x >= 1000
+          assign x = x | divided_by: 1000.0
+          assign tausch = 'mg'
+        elsif u == 'µg' and x >= 1000
+          assign x = x | divided_by: 1000.0
+          assign tausch = 'µg'
+        endif
+        if u == 'kJ' or u == 'kcal' or x >= 10
+          assign s = x | round
+        elsif x >= 1
+          assign s = x | round: 1
+        else
+          assign s = x | round: 2
+          if s == 0 and x > 0
+            assign ok = false
+          endif
+        endif
+        assign kern = s | append: '' | replace: '.', ','
+      else
+        assign ni = forloop.index
+        assign u = toks[ni] | default: '' | remove: ')' | remove: ',' | remove: ';' | remove: '*'
+        if u != '' and einheiten contains u
+          assign x = kern | replace: ',', '.' | times: 1.0
+          if u == 'kJ' or u == 'kcal' or x >= 10
+            assign s = x | round
+          elsif x >= 1
+            assign s = x | round: 1
+          else
+            assign s = x | round: 2
+          endif
+          if s != 0 or x == 0
+            assign kern = s | append: '' | replace: '.', ','
+          endif
+        endif
+      endif
+    elsif tausch != ''
+      if tausch == 'mg'
+        assign kern = kern | replace_first: 'mg', 'g'
+      else
+        assign kern = kern | replace_first: 'µg', 'mg'
+      endif
+      assign tausch = ''
+    endif
+    assign out = out | append: pre | append: kern | append: ' '
+  endfor
+  if rechnen and zahlen == 0
+    assign ok = false
+  endif
+-%}
+{%- if ok -%}{{ out | strip }}{%- endif -%}

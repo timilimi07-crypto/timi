@@ -1,0 +1,486 @@
+{%- doc -%}
+  ED24 Nährwerte – einheitliche Tabelle (Stand 25.12.2026).
+  Jede Tabelle hat dieselbe Form: Kopf „Nährwerte | pro 100 g/ml | pro Portion (…)“, Pflichtzeilen in fester
+  LMIV-Reihenfolge (fehlender Wert = „–“), danach Zusatzzeilen (Vitamine, Wirkstoffe …). % NRV als Klammerzusatz.
+  Anzeige-Regeln (die Daten selbst bleiben unverändert): Zeilennamen vereinheitlicht, Komma statt Punkt,
+  „X kJ / Y kcal“; fehlende Portionswerte werden aus pro 100 g × Portion gerechnet (nicht bei Werten „inkl. Milch“),
+  reine Portionstabellen (Booster) bekommen die Spalte pro 100 g gerechnet; interne Recherche-Notizen im Hinweis
+  werden ausgeblendet. Rechnen/Vereinheitlichen der Zellen: snippets/ed24-nw-wert.liquid.
+  Datenquelle: Varianten-Metafeld custom.naehrwerte (JSON). Reihenfolge der Suche für die gewählte Variante:
+  eigene Werte → andere Variante mit demselben Geschmack → Eintrag mit "alle": true (aus der Produktbeschreibung)
+  → bisherige Tabelle aus der Beschreibung (fallback).
+
+  @param {object} product - Das Produkt
+  @param {string} [fallback] - HTML der bisherigen Nährwert-Angaben aus der Beschreibung
+{%- enddoc -%}
+{%- liquid
+  assign sel = product.selected_or_first_available_variant
+  assign nw_idx = -1
+  for o in product.options_with_values
+    assign on = o.name | downcase
+    if on contains 'geschmack' or on contains 'sorte' or on contains 'aroma' or on contains 'farbe' or on contains 'design' or on contains 'flavo'
+      assign nw_idx = forloop.index0
+      break
+    endif
+  endfor
+  if nw_idx < 0 and product.options.size == 1
+    assign nw_idx = 0
+  endif
+  assign sel_fl = ''
+  if nw_idx >= 0
+    assign sel_fl = sel.options[nw_idx]
+  endif
+
+  comment
+    Gewählte Tabelle bestimmen: eigene → gleicher Geschmack → "alle"
+  endcomment
+  assign shown_id = ''
+  assign alle_id = ''
+  assign sd = sel.metafields.custom.naehrwerte.value
+  if sd.zeilen.size > 0 and sd.alle != true
+    assign shown_id = sel.id | append: ''
+  endif
+  for v in product.variants
+    assign d = v.metafields.custom.naehrwerte.value
+    if d.zeilen.size > 0
+      if d.alle == true
+        if alle_id == ''
+          assign alle_id = v.id | append: ''
+        endif
+      elsif shown_id == '' and sel_fl != '' and nw_idx >= 0 and v.options[nw_idx] == sel_fl
+        assign shown_id = v.id | append: ''
+      endif
+    endif
+  endfor
+  if shown_id == ''
+    assign shown_id = alle_id
+  endif
+
+  assign kern = 'Energie;energie,brennwert,energiewert,physiologischer brennwert,energy|Fett;fett,fette|davon gesättigte Fettsäuren;davon gesättigte fettsäuren,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren|davon einfach ungesättigte Fettsäuren;davon einfach ungesättigte fettsäuren|davon mehrfach ungesättigte Fettsäuren;davon mehrfach ungesättigte fettsäuren|Kohlenhydrate;kohlenhydrate,kohlenhydrat|davon Zucker;davon zucker,zucker|davon mehrwertige Alkohole;davon mehrwertige alkohole,davon mehrwertige alkohole (polyole)|davon Stärke;davon stärke|Ballaststoffe;ballaststoffe,ballastoffe|Eiweiß;eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß|Salz;salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: '|'
+  assign pflicht = 'Energie|Fett|davon gesättigte Fettsäuren|Kohlenhydrate|davon Zucker|Ballaststoffe|Eiweiß|Salz' | split: '|'
+  assign alle_alias = 'energie,brennwert,energiewert,physiologischer brennwert,energy,fett,fette,davon gesättigte fettsäuren,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren,davon einfach ungesättigte fettsäuren,davon mehrfach ungesättigte fettsäuren,kohlenhydrate,kohlenhydrat,davon zucker,zucker,davon mehrwertige alkohole,davon mehrwertige alkohole (polyole),davon stärke,ballaststoffe,ballastoffe,eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß,salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: ','
+-%}
+<div class="ed24-nw" data-ed24-nw data-product="{{ product.id }}">
+  {%- for v in product.variants -%}
+    {%- assign d = v.metafields.custom.naehrwerte.value -%}
+    {%- if d.zeilen.size > 0 -%}
+      {%- liquid
+        assign fl = ''
+        if nw_idx >= 0 and d.alle != true
+          assign fl = v.options[nw_idx]
+        endif
+        assign vid = v.id | append: ''
+
+        comment
+          Kopfzeile, Portion, Rechenmodus
+        endcomment
+        assign bezug = d.bezug | default: '100 g' | strip
+        assign bz = bezug | downcase
+        assign b3 = bz | slice: 0, 3
+        assign booster = false
+        if b3 != '100'
+          assign booster = true
+        endif
+        assign ptext = d.portion | default: '' | strip
+        if booster
+          assign ptext = bezug
+          if bezug contains '('
+            assign ptext = bezug | split: '(' | last | split: ')' | first | strip
+          endif
+        endif
+        assign pamt = ''
+        assign pnum = 0
+        assign punit = ''
+        if ptext != ''
+          assign ct = ptext | split: ' '
+          assign c0 = ct[0] | slice: 0, 1
+          assign ct1 = ct[1] | default: '' | remove: ','
+          assign einfach = false
+          if c0 != '' and '0123456789' contains c0
+            if ct1 == 'g' or ct1 == 'ml'
+              assign einfach = true
+            endif
+          endif
+          if einfach
+            assign pamt = ct[0] | append: ' ' | append: ct1
+            assign punit = ct1
+            unless ct[0] contains 'x' or ct[0] contains '×'
+              assign pnum = ct[0] | replace: ',', '.' | times: 1.0
+            endunless
+          elsif ptext contains '('
+            assign inner = ptext | split: '(' | last | split: ')' | first | strip
+            assign i0 = inner | slice: 0, 1
+            if i0 != '' and '0123456789' contains i0
+              unless inner contains '%'
+                assign pamt = inner
+                assign it = inner | split: ' '
+                if it.size == 2
+                  if it[1] == 'g' or it[1] == 'ml'
+                    assign punit = it[1]
+                    unless it[0] contains 'x'
+                      assign pnum = it[0] | replace: ',', '.' | times: 1.0
+                    endunless
+                  endif
+                endif
+              endunless
+            endif
+          elsif ptext.size <= 14 and c0 != '' and '0123456789' contains c0
+            assign pamt = ptext
+          endif
+        endif
+        assign kopf100 = 'pro&nbsp;100&nbsp;g'
+        if booster
+          if punit == 'ml'
+            assign kopf100 = 'pro&nbsp;100&nbsp;ml'
+          endif
+        elsif bz contains 'ml'
+          assign kopf100 = 'pro&nbsp;100&nbsp;ml'
+        endif
+        assign kopfp = 'pro&nbsp;Portion'
+        if pamt != ''
+          assign pamt_h = pamt | escape | replace: ' ', '&nbsp;'
+          assign kopfp = kopfp | append: ' (' | append: pamt_h | append: ')'
+        endif
+        assign hroh = d.hinweis | default: '' | downcase
+        assign pl = ptext | downcase
+        assign milch = false
+        if pl contains 'milch' or pl contains 'fertig' or hroh contains 'milch'
+          assign milch = true
+        endif
+        assign f_p = 1
+        assign f_100 = 1
+        assign calc_p = false
+        assign calc_100 = false
+        if pnum > 0
+          if booster
+            assign calc_100 = true
+            assign f_100 = 100.0 | divided_by: pnum
+          elsif milch == false
+            assign calc_p = true
+            assign f_p = pnum | divided_by: 100.0
+          endif
+        endif
+
+        comment
+          Hinweis: nur kundenrelevante Teile (interne Recherche-Notizen und Quellen-Dopplungen ausblenden)
+        endcomment
+        assign weg = 'händler|herstellername|herstellerprodukt|etikett|pdf|herstellerseite|übersetzt|englisch|britisch|französisch|sorte beim hersteller|name bei|nrv =|nrv –|nrv-angaben|%-angaben|salz berechnet|zeilen ohne portionswert|ab „|veröffentlichung|vertriebsquelle|länderauswahl|ean |schreibweise|restposten|ausverkauft|achtung|webtabelle|webwerte|zusätzlich werte|die zeile|pro100|werte von|werte vom|werte aus|kein etikett|nicht übernommen|zeigt für alle|dieselbe tabelle|das verlinkte|rechnerisch|unzubereitete|hersteller gibt|hersteller nennt|nährwerttabelle des herstellers|etikett nennt|** =|herstellerangaben|sinob|olimpsport|identisch mit|nur pro 100 g|an dieser stelle|nicht angegeben|tabelle nur|im verhältnis|nur wirkstoffe|keine nährwerte zu|makronährstoff|produkt bei|eiweißgehalt|magnesiumformen|cherry“|phyllanthus|barebells|freigegeben|hersteller schreibt|sprühstoß entspricht|die werte stehen|dosis:|natrium nur|natrium weniger|bcaas ca|l-leucin, l-isoleucin|arginin hcl|werden statt|angerichtete getränk|aminosäuren sind|vitamingehalt|1 keks|1 packung|tr. beträgt' | split: '|'
+        assign pbleib = 'wasser|milch|flüssigkeit|getränk|riegel|cookie|keks|flasche|messlöffel|sprühstoß|kapsel|tablette|tagesportion|×| x ' | split: '|'
+        assign hin = d.hinweis | default: '' | replace: 'z. B.', 'z§ B§' | replace: 'i. Tr.', 'i§ Tr§' | replace: 'ca. ', 'ca§ ' | replace: 'max. ', 'max§ ' | replace: 'inkl. ', 'inkl§ ' | replace: '. ', '|' | replace: ' · ', '|' | replace: '; ', '|' | split: '|'
+        assign hout = ''
+        for teil in hin
+          assign tt = teil | strip | replace: '§', '.'
+          assign tl = tt | downcase
+          assign raus = false
+          for w in weg
+            if tl contains w
+              assign raus = true
+              break
+            endif
+          endfor
+          if raus == false and tl contains 'portion'
+            assign raus = true
+            for w in pbleib
+              if tl contains w
+                assign raus = false
+                break
+              endif
+            endfor
+            assign tl12 = tl | slice: 0, 12
+            if tl contains 'unvollständig' or tl contains 'verzehrempfehlung' or tl12 == 'zubereitung'
+              assign raus = false
+            endif
+          endif
+          if raus == false and tt != ''
+            assign tt = tt | replace: 'Portionsgröße: ', '1 Portion = ' | replace: 'Portion laut Hersteller: ', '1 Portion = ' | replace_first: 'Portion: ', '1 Portion = '
+            assign tt = tt | strip
+            assign tlast = tt | slice: -1
+            if tlast == '.'
+              assign tt = tt | slice: 0, tt.size | remove_last: '.'
+            endif
+            if hout != ''
+              assign hout = hout | append: ' · '
+            endif
+            assign hout = hout | append: tt
+          endif
+        endfor
+        assign hl = hout | downcase
+        assign hat_konz = false
+        if hl contains 'konzentrat'
+          assign hat_konz = true
+        endif
+        if bz contains 'konzentrat' and hat_konz == false
+          assign hout = 'Werte pro 100 ml Konzentrat · ' | append: hout
+        endif
+        if booster and bz contains 'tagesportion' and pamt != ''
+          assign hout = 'Portion = Tagesportion (' | append: pamt | append: ') · ' | append: hout
+        endif
+        if booster == false and ptext != '' and ptext != pamt
+          assign langp = false
+          for w in pbleib
+            if hl contains w
+              assign langp = true
+              break
+            endif
+          endfor
+          if hl contains 'zubereitung' or hl contains '1 portion ='
+            assign langp = true
+          endif
+          unless langp
+            assign hout = '1 Portion = ' | append: ptext | append: ' · ' | append: hout
+          endunless
+        endif
+        assign kernwerte = 0
+        for z in d.zeilen
+          assign zn = z.name | downcase | strip
+          if alle_alias contains zn
+            assign zv = z.pro100 | append: z.portion
+            if zv contains '0' or zv contains '1' or zv contains '2' or zv contains '3' or zv contains '4' or zv contains '5' or zv contains '6' or zv contains '7' or zv contains '8' or zv contains '9'
+              assign kernwerte = kernwerte | plus: 1
+            endif
+          endif
+        endfor
+        assign hl = hout | downcase
+        assign hat_unv = false
+        if hl contains 'unvollständig'
+          assign hat_unv = true
+        endif
+        if kernwerte == 0 and hat_unv == false
+          if hout != ''
+            assign hout = hout | append: ' · '
+          endif
+          assign hout = hout | append: 'Keine Angaben zu Energie und Nährstoffen, nur Wirkstoffe'
+        endif
+        assign hout = hout | strip
+        assign hend = hout | slice: -1, 1
+        if hend == '·'
+          assign hout = hout | slice: 0, hout.size | remove_last: '·' | strip
+        endif
+
+        comment
+          Zeilenfolge: Kernzeilen (mit angehängten „davon“-Zeilen), fehlende Pflichtzeilen als „m:Name“, dann Zusatzzeilen
+        endcomment
+        assign folge = ''
+        assign used = ','
+        for kd in kern
+          assign kparts = kd | split: ';'
+          assign kname = kparts[0]
+          assign kal = kparts[1] | split: ','
+          assign hit = -1
+          for z in d.zeilen
+            assign zn = z.name | downcase | strip
+            if kal contains zn
+              assign hit = forloop.index0
+              break
+            endif
+          endfor
+          if hit >= 0
+            assign folge = folge | append: hit | append: ':' | append: kname | append: '|'
+            assign used = used | append: hit | append: ','
+            assign nxt = hit | plus: 1
+            for z in d.zeilen offset: nxt
+              assign zn = z.name | downcase | strip
+              assign zn6 = zn | slice: 0, 6
+              if alle_alias contains zn
+                break
+              endif
+              if zn6 == 'davon ' or z.einzug == true
+                assign zi = nxt | plus: forloop.index0
+                assign folge = folge | append: zi | append: ':|'
+                assign used = used | append: zi | append: ','
+              else
+                break
+              endif
+            endfor
+          elsif pflicht contains kname
+            assign folge = folge | append: 'm:' | append: kname | append: '|'
+          endif
+        endfor
+        for z in d.zeilen
+          assign zn = z.name | downcase | strip
+          assign key = ',' | append: forloop.index0 | append: ','
+          unless used contains key or alle_alias contains zn
+            assign folge = folge | append: forloop.index0 | append: ':|'
+          endunless
+        endfor
+        assign folge = folge | split: '|'
+
+        assign has_nrv = false
+        for z in d.zeilen
+          if z.nrv != blank
+            assign has_nrv = true
+            break
+          endif
+        endfor
+      -%}
+      <div class="ed24-nw__panel" data-variant="{{ v.id }}" data-flavor="{{ fl | escape }}"{% if d.alle == true %} data-alle{% endif %}{% unless vid == shown_id %} hidden{% endunless %}>
+        {%- if fl != blank -%}<p class="ed24-nw__flav">Geschmack: <strong>{{ fl | escape }}</strong></p>{%- endif -%}
+        <div class="ed24-nutri-wrap">
+          <table class="ed24-nutri ed24-nutri--nw">
+            <thead>
+              <tr>
+                <th scope="col">Nährwerte</th>
+                <th scope="col">{{ kopf100 }}</th>
+                <th scope="col">{{ kopfp }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {%- for f in folge -%}
+                {%- liquid
+                  assign fp = f | split: ':'
+                  assign v1 = '–'
+                  assign v2 = '–'
+                  assign nrv = ''
+                  assign sub = false
+                  if fp[0] == 'm'
+                    assign zname = fp[1]
+                  else
+                    assign zi = fp[0] | plus: 0
+                    assign z = d.zeilen[zi]
+                    assign zname = fp[1] | default: z.name
+                    assign r1 = z.pro100 | default: '' | strip
+                    assign r2 = z.portion | default: '' | strip
+                    if booster
+                      assign r2 = r1
+                      assign r1 = ''
+                      if calc_100 and r2 != ''
+                        capture r1
+                          render 'ed24-nw-wert', v: r2, f: f_100
+                        endcapture
+                        assign r1 = r1 | strip
+                      endif
+                    elsif r2 == '' and calc_p and r1 != ''
+                      capture r2
+                        render 'ed24-nw-wert', v: r1, f: f_p
+                      endcapture
+                      assign r2 = r2 | strip
+                    endif
+                    if r1 contains '.' or r1 contains ',' or r1 contains 'kJ'
+                      capture r1
+                        render 'ed24-nw-wert', v: r1, f: 1
+                      endcapture
+                      assign r1 = r1 | strip
+                    endif
+                    if r2 contains '.' or r2 contains ',' or r2 contains 'kJ'
+                      capture r2
+                        render 'ed24-nw-wert', v: r2, f: 1
+                      endcapture
+                      assign r2 = r2 | strip
+                    endif
+                    if r1 != ''
+                      assign v1 = r1
+                    endif
+                    if r2 != ''
+                      assign v2 = r2
+                    endif
+                    if z.nrv != blank
+                      assign nrv = z.nrv | strip
+                    endif
+                    if z.einzug == true
+                      assign sub = true
+                    endif
+                  endif
+                  assign zn6 = zname | downcase | slice: 0, 6
+                  if zn6 == 'davon '
+                    assign sub = true
+                  endif
+                -%}
+                <tr>
+                  <th scope="row"{% if sub %} class="ed24-sub"{% endif %}>{{ zname | escape }}</th>
+                  <td>{{ v1 | escape | replace: ' kJ', '&nbsp;kJ' | replace: ' kcal', '&nbsp;kcal' | replace: ' mg', '&nbsp;mg' | replace: ' µg', '&nbsp;µg' | replace: ' g', '&nbsp;g' | replace: ' ml', '&nbsp;ml' | replace: '&lt; ', '&lt;&nbsp;' }}{% if nrv != '' and v2 == '–' %} <span class="ed24-nw__nrv">({{ nrv | escape | replace: ' %', '&nbsp;%' }}*)</span>{% endif %}</td>
+                  <td>{{ v2 | escape | replace: ' kJ', '&nbsp;kJ' | replace: ' kcal', '&nbsp;kcal' | replace: ' mg', '&nbsp;mg' | replace: ' µg', '&nbsp;µg' | replace: ' g', '&nbsp;g' | replace: ' ml', '&nbsp;ml' | replace: '&lt; ', '&lt;&nbsp;' }}{% if nrv != '' and v2 != '–' %} <span class="ed24-nw__nrv">({{ nrv | escape | replace: ' %', '&nbsp;%' }}*)</span>{% endif %}</td>
+                </tr>
+              {%- endfor -%}
+            </tbody>
+          </table>
+        </div>
+        {%- if has_nrv -%}<p class="ed24-nw__note">* % der Referenzmenge (NRV) für einen durchschnittlichen Erwachsenen</p>{%- endif -%}
+        {%- if hout != blank -%}<p class="ed24-nw__note">{{ hout | escape }}</p>{%- endif -%}
+        <p class="ed24-nw__src">
+          {%- case d.quelle_typ -%}
+            {%- when 'haendler' -%}Angaben laut Händler, nicht vom Hersteller bestätigt
+            {%- when 'beschreibung' -%}Angaben laut Produktbeschreibung
+            {%- else -%}Angaben laut Hersteller
+          {%- endcase -%}
+          {%- if d.stand != blank %} (Stand {{ d.stand | date: '%d.%m.%Y' }}){% endif -%}
+          {%- assign q = d.quelle | default: '' | strip -%}
+          {%- assign q5 = q | slice: 0, 5 -%}
+          {%- if q5 == 'https' and d.quelle_typ != 'beschreibung' %} · <a href="{{ q | escape }}" target="_blank" rel="noopener nofollow">{% if d.quelle_typ == 'haendler' %}Quelle{% else %}Herstellerseite{% endif %}</a>{% endif -%}
+        </p>
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if fallback != blank -%}
+    <div class="ed24-nw__fallback" data-ed24-nw-fallback{% if shown_id != '' %} hidden{% endif %}>{{ fallback }}</div>
+  {%- endif -%}
+  <script type="application/json" data-ed24-nw-map>
+    {
+    {%- for v in product.variants -%}
+      {%- assign fl = '' -%}{%- if nw_idx >= 0 -%}{%- assign fl = v.options[nw_idx] -%}{%- endif -%}
+      "{{ v.id }}": {{ fl | json }}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+    }
+  </script>
+</div>
+<style>
+  .ed24-nw__flav{margin:12px 0 6px;font-size:14px;color:#b4b4ba}
+  .ed24-nw__flav strong{color:#fff;font-weight:700}
+  .ed24-nw .ed24-nutri-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 10px}
+  .ed24-nutri.ed24-nutri--nw{width:100%;min-width:0;table-layout:auto;border-collapse:collapse;font-size:14px;line-height:1.35;background:rgba(255,255,255,.03)}
+  .ed24-nutri--nw thead th{padding:9px 10px;text-align:right;white-space:normal;vertical-align:bottom}
+  .ed24-nutri--nw thead th:first-child{text-align:left}
+  .ed24-nutri--nw tbody th,.ed24-nutri--nw td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+  .ed24-nutri--nw tbody th{font-weight:400;text-align:left;white-space:normal;color:#fff}
+  .ed24-nutri--nw tbody th.ed24-sub{padding-left:24px;color:#b4b4ba}
+  .ed24-nutri--nw td{text-align:right;white-space:normal;width:1%;min-width:5.5em}
+  .ed24-nutri--nw tbody tr:nth-child(even){background:rgba(255,255,255,.04)}
+  .ed24-nw__nrv{color:#b4b4ba;white-space:nowrap}
+  .ed24-nw__note{font-size:13px;color:#b4b4ba;margin:4px 0}
+  .ed24-nw__src{font-size:12px;color:#8a8a90;margin:4px 0 0}
+  .ed24-nw__src a{color:#b4b4ba;text-decoration:underline}
+  @media (max-width:749px){
+    .ed24-nutri.ed24-nutri--nw{font-size:13px}
+    .ed24-nutri--nw thead th{font-size:10.5px;padding:8px 6px}
+    .ed24-nutri--nw tbody th,.ed24-nutri--nw td{padding:6px 6px}
+    .ed24-nutri--nw tbody th{padding-left:8px}
+    .ed24-nutri--nw tbody th.ed24-sub{padding-left:18px}
+    .ed24-nutri--nw td{min-width:4.6em}
+  }
+</style>
+<script>
+  (function () {
+    if (window.ed24NwInit) return;
+    window.ed24NwInit = true;
+    function show(root, id) {
+      id = String(id);
+      var map = {};
+      try { map = JSON.parse(root.querySelector('[data-ed24-nw-map]').textContent); } catch (e) {}
+      var panels = Array.prototype.slice.call(root.querySelectorAll('.ed24-nw__panel'));
+      var own = panels.filter(function (p) { return !p.hasAttribute('data-alle'); });
+      var hit = own.filter(function (p) { return p.dataset.variant === id; })[0];
+      if (!hit && map[id]) hit = own.filter(function (p) { return p.dataset.flavor === map[id]; })[0];
+      if (!hit) hit = panels.filter(function (p) { return p.hasAttribute('data-alle'); })[0];
+      panels.forEach(function (p) { p.hidden = p !== hit; });
+      var fb = root.querySelector('[data-ed24-nw-fallback]');
+      if (fb) fb.hidden = !!hit;
+      var det = root.closest('details');
+      if (det) det.hidden = !hit && !fb;
+    }
+    document.addEventListener('variant:update', function (e) {
+      var d = e.detail || {}, v = d.resource;
+      if (!v || !v.id) return;
+      var pid = d.data && d.data.productId ? String(d.data.productId) : '';
+      document.querySelectorAll('[data-ed24-nw]').forEach(function (r) {
+        if (!pid || pid === r.dataset.product) show(r, v.id);
+      });
+    });
+    function init() {
+      document.querySelectorAll('[data-ed24-nw]').forEach(function (r) {
+        var m = location.search.match(/[?&]variant=(\d+)/);
+        if (m) show(r, m[1]);
+        else if (!r.querySelector('.ed24-nw__panel:not([hidden])') && !r.querySelector('[data-ed24-nw-fallback]')) { var det = r.closest('details'); if (det) det.hidden = true; }
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  })();
+</script>

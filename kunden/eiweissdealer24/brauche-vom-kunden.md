@@ -107,3 +107,162 @@ Online nicht abrufbar (Bot-Prüfung bzw. Umleitung), Liste je Sorte in `naehrwer
 ## Nährwerte Best Body – Runde 2 Händler (angelegt von recherche, Bericht G2, 23.12.2026)
 - [ ] **Best Body: 38 Sorten weiter offen** (Liste mit Gründen: `naehrwerte/haendler-bestbody-fehlt.md`). Bitte Etikettenfotos (Nährwerttabelle) vor allem von: Vital Drink Zerop grüner Apfel, Waldfrucht, weißer Tee-Pfirsich, Kräuterlimonade, Cola Orange, Cola, Blutorange, Ananas, Eistee-Pfirsich; Gourmet Premium Pro Protein Eiskaffee, Chocolatius, Milchschokolade, Stracciatella, Cookies, Banane mit Schokostückchen, Brombeere Joghurt; Clear Water Whey Eistee-Pfirsich und Limette Minze; Collagen Orange.
 - [ ] **Mario kurz fragen:** Ist das **Classic Mineral Liquid** ein umetikettierter Best Body Vital Drink Zerop? 18 von 22 Sorten heißen gleich. Aber Best Body Kirsche-Banane enthält laut Zutaten kein Koffein, Classic „Kirsch-Banane (mit Koffein)“ schon. Am besten ein Foto vom Classic-Etikett (Nährwerte + Zutaten).
+
+## Nährwerte – einheitliche Tabelle: noch offen (angelegt von shopify-spezialist, 25.12.2026)
+
+Alle Nährwerttabellen im Shop haben seit 25.12. dieselbe Form. Bei den folgenden Produkten fehlen dafür noch Angaben. Bitte nichts schätzen – nur Werte vom Etikett oder vom Hersteller.
+
+### Portionsgröße fehlt (Spalte „pro Portion“ zeigt nur „–“ oder Werte ohne Mengenangabe)
+Bitte die Portionsgröße in Gramm bzw. Milliliter laut Etikett nennen.
+
+- body-attack-carb-control (keine Portionsgröße angegeben)
+- body-attack-erdnussbutter (keine Portionsgröße angegeben)
+- davina-oatsnack (keine Portionsgröße angegeben)
+- doctor-s-best-astaxanthin-with-astareal (nur Portionswerte ohne Grammangabe: 1 Portion)
+- doctor-s-best-msm-powder-mit-optimsm (nur Portionswerte ohne Grammangabe: 1 Portion (3 Messlöffel))
+- doctor-s-best-nattokinase (nur Portionswerte ohne Grammangabe: 1 Portion)
+- gn-rice-pudding-griess (nur Portionswerte ohne Grammangabe: 1 Portion)
+- gn-vitamin-k2-mk7-all-trans (nur Portionswerte ohne Grammangabe: 1 Portion)
+- nano-supps-protein-pancake-mix (keine Portionsgröße angegeben)
+- now-certified-organic-spirulina (nur Portionswerte ohne Grammangabe: 1 Portion)
+- now-chlorella (nur Portionswerte ohne Grammangabe: 1 Portion)
+- now-vitamin-a-10000-iu (nur Portionswerte ohne Grammangabe: 1 Portion)
+- nutrex-research-vitadapt (nur Portionswerte ohne Grammangabe: 1 Portion)
+- optimum-nutrition-micronised-creatine-powder (keine Portionsgröße angegeben)
+- scitec-nutrition-vitamin-e (nur Portionswerte ohne Grammangabe: 1 Portion)
+- sinob-flasty (keine Portionsgröße angegeben)
+- sinob-tasty-rice-reis-pudding (keine Portionsgröße angegeben)
+- sinob-vitamin-d3-k2-tropfen (nur Portionswerte ohne Grammangabe: 1 Portion)
+- vast-ashwagandha-600-pro (nur Portionswerte ohne Grammangabe: 1 Portion)
+- vast-zinc-bisglycinate (nur Portionswerte ohne Grammangabe: 1 Portion)
+- weider-60-protein-bar (keine Portionsgröße angegeben)
+- weider-isolate-whey-100-cfm (keine Portionsgröße angegeben)
+- weider-premium-amino-powder (keine Portionsgröße angegeben)
+- weider-rice-pudding (keine Portionsgröße angegeben)
+- yambam-nuts (keine Portionsgröße angegeben)
+
+Kapseln/Tabletten (Portion = Stückzahl; Grammangabe fehlt, pro 100 g kann deshalb nicht gerechnet werden – optional Kapselgewicht in g nennen):
+
+- 5-nutrition-dim
+- big-zone-gut
+- biotech-usa-carni-elite
+- biotech-usa-ginkgo-biloba
+- biotech-usa-mega-omega-3
+- biotech-usa-saw-palmetto
+- doctor-s-best-high-absorption-magnesium
+- gn-aegyptisches-schwarzkuemmeloel-kaltgepresst
+- gn-nr300-nicotinamid-ribosid
+- gn-vitamins-sport-complex
+- gods-rage-d3-k2-vitamins
+- gods-rage-magnesium-bisglycinate
+- gods-rage-omega-3-triglyceride
+- gods-rage-viking-vitamins
+- gods-rage-yggdrasil-rhodiola-rosea
+- olimp-thermo-speed-extreme
+- scitec-nutrition-chromium-picolinate
+- scitec-nutrition-mental-focus
+- scitec-nutrition-tryptophan
+- srs-curcuma-95
+- srs-opc
+- srs-vitamin-d3-k2
+- weider-bcaa-l-glutamine
+- weider-pure-creatine-creapure
+
+### Unklare Tabellen in der Produktbeschreibung (nicht übernommen, im Shop weiter alte Darstellung)
+Diese Tabellen konnten nicht sicher gelesen werden. Bitte Etikettfoto oder Herstellerlink schicken.
+
+- 5-nutrition-zma – mehrere Portionsspalten
+- all-nutrition-cooking-spray-olive – unplausible Einheit „Fett: 0,25 ml“
+- bad-ass-test-pak – zweiter Tabellenkopf mitten in der Tabelle
+- bad-ass-whey – unbekannte Spalte „30 g(**)“
+- best-body-professional-maca-arginine-testobolan-booster – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- best-body-vital-drink-zerop – mehrere Portionsspalten
+- best-body-whey-amino-liquid – zweiter Tabellenkopf mitten in der Tabelle
+- biotech-protein-coffee – 3 Tabellen
+- biotech-usa-instant-oats – mehrere 100-g-Spalten
+- biotech-usa-iso-whey-zero-clear – unbekannte Spalte „25 g“
+- body-attack-protein-nut-choc – Portionsgröße im Kopf (80 g) passt nicht zu den Portionswerten
+- body-attack-sossen-versch – 5 Tabellen
+- classic-amino-liquid – zweiter Tabellenkopf mitten in der Tabelle
+- classic-creatin-monohydrat-pulver – zu wenige Zeilen
+- classic-mineral-liquid – Portionsgröße im Kopf (720 ml) passt nicht zu den Portionswerten
+- efx-kre-alkalyn – unbekannte Spalte „2 Kap.“
+- frey-nutrition-amino-liquid – 3 Tabellen
+- gn-anti-stress – kein erkennbarer Spaltenkopf
+- gn-eaa-xtreme – unbekannte Spalte „200 kJ (48 kcal)“
+- gn-heart-support – kein erkennbarer Spaltenkopf
+- gn-kidney-support-complex – kein erkennbarer Spaltenkopf
+- gn-vitamin-d3-k2 – unbekannte Spalte „Besonderheit“
+- gods-rage-berserk-eaa – unplausible Einheit „Fett: **“
+- iron-maxx-krea7 – unbekannte Spalte „801 mg“
+- koerperfettmessung-persoenlich-im-fitness-und-diaetshop-rostock – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- now-buffered-vitamin-c-1000-complex – mehrere Portionsspalten
+- now-inositol – Tabelle steht nicht im Abschnitt „Nährwerte“ (ein)
+- now-mct-oel – 2 Tabellen
+- now-nac-mit-selen – 2 Tabellen
+- now-selenium-200-mcg – 2 Tabellen
+- nutrend-100-whey-protein – 2 Tabellen
+- nutrend-aakg-compressed-caps – mehrere Portionsspalten
+- nutrend-carnitine-compressed-caps – mehrere Portionsspalten
+- olimp-aakg-1250-extreme-mega-caps – 2 Tabellen
+- olimp-anabolic-amino – 2 Tabellen
+- optimum-nutrition-serious-mass – unplausible Einheit „Salz: 181 mg“
+- personal-training – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- posing-training – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- scitec-nutrition-ala – zu wenige Zeilen
+- scitec-nutrition-amino-5600 – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- scitec-nutrition-amino-charge – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- scitec-nutrition-bcaa-6400 – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- scitec-nutrition-bcaa-xpress – unbekannte Spalte „GESCHMACKSNEUTRAL“
+- scitec-nutrition-bromelain – zu wenige Zeilen
+- scitec-nutrition-eaa-xpress – zu wenige Zeilen
+- scitec-nutrition-hyper-carnitine – unbekannte Spalte „1000 mg“
+- scitec-nutrition-l-glutamine – zu wenige Zeilen
+- scitec-nutrition-lysine – mehrere Portionsspalten
+- scitec-nutrition-mega-arginine – unbekannte Spalte „1300 mg“
+- scitec-nutrition-mega-glutamine – zu wenige Zeilen
+- scitec-nutrition-milk-thistle – zu wenige Zeilen
+- scitec-nutrition-multi-pro-plus – mehrere NRV-Spalten
+- scitec-nutrition-omega-3 – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- scitec-nutrition-water-cut – mehrere Portionsspalten
+- sinob-all-day-every-day – unbekannte Spalte „Pro Päckchen“
+- sinob-citrullin-malat – Energie ohne kJ/kcal
+- sinob-core-calcium-ascorbat-vitamin-c-pulver – zweiter Tabellenkopf mitten in der Tabelle
+- sinob-core-instant-rice-pudding – mehrere 100-g-Spalten
+- sinob-greens-reds – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- sinob-kitchen-protein – unplausible Einheit „Eiweiß: 75.0 g (76.56** g)“
+- sinob-kollagen-flex-glow – zweiter Tabellenkopf mitten in der Tabelle
+- sinob-sahneprotein – unplausible Einheit „Eiweiß: 75.0 g (76.56** g)“
+- sinob-vitamin-d3-k2 – zweiter Tabellenkopf mitten in der Tabelle
+- sinob-zink-chelapro – zweiter Tabellenkopf mitten in der Tabelle
+- srs-arginin – 4 Tabellen
+- srs-citrullin – 4 Tabellen
+- srs-eaa-whey-hydrolisat – 4 Tabellen
+- srs-green-care – 23 Tabellen
+- srs-kreatin-monohydrat – 4 Tabellen
+- srs-magenwunder – 4 Tabellen
+- srs-muscle-blaster – 6 Tabellen
+- srs-omega-3 – 7 Tabellen
+- srs-vital-blast – 4 Tabellen
+- srs-zink – unplausible Einheit „Eiweiß: -“
+- update-individueller-ernaehrungsplan-im-fitness-und-diaetshop-rostock-basis – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- update-individueller-ernaehrungsplan-im-fitness-und-diaetshop-rostock-premium – Tabelle steht nicht im Abschnitt „Nährwerte“ (intro)
+- weider-amino-blast – 2 Tabellen
+- weider-citrulline-caps – unbekannte Spalte „Nährwertangaben“
+- weider-giant-mega-mass-4000 – zweiter Tabellenkopf mitten in der Tabelle
+- weider-maximum-krea-genic – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- weider-maximum-krea-genic-powder – mehrere NRV-Spalten
+- weider-premium-creatine-hcl – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- weider-protein-80 – mehrere NRV-Spalten
+- weider-pure-creatine – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- weider-whey-aminos – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+- weider-yippie-bar – Zeile mit mehr Zellen als Kopf (zusammengeklebt?)
+
+Zusätzlich ausgelesen, aber wegen Fehlern in der Beschreibung nicht übernommen: gn-rice-pudding-griess, nutrex-research-vitadapt, nutrend-zma, now-certified-organic-spirulina, now-chlorella, on-hot-chocolate, sinob-core-instant-oats, sinob-omega-3-max (z. B. Werte widersprechen sich, mehrere Zeilen in einer Zelle, Portionsgröße fehlt).
+
+### Werte „inkl. Milch“ / Rechenwerte unklar
+- classic-mineral-liquid (Himbeere): Energie 51,8 kcal pro 100 ml, aber 4,7 kcal pro 720-ml-Portion – passt nicht zusammen (vermutlich bezieht sich pro 100 ml auf das Konzentrat). Bitte Etikett prüfen.
+- gn-infusion (3 Sorten), weider-isolate-whey-100-cfm, weider-premium-amino-powder: Portionswerte gelten für das fertige Getränk bzw. mit Milch; deshalb wird die Portionsspalte nicht gerechnet. Bitte Portionswerte (nur Pulver) vom Etikett nennen.
+
+### Mischprodukte
+Bei Produkten, wo nur einzelne Sorten Werte haben (z. B. classic-mineral-liquid: nur Himbeere; best-body-vital-drink-zerop: 13 von 27 Sorten), sehen die übrigen Sorten noch die alte Tabelle aus der Beschreibung. Bitte Etikettwerte der fehlenden Sorten schicken.

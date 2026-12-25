@@ -160,3 +160,22 @@ Die Skripte liegen im Scratchpad: `/tmp/claude-0/-home-user-timi/88a0120a-9d8e-5
 - `SFPW=… node pruefen-storefront.mjs [--nur h1,h2] [--theme <id>]`: vergleicht jede Storefront-Tabelle mit dem Plan. Login-Cookie in `cj.txt`, das Passwort kommt nur aus der Umgebung.
   - Achtung: Ein Lauf mit `--theme` setzt das Vorschau-Cookie. Für Live danach neu einloggen.
 - `SFPW=… node pw/live.js <präfix> <themeId|-> handle:anzahl …`: Screenshots bei 390 px.
+
+## Einheitliche Nährwerttabelle 25.12.
+
+Auftrag Tim: Jede Nährwerttabelle sieht gleich aus (Vorlage Screenshot Nano Supps „Ice Cream Sandwich“). Live in ROT (213546697034, veröffentlicht), identisch in GOLD (213761950026, nur commit).
+
+**Form (fest):** „Geschmack: **Name**“ · Kopfzeile in Akzentfarbe NÄHRWERTE | PRO 100 G (bzw. ML) | PRO PORTION (Menge) · Pflichtzeilen in fester Reihenfolge Energie („X kJ / Y kcal“), Fett, davon gesättigte Fettsäuren, Kohlenhydrate, davon Zucker, Ballaststoffe, Eiweiß, Salz – fehlender Wert = „–“ · danach Zusatzzeilen (Vitamine, Wirkstoffe) · % NRV nur als Klammerzusatz „(73 %*)“ mit Fußnote, nie als 4. Spalte · darunter höchstens ein kundenrelevanter Hinweis und eine graue Quellenzeile. Mobil gleiche Form (13 px).
+
+**Technik**
+- `snippets/ed24-naehrwerte.liquid` (Tabelle, Auswahl der Variante, Hinweisfilter, CSS/JS) und neu `snippets/ed24-nw-wert.liquid` (eine Zelle: Komma, kJ/kcal-Format, Umrechnung, Rundung nach EU-Leitfaden: Energie ganzzahlig, ab 10 ganzzahlig, 1–10 eine Nachkommastelle, darunter zwei; mg ≥ 1000 → g). Kopien in `shop/snippets/`.
+- Vereinheitlichung passiert in der **Anzeige**: Zeilennamen (Brennwert/Energiewert/Physiologischer Brennwert → Energie, Protein → Eiweiß, Salz° → Salz …), Reihenfolge, Zahlenformat, Rundung, fehlende Pflichtzeilen, Portionswerte aus pro 100 g × Portion (nicht bei „inkl. Milch“/fertigem Getränk), bei Boostern (nur Portionswerte) wird pro 100 g gerechnet. Interne Recherche-Notizen im `hinweis` werden ausgeblendet. Die Daten (`quelle`, `stand`, `quelle_typ`, Recherchenotizen) bleiben unverändert – so bleibt die Herkunft nachvollziehbar.
+- Auswahl je Variante: eigene Werte → gleiche Sorte → Eintrag mit `"alle": true` → alte Beschreibungstabelle (Fallback).
+- Neue Felder im Metafeld: `alle: true` (gilt für alle Varianten, aus der Beschreibung übernommen), `quelle_typ: "beschreibung"` → Quellenzeile „Angaben laut Produktbeschreibung (Stand 25.12.2026)“ ohne Link.
+
+**Daten geschrieben (94 Varianten, 0 Fehler, per Dump geprüft):** 61 Tabellen aus Produktbeschreibungen ins Metafeld übertragen (Beschreibung selbst unverändert), 32 Einträge mit Portionsgröße aus dem Hinweis ergänzt, 1 Sonderfall (classic-mineral-liquid, Portion 720 ml). 8 ausgelesene Beschreibungstabellen wegen Fehlern nicht übernommen. Insgesamt 533 Varianten / 192 Produkte mit Metafeld.
+
+**Backup:** `naehrwerte/backup-vor-vereinheitlichung-2026-12-25.json` (alle 472 alten Werte). Geschriebene Blöcke: `naehrwerte/tools/geschrieben-2026-12-25/`.
+**Skripte:** `naehrwerte/tools/vereinheitlichen.mjs` (Bestandsaufnahme/Plan), `dump.js` (Storefront-Export, braucht temporär `templates/collection.nwdump.liquid` in GOLD – wurde wieder gelöscht), `sel.js` (Schreibblöcke), `shot.js` + `sheet.js` (Screenshots/Kontaktbogen). Passwort nur als Env `SFPW`.
+**Prüfung:** Screenshots 390/1280 px `screenshots/nw-einheit-gold-*.png`, `nw-einheit-rot-*.png`, Kontaktbogen `screenshots/nw-einheit-kontaktbogen-390.png` / `-1280.png`. Kein horizontaler Überlauf, keine JS-Fehler.
+**Offen:** siehe `brauche-vom-kunden.md`, Abschnitt „Nährwerte – einheitliche Tabelle: noch offen“ (25 Produkte ohne Portionsgröße, 24 Kapsel-/Tablettenprodukte, 86 unklare Beschreibungstabellen, 8 fehlerhafte, Milch-/Konzentratfälle, Mischprodukte).
