@@ -284,3 +284,14 @@ Für diese Produkte zeigt der Shop entweder den Hinweis „Für diese Sorte lieg
 - **US-Etiketten ohne EU-Angaben:** now-mct-oel, now-certified-organic-spirulina, now-chlorella.
 - **Tabelle nur für eine Sorte vorhanden, andere Sorten fehlen:** body-attack-protein-nut-choc, nutrend-100-whey-protein, weider-yippie-bar, weider-giant-mega-mass-4000, weider-protein-80 (nur Vanille), biotech-usa-iso-whey-zero-clear (nur Pfirsich-Eistee), atlas-handmade-protein-bar (u. a. Birthday Cake).
 - **Bitte bestätigen:** vast-awhey-isolate – Etikett zeigt „Vanilla Ice Cream“; wird im Laden genau diese Sorte verkauft?
+
+## Go-live (angelegt von tester, 25.12.2026) – Details in 09-golive-checkliste.md
+- [ ] **Zahlarten:** Welche soll es geben? Die Kasse zeigt im Moment nur PayPal. Footer und AGB nennen zusätzlich Vorkasse, PayPal-Rechnungskauf und Bar bei Abholung.
+- [ ] **Versand:** Bleibt es bei DHL 4,90 €, kostenlos ab 55 €? Soll es Express geben (Preis, Lieferzeit)? Gibt es X-Press Rostock und Terminal-Lieferung noch?
+- [ ] **Umsatzsteuer:** Mit dem Steuerberater klären, welche Sätze für welche Produkte gelten (7 %/19 %) und ob Versand besteuert wird. Wie werden Rechnungen erstellt?
+- [ ] **Shopname:** Genaue Schreibweise für Kasse und Mails (z. B. „Eiweissdealer24“).
+- [ ] **Bestand:** 107 Produkte stehen auf Bestand 0 und sind nicht kaufbar, 41 teilweise. Bestand eintragen, „weiter verkaufen“ oder auslisten?
+- [ ] **„Überraschung ab 100 € Einkaufswert“:** Was genau bekommt der Kunde?
+- [ ] **Trusted Shops:** Gilt das Zertifikat nach dem Umzug weiter, gibt es die Shopify-Anbindung?
+- [ ] **Rechtstexte:** Wer prüft sie final (Händlerbund, IT-Recht Kanzlei, Anwalt)?
+- [ ] **DNS-Zugang** für eiweissdealer24.de (für Domain-Umzug).
