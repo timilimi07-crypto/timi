@@ -14,6 +14,14 @@
     assign rechnen = false
   endif
   assign ok = true
+  if rechnen and t contains ' ('
+    comment
+      Klammerzusatz (z. B. „(davon Citrullin 23 g)“) nur in der Spalte zeigen, aus der er stammt – nicht mitrechnen
+    endcomment
+    unless t contains ' kJ / '
+      assign t = t | split: ' (' | first | strip
+    endunless
+  endif
   if rechnen
     if t contains '%' or t == ''
       assign ok = false

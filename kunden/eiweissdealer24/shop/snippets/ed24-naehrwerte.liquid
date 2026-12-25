@@ -8,7 +8,9 @@
   werden ausgeblendet. Rechnen/Vereinheitlichen der Zellen: snippets/ed24-nw-wert.liquid.
   Datenquelle: Varianten-Metafeld custom.naehrwerte (JSON). Reihenfolge der Suche für die gewählte Variante:
   eigene Werte → andere Variante mit demselben Geschmack → Eintrag mit "alle": true (aus der Produktbeschreibung)
-  → bisherige Tabelle aus der Beschreibung (fallback).
+  → bisherige Tabelle aus der Beschreibung (fallback, per JS in dieselbe Form gebracht). Hat eine andere Sorte Werte,
+  die gewählte aber nicht, erscheint statt fremder Werte der Hinweis „Für diese Sorte liegen die Nährwerte noch nicht vor …“.
+  Portionswerte werden nicht gerechnet, wenn die Portion ein fertiges Getränk / eine Zubereitung ist.
 
   @param {object} product - Das Produkt
   @param {string} [fallback] - HTML der bisherigen Nährwert-Angaben aus der Beschreibung
@@ -36,6 +38,7 @@
   endcomment
   assign shown_id = ''
   assign alle_id = ''
+  assign own_n = 0
   assign sd = sel.metafields.custom.naehrwerte.value
   if sd.zeilen.size > 0 and sd.alle != true
     assign shown_id = sel.id | append: ''
@@ -43,6 +46,9 @@
   for v in product.variants
     assign d = v.metafields.custom.naehrwerte.value
     if d.zeilen.size > 0
+      if d.alle != true
+        assign own_n = own_n | plus: 1
+      endif
       if d.alle == true
         if alle_id == ''
           assign alle_id = v.id | append: ''
@@ -56,11 +62,11 @@
     assign shown_id = alle_id
   endif
 
-  assign kern = 'Energie;energie,brennwert,energiewert,physiologischer brennwert,energy|Fett;fett,fette|davon gesättigte Fettsäuren;davon gesättigte fettsäuren,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren|davon einfach ungesättigte Fettsäuren;davon einfach ungesättigte fettsäuren|davon mehrfach ungesättigte Fettsäuren;davon mehrfach ungesättigte fettsäuren|Kohlenhydrate;kohlenhydrate,kohlenhydrat|davon Zucker;davon zucker,zucker|davon mehrwertige Alkohole;davon mehrwertige alkohole,davon mehrwertige alkohole (polyole)|davon Stärke;davon stärke|Ballaststoffe;ballaststoffe,ballastoffe|Eiweiß;eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß|Salz;salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: '|'
+  assign kern = 'Energie;energie,brennwert,energiewert,physiologischer brennwert,energy|Fett;fett,fette|davon gesättigte Fettsäuren;davon gesättigte fettsäuren,davon gesättigt,davon gesättigte,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren|davon einfach ungesättigte Fettsäuren;davon einfach ungesättigte fettsäuren|davon mehrfach ungesättigte Fettsäuren;davon mehrfach ungesättigte fettsäuren|Kohlenhydrate;kohlenhydrate,kohlenhydrat|davon Zucker;davon zucker,zucker|davon mehrwertige Alkohole;davon mehrwertige alkohole,davon mehrwertige alkohole (polyole)|davon Stärke;davon stärke|Ballaststoffe;ballaststoffe,ballastoffe|Eiweiß;eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß|Salz;salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: '|'
   assign pflicht = 'Energie|Fett|davon gesättigte Fettsäuren|Kohlenhydrate|davon Zucker|Ballaststoffe|Eiweiß|Salz' | split: '|'
-  assign alle_alias = 'energie,brennwert,energiewert,physiologischer brennwert,energy,fett,fette,davon gesättigte fettsäuren,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren,davon einfach ungesättigte fettsäuren,davon mehrfach ungesättigte fettsäuren,kohlenhydrate,kohlenhydrat,davon zucker,zucker,davon mehrwertige alkohole,davon mehrwertige alkohole (polyole),davon stärke,ballaststoffe,ballastoffe,eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß,salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: ','
+  assign alle_alias = 'energie,brennwert,energiewert,physiologischer brennwert,energy,fett,fette,davon gesättigte fettsäuren,davon gesättigt,davon gesättigte,gesättigte fettsäuren,davon ges. fettsäuren,ges. fettsäuren,davon einfach ungesättigte fettsäuren,davon mehrfach ungesättigte fettsäuren,kohlenhydrate,kohlenhydrat,davon zucker,zucker,davon mehrwertige alkohole,davon mehrwertige alkohole (polyole),davon stärke,ballaststoffe,ballastoffe,eiweiß,eiweiss,protein,proteine,protein / eiweiss,protein / eiweiß,salz,salz°,salz (natrium*2,5),salz (natrium*2.5),salz / natrium' | split: ','
 -%}
-<div class="ed24-nw" data-ed24-nw data-product="{{ product.id }}">
+<div class="ed24-nw" data-ed24-nw data-product="{{ product.id }}" data-sel="{{ sel.id }}">
   {%- for v in product.variants -%}
     {%- assign d = v.metafields.custom.naehrwerte.value -%}
     {%- if d.zeilen.size > 0 -%}
@@ -144,7 +150,7 @@
         assign hroh = d.hinweis | default: '' | downcase
         assign pl = ptext | downcase
         assign milch = false
-        if pl contains 'milch' or pl contains 'fertig' or hroh contains 'milch'
+        if pl contains 'milch' or pl contains 'fertig' or pl contains 'zubereit' or hroh contains 'milch' or hroh contains 'fertig'
           assign milch = true
         endif
         assign f_p = 1
@@ -164,7 +170,7 @@
         comment
           Hinweis: nur kundenrelevante Teile (interne Recherche-Notizen und Quellen-Dopplungen ausblenden)
         endcomment
-        assign weg = 'händler|herstellername|herstellerprodukt|etikett|pdf|herstellerseite|übersetzt|englisch|britisch|französisch|sorte beim hersteller|name bei|nrv =|nrv –|nrv-angaben|%-angaben|salz berechnet|zeilen ohne portionswert|ab „|veröffentlichung|vertriebsquelle|länderauswahl|ean |schreibweise|restposten|ausverkauft|achtung|webtabelle|webwerte|zusätzlich werte|die zeile|pro100|werte von|werte vom|werte aus|kein etikett|nicht übernommen|zeigt für alle|dieselbe tabelle|das verlinkte|rechnerisch|unzubereitete|hersteller gibt|hersteller nennt|nährwerttabelle des herstellers|etikett nennt|** =|herstellerangaben|sinob|olimpsport|identisch mit|nur pro 100 g|an dieser stelle|nicht angegeben|tabelle nur|im verhältnis|nur wirkstoffe|keine nährwerte zu|makronährstoff|produkt bei|eiweißgehalt|magnesiumformen|cherry“|phyllanthus|barebells|freigegeben|hersteller schreibt|sprühstoß entspricht|die werte stehen|dosis:|natrium nur|natrium weniger|bcaas ca|l-leucin, l-isoleucin|arginin hcl|werden statt|angerichtete getränk|aminosäuren sind|vitamingehalt|1 keks|1 packung|tr. beträgt' | split: '|'
+        assign weg = 'händler|herstellername|herstellerprodukt|etikett|pdf|herstellerseite|übersetzt|englisch|britisch|französisch|sorte beim hersteller|name bei|nrv =|nrv –|nrv-angaben|%-angaben|salz berechnet|zeilen ohne portionswert|ab „|veröffentlichung|vertriebsquelle|länderauswahl|ean |schreibweise|restposten|ausverkauft|achtung|webtabelle|webwerte|zusätzlich werte|die zeile|pro100|werte von|werte vom|werte aus|kein etikett|nicht übernommen|zeigt für alle|dieselbe tabelle|das verlinkte|rechnerisch|unzubereitete|hersteller gibt|hersteller nennt|nährwerttabelle des herstellers|etikett nennt|** =|herstellerangaben|sinob|olimpsport|identisch mit|nur pro 100 g|an dieser stelle|nicht angegeben|tabelle nur|im verhältnis|nur wirkstoffe|keine nährwerte zu|makronährstoff|produkt bei|eiweißgehalt|magnesiumformen|cherry“|phyllanthus|barebells|freigegeben|hersteller schreibt|sprühstoß entspricht|die werte stehen|dosis:|natrium nur|natrium weniger|bcaas ca|l-leucin, l-isoleucin|arginin hcl|werden statt|angerichtete getränk|aminosäuren sind|vitamingehalt|1 keks|1 packung|tr. beträgt|bilddatei|überschrift|altshop|produktbild|zugeordnet|shop apotheke|docmorris|zutaten mit|rote beere' | split: '|'
         assign pbleib = 'wasser|milch|flüssigkeit|getränk|riegel|cookie|keks|flasche|messlöffel|sprühstoß|kapsel|tablette|tagesportion|×| x ' | split: '|'
         assign hin = d.hinweis | default: '' | replace: 'z. B.', 'z§ B§' | replace: 'i. Tr.', 'i§ Tr§' | replace: 'ca. ', 'ca§ ' | replace: 'max. ', 'max§ ' | replace: 'inkl. ', 'inkl§ ' | replace: '. ', '|' | replace: ' · ', '|' | replace: '; ', '|' | split: '|'
         assign hout = ''
@@ -410,8 +416,21 @@
       </div>
     {%- endif -%}
   {%- endfor -%}
+  {%- assign leer_an = false -%}
+  {%- if shown_id == '' and own_n > 0 -%}{%- assign leer_an = true -%}{%- endif -%}
+  {%- if own_n > 0 or fallback != blank -%}
+    <div class="ed24-nw__leerpanel" data-ed24-nw-leer{% unless leer_an %} hidden{% endunless %}>
+      <p class="ed24-nw__flav" data-ed24-nw-leer-flav{% if sel_fl == blank %} hidden{% endif %}>Geschmack: <strong data-ed24-nw-leer-fl>{{ sel_fl | escape }}</strong></p>
+      <div class="ed24-nutri-wrap">
+        <table class="ed24-nutri ed24-nutri--nw">
+          <thead><tr><th scope="col">Nährwerte</th><th scope="col">pro&nbsp;100&nbsp;g/ml</th><th scope="col">pro&nbsp;Portion</th></tr></thead>
+          <tbody><tr><td colspan="3" class="ed24-nw__leer">Für diese Sorte liegen die Nährwerte noch nicht vor – bitte Angaben auf der Verpackung beachten.</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  {%- endif -%}
   {%- if fallback != blank -%}
-    <div class="ed24-nw__fallback" data-ed24-nw-fallback{% if shown_id != '' %} hidden{% endif %}>{{ fallback }}</div>
+    <div class="ed24-nw__fallback" data-ed24-nw-fallback{% if shown_id != '' or leer_an %} hidden{% endif %}>{{ fallback }}<p class="ed24-nw__src">Angaben laut Produktbeschreibung</p></div>
   {%- endif -%}
   <script type="application/json" data-ed24-nw-map>
     {
@@ -438,6 +457,15 @@
   .ed24-nw__note{font-size:13px;color:#b4b4ba;margin:4px 0}
   .ed24-nw__src{font-size:12px;color:#8a8a90;margin:4px 0 0}
   .ed24-nw__src a{color:#b4b4ba;text-decoration:underline}
+  .ed24-nutri--nw td.ed24-nw__leer{text-align:left;white-space:normal;width:auto;color:#b4b4ba;padding:12px 10px}
+  .ed24-nw__fallback{font-size:14px;line-height:1.35}
+  .ed24-nw__fallback p,.ed24-nw__fallback li{font-size:13px;color:#b4b4ba;margin:4px 0}
+  .ed24-nw__fallback h2,.ed24-nw__fallback h3,.ed24-nw__fallback h4,.ed24-nw__fallback strong{font-size:14px;color:#fff;font-weight:700;margin:12px 0 6px}
+  .ed24-nw__fallback p.ed24-nw__src{font-size:12px;color:#8a8a90}
+  .ed24-nw__fallback table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.35;background:rgba(255,255,255,.03)}
+  .ed24-nw__fallback table td,.ed24-nw__fallback table th{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;vertical-align:top}
+  .ed24-nw__fallback table td:first-child,.ed24-nw__fallback table th:first-child{text-align:left}
+  .ed24-nw__fallback [hidden]{display:none!important}
   @media (max-width:749px){
     .ed24-nutri.ed24-nutri--nw{font-size:13px}
     .ed24-nutri--nw thead th{font-size:10.5px;padding:8px 6px}
@@ -461,10 +489,126 @@
       if (!hit && map[id]) hit = own.filter(function (p) { return p.dataset.flavor === map[id]; })[0];
       if (!hit) hit = panels.filter(function (p) { return p.hasAttribute('data-alle'); })[0];
       panels.forEach(function (p) { p.hidden = p !== hit; });
+      var fl = map[id] || '';
       var fb = root.querySelector('[data-ed24-nw-fallback]');
-      if (fb) fb.hidden = !!hit;
+      var leer = root.querySelector('[data-ed24-nw-leer]');
+      var zeigFb = false;
+      if (!hit && fb && !own.length) {
+        var tabs = Array.prototype.slice.call(fb.querySelectorAll('.ed24-nutri-wrap'));
+        var getaggt = tabs.filter(function (t) { return t.dataset.fl; });
+        if (getaggt.length) {
+          tabs.forEach(function (t) { t.hidden = !!t.dataset.fl && t.dataset.fl !== fl; });
+          zeigFb = tabs.some(function (t) { return !t.hidden; });
+        } else zeigFb = true;
+      }
+      if (fb) fb.hidden = !zeigFb;
+      var zeigLeer = !hit && !zeigFb && (own.length > 0 || !!fb);
+      if (leer) {
+        leer.hidden = !zeigLeer;
+        var lf = leer.querySelector('[data-ed24-nw-leer-fl]'), lp = leer.querySelector('[data-ed24-nw-leer-flav]');
+        if (lf) lf.textContent = fl;
+        if (lp) lp.hidden = !fl;
+      }
       var det = root.closest('details');
-      if (det) det.hidden = !hit && !fb;
+      if (det) det.hidden = !hit && !zeigFb && !(leer && zeigLeer);
+    }
+    function txt(el) { return (el.textContent || '').replace(/\s+/g, ' ').trim(); }
+    function wert(s) {
+      s = s.replace(/(\d)\.(\d{1,2})(?!\d)/g, '$1,$2');
+      return s === '' || s === '-' ? '\u2013' : s;
+    }
+    function norm(root) {
+      var fb = root.querySelector('[data-ed24-nw-fallback]');
+      if (!fb || fb.dataset.norm) return;
+      fb.dataset.norm = '1';
+      var map = {};
+      try { map = JSON.parse(root.querySelector('[data-ed24-nw-map]').textContent); } catch (e) {}
+      var sorten = Object.keys(map).map(function (k) { return map[k]; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; });
+      var ZAHL = /^[<>~]?\s*\d[\d.,\s]*$/, EINH = /^(g|mg|µg|mcg|kj|kcal|ml|%|ie|kbe)$/i, WERT = /\d\s*(kj|kcal|mg|µg|mcg|g|ml|%|ie|kbe)\b/i;
+      Array.prototype.slice.call(fb.querySelectorAll('table')).forEach(function (tb) {
+        var grid = Array.prototype.slice.call(tb.rows).map(function (r) {
+          var out = [];
+          Array.prototype.slice.call(r.cells).forEach(function (c) {
+            out.push(txt(c));
+            for (var s = 1; s < (c.colSpan || 1); s++) out.push('');
+          });
+          for (var i = 1; i < out.length - 1; i++) {
+            if (ZAHL.test(out[i]) && EINH.test(out[i + 1])) { out[i] = out[i] + ' ' + out[i + 1]; out[i + 1] = ''; }
+          }
+          return out;
+        }).filter(function (r) { return r.some(function (c) { return c; }); });
+        if (!grid.length) return;
+        var vorher = [], nachher = [];
+        while (grid.length && grid[0].filter(function (c) { return c; }).length === 1 && grid.length > 1) vorher.push(grid.shift().filter(function (c) { return c; })[0]);
+        var breite = Math.max.apply(null, grid.map(function (r) { return r.length; }));
+        var nutz = [];
+        for (var ci = 0; ci < breite; ci++) {
+          if (ci === 0 || grid.some(function (r, ri) { return r[ci] && (ri > 0 || grid.length === 1); })) nutz.push(ci);
+        }
+        grid = grid.map(function (r) { return nutz.map(function (ci) { return r[ci] || ''; }); });
+        var head = null;
+        if (tb.tHead || !grid[0].slice(1).some(function (c) { return WERT.test(c) && !/^(pro|per|je|portion|tages|nährw|durchschn|\d+\s*(g|ml)\s*$)/i.test(c); })) head = grid.shift();
+        if (head && !head.slice(1).some(function (c) { return c; }) && grid.length) {
+          if (!head[0]) head = null; else { grid.unshift(head); head = null; }
+        }
+        var rows = grid;
+        if (head && /^(pro|per|je|portion|100|%|nrv)/i.test(head[0])) head = [''].concat(head).slice(0, Math.max(head.length, (rows[0] || []).length));
+        var n0 = (head || rows[0] || []).length;
+        var zwilling = false;
+        if (n0 >= 4 && n0 % 2 === 0) {
+          var paar = rows.filter(function (r) { return r[2] && !ZAHL.test(r[2]) && !WERT.test(r[2]) && WERT.test(r[3] || ''); }).length;
+          zwilling = paar > 0 && rows.filter(function (r) { return r[2] && r[2] === r[0]; }).length >= paar * 0.5;
+          if (!zwilling && paar >= Math.max(2, rows.length * 0.5)) {
+            var links = [], rechts = [];
+            rows.forEach(function (r) { links.push([r[0], r[1]]); if (r[2] || r[3]) rechts.push([r[2], r[3]]); });
+            rows = links.concat(rechts);
+            if (head) head = [head[0], head[1] || head[2] || ''];
+          }
+        }
+        rows = rows.filter(function (r) {
+          var rest = r.slice(1).filter(function (c) { return c; }).length;
+          if (!rest && r[0].length > 40) { nachher.push(r[0]); return false; }
+          return true;
+        });
+        if (!rows.length) return;
+        var n = Math.max.apply(null, rows.map(function (r) { return r.length; }).concat(head ? [head.length] : [2]));
+        var t = document.createElement('table');
+        t.className = 'ed24-nutri ed24-nutri--nw';
+        var th = t.createTHead().insertRow();
+        for (var i = 0; i < n; i++) {
+          var h = document.createElement('th');
+          h.scope = 'col';
+          h.textContent = i === 0 ? 'Nährwerte' : (head && head[i] ? head[i].replace(/\*+/g, '').replace(/\s+(pulver\s+)?(in|mit|auf)\s+\d.*$/i, '') : '');
+          th.appendChild(h);
+        }
+        var tbody = t.createTBody();
+        rows.forEach(function (r) {
+          var tr = tbody.insertRow();
+          var name = r[0] || '';
+          var sub = /^(davon|[-–>•]\s*)/i.test(name);
+          name = name.replace(/^[-–>•]\s*/, '');
+          var c = document.createElement('th');
+          c.scope = 'row';
+          if (sub) c.className = 'ed24-sub';
+          c.textContent = name;
+          tr.appendChild(c);
+          var abschnitt = !r.slice(1).some(function (x) { return x; }) && !/^(davon|energie|brennwert|fett|kohlenhydrat|zucker|ballast|eiwei|protein|salz)/i.test(name);
+          for (var j = 1; j < n; j++) { var td = tr.insertCell(); td.textContent = abschnitt ? '' : wert(r[j] || ''); }
+          if (abschnitt) c.style.fontWeight = '700';
+        });
+        var wrap = document.createElement('div');
+        wrap.className = 'ed24-nutri-wrap';
+        wrap.appendChild(t);
+        var alt = tb.parentElement && tb.parentElement.classList.contains('ed24-nutri-wrap') ? tb.parentElement : tb;
+        var vor = '', el = alt.previousElementSibling, k = 0;
+        while (el && k < 2 && !el.querySelector('table') && el.tagName !== 'TABLE') { vor = txt(el) + ' ' + vor; el = el.previousElementSibling; k++; }
+        var treffer = sorten.filter(function (s) { return s.length > 3 && vor.toLowerCase().indexOf(s.toLowerCase()) >= 0; });
+        if (treffer.length === 1) wrap.dataset.fl = treffer[0];
+        if (zwilling) wrap.dataset.fl = '\u0000';
+        vorher.forEach(function (x) { var p = document.createElement('p'); p.className = 'ed24-nw__note'; p.textContent = x; wrap.insertBefore(p, t); });
+        nachher.forEach(function (x) { var p = document.createElement('p'); p.className = 'ed24-nw__note'; p.textContent = x; wrap.appendChild(p); });
+        alt.parentNode.replaceChild(wrap, alt);
+      });
     }
     document.addEventListener('variant:update', function (e) {
       var d = e.detail || {}, v = d.resource;
@@ -476,8 +620,10 @@
     });
     function init() {
       document.querySelectorAll('[data-ed24-nw]').forEach(function (r) {
+        norm(r);
         var m = location.search.match(/[?&]variant=(\d+)/);
-        if (m) show(r, m[1]);
+        var sid = r.dataset.sel;
+        if (m) show(r, m[1]); else if (sid && r.querySelector('[data-ed24-nw-fallback]')) show(r, sid);
         else if (!r.querySelector('.ed24-nw__panel:not([hidden])') && !r.querySelector('[data-ed24-nw-fallback]')) { var det = r.closest('details'); if (det) det.hidden = true; }
       });
     }

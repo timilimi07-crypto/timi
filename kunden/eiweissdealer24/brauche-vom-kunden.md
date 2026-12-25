@@ -273,3 +273,14 @@ Diese Bilder sind im Shop jetzt sauber, aber nur aus kleinen Originalen (600 px)
 - **Weider Magnesium Complex**: Deckelecke leicht angeschnitten.
 - **Atlas Handmade Protein Bar**: steht jetzt als Foto auf weißer Karte. Schöner wäre ein Foto der Riegel nebeneinander vor dunklem Hintergrund.
 - Optional für schärfere Zoom-Ansicht (weiße Dosen): GN Valhalla Fenrir White Pump, Vast AWhey Coffee (3 Sorten), Vast AWhey Isolate, Vast Rice Pudding (3 Sorten), Yava Labs Pure Iso Whey (1 kg, 2 kg), Nutrend Whey Core 900 g.
+
+## Nährwerte – Stand nach Runde 3 (ergänzt von shopify-spezialist, 25.12.2026)
+
+Für diese Produkte zeigt der Shop entweder den Hinweis „Für diese Sorte liegen die Nährwerte noch nicht vor“ oder die alte Tabelle aus der Beschreibung (im Einheitslook). Am schnellsten geht es mit einem Handyfoto der Nährwerttabelle auf der Verpackung:
+- **Tabellen nicht eindeutig lesbar:** 5-nutrition-zma (Werte für Männer und Frauen getrennt), best-body-professional-maca-arginine-testobolan-booster, gn-anti-stress, gn-heart-support, gn-kidney-support-complex, gn-eaa-xtreme, gn-vitamin-d3-k2, iron-maxx-krea7, now-buffered-vitamin-c-1000-complex, scitec-nutrition-amino-5600, -amino-charge, -bcaa-6400, -bcaa-xpress, -multi-pro-plus, -omega-3, -hyper-carnitine, -lysine, -mega-arginine, sinob-all-day-every-day, sinob-core-calcium-ascorbat-vitamin-c-pulver, sinob-core-instant-rice-pudding, weider-citrulline-caps, weider-premium-creatine-hcl, weider-pure-creatine, nutrex-research-vitadapt, nutrend-zma, sinob-core-instant-oats, sinob-omega-3-max, gn-rice-pudding-griess.
+- **Zu wenig Angaben in der Tabelle:** body-attack-sossen-versch (fehlende Sorte), classic-creatin-monohydrat-pulver, now-nac-mit-selen, now-selenium-200-mcg, olimp-aakg-1250-extreme-mega-caps, scitec-nutrition-ala, -bromelain, -eaa-xpress, -l-glutamine, -mega-glutamine, -milk-thistle.
+- **SRS-Produkte (Tabelle in der Beschreibung zerstückelt):** srs-arginin, srs-citrullin, srs-eaa-whey-hydrolisat, srs-green-care, srs-kreatin-monohydrat, srs-muscle-blaster, srs-omega-3, srs-vital-blast, srs-magenwunder, srs-zink.
+- **Werte widersprechen sich (bitte Verpackung prüfen):** optimum-nutrition-serious-mass (Fett + KH + Eiweiß über 100 g), sinob-vitamin-d3-k2 (kJ/kcal passen nicht), sinob-zink-chelapro, weider-maximum-krea-genic-powder (Spalten verschoben), on-hot-chocolate, all-nutrition-cooking-spray-olive (ml statt g).
+- **US-Etiketten ohne EU-Angaben:** now-mct-oel, now-certified-organic-spirulina, now-chlorella.
+- **Tabelle nur für eine Sorte vorhanden, andere Sorten fehlen:** body-attack-protein-nut-choc, nutrend-100-whey-protein, weider-yippie-bar, weider-giant-mega-mass-4000, weider-protein-80 (nur Vanille), biotech-usa-iso-whey-zero-clear (nur Pfirsich-Eistee), atlas-handmade-protein-bar (u. a. Birthday Cake).
+- **Bitte bestätigen:** vast-awhey-isolate – Etikett zeigt „Vanilla Ice Cream“; wird im Laden genau diese Sorte verkauft?

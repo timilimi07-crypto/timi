@@ -1,0 +1,222 @@
+{
+ "erstellt": "2026-12-25",
+ "hinweis": "Werte vor Runde 3 / Beschreibungstabellen Runde 2 (alle Varianten hatten vorher kein Metafeld = null)",
+ "werte": {
+  "64574319624522": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Schokolade Espresso",
+   "wert": null
+  },
+  "64574319591754": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "dunkle Schokolade",
+   "wert": null
+  },
+  "64574319722826": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Macadamia - salziges Karamell",
+   "wert": null
+  },
+  "64574319526218": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Himbeere - weiße Schokolade",
+   "wert": null
+  },
+  "64574319657290": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Mango Kokos",
+   "wert": null
+  },
+  "64574319427914": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Kokos-weiße Schokolade",
+   "wert": null
+  },
+  "64574319690058": {
+   "handle": "atlas-handmade-protein-bar",
+   "sorte": "Zimt Rosine",
+   "wert": null
+  },
+  "64574398300490": {
+   "handle": "big-zone-big-bar",
+   "sorte": "(ohne Geschmack)",
+   "wert": null
+  },
+  "64574398398794": {
+   "handle": "big-zone-extra-virgin-olive-oil-spray",
+   "sorte": "(ohne Geschmack)",
+   "wert": null
+  },
+  "64574331945290": {
+   "handle": "big-zone-instant-rice-meal",
+   "sorte": "3000g",
+   "wert": null
+  },
+  "64574368710986": {
+   "handle": "big-zone-joint-peptides",
+   "sorte": "(ohne Geschmack)",
+   "wert": null
+  },
+  "64574326571338": {
+   "handle": "big-zone-heart",
+   "sorte": "90 Kapseln",
+   "wert": null
+  },
+  "64574397153610": {
+   "handle": "big-zone-reset-pm",
+   "sorte": "300g",
+   "wert": null
+  },
+  "64574381850954": {
+   "handle": "big-zone-vita-min-inject",
+   "sorte": "120 Kapseln",
+   "wert": null
+  },
+  "64574317592906": {
+   "handle": "body-attack-maca-3000",
+   "sorte": "90 Kapseln",
+   "wert": null
+  },
+  "64574317723978": {
+   "handle": "body-attack-tribulus",
+   "sorte": "150 Kapseln",
+   "wert": null
+  },
+  "64574324539722": {
+   "handle": "sinob-vitamin-c",
+   "sorte": "60 Kapseln",
+   "wert": null
+  },
+  "64574365040970": {
+   "handle": "weider-magnesium-complex",
+   "sorte": "120 Kapseln",
+   "wert": null
+  },
+  "64574380409162": {
+   "handle": "nano-supps-protein-dips",
+   "sorte": "(ohne Geschmack)",
+   "wert": null
+  },
+  "64574378279242": {
+   "handle": "vast-awhey-coffee",
+   "sorte": "Original Coffee",
+   "wert": null
+  },
+  "64574385062218": {
+   "handle": "hbn-bacillus-subtilis-biotic-gut-care-drink",
+   "sorte": "Passionsfrucht-Mango",
+   "wert": null
+  },
+  "64574320083274": {
+   "handle": "lenny-larry-s-the-complete-cookie",
+   "sorte": "Peanut Butter",
+   "wert": null
+  },
+  "64574380507466": {
+   "handle": "nano-supps-protein-bar",
+   "sorte": "Schokolade-Karamell",
+   "wert": null
+  },
+  "64574381162826": {
+   "handle": "vast-awhey-isolate",
+   "sorte": "(ohne Geschmack)",
+   "wert": null
+  },
+  "64574367760714": {
+   "handle": "bad-ass-test-pak",
+   "wert": null
+  },
+  "64574371627338": {
+   "handle": "bad-ass-whey",
+   "wert": null
+  },
+  "64574360879434": {
+   "handle": "best-body-whey-amino-liquid",
+   "wert": null
+  },
+  "64574391943498": {
+   "handle": "biotech-protein-coffee",
+   "wert": null
+  },
+  "64574356193610": {
+   "handle": "biotech-usa-instant-oats",
+   "wert": null
+  },
+  "64574338629962": {
+   "handle": "biotech-usa-iso-whey-zero-clear",
+   "wert": null
+  },
+  "64574310941002": {
+   "handle": "classic-amino-liquid",
+   "wert": null
+  },
+  "64574340333898": {
+   "handle": "efx-kre-alkalyn",
+   "wert": null
+  },
+  "64574398890314": {
+   "handle": "frey-nutrition-amino-liquid",
+   "wert": null
+  },
+  "64574365335882": {
+   "handle": "gods-rage-berserk-eaa",
+   "wert": null
+  },
+  "64574396924234": {
+   "handle": "now-inositol",
+   "wert": null
+  },
+  "64574320640330": {
+   "handle": "nutrend-aakg-compressed-caps",
+   "wert": null
+  },
+  "64574316413258": {
+   "handle": "nutrend-carnitine-compressed-caps",
+   "wert": null
+  },
+  "64574339645770": {
+   "handle": "olimp-anabolic-amino",
+   "wert": null
+  },
+  "64574289248586": {
+   "handle": "scitec-nutrition-water-cut",
+   "wert": null
+  },
+  "64574308057418": {
+   "handle": "sinob-citrullin-malat",
+   "wert": null
+  },
+  "64574316249418": {
+   "handle": "sinob-greens-reds",
+   "wert": null
+  },
+  "64574367891786": {
+   "handle": "sinob-kitchen-protein",
+   "wert": null
+  },
+  "64574379032906": {
+   "handle": "sinob-kollagen-flex-glow",
+   "wert": null
+  },
+  "64574387683658": {
+   "handle": "sinob-sahneprotein",
+   "wert": null
+  },
+  "64574397317450": {
+   "handle": "weider-amino-blast",
+   "wert": null
+  },
+  "64574296785226": {
+   "handle": "weider-maximum-krea-genic",
+   "wert": null
+  },
+  "64574293213514": {
+   "handle": "weider-protein-80",
+   "wert": null
+  },
+  "64574299701578": {
+   "handle": "weider-whey-aminos",
+   "wert": null
+  }
+ }
+}

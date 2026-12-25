@@ -1,0 +1,1303 @@
+{
+ "64574319624522": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Schokolade Espresso",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1450 kJ / 346 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "14,4 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "6,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "6,3 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "4,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "29,0 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "34,0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Schoko-Espresso“ (Zutaten mit Espressopulver)",
+   "quelle": "https://eiweissdealer24.de/media/image/00/e8/63/Protein-Bar-Schoko-Espresso-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319591754": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "dunkle Schokolade",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1490 kJ / 356 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "16,6 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "5,6 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "3,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "28 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "32 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Dunkle-Schokolade“",
+   "quelle": "https://eiweissdealer24.de/media/image/4e/12/bc/Protein-Bar-Dunkle-Schokolade-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319722826": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Macadamia - salziges Karamell",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1611 kJ / 385 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "16,8 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "6,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "4,2 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "27 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "34 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Macadamia-salziges-Karamell“ (Zutaten mit Macadamianüssen, Meersalz)",
+   "quelle": "https://eiweissdealer24.de/media/image/94/74/61/Protein-Bar-Macadamia-salziges-Karamell-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319526218": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Himbeere - weiße Schokolade",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1448 kJ / 347 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "13,9 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "6,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "9,3 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "7,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "27,0 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "34,0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Himbeere-weisse-Schokolade“ (Zutaten mit Himbeeren)",
+   "quelle": "https://eiweissdealer24.de/media/image/bb/da/2f/Protein-Bar-Himbeere-weisse-Schokolade-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319657290": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Mango Kokos",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1497 kJ / 358 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "14,9 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "8,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "7,9 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "6,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "27 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "32 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Mango-Kokos“ (Zutaten mit Kokosnuss, Mango)",
+   "quelle": "https://eiweissdealer24.de/media/image/e5/19/f2/Protein-Bar-Mango-Kokos-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319427914": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Kokos-weiße Schokolade",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1605 kJ / 384 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "18,0 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "8,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "7,9 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "6,2 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "27,0 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "33,0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Kokos-weisse-Schokolade“ (Zutaten mit Kokosnuss, Vollmilchpulver)",
+   "quelle": "https://eiweissdealer24.de/media/image/f0/8e/fa/Protein-Bar-Kokos-weisse-Schokolade-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574319690058": {
+  "handle": "atlas-handmade-protein-bar",
+  "sorte": "Zimt Rosine",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1419 kJ / 339 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "12 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "4,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "8 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "6,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "31 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "34 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Sorte laut Bilddatei „Protein-Bar-Zimt-Rosine“ (Zutaten mit Rosinen, Ceylon-Zimt)",
+   "quelle": "https://eiweissdealer24.de/media/image/f3/d9/c0/Protein-Bar-Zimt-Rosine-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574398300490": {
+  "handle": "big-zone-big-bar",
+  "sorte": "(ohne Geschmack)",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1395 kJ / 333 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "11 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "6,9 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "25 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "9,7 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "36 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,97 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett: Black & White Cookie Geschmack",
+   "quelle": "https://eiweissdealer24.de/media/image/b4/1d/9d/big-bar-N-hrwerte-und-Zutaten.png",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574398398794": {
+  "handle": "big-zone-extra-virgin-olive-oil-spray",
+  "sorte": "(ohne Geschmack)",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "3700 kJ / 900 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "100 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "15,4 g",
+     "einzug": true
+    },
+    {
+     "name": "davon einfach ungesättigte Fettsäuren",
+     "pro100": "74,5 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrfach ungesättigte Fettsäuren",
+     "pro100": "10,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt zusätzlich pro 100 ml: 3389 kJ / 824 kcal",
+   "quelle": "https://eiweissdealer24.de/media/image/45/97/7b/Big-Zone-Oliveoil-spray-N-hrwerte-Zutaten.png",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574331945290": {
+  "handle": "big-zone-instant-rice-meal",
+  "sorte": "3000g",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1580 kJ / 372 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,7 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "83,0 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,2 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "1,5 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "7,7 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,01 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt",
+   "quelle": "https://eiweissdealer24.de/media/image/7c/d4/f4/n-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574368710986": {
+  "handle": "big-zone-joint-peptides",
+  "sorte": "(ohne Geschmack)",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1334 kJ / 315 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "<0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "<0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "4,1 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,2 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0,3 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "84,8 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,57 g"
+    },
+    {
+     "name": "TENDOFORTE® (Kollagenhydrolysat)",
+     "pro100": "47,1 g"
+    },
+    {
+     "name": "FORTIGEL® (Kollagenhydrolysat)",
+     "pro100": "47,1 g"
+    },
+    {
+     "name": "Natriumhyaluronat",
+     "pro100": "1667 mg"
+    },
+    {
+     "name": "Calcium-Ascorbat",
+     "pro100": "809,1 mg"
+    },
+    {
+     "name": "davon Vitamin C",
+     "pro100": "666,6 mg",
+     "einzug": true
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Portion laut Etikett 12 g",
+   "quelle": "https://eiweissdealer24.de/media/image/26/5b/4a/n-hrwerte-big-zone-collagen.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574326571338": {
+  "handle": "big-zone-heart",
+  "sorte": "90 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "1 Portion (4 Kapseln)",
+   "zeilen": [
+    {
+     "name": "Pantothensäure (Vitamin B5)",
+     "pro100": "603,32 mg"
+    },
+    {
+     "name": "Arjuna-Extrakt",
+     "pro100": "568 mg"
+    },
+    {
+     "name": "davon Arjunolsäure",
+     "pro100": "2,84 mg",
+     "einzug": true
+    },
+    {
+     "name": "Citrus-Bergamot-Extrakt 4:1",
+     "pro100": "568 mg"
+    },
+    {
+     "name": "Rosskastanien-Extrakt",
+     "pro100": "568 mg"
+    },
+    {
+     "name": "davon Aescin",
+     "pro100": "113,6 mg",
+     "einzug": true
+    },
+    {
+     "name": "Staudenknöterich-Extrakt",
+     "pro100": "289,8 mg"
+    },
+    {
+     "name": "davon trans-Resveratrol",
+     "pro100": "284 mg",
+     "einzug": true
+    },
+    {
+     "name": "Coenzym Q10",
+     "pro100": "170,4 mg"
+    },
+    {
+     "name": "Knoblauch-Extrakt",
+     "pro100": "68,14 mg"
+    },
+    {
+     "name": "davon Alliin",
+     "pro100": "6,8 mg",
+     "einzug": true
+    },
+    {
+     "name": "davon Allicin",
+     "pro100": "3,41 mg",
+     "einzug": true
+    },
+    {
+     "name": "Schwarzer-Pfeffer-Extrakt",
+     "pro100": "5,96 mg"
+    },
+    {
+     "name": "davon Piperin",
+     "pro100": "5,68 mg",
+     "einzug": true
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Wirkstoffe pro Portion (4 Kapseln), keine Brennwert-/Makrotabelle",
+   "quelle": "https://eiweissdealer24.de/media/image/06/a5/62/Heart-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574397153610": {
+  "handle": "big-zone-reset-pm",
+  "sorte": "300g",
+  "alt": null,
+  "neu": {
+   "bezug": "1 Portion (10 g)",
+   "zeilen": [
+    {
+     "name": "Magnesium",
+     "pro100": "150 mg (40 % NRV)"
+    },
+    {
+     "name": "Glycin",
+     "pro100": "3000 mg"
+    },
+    {
+     "name": "Gamma-Amino-Buttersäure (GABA)",
+     "pro100": "1500 mg"
+    },
+    {
+     "name": "L-Ornithin",
+     "pro100": "500 mg"
+    },
+    {
+     "name": "Grünteeblattextrakt",
+     "pro100": "250 mg"
+    },
+    {
+     "name": "davon L-Theanin (40 %)",
+     "pro100": "100 mg",
+     "einzug": true
+    },
+    {
+     "name": "davon Polyphenole",
+     "pro100": "75,0 mg",
+     "einzug": true
+    },
+    {
+     "name": "davon Epigallocatechingallat (EGCG)",
+     "pro100": "25,0 mg",
+     "einzug": true
+    },
+    {
+     "name": "Zitronenverbenenextrakt",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "davon Verbascosid",
+     "pro100": "50 mg",
+     "einzug": true
+    },
+    {
+     "name": "Baldrianwurzelextrakt 4:1",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Pinienrinden-Extrakt",
+     "pro100": "105 mg"
+    },
+    {
+     "name": "davon Proanthocyanidine",
+     "pro100": "100 mg",
+     "einzug": true
+    },
+    {
+     "name": "Lavendelblütenextrakt 4:1",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "Hopfenblütenextrakt",
+     "pro100": "45 mg"
+    },
+    {
+     "name": "davon Flavonoide",
+     "pro100": "1,8 mg",
+     "einzug": true
+    },
+    {
+     "name": "Safranarbenextrakt",
+     "pro100": "30,0 mg"
+    },
+    {
+     "name": "davon Safranal",
+     "pro100": "600 µg",
+     "einzug": true
+    },
+    {
+     "name": "Melatonin",
+     "pro100": "1 mg"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Inhaltsstoffe (pro 100 g und pro Portion 10 g), keine Brennwert-/Makrotabelle",
+   "quelle": "https://eiweissdealer24.de/media/image/bb/7b/7f/reset-pm-n-hrwerte.png",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574381850954": {
+  "handle": "big-zone-vita-min-inject",
+  "sorte": "120 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "1 Portion (4 Kapseln)",
+   "zeilen": [
+    {
+     "name": "Vitamin B1 (Thiamin)",
+     "pro100": "3,3 mg (300 % NRV)"
+    },
+    {
+     "name": "Vitamin B2 (Riboflavin)",
+     "pro100": "4,2 mg (300 % NRV)"
+    },
+    {
+     "name": "Vitamin B3 (Niacin)",
+     "pro100": "74 mg NE (463 % NRV)"
+    },
+    {
+     "name": "Vitamin B5 (Pantothensäure)",
+     "pro100": "18 mg (300 % NRV)"
+    },
+    {
+     "name": "Vitamin B6 (Pyridoxin)",
+     "pro100": "7 mg (500 % NRV)"
+    },
+    {
+     "name": "Vitamin B7 (Biotin)",
+     "pro100": "100 µg (200 % NRV)"
+    },
+    {
+     "name": "Vitamin B9 (Folsäure)",
+     "pro100": "500 µg (250 % NRV)"
+    },
+    {
+     "name": "Vitamin B12 (Cobalamin)",
+     "pro100": "20 µg (800 % NRV)"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "240 mg (300 % NRV)"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "18 mg α-TE (150 % NRV)"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "202 mg (25 % NRV)"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "191 mg (51 % NRV)"
+    },
+    {
+     "name": "Zink",
+     "pro100": "10 mg (100 % NRV)"
+    },
+    {
+     "name": "Kupfer",
+     "pro100": "1 mg (100 % NRV)"
+    },
+    {
+     "name": "Mangan",
+     "pro100": "2 mg (100 % NRV)"
+    },
+    {
+     "name": "Jod",
+     "pro100": "150 µg (100 % NRV)"
+    },
+    {
+     "name": "Chrom",
+     "pro100": "100 µg (250 % NRV)"
+    },
+    {
+     "name": "Selen",
+     "pro100": "55 µg (182 % NRV)"
+    },
+    {
+     "name": "Molybdän",
+     "pro100": "50 µg (100 % NRV)"
+    },
+    {
+     "name": "L-Carnitin-L-Tartrat",
+     "pro100": "293 mg"
+    },
+    {
+     "name": "davon L-Carnitin",
+     "pro100": "200 mg",
+     "einzug": true
+    },
+    {
+     "name": "Inositol",
+     "pro100": "200 mg"
+    },
+    {
+     "name": "Coenzym Q10",
+     "pro100": "100 mg"
+    },
+    {
+     "name": "R-Alpha-Liponsäure",
+     "pro100": "42,0 mg"
+    },
+    {
+     "name": "Nicotinamid-Ribosidchlorid",
+     "pro100": "98,0 mg"
+    },
+    {
+     "name": "davon Nicotinamid-Ribosid (NAD+)",
+     "pro100": "86,1 mg",
+     "einzug": true
+    },
+    {
+     "name": "Cholin",
+     "pro100": "37,5 mg"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Vitamine/Mineralstoffe/Inhaltsstoffe pro Portion (4 Kapseln). NRV-Angaben wie gedruckt (Selen 182 % laut Etikett)",
+   "quelle": "https://eiweissdealer24.de/media/image/7a/fe/2b/vita-min-inject-big-zone-n-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574317592906": {
+  "handle": "body-attack-maca-3000",
+  "sorte": "90 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "Tagesportion (3 Kapseln)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "50 kJ / 12 kcal"
+    },
+    {
+     "name": "Macawurzel-Extrakt",
+     "pro100": "3000 mg"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Brennwert und Wirkstoff pro Tagesportion (3 Kapseln)",
+   "quelle": "https://eiweissdealer24.de/media/image/af/16/5a/Maca-3000-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574317723978": {
+  "handle": "body-attack-tribulus",
+  "sorte": "150 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "Tagesportion (2 Kapseln)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "15 kJ / 4 kcal"
+    },
+    {
+     "name": "Tribulus-Terrestris-Extrakt",
+     "pro100": "2400 mg"
+    },
+    {
+     "name": "davon Saponine",
+     "pro100": "960 mg",
+     "einzug": true
+    },
+    {
+     "name": "Vitamin B5",
+     "pro100": "5,5 mg (92 % NRV)"
+    },
+    {
+     "name": "Zink",
+     "pro100": "5,7 mg (57 % NRV)"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Brennwert und Wirkstoffe pro Tagesportion (2 Kapseln)",
+   "quelle": "https://eiweissdealer24.de/media/image/60/29/d2/Tribulus-N-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574324539722": {
+  "handle": "sinob-vitamin-c",
+  "sorte": "60 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "1 Kapsel",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "4 kJ / 1 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "<0,01 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,00 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "0,16 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,01 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "0,11 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "<0,01 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,00 g"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "500 mg (625 % NRV)"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt Werte pro Kapsel",
+   "quelle": "https://eiweissdealer24.de/media/image/8d/a2/80/Vitamin-C-N-hrstoffe.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574365040970": {
+  "handle": "weider-magnesium-complex",
+  "sorte": "120 Kapseln",
+  "alt": null,
+  "neu": {
+   "bezug": "1 Kapsel",
+   "zeilen": [
+    {
+     "name": "Magnesium",
+     "pro100": "250 mg (67 % NRV)"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Etikett nennt nur Magnesium pro Kapsel",
+   "quelle": "https://eiweissdealer24.de/media/image/85/b5/b2/magnesium-n-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574380409162": {
+  "handle": "nano-supps-protein-dips",
+  "sorte": "(ohne Geschmack)",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "2046 kJ / 491 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "30 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "5,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "42,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "6,2 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "18,3 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "2,9 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "18,4 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,63 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt",
+   "quelle": "https://eiweissdealer24.de/media/image/9f/4c/b4/nano-supps-protein-dips-n-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574378279242": {
+  "handle": "vast-awhey-coffee",
+  "sorte": "Original Coffee",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1566 kJ / 375 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "5,3 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "3,6 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "6,9 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "4,8 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "75 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,2 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Tabelle mit Überschrift „Original Coffee“",
+   "quelle": "https://eiweissdealer24.de/media/image/43/20/4b/Whey-Coffee-Vast-Original-N-hrwerteW3ziDmQkC63wS.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574385062218": {
+  "handle": "hbn-bacillus-subtilis-biotic-gut-care-drink",
+  "sorte": "Passionsfrucht-Mango",
+  "alt": null,
+  "neu": {
+   "bezug": "Tagesportion (20 g Pulver + 450 ml Wasser)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "181 kJ / 44 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,2 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "1,0 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "12 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "4 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,0 g"
+    },
+    {
+     "name": "Fibersol®-2",
+     "pro100": "7200 mg"
+    },
+    {
+     "name": "Flohsamenschalen",
+     "pro100": "5000 mg"
+    },
+    {
+     "name": "L-Glutamin",
+     "pro100": "2900 mg"
+    },
+    {
+     "name": "Glucomannan",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Beta-Glucan",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Haferkleie",
+     "pro100": "1000 mg"
+    },
+    {
+     "name": "Bacillus Subtilis DSM21097",
+     "pro100": "2 x 10⁹ KBE"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt. Sorte über die Zutaten zugeordnet (Farbstoff Riboflavin = Sorte Mango-Passionfruit laut DocMorris 9FC68PMX; Rote Beere hat rote Bete). Makros stimmen mit Shop Apotheke upmLPECF4 überein (dort ohne kJ-Angabe), übereinstimmend",
+   "quelle": "https://eiweissdealer24.de/media/image/06/e7/80/Bacillus-subtillis-HBN-N-hrwerte-und-Zutaten.png",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574320083274": {
+  "handle": "lenny-larry-s-the-complete-cookie",
+  "sorte": "Peanut Butter",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1556 kJ / 372 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "11 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "2,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "40 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "15 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "8,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "14 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,86 g"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (Shop Apotheke, EU-Tabelle des Importeurs NASKORSPORTS), nicht vom Hersteller bestätigt (Sorte beim Händler: Erdnussbutter; Zutaten mit Erdnussbutter, ohne Schokostückchen)",
+   "quelle": "https://www.shop-apotheke.com/fitness/8112252/lenny-larry-s-the-complete-cookie-erdnussbutter.htm",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574380507466": {
+  "handle": "nano-supps-protein-bar",
+  "sorte": "Schokolade-Karamell",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1596 kJ / 382 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "16 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "9,0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "34 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "3,2 g",
+     "einzug": true
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "30 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "4,6 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "36 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,31 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; der Altshop führte das Produkt nur in dieser einen Sorte, die Tabelle steht ohne Sortenüberschrift",
+   "quelle": "https://eiweissdealer24.de/media/image/3d/33/90/nano-supps-protein-bar-n-hrwerte.jpg",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ },
+ "64574381162826": {
+  "handle": "vast-awhey-isolate",
+  "sorte": "(ohne Geschmack)",
+  "alt": null,
+  "neu": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1529 kJ / 362 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "5,5 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "3,7 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "87,5 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "1,1 g"
+    }
+   ],
+   "hinweis": "Angaben laut Etikettenbild auf der Produktseite von eiweissdealer24.de (Altshop), nicht online vom Hersteller bestätigt; Tabelle und Produktbild zeigen die Sorte „Vanilla Ice Cream“ – bitte bestätigen, dass im Laden genau diese Sorte verkauft wird",
+   "quelle": "https://eiweissdealer24.de/media/image/3d/30/8e/Screenshot-2025-08-20-144653.png",
+   "stand": "2026-12-25",
+   "quelle_typ": "haendler"
+  }
+ }
+}

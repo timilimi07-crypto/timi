@@ -179,3 +179,19 @@ Auftrag Tim: Jede Nährwerttabelle sieht gleich aus (Vorlage Screenshot Nano Sup
 **Skripte:** `naehrwerte/tools/vereinheitlichen.mjs` (Bestandsaufnahme/Plan), `dump.js` (Storefront-Export, braucht temporär `templates/collection.nwdump.liquid` in GOLD – wurde wieder gelöscht), `sel.js` (Schreibblöcke), `shot.js` + `sheet.js` (Screenshots/Kontaktbogen). Passwort nur als Env `SFPW`.
 **Prüfung:** Screenshots 390/1280 px `screenshots/nw-einheit-gold-*.png`, `nw-einheit-rot-*.png`, Kontaktbogen `screenshots/nw-einheit-kontaktbogen-390.png` / `-1280.png`. Kein horizontaler Überlauf, keine JS-Fehler.
 **Offen:** siehe `brauche-vom-kunden.md`, Abschnitt „Nährwerte – einheitliche Tabelle: noch offen“ (25 Produkte ohne Portionsgröße, 24 Kapsel-/Tablettenprodukte, 86 unklare Beschreibungstabellen, 8 fehlerhafte, Milch-/Konzentratfälle, Mischprodukte).
+
+## Nährwerte – Runde 3, Beschreibungstabellen, Einheitslook für alle (25.12.)
+
+**Daten (Varianten-Metafeld `custom.naehrwerte`, metafieldsSet, keine Fehler):**
+- Runde 3 (`naehrwerte/runde3.json`): 24 Sorten → 24 Varianten aus 18 Produkten geschrieben. Plausibilität geprüft (kJ ≈ kcal × 4,184 mit Rundungstoleranz, ges. FS ≤ Fett, Zucker ≤ KH, Summe ≤ 100 g): alle plausibel. Tribulus (15 kJ / 4 kcal) und Vitamin C (4 kJ / 1 kcal) sind nur Rundungsunterschiede bei sehr kleinen Werten.
+- Beschreibungstabellen (86 unklare + 8 fehlerhafte = 94 einzeln geprüft): 24 Varianten aus 24 Produkten neu übernommen (Werte 1:1 aus der Tabelle, `quelle_typ: beschreibung`). 69 nicht übernommen – Gründe einzeln in `naehrwerte/tools/geschrieben-2026-12-25/b2-abgelehnt-final.json` (u. a. 5 Dienstleistungen ohne Nährwerte, 8 SRS-Tabellen im HTML zerrissen, 4 unplausibel, Männer/Frauen-Spalten, Tabellen einer Sorte ohne passende Variante).
+- Backup vor dem Schreiben: `naehrwerte/backup-vor-runde3-und-beschreibung2-2026-12-25.json` (alle 48 Varianten hatten vorher kein Metafeld).
+- Skripte: `naehrwerte/tools/runde3.js`, `beschreibung2.js`, `normtest.js` (prüft die Umformung alter Tabellen lokal), `sheet-final.js`.
+
+**Darstellung (snippets/ed24-naehrwerte.liquid, ed24-nw-wert.liquid, ed24-product-info.liquid):**
+- Die Nährwert-Box läuft jetzt immer über das Einheits-Snippet. Alte Beschreibungstabellen werden per JS in exakt dieselbe Form gebracht (Kopfzeile „Nährwerte | …“ in Akzentfarbe, gleiche Schrift, Zeilenhöhe, Einrückung bei „davon“, „–“ für leere Zellen, Quellenzeile „Angaben laut Produktbeschreibung“). Ohne JS greift eine CSS-Grundform.
+- Hat eine andere Sorte Werte, die gewählte aber nicht: im gleichen Kasten „Für diese Sorte liegen die Nährwerte noch nicht vor – bitte Angaben auf der Verpackung beachten.“ – keine fremden Werte mehr.
+- Keine Hochrechnung der Portionsspalte mehr, wenn die Portion ein fertiges Getränk/eine Zubereitung ist (Classic Mineral: nur 5 kcal und 0,14 g Salz pro 720 ml, Rest „–“).
+- Booster-Umrechnung: Klammerzusatz (z. B. „davon Citrullin 2000 mg“) bleibt nur in der Spalte, aus der er stammt.
+- GOLD: committed (e989421, b657807, 68c0945). ROT: committed (848d9c3, a8710c6), **Veröffentlichen wurde vom Auto-Modus blockiert – Tim muss das ROT-Theme noch veröffentlichen** (bis dahin zeigt live die vorherige Fassung; die neuen Daten werden dort schon angezeigt).
+- Kontaktbogen: `screenshots/nw-einheit-final-390.png` (aus GOLD aufgenommen, weil ROT noch nicht veröffentlicht ist; Code ist identisch, nur Akzentfarbe Gold statt Rot).

@@ -1,0 +1,1615 @@
+{
+ "bad-ass-test-pak": [
+  {
+   "vids": [
+    64574367760714
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "1 Portion (1 Beutel)",
+    "zeilen": [
+     {
+      "name": "D-Asparaginsäure (DAA)",
+      "pro100": "3200 mg"
+     },
+     {
+      "name": "Tribulus terrestris Fruchtextrakt",
+      "pro100": "500 mg"
+     },
+     {
+      "name": "davon Saponine",
+      "pro100": "200 mg",
+      "einzug": true
+     },
+     {
+      "name": "Bockshornkleesamenextrakt",
+      "pro100": "500 mg"
+     },
+     {
+      "name": "Maca-Wurzelextrakt",
+      "pro100": "400 mg"
+     },
+     {
+      "name": "Ashwagandha-Wurzelextrakt",
+      "pro100": "200 mg"
+     },
+     {
+      "name": "davon Withanolide",
+      "pro100": "3 mg",
+      "einzug": true
+     },
+     {
+      "name": "Coleus forskohlii Wurzelextrakt",
+      "pro100": "100 mg"
+     },
+     {
+      "name": "davon Forskolin",
+      "pro100": "10 mg",
+      "einzug": true
+     },
+     {
+      "name": "Polygonumwurzelextrakt",
+      "pro100": "100 mg"
+     },
+     {
+      "name": "davon Resveratrol",
+      "pro100": "25 mg",
+      "einzug": true
+     },
+     {
+      "name": "Rhodiola rosea Wurzelextrakt",
+      "pro100": "50 mg"
+     },
+     {
+      "name": "davon Salidroside",
+      "pro100": "0,5 mg",
+      "einzug": true
+     },
+     {
+      "name": "Vitamin K",
+      "pro100": "100 μg",
+      "nrv": "133 %"
+     },
+     {
+      "name": "Vitamin D",
+      "pro100": "50 μg",
+      "nrv": "1000 %"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "bad-ass-whey": [
+  {
+   "vids": [
+    64574371627338
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1740 kJ / 411 kcal",
+      "portion": "522 kJ / 123 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "6,0 g",
+      "portion": "1,8 g"
+     },
+     {
+      "name": "davon Gesättigt",
+      "pro100": "4,1 g",
+      "portion": "1,23 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "6,0 g",
+      "portion": "1,8 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "4,6 g",
+      "portion": "1,4 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "83,3 g",
+      "portion": "25 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,5 g",
+      "portion": "0,15 g"
+     }
+    ],
+    "portion": "30 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "best-body-whey-amino-liquid": [
+  {
+   "vids": [
+    64574360879434
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 ml",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "448 kJ (105 kcal)"
+     },
+     {
+      "name": "Fett",
+      "pro100": "< 0,5 g"
+     },
+     {
+      "name": "davon ges. Fettsäuren",
+      "pro100": "< 0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "4,7 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "3,9 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "18 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,18 g"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "Portionsspalte verworfen (passt nicht zu 25 ml)"
+   ],
+   "ignoriert": 0
+  }
+ ],
+ "biotech-protein-coffee": [
+  {
+   "vids": [
+    64574391943498
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1618 kJ/ 382 kcal",
+      "portion": "404 kJ/ 95 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "3,4 g",
+      "portion": "0,9 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "2 g",
+      "portion": "0,5 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "17 g",
+      "portion": "4,3 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "8,9 g",
+      "portion": "2,2 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "70 g",
+      "portion": "18 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,89 g",
+      "portion": "0,22 g"
+     }
+    ],
+    "portion": "25 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 1
+  }
+ ],
+ "biotech-usa-instant-oats": [
+  {
+   "vids": [
+    64574356193610
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1703 kJ/ 404 kcal",
+      "nrv": "20 %"
+     },
+     {
+      "name": "Fett",
+      "pro100": "7,1 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "1,4 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "67 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "0,7 g",
+      "einzug": true
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "10 g"
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "13 g",
+      "nrv": "26 %"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,36 g",
+      "nrv": "6 %"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "biotech-usa-iso-whey-zero-clear": [
+  {
+   "vids": [
+    64574338629962
+   ],
+   "flavor": "Pfirsich-Eistee",
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1496 kJ/ 352 kcal",
+      "portion": "374 kJ/ 88 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "<0,5 g",
+      "portion": "<0,5 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "0,1 g",
+      "portion": "<0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "2,8 g",
+      "portion": "0,7 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "0,6 g",
+      "portion": "<0,5 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "84 g",
+      "portion": "21 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "<0,01 g",
+      "portion": "<0,01 g"
+     }
+    ],
+    "portion": "25 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung"
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "classic-amino-liquid": [
+  {
+   "vids": [
+    64574310941002
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 ml",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "1066 kJ / 250 kcal",
+      "portion": "266 kJ / 62,7 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "< 0,1 g",
+      "portion": "< 0,1 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "< 0,1 g",
+      "portion": "< 0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "14,5 g",
+      "portion": "3,6 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "14,5 g",
+      "portion": "3,6 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "45,4 g",
+      "portion": "11,3 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,014 g",
+      "portion": "0,003 g"
+     },
+     {
+      "name": "Vitamin B6",
+      "pro100": "28 mg",
+      "portion": "7 mg",
+      "nrv": "500 %"
+     },
+     {
+      "name": "L-Leucin",
+      "pro100": "1,31 g",
+      "portion": "0,32 g"
+     },
+     {
+      "name": "L-Isoleucin",
+      "pro100": "0,58 g",
+      "portion": "0,14 g"
+     },
+     {
+      "name": "L-Phenylalanin",
+      "pro100": "1,04 g",
+      "portion": "0,26 g"
+     },
+     {
+      "name": "L-Lysin",
+      "pro100": "1,81 g",
+      "portion": "0,45 g"
+     },
+     {
+      "name": "L-Threonin",
+      "pro100": "0,81 g",
+      "portion": "0,20 g"
+     },
+     {
+      "name": "L-Valin",
+      "pro100": "1,08 g",
+      "portion": "0,27 g"
+     },
+     {
+      "name": "L-Methionin",
+      "pro100": "0,36 g",
+      "portion": "0,09 g"
+     },
+     {
+      "name": "L-Tryptophan",
+      "pro100": "0,04 g",
+      "portion": "0,01 g"
+     },
+     {
+      "name": "L-Cystein",
+      "pro100": "0,04 g",
+      "portion": "0,01 g"
+     },
+     {
+      "name": "L-Tyrosin",
+      "pro100": "0,17 g",
+      "portion": "0,04 g"
+     },
+     {
+      "name": "L-Arginin",
+      "pro100": "3,44 g",
+      "portion": "0,86 g"
+     },
+     {
+      "name": "L-Histidin",
+      "pro100": "0,27 g",
+      "portion": "0,06 g"
+     },
+     {
+      "name": "L-Prolin",
+      "pro100": "4,98 g",
+      "portion": "1,24 g"
+     },
+     {
+      "name": "L-Alanin",
+      "pro100": "4,08 g",
+      "portion": "1,02 g"
+     },
+     {
+      "name": "L-Asparaginsäure",
+      "pro100": "2,58 g",
+      "portion": "0,64 g"
+     },
+     {
+      "name": "L-Glutaminsäure",
+      "pro100": "4,67 g",
+      "portion": "1,16 g"
+     },
+     {
+      "name": "L-Glycin",
+      "pro100": "10,25 g",
+      "portion": "2,56 g"
+     },
+     {
+      "name": "L-Serin",
+      "pro100": "1,40 g",
+      "portion": "0,35 g"
+     }
+    ],
+    "portion": "25 ml",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "classic-mineral-liquid": [],
+ "efx-kre-alkalyn": [
+  {
+   "vids": [
+    64574340333898
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "1 Portion",
+    "zeilen": [
+     {
+      "name": "Kre-Alkalyn®",
+      "pro100": "1500 mg"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "frey-nutrition-amino-liquid": [
+  {
+   "vids": [
+    64574398890314
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 ml",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "1191 kJ / 285 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "0 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "0 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "8,8 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "3,6 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "62,5 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0 g"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "Portionswerte ohne Portionsgröße entfernt"
+   ],
+   "ignoriert": 2
+  }
+ ],
+ "gods-rage-berserk-eaa": [
+  {
+   "vids": [
+    64574365335882
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "1279 kJ / 300 kcal",
+      "portion": "217 kJ / 51 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "",
+      "portion": "0,4 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "",
+      "portion": "",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "10,2 g",
+      "portion": "1,7 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "4,3 g",
+      "portion": "0,7 g",
+      "einzug": true
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "",
+      "portion": "0,1 g"
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "51,6 g",
+      "portion": "8,8 g"
+     },
+     {
+      "name": "Salz (Natrium*2,5)",
+      "pro100": "2,82 g",
+      "portion": "0,48 g"
+     },
+     {
+      "name": "L-Leucin",
+      "pro100": "19980 mg",
+      "portion": "3000 mg"
+     },
+     {
+      "name": "L-Lysin",
+      "pro100": "9990 mg",
+      "portion": "1500 mg"
+     },
+     {
+      "name": "L-Isoleucin",
+      "pro100": "9990 mg",
+      "portion": "1500 mg"
+     },
+     {
+      "name": "L-Valin",
+      "pro100": "9990 mg",
+      "portion": "1500 mg"
+     },
+     {
+      "name": "L-Threonin",
+      "pro100": "7326 mg",
+      "portion": "1100 mg"
+     },
+     {
+      "name": "L-Phenylalanin",
+      "pro100": "6660 mg",
+      "portion": "1000 mg"
+     },
+     {
+      "name": "L-Histidin",
+      "pro100": "3330 mg",
+      "portion": "500 mg"
+     },
+     {
+      "name": "L-Tryptophan",
+      "pro100": "3330 mg",
+      "portion": "500 mg"
+     },
+     {
+      "name": "L-Methionin",
+      "pro100": "2664 mg",
+      "portion": "400 mg"
+     },
+     {
+      "name": "Kokosnusswasserpulver",
+      "pro100": "3330 mg",
+      "portion": "500 mg"
+     }
+    ],
+    "portion": "15 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "now-inositol": [
+  {
+   "vids": [
+    64574396924234
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "1 Portion (1 Kapsel)",
+    "zeilen": [
+     {
+      "name": "Inosit",
+      "pro100": "500 mg"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "nutrend-aakg-compressed-caps": [
+  {
+   "vids": [
+    64574320640330
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "L-arginin-Alpha–Ketoglutarat",
+      "pro100": "85271 mg",
+      "portion": "1100 mg"
+     }
+    ],
+    "portion": "1 kapsel",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "1 weitere Portionsspalte(n) nicht übernommen"
+   ],
+   "ignoriert": 0
+  }
+ ],
+ "nutrend-carnitine-compressed-caps": [
+  {
+   "vids": [
+    64574316413258
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "L-Carnitin Tartrat",
+      "pro100": "88267 mg",
+      "portion": "1324 mg"
+     },
+     {
+      "name": "davon Carnitin",
+      "pro100": "60000 mg",
+      "portion": "900 mg",
+      "einzug": true
+     }
+    ],
+    "portion": "1 kapsel",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "1 weitere Portionsspalte(n) nicht übernommen"
+   ],
+   "ignoriert": 0
+  }
+ ],
+ "olimp-anabolic-amino": [
+  {
+   "vids": [
+    64574339645770
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "1296 kJ/ 310 kcal",
+      "portion": "90 kJ/ 22 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "< 0,5 g",
+      "portion": "< 0,5 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "< 0,2 g",
+      "portion": "< 0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "0 g",
+      "portion": "0 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "0 g",
+      "portion": "0 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "77 g",
+      "portion": "5,3 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,63 g",
+      "portion": "0,04 g"
+     },
+     {
+      "name": "Taurin",
+      "pro100": "2213 mg",
+      "portion": "154 mg"
+     },
+     {
+      "name": "Vit B6",
+      "pro100": "10 mg",
+      "portion": "0,7 mg",
+      "nrv": "47 %"
+     }
+    ],
+    "portion": "6 Kapseln",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "1 weitere Portionsspalte(n) nicht übernommen"
+   ],
+   "ignoriert": 1
+  }
+ ],
+ "scitec-nutrition-water-cut": [
+  {
+   "vids": [
+    64574289248586
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "1 Portion (2 Kapseln)",
+    "zeilen": [
+     {
+      "name": "Vitamin C",
+      "pro100": "500 mg",
+      "nrv": "625 %"
+     },
+     {
+      "name": "Vitamin B6",
+      "pro100": "4 mg",
+      "nrv": "286 %"
+     },
+     {
+      "name": "Artischocken Extrakt",
+      "pro100": "350 mg"
+     },
+     {
+      "name": "Löwenzahn Extrakt",
+      "pro100": "100 mg"
+     },
+     {
+      "name": "Amerikanische Cranberry Extrakt",
+      "pro100": "200 mg"
+     },
+     {
+      "name": "Petersilie Extrakt",
+      "pro100": "100 mg"
+     },
+     {
+      "name": "Grüntee-Extrakt",
+      "pro100": "200 mg"
+     },
+     {
+      "name": "Wacholder Extrakt",
+      "pro100": "20 mg"
+     },
+     {
+      "name": "davon Coffein",
+      "pro100": "20 mg",
+      "einzug": true
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [
+    "1 weitere Portionsspalte(n) nicht übernommen"
+   ],
+   "ignoriert": 0
+  }
+ ],
+ "sinob-citrullin-malat": [
+  {
+   "vids": [
+    64574308057418
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "",
+      "portion": ""
+     },
+     {
+      "name": "Fett",
+      "pro100": "0 g",
+      "portion": "0 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "0 g",
+      "portion": "0 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "0 g",
+      "portion": "0 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "0 g",
+      "portion": "0 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "0 g",
+      "portion": "0 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0 g",
+      "portion": "0 g"
+     },
+     {
+      "name": "L-Citrullin-Malat",
+      "pro100": "100 g",
+      "portion": "3000 mg"
+     },
+     {
+      "name": "davon L-Citrullin",
+      "pro100": "67 g",
+      "portion": "2100 mg",
+      "einzug": true
+     }
+    ],
+    "portion": "3 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "sinob-greens-reds": [
+  {
+   "vids": [
+    64574316249418
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "1369 kJ / 327 kcal",
+      "portion": "136 kJ / 32 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "1,90 g",
+      "portion": "0,19 g"
+     },
+     {
+      "name": "Ges. Fettsäuren",
+      "pro100": "0,23 g",
+      "portion": "0,02 g"
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "35,90 g",
+      "portion": "3,59 g"
+     },
+     {
+      "name": "Zucker",
+      "pro100": "9,80 g",
+      "portion": "0,98 g"
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "31,50 g",
+      "portion": "3,15 g"
+     },
+     {
+      "name": "Eiweiss",
+      "pro100": "8,90 g",
+      "portion": "0,89 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,51 g",
+      "portion": "0,05 g"
+     }
+    ],
+    "portion": "10 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "sinob-kitchen-protein": [
+  {
+   "vids": [
+    64574367891786
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "444 kcal",
+      "portion": "133 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "17.0 g",
+      "portion": "5.1 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "7.0 g",
+      "portion": "2.1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "1.0 g",
+      "portion": "0.3 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "1.0 g",
+      "portion": "0.3 g",
+      "einzug": true
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "0.0 g",
+      "portion": "0.0 g"
+     },
+     {
+      "name": "Eiweiss",
+      "pro100": "75.0 g (76.56 g)",
+      "portion": "22.5 g (22.97 g)"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0.0 g",
+      "portion": "0.0 g"
+     }
+    ],
+    "portion": "30 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "sinob-kollagen-flex-glow": [
+  {
+   "vids": [
+    64574379032906
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "360 kcal",
+      "portion": "54 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "0.0 g",
+      "portion": "0.0 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "0.0 g",
+      "portion": "0.0 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "15.0 g",
+      "portion": "2.25 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "0.8 g",
+      "portion": "0.12 g",
+      "einzug": true
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "0.0 g",
+      "portion": "0.0 g"
+     },
+     {
+      "name": "Eiweiss",
+      "pro100": "76.0 g (77.58 g)",
+      "portion": "11.4 g (11.64 g)"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0.55 g",
+      "portion": "0.08 g"
+     },
+     {
+      "name": "Biotin",
+      "pro100": "10.000 µg",
+      "portion": "1.500 µg",
+      "nrv": "3000 %"
+     },
+     {
+      "name": "Zink",
+      "pro100": "67 mg",
+      "portion": "10 mg",
+      "nrv": "100 %"
+     },
+     {
+      "name": "Kupfer",
+      "pro100": "1 mg",
+      "portion": "0,15 mg",
+      "nrv": "15 %"
+     },
+     {
+      "name": "Kollagenhydrolysat",
+      "pro100": "83,3 g",
+      "portion": "12,5 g"
+     },
+     {
+      "name": "Natriumhyaluronat",
+      "pro100": "2.116 mg",
+      "portion": "317 mg"
+     },
+     {
+      "name": "davon Hyaluronsäure",
+      "pro100": "2.000 mg",
+      "portion": "300 mg",
+      "einzug": true
+     },
+     {
+      "name": "Bambusblattextrakt",
+      "pro100": "580 mg",
+      "portion": "87,0 mg"
+     },
+     {
+      "name": "davon Kieselsäure",
+      "pro100": "435 mg",
+      "portion": "65,2 mg",
+      "einzug": true
+     },
+     {
+      "name": "davon Silicium",
+      "pro100": "200 mg",
+      "portion": "30,0 mg",
+      "einzug": true
+     },
+     {
+      "name": "L-Leucin",
+      "pro100": "2,0 g",
+      "portion": "0,31 g"
+     },
+     {
+      "name": "L-Lysin",
+      "pro100": "3,1 g",
+      "portion": "0,47 g"
+     },
+     {
+      "name": "L-Threonin",
+      "pro100": "1,4 g",
+      "portion": "0,2 g"
+     },
+     {
+      "name": "L-Valin",
+      "pro100": "1,8 g",
+      "portion": "0,27 g"
+     },
+     {
+      "name": "L-Isoleucin",
+      "pro100": "1,1 g",
+      "portion": "0,16 g"
+     },
+     {
+      "name": "L-Methionin",
+      "pro100": "0,68 g",
+      "portion": "0,1 g"
+     },
+     {
+      "name": "L-Histidin",
+      "pro100": "0,76 g",
+      "portion": "0,11 g"
+     },
+     {
+      "name": "L-Prolin",
+      "pro100": "9,5 g",
+      "portion": "1,4 g"
+     },
+     {
+      "name": "L-Tyrosin",
+      "pro100": "0,61 g",
+      "portion": "0,09 g"
+     },
+     {
+      "name": "L-Arginin",
+      "pro100": "5,5 g",
+      "portion": "0,83 g"
+     },
+     {
+      "name": "Glycin",
+      "pro100": "16,7 g",
+      "portion": "2,5 g"
+     },
+     {
+      "name": "L-Glutaminsäure",
+      "pro100": "7,7 g",
+      "portion": "1,2 g"
+     },
+     {
+      "name": "L-Asparaginsäure",
+      "pro100": "4,4 g",
+      "portion": "0,66 g"
+     },
+     {
+      "name": "L-Serin",
+      "pro100": "2,4 g",
+      "portion": "0,36 g"
+     },
+     {
+      "name": "L-Alanin",
+      "pro100": "6,5 g",
+      "portion": "0,98 g"
+     },
+     {
+      "name": "L-Phenylalanin",
+      "pro100": "1,6 g",
+      "portion": "0,24 g"
+     },
+     {
+      "name": "Hydroxylysin",
+      "pro100": "1,2 g",
+      "portion": "0,18 g"
+     },
+     {
+      "name": "Hydroxyprolin",
+      "pro100": "9,0 g",
+      "portion": "1,4 g"
+     }
+    ],
+    "portion": "15 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "sinob-sahneprotein": [
+  {
+   "vids": [
+    64574387683658
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Energie",
+      "pro100": "412 kcal",
+      "portion": "206 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "11.0 g",
+      "portion": "5.5 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "6.8 g",
+      "portion": "3.4 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "3.6 g",
+      "portion": "1.8 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "3.4 g",
+      "portion": "1.7 g",
+      "einzug": true
+     },
+     {
+      "name": "Ballaststoffe",
+      "pro100": "0.5 g",
+      "portion": "0.25 g"
+     },
+     {
+      "name": "Eiweiss",
+      "pro100": "75.0 g (76.56 g)",
+      "portion": "37.5 g (38.28 g)"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0.25 g",
+      "portion": "0.13 g"
+     }
+    ],
+    "portion": "50 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "weider-amino-blast": [
+  {
+   "vids": [
+    64574397317450
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "1 Portion (25 ml)",
+    "zeilen": [
+     {
+      "name": "Eiweiß",
+      "pro100": "13,6 g"
+     },
+     {
+      "name": "L-Arginin",
+      "pro100": "3100 mg"
+     },
+     {
+      "name": "L-Ornithin",
+      "pro100": "3100 mg"
+     },
+     {
+      "name": "L-Glycin",
+      "pro100": "2400 mg"
+     },
+     {
+      "name": "L-Tryptophan",
+      "pro100": "100 mg"
+     },
+     {
+      "name": "Vitamin B1",
+      "pro100": "0,17 mg",
+      "nrv": "15 %"
+     },
+     {
+      "name": "Vitamin B2",
+      "pro100": "0,21 mg",
+      "nrv": "15 %"
+     },
+     {
+      "name": "Vitamin B6",
+      "pro100": "0,21 mg",
+      "nrv": "15 %"
+     }
+    ],
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "weider-maximum-krea-genic": [
+  {
+   "vids": [
+    64574296785226
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "228 kJ / 53 kcal",
+      "portion": "10 kJ / 2 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "<0,1 g",
+      "portion": "<0,1 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "<0,1 g",
+      "portion": "<0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "<0,1 g",
+      "portion": "<0,1 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "<0,1 g",
+      "portion": "<0,1 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "11,8 g",
+      "portion": "0,5 g"
+     },
+     {
+      "name": "Krea-Genic®",
+      "pro100": "86300 mg",
+      "portion": "3412 mg"
+     },
+     {
+      "name": "davon Kreatin",
+      "pro100": "71388 mg",
+      "portion": "3000 mg",
+      "einzug": true
+     }
+    ],
+    "portion": "5 Kapseln",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "weider-protein-80": [
+  {
+   "vids": [
+    64574293213514
+   ],
+   "flavor": "Vanille",
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1552 kJ / 366 kcal",
+      "portion": "466 kJ / 110 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "1,6 g",
+      "portion": "< 0,5 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "1 g",
+      "portion": "0,3 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "7,5 g",
+      "portion": "2,3 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "6,5 g",
+      "portion": "2 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "80 g",
+      "portion": "24 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,28 g",
+      "portion": "0,08 g"
+     },
+     {
+      "name": "Calcium",
+      "pro100": "1333 mg",
+      "portion": "400 mg",
+      "nrv": "50 %"
+     },
+     {
+      "name": "Vitamin B6",
+      "pro100": "2 mg",
+      "portion": "0,6 mg",
+      "nrv": "43 %"
+     }
+    ],
+    "portion": "30 g",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung"
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ],
+ "weider-whey-aminos": [
+  {
+   "vids": [
+    64574299701578
+   ],
+   "flavor": null,
+   "nw": {
+    "bezug": "100 g",
+    "zeilen": [
+     {
+      "name": "Brennwert",
+      "pro100": "1549 kJ / 365 kcal",
+      "portion": "149 kJ / 35 kcal"
+     },
+     {
+      "name": "Fett",
+      "pro100": "3,4 g",
+      "portion": "0,3 g"
+     },
+     {
+      "name": "davon gesättigte Fettsäuren",
+      "pro100": "2,6 g",
+      "portion": "0,2 g",
+      "einzug": true
+     },
+     {
+      "name": "Kohlenhydrate",
+      "pro100": "3,8 g",
+      "portion": "0,4 g"
+     },
+     {
+      "name": "davon Zucker",
+      "pro100": "3,8 g",
+      "portion": "0,4 g",
+      "einzug": true
+     },
+     {
+      "name": "Eiweiß",
+      "pro100": "80 g",
+      "portion": "7,7 g"
+     },
+     {
+      "name": "Salz",
+      "pro100": "0,65 g",
+      "portion": "0,06 g"
+     }
+    ],
+    "portion": "6 Tabletten",
+    "quelle": "",
+    "stand": "2026-12-25",
+    "quelle_typ": "beschreibung",
+    "alle": true
+   },
+   "info": [],
+   "ignoriert": 0
+  }
+ ]
+}
