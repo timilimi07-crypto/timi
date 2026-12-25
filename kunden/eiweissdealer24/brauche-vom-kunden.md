@@ -266,3 +266,10 @@ Zusätzlich ausgelesen, aber wegen Fehlern in der Beschreibung nicht übernommen
 
 ### Mischprodukte
 Bei Produkten, wo nur einzelne Sorten Werte haben (z. B. classic-mineral-liquid: nur Himbeere; best-body-vital-drink-zerop: 13 von 27 Sorten), sehen die übrigen Sorten noch die alte Tabelle aus der Beschreibung. Bitte Etikettwerte der fehlenden Sorten schicken.
+
+## Produktfotos (Bilder-Fix, 25.12.2026)
+Diese Bilder sind im Shop jetzt sauber, aber nur aus kleinen Originalen (600 px) nachgebaut oder mit kleinen Mängeln. Ein eigenes Foto von Mario wäre besser (Produkt frontal, gerade, vor einfarbigem, möglichst **dunklem oder grauem** Hintergrund, Tageslicht, Hochformat oder quadratisch):
+- **Springseil Performance**: weiße Griffgewichte fehlen auf dem Bild. Bitte Seil mit Griffen und Gewichten vor dunklem Hintergrund fotografieren.
+- **Weider Magnesium Complex**: Deckelecke leicht angeschnitten.
+- **Atlas Handmade Protein Bar**: steht jetzt als Foto auf weißer Karte. Schöner wäre ein Foto der Riegel nebeneinander vor dunklem Hintergrund.
+- Optional für schärfere Zoom-Ansicht (weiße Dosen): GN Valhalla Fenrir White Pump, Vast AWhey Coffee (3 Sorten), Vast AWhey Isolate, Vast Rice Pudding (3 Sorten), Yava Labs Pure Iso Whey (1 kg, 2 kg), Nutrend Whey Core 900 g.
