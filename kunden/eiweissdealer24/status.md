@@ -20,3 +20,6 @@
 - 62 Sorten in Shopify geschrieben (52 grün, 10 orange mit sortengenauen Werten), 0 Fehler, Stichprobe im Live-Shop ok. Gesamt jetzt 472 von 671 Sorten mit Geschmack.
 - Nicht übernommen: 170 orange (Referenzwerte anderer Sorte, gleiche Werte für mehrere Sorten oder lückenhafte Wirkstofflisten), 3 grün mit unplausiblen kcal (Weider Premium EAA Zero), 1 zu wenige Werte (Scitec BCAA Xpress neutral), 25 gelb (offen).
 - Lückenhafte Tabellen tragen den Hinweis „Unvollständig – fehlende Angaben siehe Verpackung".
+
+## Stand 25.12.2026 (Speed/Bugs)
+- Speed-Fixes in Rot (veröffentlicht) und Gold (committet): 3D-Hero lädt verzögert, kleinere Bilder mobil, Inter-Preloads raus, Produktempfehlungen früher → Startseite Handy Slow 4G: LCP 5,1 s → 1,9 s, 2,8 MB → 1,9 MB; Layout-Sprung Produktseiten 0,84–0,89 → 0. Klicktest ohne Fehler. Details: 07-speed-bugs.md
