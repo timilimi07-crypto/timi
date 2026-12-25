@@ -1,0 +1,948 @@
+[
+ {
+  "marke": "Atlas Smart Snacks",
+  "handle": "atlas-handmade-protein-bar",
+  "titel": "Atlas Handmade Protein Bar",
+  "g": [
+   "Kokos-weiße Schokolade",
+   "Birthday Cake",
+   "Schokolade Brownie",
+   "Himbeere - weiße Schokolade",
+   "Blaubeere Muffin",
+   "dunkle Schokolade",
+   "Schokolade Espresso",
+   "Mango Kokos",
+   "Zimt Rosine",
+   "Macadamia - salziges Karamell",
+   "Apple Crumble",
+   "C(h)oconut"
+  ],
+  "miss": [
+   "Birthday Cake",
+   "Schokolade Brownie",
+   "Blaubeere Muffin",
+   "Apple Crumble",
+   "C(h)oconut"
+  ]
+ },
+ {
+  "marke": "BADASSNutrition",
+  "handle": "bad-ass-whey",
+  "titel": "BAD ASS® WHEY",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Schokolade",
+   "Erdbeereis"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Vanille",
+   "Schokolade",
+   "Erdbeereis"
+  ]
+ },
+ {
+  "marke": "Best Body",
+  "handle": "best-body-clear-water-whey-isolate-hydrolysate",
+  "titel": "Best Body Clear Water Whey Isolate + Hydrolysate",
+  "g": [
+   "Eistee-Pfirsich",
+   "Limette Minze"
+  ],
+  "miss": [
+   "Eistee-Pfirsich"
+  ]
+ },
+ {
+  "marke": "Best Body",
+  "handle": "best-body-gourmet-premium-pro-protein",
+  "titel": "Best Body Gourmet Premium Pro Protein",
+  "g": [
+   "Milchschokolade",
+   "Stracciatella",
+   "Pistazie",
+   "Cookies",
+   "Eiskaffee",
+   "Pfirsich Aprikose Joghurt",
+   "Joghurt Zitrone",
+   "Banane mit Schokostückchen",
+   "Brombeere Joghurt",
+   "Chocolatius"
+  ],
+  "miss": [
+   "Milchschokolade",
+   "Stracciatella",
+   "Cookies",
+   "Eiskaffee",
+   "Brombeere Joghurt",
+   "Chocolatius"
+  ]
+ },
+ {
+  "marke": "Best Body",
+  "handle": "best-body-vital-drink-zerop",
+  "titel": "Best Body Vital Drink Zerop",
+  "g": [
+   "Erdbeere",
+   "Brombeere",
+   "Ananas",
+   "Himbeere",
+   "schwarze Johannisbeere",
+   "Cola",
+   "Wassermelone",
+   "Blutorange",
+   "Pfirsich-Maracuja",
+   "Eistee-Pfirsich",
+   "Multifrucht",
+   "Kirsch-Cola",
+   "grüner Apfel",
+   "Eistee-Zitrone",
+   "Kaktus-Feige",
+   "Waldfrucht",
+   "Birne Melisse",
+   "Grüntee Limette",
+   "Bitter Lemon",
+   "weißer Tee-Pfirsich",
+   "Kiwi Stachelbeere",
+   "A-C-E",
+   "Brazilian Sun",
+   "Kräuterlimonade",
+   "Granatapfel Cranberry",
+   "Apfel Holunderblüte",
+   "Cola Orange"
+  ],
+  "miss": [
+   "Ananas",
+   "schwarze Johannisbeere",
+   "Cola",
+   "Wassermelone",
+   "Blutorange",
+   "Pfirsich-Maracuja",
+   "Multifrucht",
+   "Kirsch-Cola",
+   "grüner Apfel",
+   "Waldfrucht",
+   "Bitter Lemon",
+   "weißer Tee-Pfirsich",
+   "Brazilian Sun",
+   "Kräuterlimonade",
+   "Apfel Holunderblüte"
+  ]
+ },
+ {
+  "marke": "Best Joy",
+  "handle": "best-joy-cooking-spray",
+  "titel": "Best Joy Cooking Spray",
+  "g": [
+   "Olivenöl",
+   "Rapsöl",
+   "Kokosöl",
+   "Knoblauch Öl",
+   "Chili Öl"
+  ],
+  "miss": [
+   "Olivenöl",
+   "Rapsöl",
+   "Knoblauch Öl",
+   "Chili Öl"
+  ]
+ },
+ {
+  "marke": "BioTech USA",
+  "handle": "biotech-usa-iso-whey-zero-clear",
+  "titel": "BioTech USA Iso Whey Zero Clear",
+  "g": [
+   "Pfirsich-Eistee",
+   "Tropische Früchte"
+  ],
+  "miss": [
+   "Pfirsich-Eistee",
+   "Tropische Früchte"
+  ]
+ },
+ {
+  "marke": "Body Attack",
+  "handle": "body-attack-low-sugar-cookies",
+  "titel": "Body Attack Low Sugar Cookies",
+  "g": [
+   "Kokos",
+   "Haselnuss",
+   "Mandel",
+   "Chocolate Chip",
+   "Erdnuss Schokolade"
+  ],
+  "miss": [
+   "Mandel"
+  ]
+ },
+ {
+  "marke": "Body Attack",
+  "handle": "body-attack-pre-attack-3-0",
+  "titel": "Body Attack Pre Attack 3.0",
+  "g": [
+   "Orange-Maracuja",
+   "Apfel",
+   "Cassis"
+  ],
+  "miss": [
+   "Orange-Maracuja",
+   "Apfel",
+   "Cassis"
+  ]
+ },
+ {
+  "marke": "Body Attack",
+  "handle": "body-attack-protein-nut-choc",
+  "titel": "Body Attack Protein Nut Choc",
+  "g": [
+   "Haselnuss Crunch",
+   "Haselnuss cremig",
+   "Milky Vanilla"
+  ],
+  "miss": [
+   "Haselnuss cremig",
+   "Milky Vanilla"
+  ]
+ },
+ {
+  "marke": "Body Attack",
+  "handle": "body-attack-sossen-versch",
+  "titel": "Body Attack Soßen, versch.",
+  "g": [
+   "Joghurt",
+   "Balsamico",
+   "Dessertsoße Erdbeere",
+   "Dessertsoße Schokolade",
+   "American BBQ",
+   "Hot BBQ",
+   "Spicy Chili"
+  ],
+  "miss": [
+   "Joghurt"
+  ]
+ },
+ {
+  "marke": "Body Attack",
+  "handle": "yambam-nuts",
+  "titel": "YamBam Nuts",
+  "g": [
+   "Cookie'n Chocolate",
+   "Erdnussbutter Karamell",
+   "Brownie white Chocolate"
+  ],
+  "miss": [
+   "Cookie'n Chocolate"
+  ]
+ },
+ {
+  "marke": "Davina",
+  "handle": "davina-oatsnack",
+  "titel": "Davina Oatsnack",
+  "g": [
+   "Vanille",
+   "Schokolade",
+   "Joghurt",
+   "Johannisbeere",
+   "Apfelstrudel",
+   "Banane Schokolade",
+   "Joghurt Erdbeere"
+  ],
+  "miss": [
+   "Vanille"
+  ]
+ },
+ {
+  "marke": "Eiweissdealer24",
+  "handle": "classic-amino-liquid",
+  "titel": "Classic Amino Liquid",
+  "g": [
+   "Orange",
+   "Kirsche"
+  ],
+  "miss": [
+   "Orange",
+   "Kirsche"
+  ]
+ },
+ {
+  "marke": "Eiweissdealer24",
+  "handle": "classic-eaa-pulver",
+  "titel": "Classic EAA Pulver",
+  "g": [
+   "Pfirsich-Eistee",
+   "Sauerkirsche"
+  ],
+  "miss": [
+   "Pfirsich-Eistee",
+   "Sauerkirsche"
+  ]
+ },
+ {
+  "marke": "Eiweissdealer24",
+  "handle": "classic-mineral-liquid",
+  "titel": "Classic Mineral Liquid",
+  "g": [
+   "Brombeere",
+   "Himbeere",
+   "schwarze Johannisbeere",
+   "Cola",
+   "Apfel",
+   "Kirsche",
+   "Cola-Limette",
+   "Blutorange",
+   "Pfirsich-Maracuja",
+   "Multifrucht",
+   "Waldmeister",
+   "Erdbeere-Rhabarber",
+   "Lemon Lime",
+   "Kaktus-Feige",
+   "Holunder",
+   "Mango-Grapefruit",
+   "Birne Melisse",
+   "Grüntee Limette",
+   "weißer Tee-Pfirsich",
+   "Papaya Traube",
+   "Kiwi Stachelbeere",
+   "Kirsch-Banane (mit Koffein)"
+  ],
+  "miss": [
+   "Brombeere",
+   "schwarze Johannisbeere",
+   "Cola",
+   "Apfel",
+   "Kirsche",
+   "Cola-Limette",
+   "Blutorange",
+   "Pfirsich-Maracuja",
+   "Multifrucht",
+   "Waldmeister",
+   "Erdbeere-Rhabarber",
+   "Lemon Lime",
+   "Kaktus-Feige",
+   "Holunder",
+   "Mango-Grapefruit",
+   "Birne Melisse",
+   "Grüntee Limette",
+   "weißer Tee-Pfirsich",
+   "Papaya Traube",
+   "Kiwi Stachelbeere",
+   "Kirsch-Banane (mit Koffein)"
+  ]
+ },
+ {
+  "marke": "Eiweissdealer24",
+  "handle": "eiweissdealer-24-classic-whey-protein",
+  "titel": "Eiweissdealer 24 Classic Whey Protein",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Schokolade"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Vanille",
+   "Schokolade"
+  ]
+ },
+ {
+  "marke": "Eiweissdealer24",
+  "handle": "eiweissdealer24-classic-premium-protein",
+  "titel": "Eiweissdealer24 Classic Premium Protein",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "neutral",
+   "Kokos",
+   "Banane",
+   "Zitrone-Joghurt",
+   "Stracciatella",
+   "Wildbeere",
+   "Pistazie",
+   "Kaffee",
+   "Heidelbeere-Quark",
+   "Pistazie-Schoko"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "neutral",
+   "Kokos",
+   "Banane",
+   "Zitrone-Joghurt",
+   "Stracciatella",
+   "Wildbeere",
+   "Pistazie",
+   "Kaffee",
+   "Heidelbeere-Quark",
+   "Pistazie-Schoko"
+  ]
+ },
+ {
+  "marke": "GN Genetic Nutrition",
+  "handle": "gn-eaa-xtreme",
+  "titel": "GN EAA Xtreme",
+  "g": [
+   "Pina Colada",
+   "Eistee-Pfirsich",
+   "Waldmeister",
+   "Eistee-Zitrone",
+   "Orange Apfel",
+   "Ice Mango"
+  ],
+  "miss": [
+   "Pina Colada",
+   "Eistee-Pfirsich",
+   "Waldmeister",
+   "Eistee-Zitrone",
+   "Orange Apfel",
+   "Ice Mango"
+  ]
+ },
+ {
+  "marke": "GN Genetic Nutrition",
+  "handle": "gn-narcotica-infection",
+  "titel": "GN Narcotica Infection",
+  "g": [
+   "Apfel",
+   "Red Punch"
+  ],
+  "miss": [
+   "Apfel",
+   "Red Punch"
+  ]
+ },
+ {
+  "marke": "HBN Supplements",
+  "handle": "hbn-bacillus-subtilis-biotic-gut-care-drink",
+  "titel": "HBN Bacillus Subtilis Biotic Gut Care Drink",
+  "g": [
+   "neutral",
+   "Rote Beere",
+   "Passionsfrucht-Mango"
+  ],
+  "miss": [
+   "neutral",
+   "Rote Beere"
+  ]
+ },
+ {
+  "marke": "Lenny & Larry's",
+  "handle": "lenny-larry-s-the-complete-cookie",
+  "titel": "Lenny & Larry's The Complete Cookie",
+  "g": [
+   "Birthday Cake",
+   "Peanut Butter",
+   "Double Chocolate",
+   "Snickerdoodle",
+   "white Chocolate Macadamia",
+   "Chocolate Chip",
+   "Chocolate Donut",
+   "Peanut Butter Chocolate Chip",
+   "Apple Pie",
+   "Choc-o-Mint",
+   "Lemon Poppy Seed",
+   "Oatmeal Raisin",
+   "Pumpkin Spice"
+  ],
+  "miss": [
+   "Birthday Cake",
+   "Double Chocolate",
+   "white Chocolate Macadamia",
+   "Chocolate Donut",
+   "Peanut Butter Chocolate Chip"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-bcaa-nano",
+  "titel": "Nano Supps BCAA Nano",
+  "g": [
+   "Eistee-Pfirsich",
+   "Wassermelone-Zitrone",
+   "Litschi-Limette",
+   "Wildberry Smash",
+   "Gurke-Limette",
+   "Erdbeere-Basilikum",
+   "Bubblegum (Kaugummi)",
+   "Super Birne"
+  ],
+  "miss": [
+   "Eistee-Pfirsich",
+   "Wassermelone-Zitrone",
+   "Litschi-Limette",
+   "Wildberry Smash",
+   "Gurke-Limette",
+   "Erdbeere-Basilikum",
+   "Bubblegum (Kaugummi)",
+   "Super Birne"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-eggwhite",
+  "titel": "Nano Supps Eggwhite",
+  "g": [
+   "Vanille",
+   "Schokolade",
+   "Zimtschnecke"
+  ],
+  "miss": [
+   "Vanille",
+   "Schokolade",
+   "Zimtschnecke"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-epic-juice",
+  "titel": "Nano Supps Epic Juice",
+  "g": [
+   "Mango",
+   "Mojito",
+   "Berry Mix"
+  ],
+  "miss": [
+   "Mango",
+   "Berry Mix"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-hype-pump",
+  "titel": "Nano Supps Hype Pump",
+  "g": [
+   "Erdbeere",
+   "Mango-Pfirsich",
+   "saure Apfelringe"
+  ],
+  "miss": [
+   "Erdbeere",
+   "Mango-Pfirsich",
+   "saure Apfelringe"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-protein-chips",
+  "titel": "Nano Supps Protein Chips",
+  "g": [
+   "Barbecue",
+   "Sour Cream",
+   "Sweet Chili Lime",
+   "Käse",
+   "Paprika"
+  ],
+  "miss": [
+   "Sour Cream",
+   "Sweet Chili Lime",
+   "Käse",
+   "Paprika"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-protein-cream",
+  "titel": "Nano Supps Protein Cream",
+  "g": [
+   "weiße Schokolade",
+   "Belgische Schokolade"
+  ],
+  "miss": [
+   "weiße Schokolade",
+   "Belgische Schokolade"
+  ]
+ },
+ {
+  "marke": "Nano Supps",
+  "handle": "nano-supps-whey-protein",
+  "titel": "Nano Supps Whey Protein",
+  "g": [
+   "Popcorn",
+   "Cereal Milk",
+   "Chocolate Milkshake",
+   "glazed Cinnamonroll",
+   "Ice Cream Sandwich",
+   "Vanilla Milkshake",
+   "Strawberry Milkshake"
+  ],
+  "miss": [
+   "Vanilla Milkshake",
+   "Strawberry Milkshake"
+  ]
+ },
+ {
+  "marke": "Nutrend",
+  "handle": "nutrend-100-whey-protein",
+  "titel": "Nutrend 100 % Whey Protein",
+  "g": [
+   "Cookies & Cream",
+   "Erdbeere",
+   "Schokolade-Kokos",
+   "Schokolade Haselnuss",
+   "weiße Schokolade - Kokos",
+   "Schokolade Brownie",
+   "Eiskaffee",
+   "Schokolade Kakao"
+  ],
+  "miss": [
+   "Erdbeere"
+  ]
+ },
+ {
+  "marke": "Optimum Nutrition",
+  "handle": "optimum-nutrition-gold-standard-100-whey",
+  "titel": "Optimum Nutrition Gold Standard 100 % Whey",
+  "g": [
+   "Cookies & Cream",
+   "Erdbeere",
+   "Milchschokolade",
+   "Französische Vanille",
+   "dunkle Schokolade"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Erdbeere",
+   "Milchschokolade",
+   "Französische Vanille",
+   "dunkle Schokolade"
+  ]
+ },
+ {
+  "marke": "Optimum Nutrition",
+  "handle": "optimum-nutrition-serious-mass",
+  "titel": "Optimum Nutrition Serious Mass",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade"
+  ]
+ },
+ {
+  "marke": "Scitec Nutrition",
+  "handle": "scitec-nutrition-amino-charge",
+  "titel": "Scitec Nutrition Amino Charge",
+  "g": [
+   "Blue Raspberry",
+   "Pfirsich",
+   "Apfel",
+   "Aprikose"
+  ],
+  "miss": [
+   "Pfirsich"
+  ]
+ },
+ {
+  "marke": "Scitec Nutrition",
+  "handle": "scitec-nutrition-bcaa-xpress",
+  "titel": "Scitec Nutrition BCAA Xpress",
+  "g": [
+   "neutral",
+   "Melone",
+   "Birne",
+   "Apfel",
+   "Mango",
+   "Cola-Limette",
+   "Pink Lemonade (Zitrone)",
+   "Blutorange"
+  ],
+  "miss": [
+   "neutral"
+  ]
+ },
+ {
+  "marke": "Scitec Nutrition",
+  "handle": "scitec-nutrition-eaa-xpress",
+  "titel": "Scitec Nutrition EAA Xpress",
+  "g": [
+   "Pfirsich-Eistee",
+   "Pink Lemonade (Zitrone)",
+   "Tropical",
+   "Wassermelone-Erdbeere",
+   "Kiwi-Limette"
+  ],
+  "miss": [
+   "Tropical"
+  ]
+ },
+ {
+  "marke": "Sinob",
+  "handle": "sinob-honest-whey",
+  "titel": "Sinob Honest Whey +",
+  "g": [
+   "Erdbeere",
+   "Schokolade",
+   "neutral",
+   "Haselnuss",
+   "Orange-Maracuja",
+   "Vanille Eiskreme",
+   "Milchreis-Zimt",
+   "Pistazie",
+   "Salziges Karamell",
+   "Spekulatius",
+   "Butter-Keeeks",
+   "Apfelstrudel",
+   "weiße Schokolade - Kokos",
+   "Triple Chocolate Shock",
+   "Banane Schokolade",
+   "Bienenstich",
+   "Pfirsich Joghurt",
+   "Sommerfrüchte",
+   "Eiskaffee",
+   "Buttermilch Zitrone",
+   "Franzbrötchen",
+   "Cocos & Cream"
+  ],
+  "miss": [
+   "Schokolade"
+  ]
+ },
+ {
+  "marke": "Vast",
+  "handle": "vast-awhey-coffee",
+  "titel": "Vast AWhey Coffee",
+  "g": [
+   "Original Coffee",
+   "Caramel Macchiato (ohne Instantkaffee)",
+   "Vanilla Latte"
+  ],
+  "miss": [
+   "Caramel Macchiato (ohne Instantkaffee)",
+   "Vanilla Latte"
+  ]
+ },
+ {
+  "marke": "Vast",
+  "handle": "vast-rice-pudding",
+  "titel": "Vast Rice Pudding",
+  "g": [
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "neutral",
+   "Kokos",
+   "Apfelstrudel",
+   "Butterkeks Karamell"
+  ],
+  "miss": [
+   "Erdbeere",
+   "Apfelstrudel",
+   "Butterkeks Karamell"
+  ]
+ },
+ {
+  "marke": "Warrior Crunch",
+  "handle": "warrior-crunch-protein-bar",
+  "titel": "Warrior Crunch Protein Bar",
+  "g": [
+   "Cookies & Cream",
+   "Birthday Cake",
+   "Salziges Karamell",
+   "Chocolate Chip Cookie Dough",
+   "Toffee Brownie",
+   "Limettenkuchen",
+   "Himbeere Zitrone Käsekuchen",
+   "Banane Toffee",
+   "Milchschokolade Kokos",
+   "weiße Schokolade Crisp",
+   "Himbeere dunkle Schokolade",
+   "dunkle Schokolade Erdnussbutter",
+   "weiße Schokolade Moccha",
+   "Milchschokolade Kokosnuss",
+   "Erdnussbutter Cup",
+   "Erdnussbutter Marmelade"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Birthday Cake",
+   "Toffee Brownie",
+   "Limettenkuchen",
+   "Himbeere Zitrone Käsekuchen",
+   "Banane Toffee",
+   "Milchschokolade Kokos",
+   "Himbeere dunkle Schokolade",
+   "dunkle Schokolade Erdnussbutter",
+   "weiße Schokolade Moccha",
+   "Milchschokolade Kokosnuss",
+   "Erdnussbutter Marmelade"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-60-protein-bar",
+  "titel": "Weider 60 % Protein Bar",
+  "g": [
+   "Cookies & Cream",
+   "Kokos",
+   "Erdbeere-Joghurt",
+   "salzige Erdnuss-Karamell"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "salzige Erdnuss-Karamell"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-giant-mega-mass-4000",
+  "titel": "Weider Giant Mega Mass 4000",
+  "g": [
+   "Vanille",
+   "Erdbeere",
+   "Schokolade"
+  ],
+  "miss": [
+   "Erdbeere",
+   "Schokolade"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-premium-eaa-zero",
+  "titel": "Weider Premium EAA Zero",
+  "g": [
+   "Pfirsich-Eistee",
+   "Pink Lemonade (Zitrone)",
+   "Tropical"
+  ],
+  "miss": [
+   "Pfirsich-Eistee",
+   "Pink Lemonade (Zitrone)",
+   "Tropical"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-protein-80",
+  "titel": "Weider Protein 80+",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "Banane",
+   "Stracciatella",
+   "Zitrone-Quark",
+   "Toffee Karamell",
+   "Waldfrucht-Joghurt",
+   "Himbeer-Sahne",
+   "Haselnuss-Nougat",
+   "Brownie-Double Choc"
+  ],
+  "miss": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "Banane",
+   "Stracciatella",
+   "Zitrone-Quark",
+   "Toffee Karamell",
+   "Waldfrucht-Joghurt",
+   "Himbeer-Sahne",
+   "Haselnuss-Nougat",
+   "Brownie-Double Choc"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-yippie-bar",
+  "titel": "Weider Yippie! Bar",
+  "g": [
+   "Brownie-Vanille",
+   "Cookies-Double Chocolate",
+   "Erdnuss-Karamell",
+   "Chocolate-Lava",
+   "Salziges Karamell",
+   "Triple Chocolate"
+  ],
+  "miss": [
+   "Brownie-Vanille",
+   "Cookies-Double Chocolate",
+   "Erdnuss-Karamell",
+   "Chocolate-Lava",
+   "Salziges Karamell",
+   "Triple Chocolate"
+  ]
+ },
+ {
+  "marke": "Yava Labs",
+  "handle": "yava-labs-pure-iso-whey",
+  "titel": "Yava Labs Pure Iso Whey",
+  "g": [
+   "Cookies & Cream",
+   "Vanille",
+   "Erdbeere",
+   "Schokolade",
+   "Banane"
+  ],
+  "miss": [
+   "Vanille",
+   "Erdbeere"
+  ]
+ },
+ {
+  "marke": "GN Genetic Nutrition",
+  "handle": "gn-narc-pump",
+  "titel": "GN Narc Pump",
+  "g": [
+   "Blutorange"
+  ],
+  "miss": [
+   "Blutorange"
+  ]
+ },
+ {
+  "marke": "SRS Muscle",
+  "handle": "srs-muscle-blaster",
+  "titel": "SRS Muscle Blaster",
+  "g": [
+   "Orange-Maracuja"
+  ],
+  "miss": [
+   "Orange-Maracuja"
+  ]
+ },
+ {
+  "marke": "Weider Germany",
+  "handle": "weider-whey-coffee",
+  "titel": "Weider Whey Coffee",
+  "g": [
+   "Kaffee"
+  ],
+  "miss": [
+   "Kaffee"
+  ]
+ },
+ {
+  "marke": "Big Zone",
+  "handle": "big-zone-c-s-a",
+  "titel": "Big Zone C.S.A.",
+  "miss": [
+   "60 Kapseln"
+  ],
+  "grund": "nur ein Satz, keine Angaben",
+  "ohneGeschmack": true
+ },
+ {
+  "marke": "Big Zone",
+  "handle": "big-zone-invictus-g-d-a",
+  "titel": "Big Zone Invictus G.D.A",
+  "miss": [
+   "90 Kapseln"
+  ],
+  "grund": "Nährwerte: siehe Bild",
+  "ohneGeschmack": true
+ }
+]
