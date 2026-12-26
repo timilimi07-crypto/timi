@@ -1,577 +1,577 @@
 {
- "optimum-nutrition-gold-standard-100-whey": {
-  "Cookies & Cream": {
-   "bezug": "100 g",
-   "portion": "32 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1559 kJ / 373 kcal",
-     "portion": "499 kJ / 119 kcal"
+  "optimum-nutrition-gold-standard-100-whey": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "32 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1559 kJ / 373 kcal",
+          "portion": "499 kJ / 119 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,2 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,4 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,7 g",
+          "portion": "3,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,7 g",
+          "portion": "1,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,51 g",
+          "portion": "0,16 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Optimum Nutrition, Stand 12/2026. Werte pro 100 g gelten für alle Dosengrößen dieser Sorte.",
+      "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832038667",
+      "stand": "2026-12-26"
     },
-    {
-     "name": "Fett",
-     "pro100": "4,2 g",
-     "portion": "1,3 g"
+    "Milchschokolade": {
+      "bezug": "100 g",
+      "portion": "32 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1554 kJ / 371 kcal",
+          "portion": "497 kJ / 119 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,5 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,8 g",
+          "portion": "0,6 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "6,8 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "4,1 g",
+          "portion": "1,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "2,5 g",
+          "portion": "0,8 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "74 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,51 g",
+          "portion": "0,16 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Optimum Nutrition, Stand 12/2026. Werte pro 100 g gelten für alle Dosengrößen dieser Sorte.",
+      "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832268043",
+      "stand": "2026-12-26"
     },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "1,4 g",
-     "portion": "0,5 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "9,7 g",
-     "portion": "3,1 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "3,7 g",
-     "portion": "1,2 g",
-     "einzug": true
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "74 g",
-     "portion": "24 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "0,51 g",
-     "portion": "0,16 g"
+    "Französische Vanille": {
+      "bezug": "100 g",
+      "portion": "30 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1575 kJ / 376 kcal",
+          "portion": "473 kJ / 113 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "4,2 g",
+          "portion": "1,3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,4 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "5,2 g",
+          "portion": "1,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "3,3 g",
+          "portion": "1,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "79 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,49 g",
+          "portion": "0,15 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Optimum Nutrition, Stand 12/2026. Werte pro 100 g gelten für alle Dosengrößen dieser Sorte.",
+      "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832694027",
+      "stand": "2026-12-26"
     }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop optimumnutrition.com (DE), Nährwerttabelle der Sorte „Cookies & Cream flavour“ (dort Variante 896 g / 2,27 kg); Werte pro 100 g gelten für alle Dosengrößen dieser Sorte. Packungsgrößen im Herstellershop weichen von 780 g/2000 g ab – Rezepturstand 12/2026, Etikett der Dose im Laden kann bei älterer Charge abweichen.",
-   "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832038667",
-   "stand": "2026-12-26"
   },
-  "Milchschokolade": {
-   "bezug": "100 g",
-   "portion": "32 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1554 kJ / 371 kcal",
-     "portion": "497 kJ / 119 kcal"
+  "nano-supps-whey-protein": {
+    "Vanilla Milkshake": {
+      "bezug": "100 g",
+      "portion": "35 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1654 kJ / 391 kcal",
+          "portion": "579 kJ / 137 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,6 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,5 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,9 g",
+          "portion": "3,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "9,1 g",
+          "portion": "3,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,4 g",
+          "portion": "0,1 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,4 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Nano Supps, Stand 12/2026. Portion: 35 g.",
+      "quelle": "https://nanosupps.com/products/whey-protein-1000g-vanilla-milkshake",
+      "stand": "2026-12-26"
     },
-    {
-     "name": "Fett",
-     "pro100": "4,5 g",
-     "portion": "1,5 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "1,8 g",
-     "portion": "0,6 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "6,8 g",
-     "portion": "2,2 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "4,1 g",
-     "portion": "1,3 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "2,5 g",
-     "portion": "0,8 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "74 g",
-     "portion": "24 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "0,51 g",
-     "portion": "0,16 g"
+    "Strawberry Milkshake": {
+      "bezug": "100 g",
+      "portion": "35 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1654 kJ / 391 kcal",
+          "portion": "579 kJ / 137 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "5,6 g",
+          "portion": "2,0 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "2,5 g",
+          "portion": "0,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "9,8 g",
+          "portion": "3,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "8,3 g",
+          "portion": "2,9 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "0,7 g",
+          "portion": "0,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "75 g",
+          "portion": "26 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,1 g",
+          "portion": "0,4 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Nano Supps, Stand 12/2026. Portion: 35 g.",
+      "quelle": "https://nanosupps.com/products/whey-protein-1000g-strawberry-milkshake",
+      "stand": "2026-12-26"
     }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop optimumnutrition.com (DE), Nährwerttabelle der Sorte „Extreme Milk Chocolate flavour“ (dort Variante 896 g); Werte pro 100 g gelten für alle Dosengrößen dieser Sorte. Packungsgrößen im Herstellershop weichen von 780 g/2000 g ab – Rezepturstand 12/2026, Etikett der Dose im Laden kann bei älterer Charge abweichen. Zuordnung: Shop-Sorte „Milchschokolade“ = Hersteller „Extreme Milk Chocolate“.",
-   "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832268043",
-   "stand": "2026-12-26"
   },
-  "Französische Vanille": {
-   "bezug": "100 g",
-   "portion": "30 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1575 kJ / 376 kcal",
-     "portion": "473 kJ / 113 kcal"
+  "nano-supps-protein-chips": {
+    "Käse": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Beutel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1698 kJ / 402 kcal",
+          "portion": "679 kJ / 161 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,8 g",
+          "portion": "3,1 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,8 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "60,2 g",
+          "portion": "24,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "<1 g",
+          "portion": "<1 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "4,9 g",
+          "portion": "2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "20,4 g",
+          "portion": "8,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,79 g",
+          "portion": "0,7 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Nano Supps, Stand 12/2026.",
+      "quelle": "https://nanosupps.com/products/protein-chips-cheese-40g",
+      "stand": "2026-12-26"
     },
-    {
-     "name": "Fett",
-     "pro100": "4,2 g",
-     "portion": "1,3 g"
+    "Paprika": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Beutel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1758 kJ / 417 kcal",
+          "portion": "703 kJ / 167 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "9,4 g",
+          "portion": "3,8 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,9 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "58,7 g",
+          "portion": "23,5 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,1 g",
+          "portion": "0,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "6,5 g",
+          "portion": "2,6 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "21,2 g",
+          "portion": "8,5 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,38 g",
+          "portion": "1 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Nano Supps, Stand 12/2026.",
+      "quelle": "https://nanosupps.com/products/protein-chips-paprika-40g",
+      "stand": "2026-12-26"
     },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "1,4 g",
-     "portion": "0,4 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "5,2 g",
-     "portion": "1,5 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "3,3 g",
-     "portion": "1,0 g",
-     "einzug": true
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "79 g",
-     "portion": "24 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "0,49 g",
-     "portion": "0,15 g"
+    "Barbecue": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Beutel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1705 kJ / 404 kcal",
+          "portion": "682 kJ / 162 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "7,5 g",
+          "portion": "3 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "0,7 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "61 g",
+          "portion": "24,4 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "2,0 g",
+          "portion": "0,8 g",
+          "einzug": true
+        },
+        {
+          "name": "Ballaststoffe",
+          "pro100": "5,4 g",
+          "portion": "2,2 g"
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "20,4 g",
+          "portion": "8,2 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "2,85 g",
+          "portion": "1,14 g"
+        }
+      ],
+      "hinweis": "Angaben des Herstellers Nano Supps, Stand 12/2026.",
+      "quelle": "https://nanosupps.com/products/protein-chips-bbq-40g",
+      "stand": "2026-12-26"
     }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop optimumnutrition.com (DE), Nährwerttabelle der Sorte „French Vanilla Créme flavour“ (dort Variante 900 g); Werte pro 100 g gelten für alle Dosengrößen dieser Sorte. Packungsgrößen im Herstellershop weichen von 780 g/2000 g ab – Rezepturstand 12/2026, Etikett der Dose im Laden kann bei älterer Charge abweichen.",
-   "quelle": "https://www.optimumnutrition.com/de-de/products/gold-standard-100-whey-protein-powder-eu?variant=52105832694027",
-   "stand": "2026-12-26"
+  },
+  "weider-60-protein-bar": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "45 g (1 Riegel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1603 kJ / 381 kcal",
+          "portion": "721 kJ / 171 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11 g",
+          "portion": "4,9 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "6,8 g",
+          "portion": "3,0 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "16 g",
+          "portion": "7,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,8 g",
+          "portion": "0,4 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "14 g",
+          "portion": "6,2 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "60 g",
+          "portion": "27 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,43 g",
+          "portion": "0,19 g"
+        },
+        {
+          "name": "Zink",
+          "pro100": "11 mg",
+          "portion": "5 mg",
+          "nrv": "110 % / 50 %"
+        }
+      ],
+      "hinweis": "Angaben laut Hersteller-Etikett (Weider), Stand 12/2026. Portion: 1 Riegel (45 g).",
+      "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_60_Cookies_CreamBack_OnlineShopKopie.webp",
+      "stand": "2026-12-26"
+    },
+    "salzige Erdnuss-Karamell": {
+      "bezug": "100 g",
+      "portion": "45 g (1 Riegel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1602 kJ / 380 kcal",
+          "portion": "720 kJ / 171 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "11 g",
+          "portion": "5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "7 g",
+          "portion": "3,1 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "15 g",
+          "portion": "6,8 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "0,7 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "davon mehrwertige Alkohole",
+          "pro100": "13 g",
+          "portion": "6 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "60 g",
+          "portion": "27 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "0,71 g",
+          "portion": "0,32 g"
+        },
+        {
+          "name": "Zink",
+          "pro100": "11 mg",
+          "portion": "5 mg",
+          "nrv": "110 % / 50 %"
+        }
+      ],
+      "hinweis": "Angaben laut Hersteller-Etikett (Weider), Stand 12/2026. Portion: 1 Riegel (45 g).",
+      "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_60_SaltedPeanut-CaramelBack_OnlineShopKopie.webp",
+      "stand": "2026-12-26"
+    }
+  },
+  "weider-isolate-whey-100-cfm": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "30 g (1 Messlöffel)",
+      "zeilen": [
+        {
+          "name": "Energie",
+          "pro100": "1504 kJ / 355 kcal",
+          "portion": "451 kJ / 106 kcal"
+        },
+        {
+          "name": "Fett",
+          "pro100": "1,8 g",
+          "portion": "0,5 g"
+        },
+        {
+          "name": "davon gesättigte Fettsäuren",
+          "pro100": "1,0 g",
+          "portion": "0,3 g",
+          "einzug": true
+        },
+        {
+          "name": "Kohlenhydrate",
+          "pro100": "3,7 g",
+          "portion": "1,1 g"
+        },
+        {
+          "name": "davon Zucker",
+          "pro100": "1,7 g",
+          "portion": "0,5 g",
+          "einzug": true
+        },
+        {
+          "name": "Eiweiß",
+          "pro100": "80 g",
+          "portion": "24 g"
+        },
+        {
+          "name": "Salz",
+          "pro100": "1,3 g",
+          "portion": "0,39 g"
+        },
+        {
+          "name": "DigeZyme® Enzymmischung",
+          "pro100": "167 mg",
+          "portion": "50,1 mg"
+        }
+      ],
+      "hinweis": "Angaben laut Hersteller-Etikett (Weider), Stand 12/2026. Portion: 30 g Pulver (1 Messlöffel) in 200 ml Wasser. Werte gelten für 908 g und 2 kg.",
+      "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/IsoWhey100CFMCookies_CreamBack01.webp",
+      "stand": "2026-12-26"
+    }
   }
- },
- "nano-supps-whey-protein": {
-  "Vanilla Milkshake": {
-   "bezug": "100 g",
-   "portion": "35 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1654 kJ / 391 kcal",
-     "portion": "579 kJ / 137 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "5,6 g",
-     "portion": "2,0 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "2,5 g",
-     "portion": "0,9 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "9,9 g",
-     "portion": "3,5 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "9,1 g",
-     "portion": "3,2 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "0,4 g",
-     "portion": "0,1 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "75 g",
-     "portion": "26 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "1,1 g",
-     "portion": "0,4 g"
-    }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop nanosupps.com (Ungarn, englische Tabelle), Produkt „Whey Protein 1000 g – Vanilla Milkshake“, Stand 12/2026.",
-   "quelle": "https://nanosupps.com/products/whey-protein-1000g-vanilla-milkshake",
-   "stand": "2026-12-26"
-  },
-  "Strawberry Milkshake": {
-   "bezug": "100 g",
-   "portion": "35 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1654 kJ / 391 kcal",
-     "portion": "579 kJ / 137 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "5,6 g",
-     "portion": "2,0 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "2,5 g",
-     "portion": "0,9 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "9,8 g",
-     "portion": "3,4 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "8,3 g",
-     "portion": "2,9 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "0,7 g",
-     "portion": "0,2 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "75 g",
-     "portion": "26 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "1,1 g",
-     "portion": "0,4 g"
-    }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop nanosupps.com (Ungarn, englische Tabelle), Produkt „Whey Protein 1000 g – Strawberry Milkshake“, Stand 12/2026. Portion 35 g laut Verzehrempfehlung der Vanille-Seite desselben Produkts; Portionswerte passen rechnerisch zu 35 g.",
-   "quelle": "https://nanosupps.com/products/whey-protein-1000g-strawberry-milkshake",
-   "stand": "2026-12-26"
-  }
- },
- "nano-supps-protein-chips": {
-  "Käse": {
-   "bezug": "100 g",
-   "portion": "40 g (1 Beutel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1698 kJ / 402 kcal",
-     "portion": "679 kJ / 161 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "7,8 g",
-     "portion": "3,1 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "0,8 g",
-     "portion": "0,3 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "60,2 g",
-     "portion": "24,1 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "<1 g",
-     "portion": "<1 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "4,9 g",
-     "portion": "2 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "20,4 g",
-     "portion": "8,2 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "1,79 g",
-     "portion": "0,7 g"
-    }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop nanosupps.com (Ungarn, englische Tabelle), Produkt „Protein Chips Cheese 40 g“, Stand 12/2026.",
-   "quelle": "https://nanosupps.com/products/protein-chips-cheese-40g",
-   "stand": "2026-12-26"
-  },
-  "Paprika": {
-   "bezug": "100 g",
-   "portion": "40 g (1 Beutel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1758 kJ / 417 kcal",
-     "portion": "703 kJ / 167 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "9,4 g",
-     "portion": "3,8 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "0,9 g",
-     "portion": "0,4 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "58,7 g",
-     "portion": "23,5 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "2,1 g",
-     "portion": "0,8 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "6,5 g",
-     "portion": "2,6 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "21,2 g",
-     "portion": "8,5 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "2,38 g",
-     "portion": "1 g"
-    }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop nanosupps.com (Ungarn, englische Tabelle), Produkt „Protein Chips Paprika 40 g“, Stand 12/2026.",
-   "quelle": "https://nanosupps.com/products/protein-chips-paprika-40g",
-   "stand": "2026-12-26"
-  },
-  "Barbecue": {
-   "bezug": "100 g",
-   "portion": "40 g (1 Beutel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1705 kJ / 404 kcal",
-     "portion": "682 kJ / 162 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "7,5 g",
-     "portion": "3 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "0,7 g",
-     "portion": "0,3 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "61 g",
-     "portion": "24,4 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "2,0 g",
-     "portion": "0,8 g",
-     "einzug": true
-    },
-    {
-     "name": "Ballaststoffe",
-     "pro100": "5,4 g",
-     "portion": "2,2 g"
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "20,4 g",
-     "portion": "8,2 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "2,85 g",
-     "portion": "1,14 g"
-    }
-   ],
-   "hinweis": "Angaben laut Hersteller-Shop nanosupps.com (Ungarn, englische Tabelle), Produkt „Protein Chips BBQ 40 g“, Stand 12/2026. Ersetzt die unvollständige Tabelle (Blatt D: ges. FS, KH, Zucker fehlten).",
-   "quelle": "https://nanosupps.com/products/protein-chips-bbq-40g",
-   "stand": "2026-12-26"
-  }
- },
- "weider-60-protein-bar": {
-  "Cookies & Cream": {
-   "bezug": "100 g",
-   "portion": "45 g (1 Riegel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1603 kJ / 381 kcal",
-     "portion": "721 kJ / 171 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "11 g",
-     "portion": "4,9 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "6,8 g",
-     "portion": "3,0 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "16 g",
-     "portion": "7,1 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "0,8 g",
-     "portion": "0,4 g",
-     "einzug": true
-    },
-    {
-     "name": "davon mehrwertige Alkohole",
-     "pro100": "14 g",
-     "portion": "6,2 g",
-     "einzug": true
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "60 g",
-     "portion": "27 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "0,43 g",
-     "portion": "0,19 g"
-    },
-    {
-     "name": "Zink",
-     "pro100": "11 mg",
-     "portion": "5 mg",
-     "nrv": "110 % / 50 %"
-    }
-   ],
-   "hinweis": "Angaben selbst abgelesen vom Rückseiten-Etikett (Produktbild) im Hersteller-Shop weider.de, Produkt „60% Protein Bar“, Sorte Cookies & Cream. Die Tabelle selbst lädt dort über einen gesperrten Dienst, deshalb Etikettenbild.",
-   "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_60_Cookies_CreamBack_OnlineShopKopie.webp",
-   "stand": "2026-12-26"
-  },
-  "salzige Erdnuss-Karamell": {
-   "bezug": "100 g",
-   "portion": "45 g (1 Riegel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1602 kJ / 380 kcal",
-     "portion": "720 kJ / 171 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "11 g",
-     "portion": "5 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "7 g",
-     "portion": "3,1 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "15 g",
-     "portion": "6,8 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "0,7 g",
-     "portion": "0,3 g",
-     "einzug": true
-    },
-    {
-     "name": "davon mehrwertige Alkohole",
-     "pro100": "13 g",
-     "portion": "6 g",
-     "einzug": true
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "60 g",
-     "portion": "27 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "0,71 g",
-     "portion": "0,32 g"
-    },
-    {
-     "name": "Zink",
-     "pro100": "11 mg",
-     "portion": "5 mg",
-     "nrv": "110 % / 50 %"
-    }
-   ],
-   "hinweis": "Angaben selbst abgelesen vom Rückseiten-Etikett (Produktbild) im Hersteller-Shop weider.de, Produkt „60% Protein Bar“, Sorte Salted Peanut Caramel („Salziger Erdnuss-Karamell Geschmack“ auf dem Etikett).",
-   "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_60_SaltedPeanut-CaramelBack_OnlineShopKopie.webp",
-   "stand": "2026-12-26"
-  }
- },
- "weider-isolate-whey-100-cfm": {
-  "Cookies & Cream": {
-   "bezug": "100 g",
-   "portion": "30 g (1 Messlöffel)",
-   "zeilen": [
-    {
-     "name": "Energie",
-     "pro100": "1504 kJ / 355 kcal",
-     "portion": "451 kJ / 106 kcal"
-    },
-    {
-     "name": "Fett",
-     "pro100": "1,8 g",
-     "portion": "0,5 g"
-    },
-    {
-     "name": "davon gesättigte Fettsäuren",
-     "pro100": "1,0 g",
-     "portion": "0,3 g",
-     "einzug": true
-    },
-    {
-     "name": "Kohlenhydrate",
-     "pro100": "3,7 g",
-     "portion": "1,1 g"
-    },
-    {
-     "name": "davon Zucker",
-     "pro100": "1,7 g",
-     "portion": "0,5 g",
-     "einzug": true
-    },
-    {
-     "name": "Eiweiß",
-     "pro100": "80 g",
-     "portion": "24 g"
-    },
-    {
-     "name": "Salz",
-     "pro100": "1,3 g",
-     "portion": "0,39 g"
-    },
-    {
-     "name": "DigeZyme® Enzymmischung",
-     "pro100": "167 mg",
-     "portion": "50,1 mg"
-    }
-   ],
-   "hinweis": "Angaben selbst abgelesen vom Rückseiten-Etikett der 2-kg-Dose Cookies & Cream (Produktbild im Hersteller-Shop weider.de); Werte pro 100 g gelten rezepturgleich auch für 908 g. Ersetzt die unvollständige Tabelle (Blatt D). kJ/kcal-Abweichung 19 kJ liegt im Rundungsrahmen.",
-   "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/IsoWhey100CFMCookies_CreamBack01.webp",
-   "stand": "2026-12-26"
-  }
- }
 }
