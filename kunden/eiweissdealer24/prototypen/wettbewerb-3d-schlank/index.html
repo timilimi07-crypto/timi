@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prototyp „Echtes 3D, schlank“ – Eiweissdealer24 Hero</title>
+<link rel="preconnect" href="https://1m2xbk-0k.myshopify.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-righteous-400.woff2">
+<style>
+@font-face{font-family:Righteous;src:url(https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-righteous-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-barlow-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:700;src:url(https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-barlow-700.woff2) format("woff2");font-display:swap}
+:root{--red:#e30613;--dark:#120405;--ink:#0b0b0c;--fg:#f5f5f4;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0}
+html{background:var(--ink);color:var(--fg);font:500 16px/1.45 Barlow,Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.top{background:var(--red);height:34px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;letter-spacing:.01em}
+.hdr{position:sticky;top:0;z-index:5;height:60px;background:#0a0a0a;display:flex;align-items:center;justify-content:center}
+.hdr img{height:44px;width:auto}
+.hdr .ic{position:absolute;top:18px;width:24px;height:24px;border:2px solid #fff;border-radius:6px;opacity:.9}
+.hdr .l{left:18px}.hdr .r{right:18px;border-radius:50%}
+
+/* HERO ------------------------------------------------------------- */
+.hero{position:relative;height:calc(100svh - 94px);min-height:620px;overflow:hidden;
+  background:linear-gradient(180deg,var(--red) 0%,#c8050f 30%,#5a0207 62%,var(--dark) 78%,#060102 100%);
+  touch-action:pan-y;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.hero.is-3d .p{visibility:hidden}
+/* Standbilder: echte <img>, gleiche Datei wie die 3D-Textur */
+.p{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto;transform:rotate(var(--r));z-index:1;
+  opacity:0;transition:opacity .45s ease}
+.hero.is-ready .p{opacity:1}
+.p--d{display:none}
+.mid{position:absolute;left:0;right:0;top:36%;text-align:center;z-index:3;padding:0 20px}
+.sky{width:min(76vw,560px);height:auto;display:block;margin:0 auto -2px}
+.word{font:400 clamp(60px,18.6vw,150px)/.86 Righteous,"Arial Black",sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.word span{display:block}
+.word em{font-style:normal;color:transparent;-webkit-text-stroke:2px #fff}
+.lead{position:absolute;left:0;right:0;bottom:118px;z-index:3;text-align:center;padding:0 40px;font-size:17px}
+.cta{position:absolute;left:0;right:0;bottom:48px;z-index:3;display:flex;gap:12px;justify-content:center;padding:0 24px}
+.btn{font:400 16px/1 Righteous,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:16px 24px;text-decoration:none;white-space:nowrap}
+.btn--w{background:#fff;color:#111}.btn--l{border:1.5px solid rgba(255,255,255,.55)}
+.hint{position:absolute;left:0;right:0;text-align:center;top:206px;z-index:4;opacity:0;font-size:11px;color:rgba(255,255,255,.7);letter-spacing:.06em;text-transform:uppercase}
+@media (pointer:coarse){.hero.is-3d .hint{animation:hint 4s 1.2s both}}
+@keyframes hint{0%,100%{opacity:0}15%,70%{opacity:1}}
+
+@media (min-width:820px){
+  .p--d{display:block}
+  .p{left:var(--X);top:var(--Y);width:var(--W);transform:rotate(var(--R))}
+  .mid{top:30%}
+  .word{font-size:clamp(90px,9.6vw,150px)}
+  .lead{bottom:150px;font-size:19px}
+  .cta{bottom:70px}
+}
+
+/* VORSCHLAG statt Weiß: dunkle Kapitel mit Produktfarbe als Glut ---- */
+.cap{position:relative;padding:88px 22px 96px;text-align:center;overflow:hidden;
+  background:radial-gradient(60% 42% at 50% 46%,color-mix(in srgb,var(--c) 42%,transparent),transparent 70%),
+             linear-gradient(180deg,#0b0b0c,#141416 60%,#0b0b0c)}
+.cap .k{font:400 13px/1 Righteous,sans-serif;letter-spacing:.2em;color:var(--c);text-transform:uppercase}
+.cap h2{font:400 clamp(44px,13vw,110px)/.9 Righteous,sans-serif;text-transform:uppercase;margin:14px 0 26px;color:#fff}
+.cap h2 b{font-weight:400;color:var(--c)}
+.cap img{width:min(70vw,360px);height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.cap p{font-size:19px;margin:26px 0 22px}
+.cap p strong{font-family:Righteous,sans-serif;font-weight:400;color:var(--c);text-transform:uppercase}
+.cap .btn{display:inline-block;background:var(--c);color:#fff}
+.story{padding:80px 22px;background:#0b0b0c;max-width:820px;margin:0 auto}
+.story h2{font:400 clamp(40px,11vw,80px)/.95 Righteous,sans-serif;color:var(--red);text-transform:uppercase;margin-bottom:18px}
+.story p{color:#d6d6d8;margin-bottom:12px}
+.foot{padding:50px 22px 80px;text-align:center;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){.p{transition:none}.hero.is-3d .hint{animation:none}}
+</style>
+</head>
+<body>
+<div class="top">Überraschung ab 100 € Einkaufswert</div>
+<header class="hdr"><span class="ic l"></span><img src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/eiweissdealer24-logo-original.png?width=400" width="400" height="92" alt="Eiweissdealer24"><span class="ic r"></span></header>
+
+<section class="hero" id="hero">
+  <canvas data-3d aria-hidden="true"></canvas>
+  <!-- data-p: Querschnitt (2 = Dose, 4 = Riegel, 10 = Karton) · data-d: Tiefe/Breite · data-par: Parallaxe -->
+  <img class="p" data-3d data-p="2" data-d="1" data-par="0.35" crossorigin="anonymous" fetchpriority="high" decoding="async" alt="Optimum Nutrition Gold Standard 100% Whey"
+       src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-on-gold-standard.png?width=512&height=512" width="302" height="512"
+       style="--x:7%;--y:14px;--w:21%;--r:-14deg;--X:9%;--Y:9%;--W:8.6%;--R:-14deg">
+  <img class="p" data-3d data-p="4" data-d="0.22" data-par="0.5" crossorigin="anonymous" fetchpriority="high" decoding="async" alt="Weider 60% Protein Bar"
+       src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-weider-60-bar.png?width=512&height=512" width="512" height="188"
+       style="--x:37%;--y:46px;--w:27%;--r:6deg;--X:43%;--Y:7%;--W:13%;--R:5deg">
+  <img class="p" data-3d data-p="2" data-d="1" data-par="0.25" crossorigin="anonymous" fetchpriority="high" decoding="async" alt="SRS Supreme Whey"
+       src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-srs-supreme-whey.png?width=512&height=512" width="310" height="512"
+       style="--x:70%;--y:18px;--w:21%;--r:22deg;--X:81%;--Y:8%;--W:8.6%;--R:20deg">
+  <img class="p p--d" data-3d data-p="4" data-d="0.4" data-par="0.3" crossorigin="anonymous" decoding="async" alt="Weider Protein 80 Plus"
+       src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-weider-protein-80.png?width=512&height=512" width="378" height="512"
+       style="--X:9%;--Y:56%;--W:8.5%;--R:8deg">
+  <img class="p p--d" data-3d data-p="2" data-d="1" data-par="0.65" crossorigin="anonymous" decoding="async" alt="Eiweissdealer24 Classic Whey Protein"
+       src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-whey.png?width=512&height=512" width="292" height="512"
+       style="--X:83%;--Y:50%;--W:8%;--R:-8deg">
+
+  <div class="hint">Wischen = drehen</div>
+  <div class="mid">
+    <img class="sky" src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-skyline.png?width=800" width="800" height="123" alt="">
+    <h1 class="word"><span>Eiweiss</span><span>Dealer<em>24</em></span></h1>
+  </div>
+  <p class="lead">Sportnahrung, Eigenmarke &amp; Coaching aus Rostock – seit 2007. Online bestellen oder direkt im Laden holen.</p>
+  <div class="cta"><a class="btn btn--w" href="#">Jetzt shoppen</a><a class="btn btn--l" href="#">Angebote</a></div>
+</section>
+
+<section class="cap" style="--c:#e30613">
+  <div class="k">01 · Muskelaufbau</div>
+  <h2>Classic <b>Whey</b> Protein</h2>
+  <img loading="lazy" decoding="async" src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-whey.png?width=512&height=512" width="292" height="512" alt="Classic Whey Protein">
+  <p>Muskeln brauchen <strong>Material.</strong> Hier ist es.</p>
+  <a class="btn" href="#">ab 34,90 € · zum Produkt →</a>
+</section>
+<section class="cap" style="--c:#ff5a00">
+  <div class="k">02 · Kraft</div>
+  <h2>Creatin <b>Monohydrat</b></h2>
+  <img loading="lazy" decoding="async" src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-creatin.png?width=512&height=512" width="374" height="512" alt="Classic Creatin Monohydrat">
+  <p>Für den <strong>letzten Satz,</strong> der eigentlich zu viel ist.</p>
+  <a class="btn" href="#">34,90 € · zum Produkt →</a>
+</section>
+<section class="cap" style="--c:#2b3bff">
+  <div class="k">03 · Training</div>
+  <h2>EAA <b>Pulver</b></h2>
+  <img loading="lazy" decoding="async" src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-eaa.png?width=512&height=512" width="357" height="512" alt="Classic EAA Pulver">
+  <p>Für alle, die nach dem <strong>Warm-up</strong> erst anfangen.</p>
+  <a class="btn" href="#">32,90 € · zum Produkt →</a>
+</section>
+<section class="cap" style="--c:#0d9e63">
+  <div class="k">04 · Regeneration</div>
+  <h2>L-Glutamin <b>Pulver</b></h2>
+  <img loading="lazy" decoding="async" src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-glutamin.png?width=512&height=512" width="371" height="512" alt="Classic L-Glutamin Pulver">
+  <p>Für die Tage nach dem <strong>Beintag.</strong></p>
+  <a class="btn" href="#">zum Produkt →</a>
+</section>
+<section class="story">
+  <h2>Seit 2007 in Rostock.</h2>
+  <p>Manu, Franzi und Mario führen den Fitness- und Diätshop Rostock seit 2007. Über 60 Marken, eine eigene Eiweissdealer-Marke und eine Beratung, die sich Zeit nimmt.</p>
+  <h2 style="margin-top:50px">Seit 2016 auf der Bühne.</h2>
+  <p>Wir treten selbst bei Bodybuilding-Wettkämpfen an und haben viele Athletinnen und Athleten auf die Bühne vorbereitet.</p>
+</section>
+<div class="foot">Prototyp für den Design-Wettbewerb · nicht der Live-Shop · Texte und Bilder aus dem Shop übernommen</div>
+
+<script>
+// 1) Standbild: alle sichtbaren Produkte gemeinsam aufdecken, sobald decodiert (spätestens 2,5 s)
+(function(){
+  var hero=document.getElementById('hero');
+  var imgs=[].slice.call(hero.querySelectorAll('img[data-3d]')).filter(function(i){return i.offsetWidth>0});
+  var done=false;function show(){if(done)return;done=true;hero.classList.add('is-ready');performance.mark('hero-products');}
+  Promise.all(imgs.map(function(i){return i.decode?i.decode().catch(function(){}):0})).then(show);
+  setTimeout(show,2500);
+  // 2) 3D erst nach dem Laden und im Leerlauf. Ruhige Variante bei reduzierter Bewegung, Datensparen, Rückfall-Merker
+  var mq=matchMedia('(prefers-reduced-motion: reduce)').matches, c=navigator.connection||{};
+  var off=mq||c.saveData||/(^|-)(2g|3g)$/.test(c.effectiveType||'')||(function(){try{return sessionStorage.getItem('ed24-3d-off')}catch(e){}})()||/[?&]no3d/.test(location.search);
+  if(off){window.__ed3d={state:'static',why:mq?'reduced-motion':'aus'};return;}
+  function go(){Promise.all(imgs.map(function(i){return i.decode?i.decode().catch(function(){}):0})).then(function(){
+    import('./hero3d.js').then(function(m){m.start(hero)});});}
+  function idle(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(go,{timeout:1500});}
+  if(document.readyState==='complete')idle();else addEventListener('load',idle,{once:true});
+})();
+</script>
+</body>
+</html>

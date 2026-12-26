@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prototyp „Drehteller" – Fake-3D ohne WebGL · Eiweissdealer24</title>
+<!-- Prototyp fuer den Design-Wettbewerb. Kein Theme-Code. Bilder: Shopify-CDN des Shops (Freisteller aus dem Live-Hero). -->
+<link rel="preload" href="fonts/righteous-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-classic-whey.png?width=600" fetchpriority="high">
+<style>
+@font-face{font-family:Righteous;src:url(fonts/righteous-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(fonts/barlow-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/barlow-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(fonts/barlow-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"ED24 Righteous Ersatz";src:local(Arial),local(Helvetica);size-adjust:93.6%}
+:root{
+  --rot:#e30613; --nacht:#120405; --tief:#0a0a0b; --creme:#efece6;
+  --c-whey:#e30613; --c-creatin:#ff5a00; --c-eaa:#2b3bff; --c-glut:#0d9e63;
+  --head:Righteous,"ED24 Righteous Ersatz",Arial,sans-serif; --body:Barlow,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--tief);color:#fff;font-family:var(--body);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+/* ---------- Kopf (nur Attrappe des Live-Headers) ---------- */
+.topbar{background:var(--rot);font:600 13px/34px var(--body);text-align:center}
+.head{height:60px;background:#000;display:flex;align-items:center;justify-content:center;position:relative}
+.head img{height:40px;width:auto}
+.head i{position:absolute;top:22px;width:18px;height:2px;background:#fff;box-shadow:0 6px #fff,0 12px #fff}
+.head i:first-child{left:16px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - 94px);
+  background:linear-gradient(var(--rot) 0,#c20411 18%,#7a0510 38%,#33040a 60%,var(--nacht) 80%);
+  display:grid;grid-template-rows:auto 1fr auto;padding:14px 16px 20px;isolation:isolate}
+.wm{text-align:center;position:relative;z-index:3}
+.wm img{width:min(250px,64vw);height:auto;display:block;margin:0 auto -4px}
+.wm h1{font:400 clamp(44px,13.4vw,92px)/.86 var(--head);letter-spacing:.01em;text-transform:uppercase}
+.wm h1 span{display:block}
+
+/* Buehne */
+.stage{position:relative;height:clamp(280px,44svh,420px);perspective:900px;perspective-origin:50% 35%;
+  touch-action:pan-y;user-select:none;-webkit-user-select:none;z-index:2}
+.world{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+/* Farbschein je Produkt: 4 fertige Ebenen, nur opacity wechselt */
+.glow{position:absolute;left:50%;top:52%;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;
+  opacity:0;transition:opacity .9s ease;pointer-events:none;z-index:-1}
+.glow.on{opacity:1}
+.glow[data-i="0"]{background:radial-gradient(closest-side,rgba(255,40,50,.55),rgba(255,40,50,0))}
+.glow[data-i="1"]{background:radial-gradient(closest-side,rgba(255,110,20,.55),rgba(255,110,20,0))}
+.glow[data-i="2"]{background:radial-gradient(closest-side,rgba(70,90,255,.6),rgba(70,90,255,0))}
+.glow[data-i="3"]{background:radial-gradient(closest-side,rgba(20,190,120,.55),rgba(20,190,120,0))}
+
+/* Drehteller (Ellipse unter der Dose) */
+.plate{position:absolute;left:50%;bottom:calc(13% - 34px);width:260px;height:68px;margin-left:-130px;pointer-events:none}
+.plate>*{transform:scaleY(.26)}
+.plate b{top:-96px;bottom:-96px}
+.plate b{position:absolute;left:0;right:0;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(0,0,0,.65) 40%,rgba(0,0,0,.25) 70%,rgba(0,0,0,0) 100%)}
+.plate i{position:absolute;inset:-82px 14px;display:block}
+.plate .spin{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(255,255,255,.25);animation:plate 18s linear infinite}
+@keyframes plate{to{transform:rotate(360deg)}}
+
+/* Zylinder */
+.can{position:absolute;left:50%;transform-style:preserve-3d}
+.can .float{position:absolute;inset:0;transform-style:preserve-3d;animation:float 5.2s ease-in-out infinite}
+.can .rot{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1.15s cubic-bezier(.65,0,.25,1)}
+.can .sway{position:absolute;inset:0;transform-style:preserve-3d;animation:sway 7s ease-in-out infinite}
+.can .s{position:absolute;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-repeat:no-repeat}
+.can .half.off{visibility:hidden}
+.can .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .2s}
+.can.is-3d .poster{opacity:0}
+/* Glanz: steht fest im Raum, das Etikett dreht darunter -> wirkt wie echtes Licht */
+.can .shine{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s;
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  background:linear-gradient(90deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,0) 16%,rgba(255,255,255,0) 28%,rgba(255,255,255,.34) 36%,rgba(255,255,255,0) 46%,rgba(0,0,0,0) 72%,rgba(0,0,0,.5) 100%)}
+.can .shine.on{opacity:1}
+@keyframes float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-9px,0)}}
+@keyframes sway{0%,100%{transform:rotateY(-17deg)}50%{transform:rotateY(17deg)}}
+#main .sway{animation-name:swaySm}
+@keyframes swaySm{0%,100%{transform:rotateY(-10deg)}50%{transform:rotateY(10deg)}}
+
+/* Hauptdose */
+.can.main{width:var(--w);height:var(--h);margin-left:calc(var(--w)/-2);bottom:13%}
+/* Nebendosen (Markenware) weiter hinten */
+.can.side{width:var(--w);height:var(--h);margin-left:calc(var(--w)/-2)}
+.can.side .float{animation-duration:6.4s}
+.can.side .sway{animation-duration:9s}
+.can.a{top:6%;transform:translate3d(-128px,0,-160px)}
+.can.b{top:2%;transform:translate3d(130px,0,-220px)}
+.can.b .float{animation-delay:-2.4s}.can.b .sway{animation-delay:-4s;animation-direction:reverse}
+/* Riegel: flache Karte, kippt, Glanz streicht drueber */
+.bar{position:absolute;left:50%;bottom:4%;width:118px;height:43px;margin-left:-160px;transform-style:preserve-3d;
+  transform:translate3d(0,0,90px) rotateZ(-14deg)}
+.bar .t{position:absolute;inset:0;animation:bartilt 6s ease-in-out infinite;transform-style:preserve-3d}
+.bar img{width:100%;height:100%;display:block}
+.bar .gl{position:absolute;inset:0;overflow:hidden;-webkit-mask:var(--m) center/100% 100%;mask:var(--m) center/100% 100%}
+.bar .gl::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;
+  background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));
+  animation:sheen 4.5s ease-in-out infinite}
+@keyframes bartilt{0%,100%{transform:rotateX(18deg) rotateY(-24deg) translate3d(0,0,0)}50%{transform:rotateX(-10deg) rotateY(20deg) translate3d(0,-8px,0)}}
+@keyframes sheen{0%,55%{transform:translateX(0)}100%{transform:translateX(420%)}}
+
+/* Produktzeile unter der Buehne (echtes HTML) */
+.pick{position:relative;z-index:3;text-align:center;margin-top:2px}
+.pick .k{font:600 12px/1 var(--head);letter-spacing:.18em;text-transform:uppercase;opacity:.8}
+.pick .n{font:400 clamp(24px,7vw,40px)/1.05 var(--head);text-transform:uppercase;margin:6px 0 10px;min-height:1.05em}
+.pick .n,.pick .k{transition:opacity .35s, transform .35s}
+.pick.swap .n,.pick.swap .k{opacity:0;transform:translate3d(0,8px,0)}
+.dots{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.dots button{width:30px;height:30px;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:transform .3s,background .3s}
+.dots button[aria-current="true"]::before{background:#fff;transform:scale(1.5)}
+.lead{font:500 16px/1.45 var(--body);text-align:center;max-width:30ch;margin:0 auto 14px;opacity:.94}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{font:400 15px/1 var(--head);letter-spacing:.05em;text-transform:uppercase;padding:15px 22px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center}
+.btn.w{background:#fff;color:#111}
+.btn.o{border:1.5px solid rgba(255,255,255,.7)}
+.btn.p{background:#fff;color:#111;font-size:13px;padding:12px 18px;min-height:44px}
+
+/* ---------- Nachtbuehne (statt cremeweissem Showcase) ---------- */
+.night{background:var(--tief);padding:70px 18px 40px;position:relative;overflow:hidden}
+.night h2{font:400 clamp(30px,9vw,56px)/.95 var(--head);text-transform:uppercase;text-align:center;margin-bottom:8px}
+.night>p{text-align:center;opacity:.7;margin-bottom:30px}
+.chap{position:relative;text-align:center;padding:30px 0 50px;isolation:isolate}
+.chap .k{font:600 13px/1 var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--c)}
+.chap h3{font:400 clamp(36px,11vw,64px)/.9 var(--head);text-transform:uppercase;color:var(--c);margin:10px 0 0}
+.chap .st{position:relative;height:330px;perspective:900px;margin:0 auto;max-width:420px}
+.chap .st::before{content:"";position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px;border-radius:50%;
+  background:radial-gradient(closest-side,var(--g),transparent);opacity:.0;transition:opacity 1.2s;z-index:-1}
+.chap.in .st::before{opacity:1}
+.chap .can{bottom:20px}
+.chap .st{opacity:0;transition:opacity .7s ease}
+.chap.in .st{opacity:1}
+.chap .can .rot{transform:rotateY(-38deg);transition-duration:1.4s}
+.chap .can .sway{animation-name:swaySm}
+.chap:not(.in) .shine{opacity:0!important}
+.chap.in .shine{transition:opacity .6s 1.1s}
+.chap.in .can .rot{transform:rotateY(0deg)}
+.chap p{font-size:18px;color:#ddd}
+.chap p b{font-family:var(--head);font-weight:400;color:var(--c);text-transform:uppercase}
+.chap .btn{margin-top:16px;background:var(--c);color:#fff}
+.chap .plate{bottom:-14px}
+
+.note{font-size:13px;opacity:.55;text-align:center;padding:30px 18px 60px;max-width:60ch;margin:0 auto}
+
+/* Pausieren ausserhalb des Bildes */
+.paused *, .paused{animation-play-state:paused!important}
+
+/* Desktop */
+@media (min-width:900px){
+  .hero{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;align-items:center;padding:40px 6vw}
+  .wm{grid-column:1;grid-row:1;text-align:left}.wm img{margin:0 0 -4px}
+  .stage{grid-column:2;grid-row:1/3;height:72svh}
+  .pick{grid-column:1;text-align:left}.dots{justify-content:flex-start}.lead{margin-left:0;text-align:left}.cta{justify-content:flex-start}
+  .can.a{top:8%;transform:translate3d(-260px,0,-160px)}.can.b{top:4%;transform:translate3d(250px,0,-220px)}
+  .bar{width:180px;height:66px;margin-left:-330px}
+  .plate{width:380px;margin-left:-190px}
+  .bar{margin-left:-250px}
+}
+/* Ruhige Variante */
+@media (prefers-reduced-motion:reduce){
+  .can .float,.can .sway,.plate .spin,.bar .t,.bar .gl::after{animation:none!important}
+  .can .sway{transform:rotateY(-16deg)}
+  .can .rot{transition:none!important}
+  .chap .can .rot{transform:none}
+  .chap .st{transition:none}
+  .glow,.pick .n,.pick .k{transition-duration:.01s}
+}
+</style>
+</head>
+<body>
+<div class="topbar">Überraschung ab 100 € Einkaufswert</div>
+<header class="head"><i></i><img src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/eiweissdealer24-logo-original.png?width=480" width="243" height="56" alt="Eiweissdealer24"></header>
+
+<section class="hero" id="hero" aria-label="Start">
+  <div class="wm">
+    <img src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-skyline.png?width=600" width="290" height="44" alt="">
+    <h1><span>Eiweiss</span><span>Dealer24</span></h1>
+  </div>
+
+  <div class="stage" id="stage" aria-hidden="true">
+    <div class="glow on" data-i="0"></div><div class="glow" data-i="1"></div><div class="glow" data-i="2"></div><div class="glow" data-i="3"></div>
+    <div class="plate" id="plate"><b></b><i><span class="spin"></span></i></div>
+    <div class="world" id="world">
+      <div class="can side a" data-src="ed24-float-on-gold-standard.png" data-iw="826" data-ih="1400" data-h="104" data-n="12"></div>
+      <div class="can side b" data-src="ed24-float-srs-supreme-whey.png" data-iw="848" data-ih="1400" data-h="96" data-n="12"></div>
+      <div class="can main" id="main" data-n="22"></div>
+      <div class="bar" style="--m:url(https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-weider-60-bar.png?width=300)"><div class="t">
+        <img src="https://1m2xbk-0k.myshopify.com/cdn/shop/files/ed24-float-weider-60-bar.png?width=300" width="118" height="43" alt="" decoding="async"><div class="gl"></div></div></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="pick" id="pick" aria-live="polite">
+      <div class="k" id="pk">01 · Muskelaufbau</div>
+      <div class="n" id="pn">Classic Whey Protein</div>
+      <div class="dots" id="dots" role="group" aria-label="Produkt wählen"></div>
+    </div>
+    <p class="lead">Sportnahrung, Eigenmarke &amp; Coaching aus Rostock – seit 2007. Online bestellen oder direkt im Laden holen.</p>
+    <div class="cta"><a class="btn w" href="#">Jetzt shoppen</a><a class="btn o" href="#">Angebote</a></div>
+  </div>
+</section>
+
+<section class="night" aria-label="Eigenmarke">
+  <h2>Unsere Classic-Linie</h2>
+  <p>Vorschlag: Showcase auf dunkler Bühne statt Cremeweiß.</p>
+  <article class="chap" style="--c:var(--c-creatin);--g:rgba(255,110,20,.45)">
+    <div class="k">02 · Kraft</div><h3>Creatin<br>Monohydrat</h3>
+    <div class="st"><div class="plate"><b></b><i><span class="spin"></span></i></div>
+      <div class="can main" data-src="ed24-classic-creatin.png" data-iw="584" data-ih="800" data-h="250" data-n="18"></div></div>
+    <p>Für den <b>letzten Satz,</b> der eigentlich zu viel ist.</p>
+    <a class="btn" href="#">34,90 € · Zum Produkt →</a>
+  </article>
+  <article class="chap" style="--c:var(--c-glut);--g:rgba(20,190,120,.4)">
+    <div class="k">04 · Regeneration</div><h3>L-Glutamin<br>Pulver</h3>
+    <div class="st"><div class="plate"><b></b><i><span class="spin"></span></i></div>
+      <div class="can main" data-src="ed24-classic-glutamin.png" data-iw="637" data-ih="880" data-h="250" data-n="18"></div></div>
+    <p>Für die Tage nach dem <b>Beintag.</b></p>
+    <a class="btn" href="#">29,90 € · Zum Produkt →</a>
+  </article>
+</section>
+<p class="note">Prototyp „Drehteller“ (Fake-3D ohne WebGL). Die Dosen sind Zylinder aus schmalen CSS-Streifen mit dem echten Freisteller als Etikett. Gedreht wird nur per transform – das läuft auf dem Compositor, ohne JavaScript pro Bild. Wischen auf der Bühne dreht zum nächsten Produkt.</p>
+
+<script>
+(()=>{
+const CDN='https://1m2xbk-0k.myshopify.com/cdn/shop/files/';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const DPR=Math.min(devicePixelRatio||1,2.5);
+// Hero-Produkte: echte Daten aus der Live-Startseite (Showcase-Kapitel)
+const P=[
+ {src:'ed24-classic-whey.png',iw:567,ih:995,k:'01 · Muskelaufbau',n:'Classic Whey Protein'},
+ {src:'ed24-classic-creatin.png',iw:584,ih:800,k:'02 · Kraft',n:'Creatin Monohydrat'},
+ {src:'ed24-classic-eaa.png',iw:768,ih:1100,k:'03 · Training',n:'EAA Pulver'},
+ {src:'ed24-classic-glutamin.png',iw:637,ih:880,k:'04 · Regeneration',n:'L-Glutamin Pulver'}
+];
+const url=(s,w)=>CDN+s+'?width='+w;
+const srcW=W=>W>100?600:300; // nur zwei Groessen -> Cache-Treffer zwischen Poster, Streifen und Glanz
+
+/* ---- Zylinder bauen ----
+   Foto = Vorderansicht eines Zylinders. Streifen i deckt den Winkel [t0,t1] ab;
+   im Foto liegt er bei x = cx + R*sin(t). Jeder Streifen bekommt genau diesen
+   Ausschnitt, auf Bogenlaenge gestreckt, und steht per rotateY/translateZ im Raum. */
+function strips(host,p,H,n,offset,cls,ext){
+  const W=H*p.iw/p.ih, R=W/2, span=86*Math.PI/180, out=[], d=2*span/n;
+  ext=ext==null?3:ext;
+  const u=url(p.src,srcW(W));
+  for(let i=-ext;i<n+ext;i++){
+    const t0=-span+d*i, t1=t0+d, tc=(t0+t1)/2;
+    // ausserhalb +-86 Grad gibt es im Foto nichts mehr: dort die aeusserste Kante wiederholen
+    const j=Math.max(0,Math.min(n-1,i)), s0=-span+d*j, s1=s0+d;
+    const x0=R+R*Math.sin(s0), x1=R+R*Math.sin(s1);        // in Anzeige-Pixeln
+    const arc=R*(t1-t0)+0.9;                                // +0,9 px gegen Spalten
+    const k=arc/(x1-x0);
+    const e=document.createElement('i'); e.className='s '+(cls||'');
+    e.style.cssText=`width:${arc}px;height:${H}px;left:${R-arc/2}px;`+
+      `background-image:url("${u}");background-size:${W*k}px ${H}px;background-position:${-x0*k}px 0;`+
+      `transform:rotateY(${(tc*180/Math.PI+offset).toFixed(2)}deg) translateZ(${(R*Math.cos((t1-t0)/2)).toFixed(2)}px)`;
+    out.push(e); host.appendChild(e);
+  }
+  return {W,R,els:out,u};
+}
+function shell(can,W,H){
+  can.style.setProperty('--w',W+'px');can.style.setProperty('--h',H+'px');
+  can.innerHTML='<div class="float"><div class="rot"><div class="sway"></div></div></div>';
+  return can.querySelector('.sway');
+}
+const decode=u=>{const im=new Image();im.decoding='async';im.src=u;return (im.decode?im.decode():new Promise(r=>im.onload=r)).catch(()=>{});};
+function shine(can,u){const s=document.createElement('div');s.className='shine';s.style.webkitMaskImage=s.style.maskImage=`url("${u}")`;can.appendChild(s);return s;}
+
+/* einfache Dosen (Nebendosen, Kapitel) */
+function simpleCan(can){
+  const p={src:can.dataset.src,iw:+can.dataset.iw,ih:+can.dataset.ih};
+  const H=+can.dataset.h*(can.closest('.hero')&&innerWidth>=900?1.9:1), W=H*p.iw/p.ih;
+  const sway=shell(can,W,H);
+  const poster=new Image();poster.className='poster';poster.alt='';poster.decoding='async';
+  poster.src=url(p.src,srcW(W)); sway.appendChild(poster);
+  const st=strips(sway,p,H,+can.dataset.n,0,'',can.classList.contains('side')?2:1);
+  const sh=shine(can,st.u);
+  decode(st.u).then(()=>{can.classList.add('is-3d');sh.classList.add('on');});
+  return can;
+}
+
+/* ---- Hauptdose mit zwei Haelften (vorne Produkt i, hinten Produkt i+1) ---- */
+const main=document.getElementById('main'), stage=document.getElementById('stage');
+const DESK=innerWidth>=900;
+const H=Math.round(Math.min(stage.clientHeight*.76, DESK?470:320));
+let cur=0, turns=0, ang=0, busy=false;
+const geo=P.map(p=>({W:H*p.iw/p.ih}));
+const maxW=Math.max(...geo.map(g=>g.W));
+main.style.setProperty('--w',maxW+'px');main.style.setProperty('--h',H+'px');
+main.innerHTML='<div class="float"><div class="rot"><div class="sway"><div class="half h0"></div><div class="half h1"></div></div></div></div>';
+const rot=main.querySelector('.rot'), halves=[main.querySelector('.h0'),main.querySelector('.h1')];
+halves.forEach(h=>{h.style.cssText='position:absolute;inset:0;transform-style:preserve-3d'});
+const poster=new Image();poster.className='poster';poster.alt='Classic Whey Protein';poster.fetchPriority='high';
+poster.src=url(P[0].src,srcW(geo[0].W));main.querySelector('.sway').appendChild(poster);
+const shines=P.map((p,i)=>shine(main,url(p.src,srcW(geo[i].W))));
+shines.forEach((s,i)=>{s.style.inset='0 '+(maxW-geo[i].W)/2+'px'});
+function fill(half,i,offset){
+  half.textContent=''; half.classList.add('half');
+  const p=P[i], W=geo[i].W;
+  const box=document.createElement('div');box.style.cssText=`position:absolute;top:0;bottom:0;left:${(maxW-W)/2}px;width:${W}px;transform-style:preserve-3d`;
+  half.appendChild(box); return strips(box,p,H,+main.dataset.n,offset,'',1).u;
+}
+// Startzustand: vorne Whey, hinten Creatin
+const u0=fill(halves[0],0,0); fill(halves[1],1,180); halves[1].classList.add('off');
+decode(u0).then(()=>requestAnimationFrame(()=>{main.classList.add('is-3d');shines[0].classList.add('on')}));
+// die anderen drei Produkte erst nach dem ersten Auftritt vorwaermen (Start bekommt die volle Leitung)
+let warm=false; const warmUp=()=>{ if(warm) return; warm=true; P.slice(1).forEach((p,i)=>decode(url(p.src,srcW(geo[i+1].W)))); };
+addEventListener('load',()=>setTimeout(warmUp,1200),{once:true});
+
+// Anzeige
+const pick=document.getElementById('pick'),pk=document.getElementById('pk'),pn=document.getElementById('pn'),dots=document.getElementById('dots');
+const glows=[...document.querySelectorAll('.glow')];
+P.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',p.n);b.onclick=()=>go(i);dots.appendChild(b)});
+function label(i){
+  [...dots.children].forEach((b,j)=>b.setAttribute('aria-current',j===i));
+  glows.forEach((g,j)=>g.classList.toggle('on',j===i));
+  shines.forEach((s,j)=>s.classList.toggle('on',j===i && main.classList.contains('is-3d')));
+  pick.classList.add('swap');
+  setTimeout(()=>{pk.textContent=P[i].k;pn.textContent=P[i].n;pick.classList.remove('swap')},RM?0:380);
+}
+label(0);
+function go(i,dir){
+  if(i===cur||busy) return; warmUp();
+  if(RM){ // ruhig: ohne Drehung, nur Wechsel
+    fill(halves[turns%2],i,(turns%2)*180); cur=i; label(i); return;
+  }
+  busy=true; dir=dir||-1;
+  const back=halves[(turns+1)%2];
+  fill(back,i,((turns+1)%2)*180);            // naechstes Produkt auf die (unsichtbare) Rueckseite
+  back.classList.remove('off');
+  const front=halves[turns%2];
+  turns+=1;
+  ang+=dir*180;  // Rueckwaerts-Wischen dreht andersherum; die Rueckseite kommt so oder so nach vorn
+  requestAnimationFrame(()=>{ rot.style.transform=`rotateY(${ang}deg)`; });
+  setTimeout(()=>label(i),420);
+  setTimeout(()=>{front.classList.add('off');busy=false},1200);
+  cur=i;
+}
+const next=()=>go((cur+1)%P.length);
+
+// Autoplay nur, wenn Hero sichtbar und Tab aktiv
+let timer=null; const AUTOP=3800;
+function play(){ if(RM||timer) return; timer=setInterval(safeNext,AUTOP); }
+// erste Drehung erst, wenn das naechste Bild sicher da ist
+function safeNext(){ const i=(cur+1)%P.length; decode(url(P[i].src,srcW(geo[i].W))).then(()=>go(i)); }
+function stop(){ clearInterval(timer); timer=null; }
+
+// Wischen auf der Buehne (vertikal scrollt weiter normal: touch-action:pan-y)
+let sx=null;
+stage.addEventListener('pointerdown',e=>{sx=e.clientX;},{passive:true});
+stage.addEventListener('pointerup',e=>{ if(sx==null) return; const dx=e.clientX-sx; sx=null;
+  if(Math.abs(dx)>35){ stop(); go((cur+(dx<0?1:P.length-1))%P.length, dx<0?-1:1); setTimeout(play,6000);} },{passive:true});
+stage.addEventListener('pointercancel',()=>sx=null,{passive:true});
+
+/* ---- Scroll: Buehne kippt nach hinten und hebt ab. Nur scrollY lesen, nur transform schreiben. ---- */
+const world=document.getElementById('world'), plate=document.getElementById('plate'), hero=document.getElementById('hero');
+let heroH=hero.offsetHeight, ticking=false, visible=true;
+addEventListener('resize',()=>{heroH=hero.offsetHeight},{passive:true});
+function frame(){
+  ticking=false; if(!visible) return;
+  const p=Math.min(1,scrollY/heroH);
+  if(RM) return;
+  world.style.transform=`translate3d(0,${(p*60).toFixed(1)}px,${(-p*220).toFixed(1)}px) rotateX(${(p*-12).toFixed(2)}deg) rotateY(${(p*-22).toFixed(2)}deg)`;
+  plate.style.transform=`translate3d(0,${(p*48).toFixed(1)}px,0) scale(${(1-p*.2).toFixed(3)})`;
+}
+addEventListener('scroll',()=>{ if(!ticking){ticking=true;requestAnimationFrame(frame);} },{passive:true});
+
+// Pausieren ausserhalb des Bildes (spart Akku, keine Arbeit fuer unsichtbare Ebenen)
+new IntersectionObserver(es=>es.forEach(e=>{
+  visible=e.isIntersecting; hero.classList.toggle('paused',!visible); visible?play():stop();
+}),{threshold:0.05}).observe(hero);
+document.addEventListener('visibilitychange',()=>document.hidden?stop():visible&&play());
+
+// Nebendosen erst im Leerlauf, damit der Start nur die Hauptdose zeichnen muss
+const idle=window.requestIdleCallback||((f)=>setTimeout(f,200));
+idle(()=>document.querySelectorAll('.hero .can.side').forEach(simpleCan),{timeout:800});
+
+/* ---- Kapitel: Dose dreht sich ins Bild, wenn das Kapitel erscheint. Gebaut wird erst kurz vorher. ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  const c=e.target;
+  if(e.isIntersecting){
+    const can=c.querySelector('.can');
+    if(!can.dataset.built){ can.dataset.built=1; simpleCan(can); }
+    c.classList.remove('paused');
+  } else c.classList.add('paused');
+}),{rootMargin:'600px 0px',threshold:0});
+// Eindrehen erst, wenn das Kapitel wirklich im Bild ist (eigener Observer ohne Vorlauf)
+const ioIn=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ const t=e.target; ioIn.unobserve(t); requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.add('in'))); } }),{threshold:.35});
+document.querySelectorAll('.chap').forEach(c=>{io.observe(c);ioIn.observe(c)});
+
+window.__ed24={go,next,stop,play};
+})();
+</script>
+</body>
+</html>

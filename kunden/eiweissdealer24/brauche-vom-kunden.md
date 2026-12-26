@@ -295,3 +295,10 @@ Für diese Produkte zeigt der Shop entweder den Hinweis „Für diese Sorte lieg
 - [ ] **Trusted Shops:** Gilt das Zertifikat nach dem Umzug weiter, gibt es die Shopify-Anbindung?
 - [ ] **Rechtstexte:** Wer prüft sie final (Händlerbund, IT-Recht Kanzlei, Anwalt)?
 - [ ] **DNS-Zugang** für eiweissdealer24.de (für Domain-Umzug).
+
+## Optional (Design-Wettbewerb Fake-3D, 26.12.2026)
+- Fotos der **Rückseite** der vier Classic-Dosen (Whey, Creatin, EAA, Glutamin), gleiches Licht und gleicher Abstand wie die Vorderseiten-Freisteller. Damit könnte sich jede Dose im Hero ganz um sich selbst drehen (360°). Ohne die Fotos dreht sie halb und wechselt dabei die Sorte. Siehe `03-design-fake-3d.md`.
+
+## Optional (Design-Wettbewerb Scroll-Kino, 26.12.2026)
+- **Foto von Manu** (Hochformat 4:5) für die Team-Karte auf der Startseite. Dort steht bisher nur ein „M“.
+- **Feiertage/Sonderöffnungszeiten** (z. B. 24.–26.12., Silvester): Der Live-Status „Jetzt geöffnet“ kennt bisher nur Mo–Fr 10–19 und Sa 10–15. Siehe `03-design-scroll-kino.md`.
