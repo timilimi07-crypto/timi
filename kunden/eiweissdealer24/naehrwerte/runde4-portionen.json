@@ -1,0 +1,44 @@
+{
+ "weider-60-protein-bar": {
+  "portion": "45 g (1 Riegel)",
+  "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_60_Cookies_CreamBack_OnlineShopKopie.webp",
+  "hinweis": "Etikett: Spalte „pro 45 g“ (Riegelgewicht 45 g).",
+  "stand": "2026-12-26"
+ },
+ "weider-isolate-whey-100-cfm": {
+  "portion": "30 g (1 Messlöffel)",
+  "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/IsoWhey100CFMCookies_CreamBack02.webp",
+  "hinweis": "Etikett: „Mix 30 g powder (1 measuring scoop) with 200 ml water“; Tabelle „pro Portion“ = 30 g.",
+  "stand": "2026-12-26"
+ },
+ "weider-rice-pudding": {
+  "portion": "50 g",
+  "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Produktvorlage_RicePudding_back2.png",
+  "hinweis": "Etikett 1500 g: „Portionsgröße: 50 g Pulver mit 150 ml Wasser“, 1500 g = 30 Portionen.",
+  "stand": "2026-12-26"
+ },
+ "weider-premium-amino-powder": {
+  "portion": "40 g (2 Messlöffel)",
+  "quelle": "https://cdn.shopify.com/s/files/1/0873/9812/1757/files/Weider_PremiumAminoFreshOrangeBack_OnlineShopKopie.webp",
+  "hinweis": "Etikett: „Zubereitung: 40 g Pulver (2 Messlöffel) mit 500 ml Wasser“; 800 g = 20 Portionen. Passt zur Shop-Angabe „Nährwerte pro Portion 40 g“.",
+  "stand": "2026-12-26"
+ },
+ "optimum-nutrition-micronised-creatine-powder": {
+  "portion": "3,4 g",
+  "quelle": "https://www.optimumnutrition.com/de-de/products/serious-mass-gainer-kreatin-paket",
+  "hinweis": "Hersteller (Paketbeschreibung): „Micronised Creatine Powder … Jede Portion enthält 3,4 g Kreatin-Monohydrat“. Reines Kreatin, 317 g ≈ 93 Portionen. Einzelseite für das Pulver gibt es im DE-Herstellershop nicht.",
+  "stand": "2026-12-26"
+ },
+ "scitec-nutrition-vitamin-e": {
+  "portion": "1 Kapsel (Softgel, ca. 0,55 g)",
+  "quelle": "https://scitecnutrition.com/vitamin-e/scitec-nutrition-vitamin-e-100-g-c-p4808",
+  "hinweis": "Hersteller: „Daily amount: 1 softgel capsule“, „Net weight: 55 g / 100 soft gelatin capsules“ (0,55 g je Kapsel gerechnet).",
+  "stand": "2026-12-26"
+ },
+ "body-attack-carb-control": {
+  "portion": "100 g (1 Riegel)",
+  "quelle": "https://www.body-attack.de/body-attack-carb-control-proteinriegel-stracciatella-100-g",
+  "hinweis": "Riegel wiegt 100 g (Hersteller-Shop und Shop-Variante „100g“); das Etikett nennt nur „pro 100 g“, also Portion = 1 Riegel.",
+  "stand": "2026-12-26"
+ }
+}

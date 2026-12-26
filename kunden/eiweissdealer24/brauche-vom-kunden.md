@@ -302,3 +302,11 @@ Für diese Produkte zeigt der Shop entweder den Hinweis „Für diese Sorte lieg
 ## Optional (Design-Wettbewerb Scroll-Kino, 26.12.2026)
 - **Foto von Manu** (Hochformat 4:5) für die Team-Karte auf der Startseite. Dort steht bisher nur ein „M“.
 - **Feiertage/Sonderöffnungszeiten** (z. B. 24.–26.12., Silvester): Der Live-Status „Jetzt geöffnet“ kennt bisher nur Mo–Fr 10–19 und Sa 10–15. Siehe `03-design-scroll-kino.md`.
+
+## Nährwerte Runde 4 (recherche, 26.12.2026) – Rückfragen an Mario
+Details in `naehrwerte/runde4-bericht.md`.
+- **ON Gold Standard „dunkle Schokolade“:** Ist das „Double Rich Chocolate“? Dann liegen die Werte vom Hersteller fertig vor.
+- **ON Gold Standard „Erdbeere“:** Der Herstellershop hat für „Delicious Strawberry“ keine Tabelle. Bitte Rückseite fotografieren.
+- **Nano Supps Protein Chips „Sour Cream“:** Ist das „Sour Cream & Onion“? Dann liegen die Werte vom Hersteller vor.
+- **Nano Supps Protein Pancake Mix „Vanille“:** Unsere Zutatenliste nennt Schokoladenkringel und Kakao, die Vanille-Mischung des Herstellers nicht. Welche Packung steht im Laden? Bitte Rückseite (Tabelle und Portionsgröße) fotografieren.
+- **Weider Protein 80 Plus, Mega Mass 4000, Premium EAA, Premium Hydration:** Der Herstellershop zeigt die Rückseiten nur in kleiner Auflösung, die Zahlen sind nicht sicher lesbar. Bitte Rückseiten fotografieren (12 + 3 + 3 + 2 Sorten).
