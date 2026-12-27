@@ -1,0 +1,103 @@
+{
+  "davina-oatsnack": {
+    "portion": "65 g (1 Riegel)",
+    "quelle": "https://www.body-attack.de/davina-energy-oatsnack",
+    "quelle_typ": "haendler",
+    "hinweis": "Portion: 1 Riegel (65 g).",
+    "stand": "2026-12-27"
+  },
+  "yambam-nuts": {
+    "portion": "55 g (1 Riegel)",
+    "quelle": "https://www.body-attack.de/body-attack-yambam-nuts-peanut-butter-caramel-nuts-55-g",
+    "hinweis": "Portion: 1 Riegel (55 g).",
+    "stand": "2026-12-27"
+  },
+  "doctor-s-best-astaxanthin-with-astareal": {
+    "portion": "1 Weichkapsel",
+    "quelle": "https://www.doctorsbest.com/products/doctor-s-best-astaxanthin-6-mg-90-veggie-softgels-57738",
+    "hinweis": "Portion: 1 Weichkapsel täglich nach einer Mahlzeit.",
+    "stand": "2026-12-27"
+  },
+  "doctor-s-best-msm-powder-mit-optimsm": {
+    "portion": "3 g (3 Messlöffel)",
+    "quelle": "https://www.doctorsbest.com/products/doctor-s-best-msm-powder-with-optimsm-8-8-oz-250-g-5",
+    "hinweis": "Portion: 3 Messlöffel (ca. 3 g).",
+    "stand": "2026-12-27"
+  },
+  "doctor-s-best-nattokinase": {
+    "portion": "1 Kapsel",
+    "quelle": "https://www.doctorsbest.com/products/doctor-s-best-nattokinase-2-000-fus-90-veggie-caps-33",
+    "hinweis": "Portion: 1 Kapsel täglich zwischen den Mahlzeiten.",
+    "stand": "2026-12-27"
+  },
+  "gn-rice-pudding-griess": {
+    "portion": "50 g",
+    "quelle": "https://gigasnutrition.com/products/reis-griess-pudding-gn-laboratories",
+    "quelle_typ": "haendler",
+    "hinweis": "Portion: 50 g Pulver mit 150 ml Wasser.",
+    "stand": "2026-12-27"
+  },
+  "gn-vitamin-k2-mk7-all-trans": {
+    "portion": "1 Kapsel",
+    "quelle": "https://eiweissdealer24.de/hersteller/gn-genetic-nutrition/1234/gn-vitamin-k2-mk7-all-trans",
+    "quelle_typ": "haendler",
+    "hinweis": "Portion: 1 Kapsel täglich.",
+    "stand": "2026-12-27"
+  },
+  "nano-supps-protein-pancake-mix": {
+    "portion": "50 g (2 Messlöffel)",
+    "quelle": "https://www.fitnessboutique.fr/products/nano-supps-protein-pancake-mix-prod-nanprtpk500v",
+    "quelle_typ": "haendler",
+    "hinweis": "Portion: 50 g Pulver (2 Messlöffel) mit 150 ml Wasser.",
+    "stand": "2026-12-27"
+  },
+  "now-chlorella": {
+    "portion": "3 g (6 Tabletten)",
+    "quelle": "https://www.nowfoods.com/products/supplements/chlorella-500-mg-organic-tablets",
+    "hinweis": "Portion: 6 Tabletten (3 g Chlorella).",
+    "stand": "2026-12-27"
+  },
+  "now-vitamin-a-10000-iu": {
+    "portion": "1 Weichkapsel",
+    "quelle": "https://www.nowfoods.com/products/supplements/vitamin-10000-iu-softgels",
+    "hinweis": "Portion: 1 Weichkapsel täglich zu einer Mahlzeit.",
+    "stand": "2026-12-27"
+  },
+  "nutrex-research-vitadapt": {
+    "portion": "3 Kapseln",
+    "quelle": "https://eiweissdealer24.de/nahrungsergaenzungen/vital-fit-und-gesund/vitamin-und-minerakomplex/704/nutrex-research-vitadapt",
+    "quelle_typ": "haendler",
+    "hinweis": "Portion: 3 Kapseln täglich mit der ersten Mahlzeit.",
+    "stand": "2026-12-27"
+  },
+  "sinob-flasty": {
+    "portion": "3 g",
+    "quelle": "https://sinob.de/products/flasty-geschmackspulver",
+    "hinweis": "Portion: 3 g Pulver.",
+    "stand": "2026-12-27"
+  },
+  "sinob-tasty-rice-reis-pudding": {
+    "portion": "100 g",
+    "quelle": "https://sinob.de/products/tasty-rice-pudding-1-kg",
+    "hinweis": "Portion: 100 g Pulver in 300 ml Wasser.",
+    "stand": "2026-12-27"
+  },
+  "sinob-vitamin-d3-k2-tropfen": {
+    "portion": "1 Tropfen",
+    "quelle": "https://sinob.de/products/vitamin-d3-k2-tropfen-10ml",
+    "hinweis": "Portion: 1 Tropfen (Tagesdosis).",
+    "stand": "2026-12-27"
+  },
+  "vast-ashwagandha-600-pro": {
+    "portion": "2 Kapseln",
+    "quelle": "https://vastsports.eu/products/vast-ashwagandha-600-pro",
+    "hinweis": "Portion: 2 Kapseln.",
+    "stand": "2026-12-27"
+  },
+  "vast-zinc-bisglycinate": {
+    "portion": "1 Kapsel",
+    "quelle": "https://vastsports.eu/products/vast-zinc-bisglycinate",
+    "hinweis": "Portion: 1 Kapsel.",
+    "stand": "2026-12-27"
+  }
+}

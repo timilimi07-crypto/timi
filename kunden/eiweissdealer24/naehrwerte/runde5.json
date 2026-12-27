@@ -1,0 +1,297 @@
+{
+  "best-body-vital-drink-zerop": {
+    "grüner Apfel": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "203 kJ / 48 kcal", "portion": "10 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "2,5 g", "portion": "< 0,1 g"},
+        {"name": "davon Zucker", "pro100": "0,9 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,0 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Waldfrucht": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "123 kJ / 28 kcal", "portion": "6 kJ / 1,4 kcal"},
+        {"name": "Fett", "pro100": "< 0,1 g", "portion": "< 0,1 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "1,3 g", "portion": "< 0,1 g"},
+        {"name": "davon Zucker", "pro100": "1,3 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,1 g", "portion": "< 0,1 g"},
+        {"name": "Salz", "pro100": "0,29 g", "portion": "0,01 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "weißer Tee-Pfirsich": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "166 kJ / 39 kcal", "portion": "8 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "3,4 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,6 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,7 g", "portion": "0,08 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Kräuterlimonade": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "268 kJ / 63 kcal", "portion": "13 kJ / 3 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0,6 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,6 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "2,4 g", "portion": "0,12 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    }
+  },
+  "best-body-gourmet-premium-pro-protein": {
+    "Eiskaffee": {
+      "bezug": "100 g",
+      "portion": "25 g mit 300 ml fettarmer Milch (1,5 %)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1562 kJ / 369 kcal", "portion": "994 kJ / 236 kcal"},
+        {"name": "Fett", "pro100": "3,1 g", "portion": "5,6 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "1,7 g", "portion": "3,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "5,0 g", "portion": "16 g"},
+        {"name": "davon Zucker", "pro100": "1,3 g", "portion": "15 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "79 g", "portion": "30 g"},
+        {"name": "Salz", "pro100": "0,50 g", "portion": "0,49 g"}
+      ],
+      "hinweis": "Zubereitung: 25 g Pulver in 300 ml fettarmer Milch. Angaben des Herstellers Best Body Nutrition (500-g-Dose), Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/gourmet-premium-pro-protein-500-g-dose",
+      "stand": "2026-12-27"
+    }
+  },
+  "vast-awhey-coffee": {
+    "Vanilla Latte": {
+      "bezug": "100 g",
+      "portion": "30 g (1 Messlöffel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1566 kJ / 375 kcal", "portion": "470 kJ / 113 kcal"},
+        {"name": "Fett", "pro100": "5,3 g", "portion": "1,6 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "3,6 g", "portion": "1,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "6,9 g", "portion": "2,0 g"},
+        {"name": "davon Zucker", "pro100": "4,8 g", "portion": "1,4 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "75 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "0,2 g", "portion": "0 g"},
+        {"name": "Koffein", "pro100": "267 mg", "portion": "80 mg"}
+      ],
+      "hinweis": "Enthält Koffein (80 mg pro Portion). Angaben des Herstellers Vast Sports, Stand 12/2026.",
+      "quelle": "https://vastsports.eu/products/awhey-protein-coffee",
+      "stand": "2026-12-27"
+    }
+  },
+  "nutrend-100-whey-protein": {
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1623 kJ / 383 kcal", "portion": "487 kJ / 115 kcal"},
+        {"name": "Fett", "pro100": "5 g", "portion": "1,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "3,2 g", "portion": "1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "8,5 g", "portion": "2,6 g"},
+        {"name": "davon Zucker", "pro100": "5,7 g", "portion": "1,7 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0,2 g", "portion": "0,06 g"},
+        {"name": "Eiweiß", "pro100": "76 g", "portion": "22,8 g"},
+        {"name": "Salz", "pro100": "1,8 g", "portion": "0,5 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Nutrend, Stand 12/2026.",
+      "quelle": "https://www.nutrend.eu/product/100-whey-protein-333/800-g-strawberry",
+      "stand": "2026-12-27"
+    }
+  },
+  "optimum-nutrition-serious-mass": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "334 g (2 Messlöffel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1608 kJ / 384 kcal", "portion": "5370 kJ / 1283 kcal"},
+        {"name": "Fett", "pro100": "1,9 g", "portion": "6,35 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "1 g", "portion": "3,34 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "76 g", "portion": "253,84 g"},
+        {"name": "davon Zucker", "pro100": "7,8 g", "portion": "26,05 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0,2 g", "portion": "0,67 g"},
+        {"name": "Eiweiß", "pro100": "15 g", "portion": "50,1 g"},
+        {"name": "Salz", "pro100": "1 g", "portion": "3,34 g"}
+      ],
+      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Cookies and Cream).",
+      "quelle": "https://www.docmorris.de/optimum-nutrition-serious-mass-weight-gainer-2730g-dose-strawberry/6YFY2JFG",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "334 g (2 Messlöffel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1583 kJ / 378 kcal", "portion": "5286 kJ / 1263 kcal"},
+        {"name": "Fett", "pro100": "1,3 g", "portion": "4,34 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,4 g", "portion": "1,34 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "75,6 g", "portion": "252,5 g"},
+        {"name": "davon Zucker", "pro100": "8,9 g", "portion": "29,73 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Eiweiß", "pro100": "15,9 g", "portion": "53,11 g"},
+        {"name": "Salz", "pro100": "0,45 g", "portion": "1,5 g"}
+      ],
+      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Vanilla).",
+      "quelle": "https://www.docmorris.de/optimum-nutrition-serious-mass-weight-gainer-2730g-dose-strawberry/6YFY2JFG",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Erdbeere": {
+      "bezug": "100 g",
+      "portion": "334 g (2 Messlöffel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1578 kJ / 377 kcal", "portion": "5272 kJ / 1259 kcal"},
+        {"name": "Fett", "pro100": "1,3 g", "portion": "4,34 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,5 g", "portion": "1,67 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "75,3 g", "portion": "251,5 g"},
+        {"name": "davon Zucker", "pro100": "6,5 g", "portion": "21,71 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Eiweiß", "pro100": "15,9 g", "portion": "53,11 g"},
+        {"name": "Salz", "pro100": "0,41 g", "portion": "1,37 g"}
+      ],
+      "hinweis": "Angaben laut Händler (DocMorris und Shop Apotheke), übereinstimmend (Sorte beim Händler: Strawberry).",
+      "quelle": "https://www.docmorris.de/optimum-nutrition-serious-mass-weight-gainer-2730g-dose-strawberry/6YFY2JFG",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "334 g (2 Messlöffel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1568 kJ / 374 kcal", "portion": "5238 kJ / 1252 kcal"},
+        {"name": "Fett", "pro100": "1,4 g", "portion": "4,8 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,5 g", "portion": "1,9 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "75 g", "portion": "252 g"},
+        {"name": "davon Zucker", "pro100": "6,2 g", "portion": "21 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0,8 g", "portion": "2,8 g"},
+        {"name": "Eiweiß", "pro100": "14,9 g", "portion": "49,9 g"},
+        {"name": "Salz", "pro100": "0,37 g", "portion": "1,24 g"}
+      ],
+      "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Chocolate).",
+      "quelle": "https://www.docmorris.de/optimum-nutrition-serious-mass-weight-gainer-5454g-beutel-chocolate/X39CVV1W",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "scitec-nutrition-bcaa-xpress": {
+    "neutral": {
+      "bezug": "1 Portion (5 g)",
+      "zeilen": [
+        {"name": "L-Leucin", "pro100": "2500 mg"},
+        {"name": "L-Valin", "pro100": "1250 mg"},
+        {"name": "L-Isoleucin", "pro100": "1250 mg"}
+      ],
+      "hinweis": "Hersteller nennt nur Wirkstoffe je Portion, keine Energie-/Makronährwerttabelle.",
+      "quelle": "https://portal.scitecnutrition.com/products/bcaa-xpress",
+      "stand": "2026-12-27"
+    }
+  },
+  "scitec-nutrition-egg-pro": {
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1327 kJ / 316 kcal", "portion": "399 kJ / 95 kcal"},
+        {"name": "Fett", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "6,0 g", "portion": "1,8 g"},
+        {"name": "davon Zucker", "pro100": "6,0 g", "portion": "1,8 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "73 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "2,5 g", "portion": "0,74 g"},
+        {"name": "Taurin", "pro100": "167 mg", "portion": "50 mg"}
+      ],
+      "hinweis": "Angaben des Herstellers Scitec Nutrition, Stand 12/2026.",
+      "quelle": "https://portal.scitecnutrition.com/products/egg-pro",
+      "stand": "2026-12-27"
+    }
+  },
+  "nutrend-high-protein-chips": {
+    "Juicy Steak": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Packung)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1690 kJ / 400 kcal", "portion": "676 kJ / 160 kcal"},
+        {"name": "Fett", "pro100": "5,9 g", "portion": "2,4 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "1,1 g", "portion": "0,4 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "44,8 g", "portion": "17,9 g"},
+        {"name": "davon Zucker", "pro100": "2,5 g", "portion": "1 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "2,5 g", "portion": "1 g"},
+        {"name": "Eiweiß", "pro100": "40,6 g", "portion": "16,2 g"},
+        {"name": "Salz", "pro100": "3,6 g", "portion": "1,4 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Nutrend, Stand 12/2026.",
+      "quelle": "https://www.nutrend.eu/product/high-protein-chips-512/6-x-40-g-sweet-paprika",
+      "stand": "2026-12-27"
+    },
+    "Sweet Paprika": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Packung)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1678 kJ / 397 kcal", "portion": "671 kJ / 159 kcal"},
+        {"name": "Fett", "pro100": "6,2 g", "portion": "2,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "1 g", "portion": "0,4 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "43,5 g", "portion": "17,4 g"},
+        {"name": "davon Zucker", "pro100": "1,1 g", "portion": "0,4 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "2,8 g", "portion": "1,1 g"},
+        {"name": "Eiweiß", "pro100": "40,4 g", "portion": "16,2 g"},
+        {"name": "Salz", "pro100": "4 g", "portion": "1,6 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Nutrend, Stand 12/2026.",
+      "quelle": "https://www.nutrend.eu/product/high-protein-chips-512/6-x-40-g-sweet-paprika",
+      "stand": "2026-12-27"
+    }
+  },
+  "sinob-greens-reds": {
+    "(ohne Geschmack)": {
+      "bezug": "100 g",
+      "portion": "10 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "327 kcal", "portion": "33 kcal"},
+        {"name": "Fett", "pro100": "1,9 g", "portion": "0,19 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,23 g", "portion": "0,02 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "35,9 g", "portion": "3,59 g"},
+        {"name": "davon Zucker", "pro100": "9,8 g", "portion": "0,98 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "31,5 g", "portion": "3,15 g"},
+        {"name": "Eiweiß", "pro100": "8,9 g", "portion": "0,89 g"},
+        {"name": "Salz", "pro100": "0,51 g", "portion": "0,05 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Sinob, Stand 12/2026.",
+      "quelle": "https://sinob.de/products/greens-reds-ballaststoffe-vitamine-mineralstoffe",
+      "stand": "2026-12-27"
+    }
+  }
+}
