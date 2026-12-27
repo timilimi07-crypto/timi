@@ -617,6 +617,23 @@
     }
   },
   "nano-supps-epic-juice": {
+    "Mojito": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1551 kJ / 365 kcal", "portion": "388 kJ / 91 kcal"},
+        {"name": "Fett", "pro100": "1,0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,6 g", "portion": "0,2 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "89 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "1,6 g", "portion": "0,39 g"}
+      ],
+      "hinweis": "Angaben laut Vergleichsportal Kraftprofil (Herstellerangabe), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.kraftprofil.de/proteinpulver/nanosupps-epic-juice-clear-whey-875g",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-28"
+    },
     "Berry Mix": {
       "bezug": "100 g",
       "portion": "25 g",
@@ -815,6 +832,23 @@
     }
   },
   "yambam-nuts": {
+    "Erdnussbutter Karamell": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (55 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1690 kJ / 405 kcal", "portion": "930 kJ / 223 kcal"},
+        {"name": "Fett", "pro100": "19 g", "portion": "10,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "8,5 g", "portion": "4,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "30 g", "portion": "16,5 g"},
+        {"name": "davon Zucker", "pro100": "3,6 g", "portion": "2 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "25 g", "portion": "13,8 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "34 g", "portion": "18,7 g"},
+        {"name": "Salz", "pro100": "0,62 g", "portion": "0,34 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Body Attack, Stand 2026.",
+      "quelle": "https://www.body-attack.de/media/f4/89/0b/1790579998/270426_XMas_Korpus_106323_01_1_RZ_X4%201%20(1)_(1).pdf",
+      "stand": "2026-12-28"
+    },
     "Cookie'n Chocolate": {
       "bezug": "100 g",
       "portion": "55 g (1 Riegel)",
@@ -850,6 +884,206 @@
       "quelle": "https://www.vitalbodyplus.de/products/weider-yippie-bar",
       "quelle_typ": "haendler",
       "stand": "2026-12-27"
+    }
+  },
+  "atlas-handmade-protein-bar": {
+    "Schokolade Brownie": {
+      "bezug": "100 g",
+      "portion": "1 Riegel",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1700 kJ / 406 kcal", "portion": "1054 kJ / 251 kcal"},
+        {"name": "Fett", "pro100": "19,7 g", "portion": "12,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "9,8 g", "portion": "6,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "15,5 g", "portion": "9,6 g"},
+        {"name": "davon Zucker", "pro100": "12,9 g", "portion": "7,9 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "25,5 g", "portion": "15,8 g"},
+        {"name": "Eiweiß", "pro100": "27,8 g", "portion": "17,2 g"},
+        {"name": "Salz", "pro100": "0,5 g", "portion": "0,3 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Altonaer Turnverband), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.altonaerturnverbandvon1845.de/product-page/atlas-protein-bar-chocolate-brownie",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-28"
+    }
+  },
+  "body-attack-protein-nut-choc": {
+    "Haselnuss cremig": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "2204 kJ / 532 kcal", "portion": "331 kJ / 80 kcal"},
+        {"name": "Fett", "pro100": "39 g", "portion": "5,9 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "11,0 g", "portion": "1,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "32,5 g", "portion": "4,9 g"},
+        {"name": "davon Zucker", "pro100": "2,5 g", "portion": "0,4 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "29 g", "portion": "4,4 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "22 g", "portion": "3,3 g"},
+        {"name": "Salz", "pro100": "0,01 g", "portion": "< 0,01 g"}
+      ],
+      "hinweis": "Etikett des Herstellers Body Attack (Druckstand 08/2020).",
+      "quelle": "https://www.body-attack.de/media/0d/88/87/1777586576/12177_2.pdf",
+      "stand": "2026-12-28"
+    }
+  },
+  "nano-supps-hype-pump": {
+    "Mango-Pfirsich": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "0 kJ / 0 kcal", "portion": "0 kJ / 0 kcal"},
+        {"name": "Fett", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Salz", "pro100": "0 g", "portion": "0 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Nanosupps, Stand 12/2026.",
+      "quelle": "https://nanosupps.com/products/hype-pump-420g-mango-peach",
+      "stand": "2026-12-28"
+    },
+    "saure Apfelringe": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "0 kJ / 0 kcal", "portion": "0 kJ / 0 kcal"},
+        {"name": "Fett", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Salz", "pro100": "0 g", "portion": "0 g"}
+      ],
+      "hinweis": "Angaben des Herstellers Nanosupps, Stand 12/2026.",
+      "quelle": "https://nanosupps.com/products/hype-pump-420g-sour-green-apple-rings",
+      "stand": "2026-12-28"
+    }
+  },
+  "nano-supps-protein-cream": {
+    "Belgische Schokolade": {
+      "bezug": "100 g",
+      "portion": "15 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "2114 kJ / 509 kcal", "portion": "317 kJ / 76 kcal"},
+        {"name": "Fett", "pro100": "38 g", "portion": "5,7 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "13,3 g", "portion": "2 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "35,9 g", "portion": "5,4 g"},
+        {"name": "davon Zucker", "pro100": "5,4 g", "portion": "0,8 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "28,6 g", "portion": "4,3 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "3,2 g", "portion": "0,5 g"},
+        {"name": "Eiweiß", "pro100": "20 g", "portion": "3 g"},
+        {"name": "Salz", "pro100": "0,19 g", "portion": "< 0,1 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Kulturistika), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.kulturistika.com/en/healthy-food/nut-butters-and-cereals/nano-supps-protein-cream-1",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-28"
+    }
+  },
+  "vast-v8-nitro": {
+    "Pumpberry": {
+      "bezug": "1 Portion (16,5 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "201 kJ / 48 kcal"},
+        {"name": "Kohlenhydrate", "pro100": "< 1 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "einzug": true},
+        {"name": "Salz", "pro100": "0,21 g"}
+      ],
+      "hinweis": "Werte je Portion (16,5 g). Fett und Eiweiß vom Hersteller nicht angegeben. Angaben des Herstellers Vast Sports, Stand 12/2026.",
+      "quelle": "https://vastsports.eu/products/v8-nitro-pump-booster",
+      "stand": "2026-12-28"
+    },
+    "Pfirsich Nektarine": {
+      "bezug": "1 Portion (16,5 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "201 kJ / 48 kcal"},
+        {"name": "Kohlenhydrate", "pro100": "< 1 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "einzug": true},
+        {"name": "Salz", "pro100": "0,21 g"}
+      ],
+      "hinweis": "Werte je Portion (16,5 g). Fett und Eiweiß vom Hersteller nicht angegeben. Angaben des Herstellers Vast Sports, Stand 12/2026.",
+      "quelle": "https://vastsports.eu/products/v8-nitro-pump-booster",
+      "stand": "2026-12-28"
+    },
+    "Himbeerlimonade": {
+      "bezug": "1 Portion (16,5 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "201 kJ / 48 kcal"},
+        {"name": "Kohlenhydrate", "pro100": "< 1 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "einzug": true},
+        {"name": "Salz", "pro100": "0,21 g"}
+      ],
+      "hinweis": "Werte je Portion (16,5 g). Fett und Eiweiß vom Hersteller nicht angegeben. Angaben des Herstellers Vast Sports, Stand 12/2026.",
+      "quelle": "https://vastsports.eu/products/v8-nitro-pump-booster",
+      "stand": "2026-12-28"
+    },
+    "Tropical Pump": {
+      "bezug": "1 Portion (16,5 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "201 kJ / 48 kcal"},
+        {"name": "Kohlenhydrate", "pro100": "< 1 g"},
+        {"name": "davon Zucker", "pro100": "0 g", "einzug": true},
+        {"name": "Salz", "pro100": "0,21 g"}
+      ],
+      "hinweis": "Werte je Portion (16,5 g). Fett und Eiweiß vom Hersteller nicht angegeben. Angaben des Herstellers Vast Sports, Stand 12/2026.",
+      "quelle": "https://vastsports.eu/products/v8-nitro-pump-booster",
+      "stand": "2026-12-28"
+    }
+  },
+  "warrior-crunch-protein-bar": {
+    "Banane Toffee": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1361 kJ / 325 kcal", "portion": "871 kJ / 208 kcal"},
+        {"name": "Fett", "pro100": "11 g", "portion": "7,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "6,9 g", "portion": "4,4 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "34 g", "portion": "22 g"},
+        {"name": "davon Zucker", "pro100": "3,3 g", "portion": "2,1 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "28,5 g", "portion": "18,3 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "4,3 g", "portion": "2,8 g"},
+        {"name": "Eiweiß", "pro100": "31 g", "portion": "20 g"},
+        {"name": "Salz", "pro100": "0,57 g", "portion": "0,36 g"}
+      ],
+      "hinweis": "Beim Hersteller heißt die Sorte Banoffee Pie. Angaben des Herstellers Warrior, Stand 12/2026.",
+      "quelle": "https://teamwarrior.com/products/warrior-crunch-protein-bars-12-x-64g-key-lime-pie",
+      "stand": "2026-12-28"
+    },
+    "weiße Schokolade Moccha": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1537 kJ / 368 kcal", "portion": "984 kJ / 236 kcal"},
+        {"name": "Fett", "pro100": "16 g", "portion": "11 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "11 g", "portion": "7,0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "29 g", "portion": "19 g"},
+        {"name": "davon Zucker", "pro100": "3,4 g", "portion": "2,2 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "23 g", "portion": "14 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "31 g", "portion": "20 g"},
+        {"name": "Salz", "pro100": "0,60 g", "portion": "0,38 g"}
+      ],
+      "hinweis": "Angaben laut Händler (ASDA), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.asda.com/groceries/product/protein-bars-snacks/warrior-crunch-high-protein-low-sugar-bar-white-chocolate-mocha-flavour/7607843",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-28"
+    },
+    "Himbeere Zitrone Käsekuchen": {
+      "bezug": "100 g",
+      "portion": "1 Riegel (64 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1585 kJ / 379 kcal", "portion": "1014 kJ / 243 kcal"},
+        {"name": "Fett", "pro100": "17 g", "portion": "11 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "9,9 g", "portion": "6,3 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "38 g", "portion": "24 g"},
+        {"name": "davon Zucker", "pro100": "3,2 g", "portion": "2,1 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "31 g", "portion": "20 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "31 g", "portion": "20 g"},
+        {"name": "Salz", "pro100": "0,59 g", "portion": "0,37 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Guiltfree), nicht vom Hersteller bestätigt.",
+      "quelle": "https://guiltfree.pl/en/products/warrior-crunch-raspberry-lemon-cheesecake",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-28"
     }
   }
 }
