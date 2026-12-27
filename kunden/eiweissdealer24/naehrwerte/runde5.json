@@ -75,6 +75,215 @@
       "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
       "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
       "stand": "2026-12-27"
+    },
+    "Ananas": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "198 kJ / 46 kcal", "portion": "10 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "5,3 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,7 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,2 g", "portion": "0,06 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "schwarze Johannisbeere": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "173 kJ / 40 kcal", "portion": "9 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "2,2 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "1,8 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,1 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Cola": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "281 kJ / 67 kcal", "portion": "14 kJ / 3 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "1,1 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,8 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "2,7 g", "portion": "0,13 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Wassermelone": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "296 kJ / 70 kcal", "portion": "15 kJ / 4 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "2,8 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,7 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "0,97 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Blutorange": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "267 kJ / 63 kcal", "portion": "13 kJ / 3 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "2,3 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "1,4 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,1 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Pfirsich-Maracuja": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "206 kJ / 48 kcal", "portion": "8 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "2,2 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,7 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,00 g", "portion": "0,04 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Multifrucht": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "195 kJ / 45 kcal", "portion": "10 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "4,7 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,8 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "0,99 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Kirsch-Cola": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "205 kJ / 48 kcal", "portion": "10 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "3,0 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,8 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "2,4 g", "portion": "0,12 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Bitter Lemon": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "191 kJ / 45 kcal", "portion": "10 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0,8 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,6 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "0,99 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Brazilian Sun": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "235 kJ / 55 kcal", "portion": "13 kJ / 3 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "1,4 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,8 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,0 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
+    },
+    "Eistee-Pfirsich": {
+      "bezug": "100 ml Konzentrat",
+      "portion": "5 ml Konzentrat mit 400 ml Wasser",
+      "zeilen": [
+        {"name": "Energie", "pro100": "134 kJ / 31 kcal", "portion": "7 kJ / 2 kcal"},
+        {"name": "Fett", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "< 0,1 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0,8 g", "portion": "< 0,5 g"},
+        {"name": "davon Zucker", "pro100": "0,7 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "< 0,5 g", "portion": "< 0,5 g"},
+        {"name": "Salz", "pro100": "1,1 g", "portion": "0,05 g"},
+        {"name": "Vitamin B1 (Thiamin)", "pro100": "6,6 mg", "portion": "0,33 mg", "nrv": "30 %"},
+        {"name": "Niacin", "pro100": "96,0 mg", "portion": "4,8 mg", "nrv": "30 %"},
+        {"name": "Vitamin B6", "pro100": "8,4 mg", "portion": "0,42 mg", "nrv": "30 %"}
+      ],
+      "hinweis": "Konzentrat gut schütteln. 1 Portion = 5 ml Konzentrat mit 400 ml Wasser. Angaben des Herstellers Best Body Nutrition, Stand 12/2026.",
+      "quelle": "https://best-body-shop.de/products/vital-drink-zerop-1000-ml-flasche",
+      "stand": "2026-12-27"
     }
   },
   "best-body-gourmet-premium-pro-protein": {
