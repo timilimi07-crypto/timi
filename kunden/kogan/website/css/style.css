@@ -259,7 +259,7 @@ mark{background:#ffe3a8;color:var(--tinte);padding:.1em .4em}
  .js .kopf.offen nav{visibility:visible;opacity:1;transform:none;transition-delay:0s}
 }
 @media (max-width:760px){
- .kopf{padding:6px var(--rand)}
+ .kopf{padding:6px var(--rand)}.kopf::before{background:linear-gradient(rgba(30,2,8,.94),rgba(30,2,8,.88))}
  .kopf>.knopf{display:none}
  .biss .raster,.platz .raster,.zwei{grid-template-columns:minmax(0,1fr)}
  .biss-feld{order:-1}.biss li{padding-left:58px}

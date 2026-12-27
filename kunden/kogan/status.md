@@ -15,3 +15,5 @@
 - 27.12.: Chef: Angebot und Vertriebstexte geprüft, Preise in 08-vertrieb.md eingesetzt. Test läuft noch.
 - 27.12.2026: Test fertig (06-test.md): kritisch 0, wichtig 4, klein 9. Vor dem Pitch: Anfrage springt still auf anderen Tag, Film im Handy-Querformat verdeckt, leerer Bildschirm am Filmende, Überschrift im Impressum abgeschnitten. Safari ungetestet.
 - 27.12.2026: Fix-Runde 1 fertig: W1 bis W4 und K1 bis K9 behoben, nachgetestet, Zip neu gepackt (05-website.md). Offen: Test auf echtem iPhone und Android.
+- 27.12.2026: Nachtest bestanden, geprüft am Zip (06-test.md): W1 bis W4 und K1 bis K9 behoben, 3 neue Kleinigkeiten (Kopfzeile am Handy über dem Kronleuchter schwach lesbar). Offen: echtes iPhone und Android.
+- 27.12.: Nachtest bestanden. Chef: Kopfzeile am Handy abgedunkelt (N1), Zip neu gepackt und geprüft. Bereit für Netlify.

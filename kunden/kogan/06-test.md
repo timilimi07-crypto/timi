@@ -79,3 +79,32 @@ Eigene Skripte in `material/test-skripte/tester/` (1 bis 11, Grundlage `lib.js`)
 # Für Kollegen
 - **Webentwickler:** W1 bis W4 zuerst. Die Angabe „überall mindestens 4,5:1 bei 844 × 390“ stimmt wegen K3 nicht. Nach der Korrektur das Zip neu packen.
 - **Tim:** Vor dem Pitch einmal auf iPhone und Android den Film durchscrollen, drehen und eine Anfrage ansehen. Bis 1.1. steht überall der Feiertagshinweis statt „Jetzt geöffnet“.
+
+# Nachtest nach Fix-Runde 1 (27.12.2026)
+**Bestanden.** Geprüft wurde der entpackte Inhalt von `kogan-demo-netlify.zip` (gleich mit `website/`, ohne Screenshots). Kritisch 0 · wichtig 0 · klein 3. Safari, Firefox und echte Geräte sind weiter ungetestet. Die Testbilder vom ersten Durchgang liegen nicht mehr im Projekt.
+
+## Abgehakt
+- [x] **W1** Heute 20:30 gewählt oder vorbelegt, um 20:01 abgesendet: keine Nachricht, kein Tag und keine Uhrzeit gewählt, Meldung sichtbar im Bild. Nach neuer Wahl stimmt die Nachricht. Auch bei offen gelassener Seite und wenn nur die Uhrzeit abläuft, auf Start und Kontakt.
+- [x] **W2** 667 × 375, 740 × 300, 640 × 320: Texte und Knöpfe frei, jeder Tipp trifft das richtige Ziel.
+- [x] **W3** Kein leerer Bildschirm mehr. „Was in die Mitte kommt“ kommt schon während des Aufhellens ins Bild, „Film überspringen“ blendet aus.
+- [x] **W4** Überschrift bei 320 und 360 px vollständig, mit Trennstrich.
+- [x] **K1** Fokus bleibt nach 11 Minuten in der Auswahl.
+- [x] **K2** Alle vier Szenen bleiben beim Drehen und Zurückdrehen stehen.
+- [x] **K3** „Film überspringen“ bei 844 × 390 mindestens 12:1.
+- [x] **K4** Kurzfassungen bei kleinen Handys und quer, inhaltlich gedeckt.
+- [x] **K5** Nach WebGL-Ausfall bleibt dieselbe Szene im Bild, alle vier geprüft.
+- [x] **K6** Am Feiertag nur noch ein Hinweis, Wortlaut passend (Rest siehe N2).
+- [x] **K7** „An: info@restaurant-kogan.de“ steht im kopierten Text.
+- [x] **K8** 200 % Schrift bei 360 und 390 px ohne Abschneiden (Rest siehe N3).
+- [x] **K9** Zusatz im Fuß auf allen Seiten.
+
+Ohne neue Fehler: abends vorbelegte Uhrzeit sofort absenden (Dienstag 19:58), Film hochkant und quer, Überspringen, Zurück-Taste, 21 Zeitpunkte in drei Zeitzonen, Konsole, externe Anfragen.
+
+## Neu, alles klein
+| Nr. | Seite, Gerät | Schritt | Erwartet | Tatsächlich | Vorschlag |
+|---|---|---|---|---|---|
+| N1 | `/`, Handy hochkant | Szene „Ein Platz ist noch frei“ | Kopfzeile mindestens 4,5:1, großer Name 3:1 | Der Kronleuchter scheint durch: „Menü“ 3,5 bis 4,3:1, „Restaurant Kogan“ bei 360 px 2,9:1. Kein Rückschritt durch die Fixes belegt, im ersten Test durch Vollbilder übersehen | Kopfverlauf am Handy so dunkel wie im Querformat |
+| N2 | Anfrage, Abend vor einem Feiertag | 25.3.2027, 22:30 Uhr | ein Hinweis | Hinweis bei der Tageswahl und noch einmal im Status | kann bleiben |
+| N3 | `/`, 320 px mit 200 % Schrift | Chinkali-Knopf | ganz lesbar | „Am Knoten nehmen“ ragt etwas hinaus | kann bleiben |
+
+Skripte: `12-nachtest.js` (anfrage, film, rest) und `13-kopf-kontrast.js`. Mit `KOGAN_WEB` den Ordner und mit `KOGAN_BILDER` die Bildablage angeben, sonst landen Bilder im Temp-Ordner.
