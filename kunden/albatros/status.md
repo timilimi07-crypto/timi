@@ -6,3 +6,14 @@
 - 27.12.: Designer (Spielerisch): 03-design-spielerisch.md und Prototyp „Spielt den Namen“ fertig (material/prototyp-spielerisch/, mit Screenshots). Offen: Test auf echtem Handy, Logo/Farben.
 - 27.12.: Design KINO fertig: „Unter den Flügeln wird es Abend“ (03-design-kino.md, Prototyp in material/prototyp-kino/).
 - 27.12.: Chef: Drei Entwürfe selbst angesehen, Tim gezeigt. Empfehlung: Spielerisch („Spielt den Namen“). Wahl offen. Beim Bau korrigieren: „Genau daher kommt unser Name“ ist nicht belegt; 100 Plätze innen/außen nur aus Presse [PRÜFEN].
+- 27.12.: Tim hat gewählt: Spielerisch („Spielt den Namen“). 03-design.md steht. SEO und Texte gestartet.
+- 27.12.: SEO fertig (04-seo.md): Suchbegriffe, Titel/Meta/H1/H2 je Seite, OG, JSON-LD, Demo- und Livegang-Liste. Offen: Domain, Speisekarte, Höchstzahl für Feiern, Google-Profil.
+- 27.12.: Texte fertig (04-texte.md, alle Seiten, Meldungen, Anfrage-Mail, Änderungsliste zum Prototyp). Offen: Speisekarte, Personenzahl, Impressumsdaten, Bestätigung der [PRÜFEN]-Punkte. Meta-Texte kommen aus 04-seo.md.
+- 27.12.: Website-Demo fertig (website/, 05-website.md): Start, Speisekarte, Feiern, Kontakt, Impressum, Datenschutz, 404. Eigene Tests bestanden. Offen: Test auf echtem Handy, Safari und Firefox; Logo, Karte, Fotos, Rechtstexte.
+- 27.12.: Vertrieb fertig (08-vertrieb.md, alles Entwurf, nichts gesendet): Besuch, Demo-Ablauf, Telefon, Mail, Nachfassen, Einwände. Offen: [DEMO-LINK], [PREIS], Entscheider, Test auf echtem Handy.
+- 27.12.: Angebot fertig (07-angebot.md, angebot/Angebot_Albatros_2026-006.pdf): 990 / 1.690 / 2.190 €. Vor dem Versand: Entscheider klären, Demo-Link prüfen, Anschrift einsetzen, Foto-Option entscheiden.
+- 27.12.: Chef: Angebot und Vertriebstexte geprüft, Preise in 08-vertrieb.md eingesetzt. Test läuft noch.
+- 27.12.: Test fertig (06-test.md): mit Fehlern, 1 kritisch (Spiel im Querformat), 6 wichtig, 9 klein. Offen: Nachtest nach Korrektur, Safari und echtes Handy.
+- 27.12.: Website Fix-Runde 1 fertig: K1, W1 bis W6, L1 bis L9 und die zwei Chef-Punkte behoben, nachgetestet (05-website.md). Paket: albatros-demo-netlify.zip. Offen: Nachtest durch Tester, Safari und echtes Handy, neue Meldungstexte gegenlesen, sessionStorage im Datenschutztext.
+- 27.12.: Nachtest bestanden (06-test.md, gegen albatros-demo-netlify.zip): K1, W1 bis W6, L1 bis L9 behoben. Offen: 4 Kleinigkeiten (N1 bis N4), Safari, Firefox und echtes Handy.
+- 27.12.: Nachtest bestanden. Chef: N1 und N2 behoben, Zip neu gepackt und geprüft. Bereit für Netlify.

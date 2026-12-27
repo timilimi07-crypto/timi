@@ -1,0 +1,12 @@
+// Zieht die Spielphysik aus der Quelle nach und schlägt tausende Bälle: Stillstand, Ausbruch, Ass, Vormachen
+const fs=require('fs'),path=require('path'),G=JSON.parse(fs.readFileSync(path.join(__dirname,'../../quelle-website/glyphs.json')));const Q=fs.readFileSync(path.join(__dirname,'../../quelle-website/main.js'),'utf8');
+const src=Q.slice(Q.indexOf('  function step(b, dt)'),Q.indexOf('  function resetBall'));const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),R=.44,S=4,gap=.34,DT=1/240,MU=8.5;
+for(const mob of[false,true]){const rows=mob?['ALBA','TROS']:['ALBATROS'],segs=[],hole={},wOf=r=>[...r].reduce((s,c)=>s+G[c].w*S+gap,-gap),Wd=Math.max(...rows.map(wOf))+2.6,H=rows.length*S+(rows.length-1)*1.5,z0=-H/2-1.2,z1=H/2+(mob?7:4),x0=-Wd/2,x1=Wd/2;
+rows.forEach((row,ri)=>{let x=-wOf(row)/2;const base=-H/2+S+ri*(S+1.5);[...row].forEach(ch=>{const w=G[ch].w*S;if(ch=='O'){hole.x=x+w/2;hole.y=base-S/2}else G[ch].c.forEach(c=>c.forEach((p,i)=>{const q=c[(i+1)%c.length];segs.push([x+p[0]*S,base-p[1]*S,x+q[0]*S,base-q[1]*S])}));x+=w+gap})});
+segs.push([x0,z0,x1,z0],[x1,z0,x1,z1],[x1,z1,x0,z1],[x0,z1,x0,z0]);const step=new Function('segs','hole','R','MU','clamp',src+';return step')(segs,hole,R,MU,clamp);
+const roll=b=>{let i=0;for(;i<240*30;i++){const r=step(b,DT);if(r==='loch')return[1,i];if(!r)return[0,i]}return[2,i]};
+const st={mob,n:0,endlos:0,raus:0,imMulde:0,maxSek:0,ass:0,stecken:0};
+for(let i=0;i<4000;i++){const a=i/4000*6.283,v=27*(.4+.6*((i*7919)%100)/100),b={x:x0+2.1,z:z1-1.75,vx:Math.cos(a)*v,vz:Math.sin(a)*v};const[r,n]=roll(b);if(r==1)st.ass++}
+let tot=0,spiele=0;for(let g=0;g<400;g++){const b={x:x0+2.1,z:z1-1.75,vx:0,vz:0};let k=0;for(;k<60;k++){const vz=Math.random()*6.283,direkt=Math.random()<.6,dx=hole.x-b.x,dz=hole.y-b.z,d=Math.hypot(dx,dz),v=direkt?Math.min(27,Math.sqrt(2*MU*d)*1.05):4+Math.random()*23,a=direkt?Math.atan2(dz,dx)+(Math.random()-.5)*.15:vz;b.vx=Math.cos(a)*v;b.vz=Math.sin(a)*v;const px=b.x,pz=b.z,[r,n]=roll(b);st.n++;st.maxSek=Math.max(st.maxSek,n/240);if(r==2)st.endlos++;if(b.x<x0||b.x>x1||b.z<z0||b.z>z1||!isFinite(b.x))st.raus++;if(Math.hypot(px-b.x,pz-b.z)<.1&&v>6)st.stecken++;if(r==1)break;if(Math.hypot(b.x-hole.x,b.z-hole.y)<1.3)st.imMulde++}if(k<60){spiele++;tot+=k+1}}
+const t={x:x0+2.1,z:z1-1.75};for(const p of[[hole.x,z1-1.6],[hole.x,hole.y]]){const dx=p[0]-t.x,dz=p[1]-t.z,d=Math.hypot(dx,dz),v=Math.sqrt(2*MU*d);t.vx=dx/d*v;t.vz=dz/d*v;st.vormachen=roll(t)[0]}
+console.log(JSON.stringify({...st,assQuote:st.ass/4000,eingelocht:spiele+'/400',schnitt:(tot/spiele).toFixed(1)}))}

@@ -24,3 +24,18 @@
 - [ ] Angebot zum Minigolf-Start am 1. April 2027?
 - [ ] Echte Gästestimmen seit Juni 2026, mit Einverständnis oder Link
 - [ ] Eigene Kanäle bei Instagram, Facebook, Google? Wunsch-Domain?
+
+**Für Google (SEO)**
+- [ ] Zugang zum Google-Unternehmensprofil, falls vorhanden: Wer verwaltet es?
+- [ ] Verlinkung: Würde die Golfanlage auf die neue Website verlinken und „Mulligan“ auf ihren Seiten ersetzen?
+
+**Ergänzung Texte (27.12.2026)**
+- [ ] Getränkekarte und Stand (Datum) der Speisekarte; passt die Gliederung kurze, mittlere, lange Bahn?
+- [ ] Gibt es eine Kleiderordnung? (Auf der Seite ist „Polohemd“ durchgestrichen)
+- [ ] Bestätigung: 100 Plätze drinnen, 100 draußen?
+- [ ] Konfirmationen und Sommerfeste weiter im Angebot?
+- [ ] Appartements an der Golfanlage: für Feiergäste buchbar, über wen?
+- [ ] Schnuppergolf auch bei Firmenfeiern möglich?
+- [ ] Bis wann nehmt Ihr Tischreservierungen an (Vorschlag: 19:30 Uhr)?
+- [ ] Datenschutz: Mail-Anbieter, wie lange Anfragen aufbewahrt werden
+- [ ] **Datenschutztext:** muss erwähnen, dass „Weiter“ Name, Kontakt, Datum und Ort kurz im Browser-Tab zwischenspeichert (vom Webentwickler gemeldet).

@@ -1,0 +1,149 @@
+{
+  "absender": {
+    "name": "Tim",
+    "untertitel": "Webdesign für Betriebe in der Region Rostock",
+    "adresse": [
+      "[FEHLT: Anschrift vor dem Versand ergänzen]"
+    ],
+    "email": "timmartens07@outlook.de"
+  },
+  "empfaenger": {
+    "firma": "Restaurant Albatros",
+    "ansprechpartner": "z. Hd. Janett Stranz",
+    "adresse": [
+      "Am Golfplatz 1",
+      "18119 Rostock-Warnemünde"
+    ]
+  },
+  "angebotsnummer": "2026-006",
+  "datum": "12.01.2027",
+  "gueltigBis": "11.02.2027",
+  "design": {
+    "akzentfarbe": "#1c7a4a",
+    "zweitfarbe": "#1c7a4a",
+    "dunkel": "#0b3a2b",
+    "bandfarbe": "#1c7a4a",
+    "schriftUeberschrift": "\"Alb Display\", Impact, sans-serif",
+    "schriftText": "\"Alb Text\", system-ui, sans-serif",
+    "fontFaceCss": "@font-face{font-family:\"Alb Display\";src:url(\"../website/fonts/anybody.woff2\") format(\"woff2\");font-weight:800 900;font-stretch:66% 100%}\n@font-face{font-family:\"Alb Text\";src:url(\"../website/fonts/familjen.woff2\") format(\"woff2\");font-weight:400 700}\nhtml body{color:#0b3a2b;line-height:1.42}\nhtml body .band{background:repeating-linear-gradient(90deg,#1c7a4a 0 15mm,#176b40 15mm 30mm);border:3.2mm solid #fff;outline:0;border-radius:7mm;box-shadow:0 0 0 .5mm #b9cfc1,0 1.6mm 0 .5mm #9fb8a9;padding:15px 26px;margin:1mm .6mm 6mm}\nhtml body .band .klogo-text,html body .band .klogo-text *{font-family:\"Alb Display\";font-weight:900;font-stretch:88%;letter-spacing:-.01em;color:#ffd02e;text-transform:none}\nhtml body .band .klogo-text{font-size:34pt;line-height:1}\nhtml body .band-rechts .gross{color:#fff;font-size:21pt;font-weight:900;font-stretch:88%}html body .band-rechts .klein{color:#fff;opacity:1}\nhtml body .kopfzeile,html body .meta td:first-child,html body ol.ablauf span,html body table.opt td span,html body .einmalig,html body .vorschau-unter,html body .annahme,html body .an .klein{color:#3f6455}\nhtml body .adressblock{margin-top:14px}\nhtml body h1,html body h2,html body .paket h3,html body .preis{font-weight:900;font-stretch:88%;letter-spacing:-.015em}\nhtml body h1{font-size:22pt;margin:16px 0 8px;color:#0b3a2b;line-height:1.05}\nhtml body h2{font-size:14.5pt;margin:11px 0 3px;line-height:1.15;color:#1c7a4a}\nhtml body p{margin:0 0 6px}\nhtml body .demo{background:#d7efd3;border:0;border-radius:99px;padding:8px 20px;margin:9px 0}html body .demo a{color:#0b3a2b}\nhtml body ul.nutzen li::marker,html body .paket li::marker,html body ul.kond li::marker{color:#d2321a}\nhtml body .vorschau{border:0;border-radius:5mm;margin:11px 0 3px}\nhtml body .vorschau img{height:80mm;object-position:center 31%}\nhtml body .pakete{margin-top:14px;gap:10px}\nhtml body .paket{border-radius:4mm;border:1.5px solid #bcd8c2;background:#fff;padding:14px 12px 8px}\nhtml body .paket.empfohlen{background:#e9f6e6;border:2.5px solid #1c7a4a}\nhtml body .paket h3{font-size:15pt;line-height:1.1;color:#0b3a2b}html body .preis{font-size:22pt;line-height:1.15;color:#1c7a4a}\nhtml body .pb{color:#0b3a2b}\nhtml body .badge{background:#ffd02e;color:#0b3a2b;border-radius:99px;padding:3px 14px;top:-12px;font-weight:700;box-shadow:0 2px 0 #b87306}\nhtml body ol.ablauf li::before{background:#ffd02e;color:#0b3a2b;font-weight:700}\nhtml body table.opt td{border-bottom-color:#cfe3d2;padding:2px 0}html body .seite2{padding-top:4px}html body .r{color:#1c7a4a}\nhtml body ul.kond{color:#0b3a2b}html body ul.kond li{margin-bottom:1px}\nhtml body .annahme{margin-top:22px}\n",
+    "logo": {
+      "typ": "text",
+      "text": "Albatros",
+      "schrift": "\"Alb Display\", Impact, sans-serif"
+    }
+  },
+  "kleinunternehmer": true,
+  "betreff": "Ihre neue Website für das Albatros",
+  "anrede": "Moin Janett Stranz,",
+  "einleitung": [
+    "ich bin Tim und baue Websites für Betriebe in der Region Rostock. Eine eigene Website vom Albatros habe ich nicht gefunden, nur eine Unterseite bei der Golfanlage (Stand 27.12.2026). Deshalb habe ich Ihnen unverbindlich eine Vorschau gebaut.",
+    "Dort ist Ihr Name eine Minigolfbahn. Wer auf Par 5 mit zwei Schlägen einlocht, spielt einen Albatros. Danach wird es Abend und die Tische fürs Fest wachsen aus dem Rasen. Farben und Schrift sind vorläufig, bis Ihr Logo da ist. Alle Angaben prüfen wir gemeinsam."
+  ],
+  "demoUrl": "https://albatros-demo.netlify.app",
+  "vorschauBild": "../website/screenshots/1440-start-1-kopf.jpg",
+  "nutzen": [
+    "Anfragen für Feiern mit allen Eckdaten: Anlass, Personenzahl, Datum, drinnen oder Terrasse. Die E-Mail an Sie ist fertig geschrieben.",
+    "Eine eigene Seite zum Feiern: für Hochzeit, Geburtstag, Jubiläum und Firmenfeier.",
+    "Gäste ohne Golf einladen: „Schläger braucht Ihr nicht“ steht ganz oben.",
+    "Karte, Zeiten und Weg an einem Ort: Anrufen, Tisch und Route liegen am Handy immer griffbereit."
+  ],
+  "pakete": [
+    {
+      "name": "Start",
+      "preis": 990,
+      "beschreibung": "Der klare Einstieg im Look der Vorschau, ohne 3D.",
+      "leistungen": [
+        "Startseite und Speisekarte",
+        "Minigolfbahn als stehendes Titelbild",
+        "Feiern kurz vorgestellt",
+        "Zeiten, Adresse und Route",
+        "Anrufen und E-Mail per Tipp",
+        "Für das Handy optimiert",
+        "Impressum und Datenschutz eingebaut",
+        "Online unter Ihrer Domain"
+      ]
+    },
+    {
+      "name": "Komplett",
+      "preis": 1690,
+      "empfohlen": true,
+      "beschreibung": "Die Vorschau-Website, fertig mit Ihren geprüften Angaben.",
+      "leistungen": [
+        "Alles aus Start, plus:",
+        "Spielbare 3D-Minigolfbahn",
+        "3D-Tischplaner für Feiern",
+        "Seite „Feiern“ mit Festtafel im Abendlicht",
+        "Scorekarte für Feier- und Tischanfragen per E-Mail",
+        "Kontaktseite mit Telleruhr und Lageskizze",
+        "Anzeige, ob gerade geöffnet ist",
+        "SEO-Grundlagen, z. B. für „Feiern in Warnemünde“"
+      ]
+    },
+    {
+      "name": "Premium",
+      "preis": 2190,
+      "beschreibung": "Komplett plus Formular, Termine, Google-Profil und Betreuung.",
+      "leistungen": [
+        "Alles aus Komplett, plus:",
+        "Scorekarte sendet direkt, ohne Mailprogramm",
+        "Seite für Veranstaltungen und Termine",
+        "Google-Profil eingerichtet oder aufgefrischt",
+        "3 Monate Betreuung"
+      ]
+    }
+  ],
+  "optionen": [
+    {
+      "name": "Direktversand für die Scorekarte",
+      "preis": 149,
+      "beschreibung": "Anfragen kommen ohne Mailprogramm bei Ihnen an. Mögliche Gebühren des Formulardienstes kommen dazu."
+    },
+    {
+      "name": "Seite für Veranstaltungen",
+      "preis": 190,
+      "beschreibung": "Übersicht Ihrer Termine im gleichen Look."
+    },
+    {
+      "name": "Google-Unternehmensprofil",
+      "preis": 149,
+      "beschreibung": "Zeiten, Bilder und Website-Link einrichten oder auffrischen."
+    },
+    {
+      "name": "Fotos vor Ort",
+      "preis": 290,
+      "beschreibung": "Nach Absprache, in keinem Paket enthalten: halber Tag für Speisen, Räume und Terrasse."
+    },
+    {
+      "name": "Betreuung",
+      "preis": "49 € / Monat",
+      "beschreibung": "Karte, Preise und Zeiten ändern, Technik im Blick behalten. Monatlich kündbar."
+    }
+  ],
+  "ablauf": [
+    {
+      "schritt": "Auftrag, Logo, Karte und Angaben",
+      "dauer": "Woche 1"
+    },
+    {
+      "schritt": "Echte Inhalte einbauen",
+      "dauer": "Woche 2"
+    },
+    {
+      "schritt": "Ihre Korrekturen",
+      "dauer": "2 Runden inklusive"
+    },
+    {
+      "schritt": "Online unter Ihrer Domain",
+      "dauer": "Woche 3–4"
+    }
+  ],
+  "konditionen": [
+    "50 % Anzahlung bei Auftrag, 50 % bei Veröffentlichung.",
+    "Zwei Korrekturrunden inklusive, weitere nach Aufwand (40 €/Std.).",
+    "Logo, Fotos, Karte mit Preisen und Allergenen sowie Texte für Impressum und Datenschutz liefern Sie.",
+    "Eine Wunsch-Domain suchen wir gemeinsam aus. Laufende Kosten für Domain und Hosting tragen Sie direkt.",
+    "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
+  ],
+  "schluss": "Fragen? Schreiben Sie mir gern, ich komme auch bei Ihnen am Golfplatz vorbei.",
+  "gruss": "Viele Grüße, Tim"
+}
