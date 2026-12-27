@@ -502,5 +502,354 @@
       "quelle": "https://sinob.de/products/greens-reds-ballaststoffe-vitamine-mineralstoffe",
       "stand": "2026-12-27"
     }
+  },
+  "nano-supps-protein-chips": {
+    "Sour Cream": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Packung)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1701 kJ / 403 kcal", "portion": "680 kJ / 161 kcal"},
+        {"name": "Fett", "pro100": "7,6 g", "portion": "3 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,7 g", "portion": "0,2 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "60,1 g", "portion": "24,0 g"},
+        {"name": "davon Zucker", "pro100": "2,8 g", "portion": "1,1 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "6,0 g", "portion": "2,4 g"},
+        {"name": "Eiweiß", "pro100": "20,6 g", "portion": "8,2 g"},
+        {"name": "Salz", "pro100": "2,91 g", "portion": "1,16 g"}
+      ],
+      "hinweis": "Angaben laut Händler (vitamins.lv), nicht vom Hersteller bestätigt.",
+      "quelle": "https://vitamins.lv/products/protein-chips-40-g",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Sweet Chili Lime": {
+      "bezug": "100 g",
+      "portion": "40 g (1 Packung)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1700 kJ / 403 kcal", "portion": "682 kJ / 162 kcal"},
+        {"name": "Fett", "pro100": "6,8 g", "portion": "3 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,6 g", "portion": "0,3 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "61,5 g", "portion": "24,4 g"},
+        {"name": "davon Zucker", "pro100": "2,0 g", "portion": "0,8 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "5,7 g", "portion": "2,2 g"},
+        {"name": "Eiweiß", "pro100": "21 g", "portion": "8,2 g"},
+        {"name": "Salz", "pro100": "2,85 g", "portion": "1,14 g"}
+      ],
+      "hinweis": "Angaben laut Händler (vitamins.lv), nicht vom Hersteller bestätigt.",
+      "quelle": "https://vitamins.lv/products/protein-chips-40-g",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "best-body-whey-amino-liquid": {
+    "(ohne Geschmack)": {
+      "bezug": "100 ml",
+      "portion": "25 ml",
+      "zeilen": [
+        {"name": "Energie", "pro100": "793 kJ / 186 kcal", "portion": "198 kJ / 46,6 kcal"},
+        {"name": "Fett", "pro100": "0,2 g", "portion": "< 0,1 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,2 g", "portion": "< 0,1 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "3,6 g", "portion": "0,9 g"},
+        {"name": "davon Zucker", "pro100": "3,6 g", "portion": "0,9 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "39,1 g", "portion": "9,8 g"},
+        {"name": "Salz", "pro100": "0,351 g", "portion": "0,087 g"}
+      ],
+      "hinweis": "1 Portion (25 ml) enthält 1,4 mg Vitamin B6. Angaben laut Händler (Vitalabo), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.vitalabo.com/best-body-nutrition-hardcore/whey-amino-liquid",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "nano-supps-eggwhite": {
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1581 kJ / 372 kcal", "portion": "474 kJ / 112 kcal"},
+        {"name": "Fett", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "13 g", "portion": "3,9 g"},
+        {"name": "davon Zucker", "pro100": "1,9 g", "portion": "0,57 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Eiweiß", "pro100": "80 g", "portion": "24 g"},
+        {"name": "Salz", "pro100": "2,2 g", "portion": "0,66 g"}
+      ],
+      "hinweis": "Angaben laut Händler (kulturistika.com), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.kulturistika.com/en/sports-nutrition/nano-supps-egg-white-protein-powder",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1606 kJ / 379 kcal", "portion": "482 kJ / 114 kcal"},
+        {"name": "Fett", "pro100": "1,17 g", "portion": "0,35 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,66 g", "portion": "0,2 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "8,56 g", "portion": "2,57 g"},
+        {"name": "davon Zucker", "pro100": "1,6 g", "portion": "0,48 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "2,9 g", "portion": "0,87 g"},
+        {"name": "Eiweiß", "pro100": "82 g", "portion": "25 g"},
+        {"name": "Salz", "pro100": "2,2 g", "portion": "0,66 g"}
+      ],
+      "hinweis": "Angaben laut Händler (kulturistika.com), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.kulturistika.com/en/sports-nutrition/nano-supps-egg-white-protein-powder",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Zimtschnecke": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1581 kJ / 372 kcal", "portion": "474 kJ / 112 kcal"},
+        {"name": "Fett", "pro100": "0 g", "portion": "0 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0 g", "portion": "0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "13 g", "portion": "3,9 g"},
+        {"name": "davon Zucker", "pro100": "1,9 g", "portion": "0,57 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "0 g", "portion": "0 g"},
+        {"name": "Eiweiß", "pro100": "80 g", "portion": "24 g"},
+        {"name": "Salz", "pro100": "2,2 g", "portion": "0,66 g"}
+      ],
+      "hinweis": "Angaben laut Händler (kulturistika.com, dort: Cinnamon roll), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.kulturistika.com/en/sports-nutrition/nano-supps-egg-white-protein-powder",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "nano-supps-epic-juice": {
+    "Berry Mix": {
+      "bezug": "100 g",
+      "portion": "25 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1551 kJ / 364 kcal", "portion": "388 kJ / 91 kcal"},
+        {"name": "Fett", "pro100": "0,96 g", "portion": "0,24 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,6 g", "portion": "0,15 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "0,08 g", "portion": "0,02 g"},
+        {"name": "davon Zucker", "pro100": "0,08 g", "portion": "0,02 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "89 g", "portion": "22,25 g"},
+        {"name": "Salz", "pro100": "1,56 g", "portion": "0,39 g"}
+      ],
+      "hinweis": "Angaben laut Händler (vnutrition.eu), nicht vom Hersteller bestätigt.",
+      "quelle": "https://vnutrition.eu/en/products/clear-protein-isolate-pulveris-875-g",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "bad-ass-whey": {
+    "Cookies & Cream": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1597 kJ / 377 kcal", "portion": "476 kJ / 112 kcal"},
+        {"name": "Fett", "pro100": "4,1 g", "portion": "1,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "2,5 g", "portion": "0,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "11 g", "portion": "3,4 g"},
+        {"name": "davon Zucker", "pro100": "7,5 g", "portion": "2,3 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "74 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "0,41 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben des Herstellers BAD ASS Nutrition, Stand 12/2026.",
+      "quelle": "https://www.badassnutrition.eu/en/all-products/5-bad-ass-whey.html",
+      "stand": "2026-12-27"
+    },
+    "Vanille": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1597 kJ / 377 kcal", "portion": "476 kJ / 112 kcal"},
+        {"name": "Fett", "pro100": "4,1 g", "portion": "1,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "2,5 g", "portion": "0,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "11 g", "portion": "3,4 g"},
+        {"name": "davon Zucker", "pro100": "7,5 g", "portion": "2,3 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "74 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "0,41 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben des Herstellers BAD ASS Nutrition, Stand 12/2026.",
+      "quelle": "https://www.badassnutrition.eu/en/all-products/5-bad-ass-whey.html",
+      "stand": "2026-12-27"
+    },
+    "Erdbeereis": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1597 kJ / 377 kcal", "portion": "476 kJ / 112 kcal"},
+        {"name": "Fett", "pro100": "4,1 g", "portion": "1,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "2,5 g", "portion": "0,7 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "11 g", "portion": "3,4 g"},
+        {"name": "davon Zucker", "pro100": "7,5 g", "portion": "2,3 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "74 g", "portion": "22 g"},
+        {"name": "Salz", "pro100": "0,41 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben des Herstellers BAD ASS Nutrition, Stand 12/2026.",
+      "quelle": "https://www.badassnutrition.eu/en/all-products/5-bad-ass-whey.html",
+      "stand": "2026-12-27"
+    },
+    "Schokolade": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1574 kJ / 372 kcal", "portion": "465 kJ / 110 kcal"},
+        {"name": "Fett", "pro100": "4,4 g", "portion": "1,3 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "2,6 g", "portion": "0,8 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "12 g", "portion": "3,5 g"},
+        {"name": "davon Zucker", "pro100": "7,2 g", "portion": "2,2 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "71 g", "portion": "21 g"},
+        {"name": "Salz", "pro100": "1,3 g", "portion": "0,39 g"}
+      ],
+      "hinweis": "Angaben des Herstellers BAD ASS Nutrition, Stand 12/2026.",
+      "quelle": "https://www.badassnutrition.eu/en/all-products/5-bad-ass-whey.html",
+      "stand": "2026-12-27"
+    }
+  },
+  "hbn-bacillus-subtilis-biotic-gut-care-drink": {
+    "neutral": {
+      "bezug": "1 Portion (20 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "51 kcal"},
+        {"name": "Fett", "pro100": "0,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "1,1 g"},
+        {"name": "davon Zucker", "pro100": "0,2 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "12 g"},
+        {"name": "Eiweiß", "pro100": "5 g"},
+        {"name": "Salz", "pro100": "0,0 g"}
+      ],
+      "hinweis": "Werte je Tagesportion (20 g). Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.shop-apotheke.at/arzneimittel/upmX93PEM/hbn-supplements-bacillus-subtilis-biotic-gut-care-drink-neutral.htm",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Rote Beere": {
+      "bezug": "1 Portion (20 g)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "43 kcal"},
+        {"name": "Fett", "pro100": "0,2 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "0,0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "1,0 g"},
+        {"name": "davon Zucker", "pro100": "0,0 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "12 g"},
+        {"name": "Eiweiß", "pro100": "4 g"},
+        {"name": "Salz", "pro100": "0,0 g"}
+      ],
+      "hinweis": "Werte je Tagesportion (20 g). Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.shop-apotheke.at/arzneimittel/upmEYD9LA/hbn-supplements-bacillus-subtilis-biotic-gut-care-drink.htm",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "davina-oatsnack": {
+    "Apfelstrudel": {
+      "bezug": "100 g",
+      "portion": "65 g (1 Riegel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1807 kJ / 431 kcal", "portion": "1175 kJ / 280 kcal"},
+        {"name": "Fett", "pro100": "19 g", "portion": "12 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "7,6 g", "portion": "4,9 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "57 g", "portion": "37 g"},
+        {"name": "davon Zucker", "pro100": "28 g", "portion": "18 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "4,9 g", "portion": "3,2 g"},
+        {"name": "Eiweiß", "pro100": "6,0 g", "portion": "3,9 g"},
+        {"name": "Salz", "pro100": "0,18 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Gymroom), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.gymroom.de/energy-oatsnack-box-15x65g-davina_19557_21983",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Banane Schokolade": {
+      "bezug": "100 g",
+      "portion": "65 g (1 Riegel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1822 kJ / 435 kcal", "portion": "1184 kJ / 283 kcal"},
+        {"name": "Fett", "pro100": "20 g", "portion": "13 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "8,1 g", "portion": "5,3 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "56 g", "portion": "37 g"},
+        {"name": "davon Zucker", "pro100": "31 g", "portion": "20 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "4,2 g", "portion": "2,7 g"},
+        {"name": "Eiweiß", "pro100": "5,7 g", "portion": "3,7 g"},
+        {"name": "Salz", "pro100": "0,19 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Gymroom), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.gymroom.de/energy-oatsnack-box-15x65g-davina_19557_21983",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    },
+    "Joghurt": {
+      "bezug": "100 g",
+      "portion": "65 g (1 Riegel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1817 kJ / 434 kcal", "portion": "1181 kJ / 282 kcal"},
+        {"name": "Fett", "pro100": "20 g", "portion": "13 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "7,7 g", "portion": "5,0 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "56 g", "portion": "36 g"},
+        {"name": "davon Zucker", "pro100": "28 g", "portion": "18 g", "einzug": true},
+        {"name": "Ballaststoffe", "pro100": "4,5 g", "portion": "2,9 g"},
+        {"name": "Eiweiß", "pro100": "6,3 g", "portion": "4,1 g"},
+        {"name": "Salz", "pro100": "0,19 g", "portion": "0,12 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.shop-apotheke.com/ernaehrung/upmM3EPFZ/oatsnack-energy-joghurt.htm",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "weider-protein-80": {
+    "Brownie-Double Choc": {
+      "bezug": "100 g",
+      "portion": "30 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1529 kJ / 361 kcal", "portion": "459 kJ / 108 kcal"},
+        {"name": "Fett", "pro100": "2,3 g", "portion": "0,7 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "1,5 g", "portion": "0,4 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "3,5 g", "portion": "1 g"},
+        {"name": "davon Zucker", "pro100": "1,6 g", "portion": "< 0,5 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "80 g", "portion": "24 g"},
+        {"name": "Salz", "pro100": "0,4 g", "portion": "0,12 g"},
+        {"name": "Vitamin B6", "pro100": "2 mg", "portion": "0,6 mg", "nrv": "143 % / 43 %"},
+        {"name": "Calcium", "pro100": "1333 mg", "portion": "400 mg", "nrv": "167 % / 50 %"}
+      ],
+      "hinweis": "Angaben laut Händler (Mastery Nutrition), nicht vom Hersteller bestätigt.",
+      "quelle": "https://masterynutrition.ch/products/weider-protein-80-plus-500-g-brownie-doppelschokolade",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "yambam-nuts": {
+    "Cookie'n Chocolate": {
+      "bezug": "100 g",
+      "portion": "55 g (1 Riegel)",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1721 kJ / 411 kcal"},
+        {"name": "Fett", "pro100": "19 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "9,6 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "35 g"},
+        {"name": "davon Zucker", "pro100": "3,7 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "35 g"},
+        {"name": "Salz", "pro100": "0,41 g"}
+      ],
+      "hinweis": "Angaben laut Händler (Vitalabo), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.vitalabo.com/body-attack/yambam-nuts-protein-bar",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
+  },
+  "weider-yippie-bar": {
+    "Triple Chocolate": {
+      "bezug": "100 g",
+      "zeilen": [
+        {"name": "Energie", "pro100": "1630 kJ / 390 kcal"},
+        {"name": "Fett", "pro100": "16 g"},
+        {"name": "davon gesättigte Fettsäuren", "pro100": "9,9 g", "einzug": true},
+        {"name": "Kohlenhydrate", "pro100": "39 g"},
+        {"name": "davon Zucker", "pro100": "3,6 g", "einzug": true},
+        {"name": "davon mehrwertige Alkohole", "pro100": "32 g", "einzug": true},
+        {"name": "Eiweiß", "pro100": "35 g"},
+        {"name": "Salz", "pro100": "0,8 g"}
+      ],
+      "hinweis": "Werte vom Etikett (Produktfoto beim Händler Vitalbodyplus), nicht vom Hersteller bestätigt.",
+      "quelle": "https://www.vitalbodyplus.de/products/weider-yippie-bar",
+      "quelle_typ": "haendler",
+      "stand": "2026-12-27"
+    }
   }
 }
