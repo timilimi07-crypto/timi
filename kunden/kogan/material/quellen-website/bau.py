@@ -4,7 +4,7 @@ Texte aus 04-texte.md, Titel/Schema aus 04-seo.md. Optional: DEMO_URL=https://xy
 import json,os,re,html
 from laternen import laterne,kreis,g,po,w,l,blatt,ring,HEX
 HIER=os.path.dirname(os.path.abspath(__file__));K=os.path.join(HIER,'../..');W=K+'/website/'
-URL=os.environ.get('DEMO_URL','').rstrip('/');V='2'
+URL=os.environ.get('DEMO_URL','').rstrip('/');V='3'
 ROUTE='https://www.google.com/maps/dir/?api=1&amp;destination=Restaurant+Kogan,+Warnowufer+59,+18057+Rostock'
 TEL='tel:+491632552496';NR='0163 255 24 96';MAIL='info@restaurant-kogan.de'
 e=html.escape
