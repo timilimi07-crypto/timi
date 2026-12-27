@@ -6,3 +6,12 @@
 - 27.12.2026: Design edel-minimal fertig (03-design-edel-minimal.md, material/prototyp-edel-minimal/): „Die Faltung“, ein Sechseck-Tuch faltet sich beim Scrollen zu Chinkali, Kchatschapuri und Qvevri.
 - 27.12.: Designer KINO: 03-design-kino.md und Prototyp „Ein Licht“ (material/prototyp-kino/) fertig, mit Screenshots. Offen: Test auf echtem Handy.
 - 27.12.: Chef: Drei Entwürfe selbst angesehen, Tim gezeigt. Empfehlung: Kino („Ein Licht“). Wahl offen. Edel-minimal faltet wie der Albatros-Entwurf Edel-minimal: höchstens einer von beiden.
+- 27.12.: Tim hat gewählt: Kino („Ein Licht“). 03-design.md steht. SEO und Texte gestartet.
+- 27.12.2026: SEO fertig (04-seo.md): Titel, Meta, H1/H2, JSON-LD, robots/sitemap, Weiterleitungen für acht alte Adressen. Zeiten, Telefon und Karte weiter unbestätigt.
+- 27.12.2026: Texte fertig (04-texte.md) für alle Seiten, Meldungen und Alt-Texte. Offen: Allergene, Rechtstexte, georgische Wörter und Karte vom Restaurant bestätigen lassen.
+- 27.12.2026: Demo-Website fertig (website/, 05-website.md, kogan-demo-netlify.zip). Selbst geprüft, 0 Fehler. Offen: Test auf echtem Handy, Rechtstexte, Bestätigungen.
+- 27.12.2026: Vertrieb fertig (08-vertrieb.md): Besuch, Telefon, Mail, Nachfassen, Einwände, Demo-Ablauf. Alles Entwurf, nichts gesendet. Offen: Demo-Link, Preis.
+- 27.12.2026: Angebot 2026-005 fertig (07-angebot.md, angebot/): Start 990 €, Komplett 1.690 €, Premium 2.290 €. Vor Versand: laufende Arbeit an der Website klären, Demo-Link prüfen, Anschrift und Datum einsetzen.
+- 27.12.: Chef: Angebot und Vertriebstexte geprüft, Preise in 08-vertrieb.md eingesetzt. Test läuft noch.
+- 27.12.2026: Test fertig (06-test.md): kritisch 0, wichtig 4, klein 9. Vor dem Pitch: Anfrage springt still auf anderen Tag, Film im Handy-Querformat verdeckt, leerer Bildschirm am Filmende, Überschrift im Impressum abgeschnitten. Safari ungetestet.
+- 27.12.2026: Fix-Runde 1 fertig: W1 bis W4 und K1 bis K9 behoben, nachgetestet, Zip neu gepackt (05-website.md). Offen: Test auf echtem iPhone und Android.

@@ -1,0 +1,143 @@
+{
+  "absender": {
+    "name": "Tim",
+    "untertitel": "Webdesign für Betriebe in der Region Rostock",
+    "adresse": [
+      "[FEHLT: Anschrift vor dem Versand ergänzen]"
+    ],
+    "email": "timmartens07@outlook.de"
+  },
+  "empfaenger": {
+    "firma": "Restaurant Kogan",
+    "ansprechpartner": "z. Hd. Herrn Vitali Kogan",
+    "adresse": [
+      "Warnowufer 59",
+      "18057 Rostock"
+    ]
+  },
+  "angebotsnummer": "2026-005",
+  "datum": "12.01.2027",
+  "gueltigBis": "11.02.2027",
+  "design": {
+    "akzentfarbe": "#C40009",
+    "zweitfarbe": "#C40009",
+    "dunkel": "#30040B",
+    "bandfarbe": "#1E0208",
+    "schriftUeberschrift": "\"Kogan Display\", \"Bodoni 72\", Georgia, serif",
+    "schriftText": "\"Kogan Text\", system-ui, sans-serif",
+    "fontFaceCss": "@font-face{font-family:\"Kogan Display\";src:url(\"../website/fonts/noto-serif-display.woff2\") format(\"woff2\");font-weight:480 600}\n@font-face{font-family:\"Kogan Text\";src:url(\"../website/fonts/noto-sans-latin.woff2\") format(\"woff2\");font-weight:100 900}\n\n\nhtml body{color:#2A050C;line-height:1.45}\nhtml body .band{background:linear-gradient(90deg,#1E0208,#30040B 70%,#5E0710);border:0;border-radius:0;padding:13px 40px 13px 34px;clip-path:polygon(0 0,97.2% 0,100% 50%,97.2% 100%,0 100%)}\nhtml body .klogo-svg svg{height:19mm;max-height:19mm;max-width:95mm}\nhtml body .band-rechts .gross{color:#FFD27A;font-size:23pt}html body .band-rechts .klein{color:#FAF1EE;opacity:1}\nhtml body .kopfzeile,html body .meta td:first-child,html body ol.ablauf span,html body table.opt td span,html body .einmalig,html body .vorschau-unter,html body .annahme,html body .an .klein{color:#6E4A4E}\nhtml body .adressblock{margin-top:18px}\nhtml body h1{font-size:23pt;margin:18px 0 8px;color:#C40009;line-height:1.1}\nhtml body h2{font-size:16pt;margin:11px 0 4px;line-height:1.15}\nhtml body p{margin:0 0 6px}\nhtml body .demo{background:#FAF1EE;border-left:4px solid #FD0202;margin:9px 0}\nhtml body ul.nutzen li::marker,html body .paket li::marker,html body ul.kond li::marker{color:#C40009}\nhtml body .vorschau{border:0;border-radius:0;margin:11px 0 3px}\nhtml body .vorschau img{height:76mm;object-position:center 37%}\nhtml body .pakete{margin-top:12px;gap:9px}\nhtml body .paket{border-radius:0;border-color:#E3CBC8;background:#fff;padding:13px 11px 8px}\nhtml body .paket.empfohlen{background:#FAF1EE;border-color:#C40009}\nhtml body .paket h3{font-size:16pt;line-height:1.1}html body .preis{font-size:22pt;line-height:1.15;font-weight:600}\nhtml body .pb{color:#2A050C}\nhtml body .badge{border-radius:0;padding:2px 13px;top:-10px;clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 50%,calc(100% - 7px) 100%,7px 100%,0 50%)}\nhtml body ol.ablauf li::before{border-radius:0;height:18px;line-height:18px;top:0;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}\nhtml body table.opt td{border-bottom-color:#EBD9D6;padding:3px 0}html body .r{color:#C40009}\nhtml body ul.kond{color:#2A050C}html body ul.kond li{margin-bottom:1px}\nhtml body .annahme{margin-top:26px}\n",
+    "logo": {
+      "typ": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 72\" role=\"img\" aria-label=\"Restaurant Kogan\"><image href=\"data:image/png;base64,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\" x=\"0\" y=\"0\" width=\"64.5\" height=\"72\"/><text x=\"80\" y=\"45\" font-family=\"Kogan Display\" font-weight=\"600\" font-size=\"30\" fill=\"#FAF1EE\">Restaurant Kogan</text></svg>"
+    }
+  },
+  "kleinunternehmer": true,
+  "betreff": "Ihre neue Website für das Restaurant Kogan",
+  "anrede": "Moin Herr Kogan,",
+  "einleitung": [
+    "ich bin Tim und baue Websites für Betriebe in Rostock. Auf restaurant-kogan.de sieht man zurzeit nur „Coming soon“ und Ihre Adresse (Stand 27.12.2026). Falls schon jemand daran arbeitet, sagen Sie es mir bitte kurz.",
+    "Unverbindlich habe ich Ihnen eine Vorschau gebaut, ganz aus Ihrem Logo heraus: Das offene Viertel im Sechseck wird zur Tür in Ihr Restaurant. Karte und Zeiten stammen aus öffentlichen Quellen und werden mit Ihnen geprüft. Die Bilder sind gezeichnet, bis es Fotos gibt."
+  ],
+  "demoUrl": "https://kogan-demo.netlify.app",
+  "vorschauBild": "../website/screenshots/desktop-1440-start-film-1-hero.png",
+  "nutzen": [
+    "Tischanfragen vom Handy: Personen, Tag und Uhrzeit antippen, die E-Mail an Sie ist fertig geschrieben. Anrufen und Route liegen immer griffbereit.",
+    "Ihre Karte auf einen Blick: Gerichte und Weine mit kurzer Erklärung, ohne PDF.",
+    "Lust auf Georgisch: Die Seite zeigt, was Kchatschapuri ist, wie man Chinkali isst und warum Wein im Qvevri reift.",
+    "Eine Stelle, die stimmt: Im Netz stehen verschiedene Öffnungszeiten. Auf Ihrer Website gelten Ihre."
+  ],
+  "pakete": [
+    {
+      "name": "Start",
+      "preis": 990,
+      "beschreibung": "Der klare Einstieg im Kogan-Look, ohne Film.",
+      "leistungen": [
+        "Startseite und Speisekarte",
+        "Logo als stehendes Titelbild",
+        "Zeiten, Adresse und Route",
+        "Anrufen und E-Mail per Tipp",
+        "Für das Handy optimiert",
+        "Impressum und Datenschutz eingebaut",
+        "Online unter restaurant-kogan.de"
+      ]
+    },
+    {
+      "name": "Komplett",
+      "preis": 1690,
+      "empfohlen": true,
+      "beschreibung": "Die Vorschau-Website, fertig mit Ihren geprüften Angaben.",
+      "leistungen": [
+        "Alles aus Start, plus:",
+        "Scroll-Film „Ein Licht“ in 5 Bildern",
+        "Seite „Georgische Küche“",
+        "Kontaktseite mit Tischanfrage",
+        "Chinkali zum Mitmachen",
+        "Anzeige, ob gerade geöffnet ist",
+        "Gezeichnete Motive zur Karte",
+        "SEO-Grundlagen für „georgisches Restaurant Rostock“",
+        "Alte Adressen werden umgeleitet"
+      ]
+    },
+    {
+      "name": "Premium",
+      "preis": 2290,
+      "beschreibung": "Komplett plus Fotos, Buchung, Google-Profil und Betreuung.",
+      "leistungen": [
+        "Alles aus Komplett, plus:",
+        "Fotos von Gerichten und Gastraum",
+        "Buchungssystem angebunden",
+        "Google-Profil eingerichtet oder aufgefrischt",
+        "3 Monate Betreuung"
+      ]
+    }
+  ],
+  "optionen": [
+    {
+      "name": "Fotos vor Ort",
+      "preis": 290,
+      "beschreibung": "Halber Tag bei Ihnen: Gerichte und Gastraum, bearbeitet und eingebaut."
+    },
+    {
+      "name": "Buchungssystem anbinden",
+      "preis": 149,
+      "beschreibung": "Ihr System auf der Website einbinden. Gebühren des Anbieters kommen dazu."
+    },
+    {
+      "name": "Google-Unternehmensprofil",
+      "preis": 149,
+      "beschreibung": "Zeiten, Fotos und Website-Link einrichten oder auffrischen."
+    },
+    {
+      "name": "Betreuung",
+      "preis": "49 € / Monat",
+      "beschreibung": "Karte, Preise und Zeiten ändern, Technik im Blick behalten. Monatlich kündbar."
+    }
+  ],
+  "ablauf": [
+    {
+      "schritt": "Auftrag, Karte und Angaben",
+      "dauer": "Woche 1"
+    },
+    {
+      "schritt": "Echte Inhalte einbauen",
+      "dauer": "Woche 2"
+    },
+    {
+      "schritt": "Ihre Korrekturen",
+      "dauer": "2 Runden inklusive"
+    },
+    {
+      "schritt": "Online unter restaurant-kogan.de",
+      "dauer": "Woche 3–4"
+    }
+  ],
+  "konditionen": [
+    "50 % Anzahlung bei Auftrag, 50 % bei Veröffentlichung.",
+    "Zwei Korrekturrunden inklusive, weitere nach Aufwand (40 €/Std.).",
+    "Karte mit Preisen und Allergenen, Texte für Impressum und Datenschutz, Fotos (in Premium inklusive) und den Zugang zur Domain liefern Sie.",
+    "Laufende Kosten für Domain und Hosting tragen Sie direkt.",
+    "Nach vollständiger Bezahlung gehen alle Rechte an der Website an Sie über."
+  ],
+  "schluss": "Fragen? Schreiben Sie mir gern, ich komme auch bei Ihnen am Warnowufer vorbei.",
+  "gruss": "Viele Grüße, Tim"
+}

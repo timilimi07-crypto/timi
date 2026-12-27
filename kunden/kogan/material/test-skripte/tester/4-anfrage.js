@@ -1,0 +1,16 @@
+// Anfrage bedienen, kopieren, Netz mitschneiden, Seite offen lassen, Tastatur
+const L=require('./lib');(async()=>{const s=await L.server(),b=await L.start();for(const u of['/kontakt/','/']){const c=await b.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,permissions:['clipboard-read','clipboard-write'],reducedMotion:'reduce'});const p=await c.newPage(),log=[],netz=[];L.ohr(p,log,s.url);
+await p.clock.install({time:new Date('2027-01-12T19:40:00+01:00')});await p.goto(s.url+u);p.on('request',r=>netz.push(r.method()+' '+r.url()));p.on('framenavigated',f=>netz.push('NAV '+f.url()));
+const T=()=>p.evaluate(()=>[document.querySelector('.satz').innerText,document.querySelector('.fehler').innerText,document.querySelector('.fertig').hidden,document.querySelector('textarea').value.split('\n')[2],document.querySelector('.kopiert').innerText,document.querySelector('.zusatz').hidden,document.querySelectorAll('.sitz.an').length]);
+console.log('Start',await T());await p.locator('.tage label').nth(3).tap();console.log('Freitag',await T());await p.locator('.zeiten label',{hasText:'22:30'}).tap();await p.locator('.personen,.wahl.sechs label').nth(6).tap();console.log('7+ 22:30',await T());
+await p.locator('.tage label').nth(1).tap();console.log('Wechsel Mittwoch (22:30 gibt es nicht)',await T());await p.locator('.senden').tap();console.log('Absenden ohne Zeit',await T(),await p.evaluate(()=>document.activeElement.outerHTML.slice(0,80)));
+await p.locator('.zeiten label').nth(1).tap();await p.locator('.wahl.sechs label').nth(0).tap();await p.locator('.senden').tap();await L.warte(400);console.log('Abgesendet',await T(),'Fokus',await p.evaluate(()=>document.activeElement.innerText));await p.screenshot({path:L.B+`anfrage${u==='/'?'-start':'-kontakt'}.png`});
+console.log('fertig-top',await p.evaluate(()=>document.querySelector('.fertig').getBoundingClientRect().top|0+0),'Kopf unten',await p.evaluate(()=>document.querySelector('.kopf').getBoundingClientRect().bottom|0));
+await p.locator('.kopie').tap();await L.warte(200);console.log('Zwischenablage:\n'+await p.evaluate(()=>navigator.clipboard.readText()),await T());
+await p.locator('.wahl.sechs label').nth(3).tap();console.log('danach geaendert',await T());
+// Seite bleibt offen
+await p.locator('.tage label').nth(0).tap();console.log('Heute',await T());await p.locator('.zeiten input').first().focus();await p.clock.runFor(35*60000);console.log('35 Min spaeter',await T(),await p.evaluate(()=>[document.querySelector('.tage').innerText.replace(/\n/g,' '),document.querySelector('.zeiten').innerText.replace(/\n/g,' '),document.querySelector('.status').innerText,document.activeElement.tagName]));
+console.log('NETZ nach Laden',[...new Set(netz)].filter(x=>!/bilder|fonts/.test(x)));console.log('Konsole',log);await c.close();}
+// Zwischenablage verweigert
+{const c=await b.newContext({viewport:{width:390,height:844}});const p=await c.newPage();await p.addInitScript(()=>{Object.defineProperty(navigator,'clipboard',{value:undefined});});await p.goto(s.url+'/kontakt/');await p.locator('.senden').click();await p.locator('.kopie').click();console.log('ohne clipboard-API',await p.evaluate(()=>document.querySelector('.kopiert').innerText));}
+await b.close();s.zu();})();
