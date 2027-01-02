@@ -323,3 +323,13 @@ Details in `naehrwerte/runde4-bericht.md`.
 - [ ] **Weider Maximum Krea-Genic Kapseln:** Bitte die Rückseite der Dose im Laden fotografieren. Das aktuelle Weider-Etikett nennt 4 Kapseln pro Portion und nur Wirkstoffe. Die Angaben im Shop (5 Kapseln, Energie, Eiweiß) stammen vermutlich von einer älteren Dose.
 - [ ] **Best Body Vital Drink Apfel Holunderblüte:** Bitte die Rückseite der Flasche fotografieren. Drei Händler nennen drei verschiedene Tabellen, und es ist unklar, ob ZeroP oder 1:80 im Regal steht.
 - [ ] **Best Body Clear Water Whey (Limette Minze, Eistee-Pfirsich):** Bitte die Rückseite fotografieren. Die Händlerwerte sind unplausibel (435 kcal bei 78 g Eiweiß).
+
+## Bilder-Check (Bild-Bearbeiter, 02.01.2027) – Details in 18-bilder-check.md
+Bitte jeweils gerade von vorne fotografieren, einfarbiger heller Hintergrund, Tageslicht, Produkt füllt das Bild, Querformat oder quadratisch:
+- [ ] **Body Attack Iso Whey Drink**, **Handtuch**, **Posingslip**: Im Shop ist bisher nur eine Text-Kachel zu sehen, kein Foto.
+- [ ] **Chiba Wristguard Protect** (Bandage, gern auch am Handgelenk): Die jetzigen Bilder sind sehr unscharf.
+- [ ] **Sinob Sahneprotein**: Das jetzige Bild ist unscharf.
+- [ ] **YamBam Nuts**: Foto der echten Packung. Im Shop sind bisher die Etiketten-Druckdateien mit Passermarken zu sehen.
+- [ ] **Lenny & Larry's Complete Cookie**: Fotos der Sorten ohne Bild, oder ein Sammelfoto aller Sorten.
+- [ ] **Scitec Hot Blood Infinity**: Welche Sorte steht im Laden? Das Bild zeigt Kiwi-Erdbeere, die Variante im Shop heißt „Pfirsich Mango“.
+- [ ] Optional: schärfere Fotos der Classic-Dosen Creatin, EAA und L-Glutamin sowie ein größeres Athletenfoto für das Coaching.
