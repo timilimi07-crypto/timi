@@ -313,3 +313,8 @@ Details in `naehrwerte/runde4-bericht.md`.
 
 ## Hero-Bilder (Bild-Bearbeiter, 02.01.2027)
 - **Classic Whey Schokolade:** ein scharfes Foto der echten Dose von vorne (Hochformat, Tageslicht oder helles Licht, gerade von vorne auf Etikettenhöhe, einfarbiger Hintergrund, mind. 2000 px hoch). Noch besser: die **Druckdatei des Etiketts** (PDF/AI) – dann lässt sich die Dose sauber nachbauen. Das jetzige Bild ist nur ca. 560 px breit und auf dem Etikett steht „MOLKENJWEISS“. Siehe `15-hero-bilder.md`.
+
+## Hero realistisch (Bild-Bearbeiter, 02.01.2027) – Details in 17-hero-realistisch.md
+- **Classic Whey:** Bleibt der wichtigste offene Punkt, siehe oben: ein scharfes Foto der echten Dose oder die Druckdatei des Etiketts. Im Hero ist weiter das freigestellte Kundenbild zu sehen, mit dem Tippfehler „MOLKENJWEISS“ auf dem Etikett.
+- **ON Gold Standard:** Im Hero ist jetzt die Sorte „Double Rich Chocolate“ (2 lb, 899 g) zu sehen, die Hersteller-Abbildung. Bitte bestätigen Sie, dass „dunkle Schokolade“ im Shop diese Sorte ist (dieselbe Frage steht schon unter „Nährwerte Runde 4“).
+- **Optional:** Falls Ihr Großhändler (Weider, Scitec, ON) Packshots in Schrägansicht (3/4) oder in größerer Auflösung liefert, bitte mitschicken. Die Hersteller-Websites zeigen nur Frontansichten, Scitec und Weider nur bis etwa 1200 px.
