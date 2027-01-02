@@ -333,3 +333,9 @@ Bitte jeweils gerade von vorne fotografieren, einfarbiger heller Hintergrund, Ta
 - [ ] **Lenny & Larry's Complete Cookie**: Fotos der Sorten ohne Bild, oder ein Sammelfoto aller Sorten.
 - [ ] **Scitec Hot Blood Infinity**: Welche Sorte steht im Laden? Das Bild zeigt Kiwi-Erdbeere, die Variante im Shop heißt „Pfirsich Mango“.
 - [ ] Optional: schärfere Fotos der Classic-Dosen Creatin, EAA und L-Glutamin sowie ein größeres Athletenfoto für das Coaching.
+
+## Launch-Check (Tester, 02.01.2027) – Details in 21-launch-check.md
+- [ ] **Eiweissdealer24 Classic Premium Protein:** Nährwerttabelle und Zutaten fehlen im Shop komplett. Bitte Rückseite der Packung fotografieren (alle Sorten oder eine, wenn die Werte gleich sind).
+- [ ] **Classic Whey Protein:** Beim Niacin fehlt der mg-Wert, bei Vitamin B6 der %-NRV-Wert, und die Fußnote „³“ ist nicht erklärt. Bitte Etikett fotografieren.
+- [ ] **GN EAA Xtreme:** Im Shop steht die Tabelle der Sorte „Cola“ mit Lücken. Bitte Rückseiten der verkauften Sorten fotografieren.
+- [ ] **Shopname** für Browser-Titel, Kasse und Mails (steht schon unter Go-live, jetzt dringend: überall steht „Mein Shop“).
