@@ -1,0 +1,1062 @@
+[
+ {
+  "handle": "biotech-usa-iso-whey-zero-clear",
+  "variant_id": "gid://shopify/ProductVariant/64574338629962",
+  "variante": "500g / Pfirsich-Eistee",
+  "value": {
+   "bezug": "100 g",
+   "portion": "25 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1496 kJ / 352 kcal",
+     "portion": "374 kJ / 88 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,1 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "2,8 g",
+     "portion": "0,7 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,6 g",
+     "portion": "< 0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "84 g",
+     "portion": "21 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "< 0,01 g",
+     "portion": "< 0,01 g"
+    }
+   ],
+   "hinweis": "1 Portion = 25 g Pulver (500-g-Dose, 20 Portionen). Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt.",
+   "quelle": "https://www.shop-apotheke.com/fitness/upmLHCATL/biotech-iso-whey-zero-clear-pirsich-eistee.htm",
+   "stand": "2027-01-02",
+   "quelle_typ": "haendler"
+  }
+ },
+ {
+  "handle": "biotech-usa-iso-whey-zero-clear",
+  "variant_id": "gid://shopify/ProductVariant/64574338662730",
+  "variante": "500g / Tropische Früchte",
+  "value": {
+   "bezug": "100 g",
+   "portion": "25 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1496 kJ / 352 kcal",
+     "portion": "374 kJ / 88 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "< 0,5 g",
+     "portion": "< 0,5 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0,1 g",
+     "portion": "< 0,1 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "2,8 g",
+     "portion": "0,7 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,6 g",
+     "portion": "< 0,5 g",
+     "einzug": true
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "84 g",
+     "portion": "21 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "< 0,01 g",
+     "portion": "< 0,01 g"
+    }
+   ],
+   "hinweis": "1 Portion = 25 g Pulver (500-g-Dose, 20 Portionen). Angaben laut Händler (Shop Apotheke), nicht vom Hersteller bestätigt.",
+   "quelle": "https://www.shop-apotheke.com/fitness/upmZZKAG2/biotech-iso-whey-zero-clear-tropische-fruechte.htm",
+   "stand": "2027-01-02",
+   "quelle_typ": "haendler"
+  }
+ },
+ {
+  "handle": "davina-oatsnack",
+  "variant_id": "gid://shopify/ProductVariant/64574342496586",
+  "variante": "65g / Schokolade",
+  "value": {
+   "bezug": "100 g",
+   "portion": "65 g (1 Riegel)",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1820 kJ / 435 kcal",
+     "portion": "1183 kJ / 283 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "20 g",
+     "portion": "13 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "8,0 g",
+     "portion": "5,2 g",
+     "einzug": true
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "55 g",
+     "portion": "36 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "27 g",
+     "portion": "18 g",
+     "einzug": true
+    },
+    {
+     "name": "Ballaststoffe",
+     "pro100": "4,5 g",
+     "portion": "2,9 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "6,2 g",
+     "portion": "4,0 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,17 g",
+     "portion": "0,11 g"
+    }
+   ],
+   "hinweis": "1 Portion = 1 Riegel (65 g). Angaben laut Händler (DocMorris und Body Attack), übereinstimmend, nicht vom Hersteller bestätigt.",
+   "quelle": "https://www.docmorris.de/oat-snack-riegel-schoko-65-g-riegel/H5WVTV39",
+   "stand": "2027-01-02",
+   "quelle_typ": "haendler"
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299013450",
+  "variante": "100g / Stracciatella",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1581 kJ / 377 kcal",
+     "portion": "1581 kJ / 377 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "13,3 g",
+     "portion": "13,3 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,6 g",
+     "einzug": true,
+     "portion": "7,6 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "31,4 g",
+     "portion": "31,4 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,7 g",
+     "einzug": true,
+     "portion": "1,7 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "26,9 g",
+     "einzug": true,
+     "portion": "26,9 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,56 g",
+     "portion": "0,56 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "19,4 mg",
+     "portion": "19,4 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80,1 mg",
+     "portion": "80,1 mg"
+    },
+    {
+     "name": "Thiamin",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Riboflavin",
+     "pro100": "1,5 mg",
+     "portion": "1,5 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16,3 mg",
+     "portion": "16,3 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "236 µg",
+     "portion": "236 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,3 µg",
+     "portion": "2,3 µg"
+    },
+    {
+     "name": "Biotin",
+     "pro100": "55,4 µg",
+     "portion": "55,4 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/8d/22/59/1777586353/11765_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299046218",
+  "variante": "100g / Blueberry Yoghurt",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1550 kJ / 370 kcal",
+     "portion": "1550 kJ / 370 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "13 g",
+     "portion": "13 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,2 g",
+     "einzug": true,
+     "portion": "7,2 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "25 g",
+     "portion": "25 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "2,8 g",
+     "einzug": true,
+     "portion": "2,8 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "22 g",
+     "einzug": true,
+     "portion": "22 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,5 g",
+     "portion": "0,5 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12 mg",
+     "portion": "12 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg",
+     "portion": "80 mg"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Vitamin B2",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16 mg",
+     "portion": "16 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "200 µg",
+     "portion": "200 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,5 µg",
+     "portion": "2,5 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/3f/03/de/1777590232/5953_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299078986",
+  "variante": "100g / Crispy Caramel",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1578 kJ / 377 kcal",
+     "portion": "1578 kJ / 377 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "15 g",
+     "portion": "15 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,8 g",
+     "einzug": true,
+     "portion": "7,8 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "22 g",
+     "portion": "22 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "0,6 g",
+     "einzug": true,
+     "portion": "0,6 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "21 g",
+     "einzug": true,
+     "portion": "21 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,6 g",
+     "portion": "0,6 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12 mg",
+     "portion": "12 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg",
+     "portion": "80 mg"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Vitamin B2",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16 mg",
+     "portion": "16 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "200 µg",
+     "portion": "200 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,5 µg",
+     "portion": "2,5 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/c5/6e/dd/1777590243/5954_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299111754",
+  "variante": "100g / Crunchy Chocolate",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1568 kJ / 375 kcal",
+     "portion": "1568 kJ / 375 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "15 g",
+     "portion": "15 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,7 g",
+     "einzug": true,
+     "portion": "7,7 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "22 g",
+     "portion": "22 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,4 g",
+     "einzug": true,
+     "portion": "1,4 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "21 g",
+     "einzug": true,
+     "portion": "21 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,6 g",
+     "portion": "0,6 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12 mg",
+     "portion": "12 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg",
+     "portion": "80 mg"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Vitamin B2",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16 mg",
+     "portion": "16 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "200 µg",
+     "portion": "200 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,5 µg",
+     "portion": "2,5 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/0f/4d/75/1777590253/5955_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299144522",
+  "variante": "100g / Lemon",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1571 kJ / 375 kcal",
+     "portion": "1571 kJ / 375 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "14 g",
+     "portion": "14 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,7 g",
+     "einzug": true,
+     "portion": "7,7 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "23 g",
+     "portion": "23 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "einzug": true,
+     "portion": "1,9 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "21 g",
+     "einzug": true,
+     "portion": "21 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,6 g",
+     "portion": "0,6 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12 mg",
+     "portion": "12 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg",
+     "portion": "80 mg"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Vitamin B2",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16 mg",
+     "portion": "16 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "200 µg",
+     "portion": "200 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,5 µg",
+     "portion": "2,5 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/04/ef/db/1777590263/5956_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299177290",
+  "variante": "100g / Peanut Butter",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1611 kJ / 385 kcal",
+     "portion": "1611 kJ / 385 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "14 g",
+     "portion": "14 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "7,5 g",
+     "einzug": true,
+     "portion": "7,5 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "26 g",
+     "portion": "26 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1 g",
+     "einzug": true,
+     "portion": "1 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "22,8 g",
+     "einzug": true,
+     "portion": "22,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,82 g",
+     "portion": "0,82 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "19,9 mg",
+     "portion": "19,9 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80,1 mg",
+     "portion": "80,1 mg"
+    },
+    {
+     "name": "Thiamin",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Riboflavin",
+     "pro100": "1,5 mg",
+     "portion": "1,5 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16,4 mg",
+     "portion": "16,4 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "236 µg",
+     "portion": "236 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,9 µg",
+     "portion": "2,9 µg"
+    },
+    {
+     "name": "Biotin",
+     "pro100": "55,9 µg",
+     "portion": "55,9 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6,1 mg",
+     "portion": "6,1 mg"
+    }
+   ],
+   "quelle": "https://www.body-attack.de/media/89/92/5e/1777586343/11764_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)",
+   "hinweis": "1 Portion = 1 Riegel (100 g)."
+  }
+ },
+ {
+  "handle": "body-attack-carb-control",
+  "variant_id": "gid://shopify/ProductVariant/64574299210058",
+  "variante": "100g / white Cookie",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1657 kJ / 396 kcal",
+     "portion": "1657 kJ / 396 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "14,1 g",
+     "portion": "14,1 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "10 g",
+     "einzug": true,
+     "portion": "10 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "27 g",
+     "portion": "27 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "5,8 g",
+     "einzug": true,
+     "portion": "5,8 g"
+    },
+    {
+     "name": "davon mehrwertige Alkohole",
+     "pro100": "19,8 g",
+     "einzug": true,
+     "portion": "19,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "45 g",
+     "portion": "45 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,58 g",
+     "portion": "0,58 g"
+    },
+    {
+     "name": "Vitamin E",
+     "pro100": "12 mg",
+     "portion": "12 mg"
+    },
+    {
+     "name": "Vitamin C",
+     "pro100": "80 mg",
+     "portion": "80 mg"
+    },
+    {
+     "name": "Vitamin B1",
+     "pro100": "1,1 mg",
+     "portion": "1,1 mg"
+    },
+    {
+     "name": "Vitamin B2",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Niacin",
+     "pro100": "16 mg",
+     "portion": "16 mg"
+    },
+    {
+     "name": "Vitamin B6",
+     "pro100": "1,4 mg",
+     "portion": "1,4 mg"
+    },
+    {
+     "name": "Folsäure",
+     "pro100": "200 µg",
+     "portion": "200 µg"
+    },
+    {
+     "name": "Vitamin B12",
+     "pro100": "2,5 µg",
+     "portion": "2,5 µg"
+    },
+    {
+     "name": "Pantothensäure",
+     "pro100": "6 mg",
+     "portion": "6 mg"
+    }
+   ],
+   "hinweis": "Herstellername: White Cookie-O. 1 Portion = 1 Riegel (100 g).",
+   "quelle": "https://www.body-attack.de/media/09/80/48/1777591782/9974_5.pdf",
+   "stand": "2027-01-02",
+   "portion": "100 g (1 Riegel)"
+  }
+ },
+ {
+  "handle": "doctor-s-best-msm-powder-mit-optimsm",
+  "variant_id": "gid://shopify/ProductVariant/64574373200202",
+  "variante": "250g",
+  "value": {
+   "bezug": "100 g",
+   "portion": "3 g (3 Messlöffel)",
+   "zeilen": [
+    {
+     "name": "MSM (Methylsulfonylmethan) (OptiMSM®)",
+     "pro100": "–",
+     "portion": "3 g"
+    }
+   ],
+   "hinweis": "Keine Angaben zu Energie und Nährstoffen, nur Wirkstoffe. 1 Portion = 3 Messlöffel (ca. 3 g).",
+   "quelle": "",
+   "stand": "2027-01-02",
+   "quelle_typ": "beschreibung",
+   "alle": true
+  }
+ },
+ {
+  "handle": "optimum-nutrition-micronised-creatine-powder",
+  "variant_id": "gid://shopify/ProductVariant/64574372872522",
+  "variante": "317g / neutral",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Kreatin-Monohydrat",
+     "pro100": "100 g",
+     "portion": "3,4 g"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (Shop Apotheke und DocMorris), übereinstimmend: Zutat nur Kreatin-Monohydrat, keine Angaben zu Energie und Makronährstoffen. 1 Portion = 3,4 g laut Hersteller Optimum Nutrition.",
+   "quelle": "https://www.shop-apotheke.com/fitness/8101730/optimum-nutrition-creatin.htm",
+   "stand": "2027-01-02",
+   "quelle_typ": "haendler",
+   "portion": "3,4 g"
+  }
+ },
+ {
+  "handle": "scitec-nutrition-vitamin-e",
+  "variant_id": "gid://shopify/ProductVariant/64574371135818",
+  "variante": "100 Kapseln",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Vitamin E",
+     "pro100": "–",
+     "nrv": "1667 %",
+     "portion": "200 mg"
+    }
+   ],
+   "hinweis": "Keine Angaben zu Energie und Nährstoffen, nur Wirkstoffe. 1 Portion = 1 Kapsel täglich.",
+   "quelle": "",
+   "stand": "2027-01-02",
+   "quelle_typ": "beschreibung",
+   "alle": true,
+   "portion": "1 Kapsel"
+  }
+ },
+ {
+  "handle": "weider-premium-amino-powder",
+  "variant_id": "gid://shopify/ProductVariant/64574345347402",
+  "variante": "800g / Orange",
+  "value": {
+   "bezug": "100 g",
+   "zeilen": [
+    {
+     "name": "Energie",
+     "pro100": "1563 kJ / 367 kcal",
+     "portion": "625 kJ / 147 kcal"
+    },
+    {
+     "name": "Fett",
+     "pro100": "0 g",
+     "portion": "0 g"
+    },
+    {
+     "name": "davon gesättigte Fettsäuren",
+     "pro100": "0 g",
+     "einzug": true,
+     "portion": "0 g"
+    },
+    {
+     "name": "Kohlenhydrate",
+     "pro100": "60 g",
+     "portion": "24 g"
+    },
+    {
+     "name": "davon Zucker",
+     "pro100": "1,9 g",
+     "einzug": true,
+     "portion": "0,8 g"
+    },
+    {
+     "name": "Eiweiß",
+     "pro100": "26 g",
+     "portion": "10 g"
+    },
+    {
+     "name": "Salz",
+     "pro100": "0,5 g",
+     "portion": "0,2 g"
+    },
+    {
+     "name": "Calcium",
+     "pro100": "347 mg (43 % NRV)",
+     "portion": "139 mg (17 % NRV)"
+    },
+    {
+     "name": "Magnesium",
+     "pro100": "161 mg (43 % NRV)",
+     "portion": "64 mg (17 % NRV)"
+    },
+    {
+     "name": "L-Glutamin",
+     "pro100": "3750 mg",
+     "portion": "1500 mg"
+    },
+    {
+     "name": "L-Histidin",
+     "pro100": "400 mg",
+     "portion": "160 mg"
+    },
+    {
+     "name": "L-Isoleucin",
+     "pro100": "3750 mg",
+     "portion": "1500 mg"
+    },
+    {
+     "name": "L-Leucin",
+     "pro100": "7500 mg",
+     "portion": "3000 mg"
+    },
+    {
+     "name": "L-Lysin",
+     "pro100": "2575 mg",
+     "portion": "1030 mg"
+    },
+    {
+     "name": "L-Methionin",
+     "pro100": "375 mg",
+     "portion": "150 mg"
+    },
+    {
+     "name": "L-Phenylalanin",
+     "pro100": "2000 mg",
+     "portion": "800 mg"
+    },
+    {
+     "name": "L-Threonin",
+     "pro100": "1150 mg",
+     "portion": "460 mg"
+    },
+    {
+     "name": "L-Tryptophan",
+     "pro100": "500 mg",
+     "portion": "200 mg"
+    },
+    {
+     "name": "L-Valin",
+     "pro100": "3750 mg",
+     "portion": "1500 mg"
+    }
+   ],
+   "hinweis": "Angaben laut Händler (DocMorris), nicht vom Hersteller bestätigt (Sorte beim Händler: Fresh Orange). Aminosäuren sind im Eiweiß enthalten. 1 Portion = 40 g Pulver (2 Messlöffel) in 500 ml Wasser laut Hersteller Weider.",
+   "quelle": "https://www.docmorris.de/weider-premium-amino-pulver-verschiedene-geschmacksrichtungen-tropical/LK9CWRNN",
+   "stand": "2027-01-02",
+   "quelle_typ": "haendler",
+   "portion": "40 g (2 Messlöffel)"
+  }
+ }
+]

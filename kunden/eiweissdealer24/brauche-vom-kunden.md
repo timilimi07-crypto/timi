@@ -318,3 +318,8 @@ Details in `naehrwerte/runde4-bericht.md`.
 - **Classic Whey:** Bleibt der wichtigste offene Punkt, siehe oben: ein scharfes Foto der echten Dose oder die Druckdatei des Etiketts. Im Hero ist weiter das freigestellte Kundenbild zu sehen, mit dem Tippfehler „MOLKENJWEISS“ auf dem Etikett.
 - **ON Gold Standard:** Im Hero ist jetzt die Sorte „Double Rich Chocolate“ (2 lb, 899 g) zu sehen, die Hersteller-Abbildung. Bitte bestätigen Sie, dass „dunkle Schokolade“ im Shop diese Sorte ist (dieselbe Frage steht schon unter „Nährwerte Runde 4“).
 - **Optional:** Falls Ihr Großhändler (Weider, Scitec, ON) Packshots in Schrägansicht (3/4) oder in größerer Auflösung liefert, bitte mitschicken. Die Hersteller-Websites zeigen nur Frontansichten, Scitec und Weider nur bis etwa 1200 px.
+
+## Nährwerte Runde 6 (angelegt von recherche, 02.01.2027)
+- [ ] **Weider Maximum Krea-Genic Kapseln:** Bitte die Rückseite der Dose im Laden fotografieren. Das aktuelle Weider-Etikett nennt 4 Kapseln pro Portion und nur Wirkstoffe. Die Angaben im Shop (5 Kapseln, Energie, Eiweiß) stammen vermutlich von einer älteren Dose.
+- [ ] **Best Body Vital Drink Apfel Holunderblüte:** Bitte die Rückseite der Flasche fotografieren. Drei Händler nennen drei verschiedene Tabellen, und es ist unklar, ob ZeroP oder 1:80 im Regal steht.
+- [ ] **Best Body Clear Water Whey (Limette Minze, Eistee-Pfirsich):** Bitte die Rückseite fotografieren. Die Händlerwerte sind unplausibel (435 kcal bei 78 g Eiweiß).
